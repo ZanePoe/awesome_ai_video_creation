@@ -1,475 +1,479 @@
 # 排序视图
 
-快照：`2026-11-29T10:47:40+00:00`。这是 GitHub 维护元数据排序，不是视频质量排行榜。所有视图先按维护状态分层。
+快照：`2026-11-30T10:33:48+00:00`。这是 GitHub 维护元数据排序，不是视频质量排行榜。所有视图先按维护状态分层。
 
 ## 综合维护分
 
 | 项目 | 分类 | 维护层 | Stars | 90天提交 | 最近提交 UTC | 维护分 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [three.js](https://github.com/mrdoob/three.js) | 动画、3D 与编码基础组件 | 近90天有提交 | 119704 | 886 | 2026-11-28 | 99.83 |
-| [HyperFrames](https://github.com/heygen-com/hyperframes) | Code-to-video 与动效 | 近90天有提交 | 92338 | 4209 | 2026-11-29 | 99.71 |
-| [Godot](https://github.com/godotengine/godot) | 动画、3D 与编码基础组件 | 近90天有提交 | 121134 | 1865 | 2026-11-26 | 99.33 |
-| [Remotion](https://github.com/remotion-dev/remotion) | Code-to-video 与动效 | 近90天有提交 | 76467 | 6820 | 2026-11-28 | 98.81 |
-| [FFmpeg](https://github.com/FFmpeg/FFmpeg) | 下载、采集、转码与素材 CLI | 近90天有提交 | 68356 | 3060 | 2026-11-29 | 98.68 |
-| [Motion](https://github.com/motiondivision/motion) | 动画、3D 与编码基础组件 | 近90天有提交 | 35786 | 1395 | 2026-11-26 | 95.66 |
-| [Hypit](https://github.com/hypit-ai/hypit) | Agent 视频生产与自动化 | 近90天有提交 | 31832 | 641 | 2026-11-25 | 94.89 |
-| [Blender](https://github.com/blender/blender) | 动画、3D 与编码基础组件 | 近90天有提交 | 22773 | 3341 | 2026-11-28 | 94.71 |
-| [Concat](https://github.com/jub0t/Concat) | 视频编辑器与制作工作台 | 近90天有提交 | 23060 | 1606 | 2026-11-27 | 94.34 |
-| [OpenMotion](https://github.com/nexu-io/openmotion) | Agent 视频生产与自动化 | 近90天有提交 | 17388 | 857 | 2026-11-27 | 93.45 |
-| [FFmpeg Skill](https://github.com/kajisho5/ffmpeg-skill) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 12448 | 1074 | 2026-11-29 | 92.74 |
-| [Babylon.js](https://github.com/BabylonJS/Babylon.js) | 动画、3D 与编码基础组件 | 近90天有提交 | 26527 | 341 | 2026-11-27 | 92.7 |
-| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | Agent 视频生产与自动化 | 近90天有提交 | 84173 | 265 | 2026-11-16 | 92.44 |
-| [Jellyfish](https://github.com/Forget-C/Jellyfish) | 视频编辑器与制作工作台 | 近90天有提交 | 7445 | 1955 | 2026-11-28 | 90.66 |
-| [raea](https://github.com/shinyobjectz/raea) | Code-to-video 与动效 | 近90天有提交 | 5454 | 1619 | 2026-11-28 | 89.76 |
-| [OpenFilm](https://github.com/openfilm/openfilm) | Agent 视频生产与自动化 | 近90天有提交 | 9756 | 307 | 2026-11-27 | 88.67 |
-| [Rea Video](https://github.com/JuneYaooo/rea-video) | Agent 视频生产与自动化 | 近90天有提交 | 14343 | 222 | 2026-11-28 | 88.32 |
-| [Clypra](https://github.com/AIEraDev/Clypra) | 视频编辑器与制作工作台 | 近90天有提交 | 3394 | 1591 | 2026-11-29 | 88.23 |
-| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | 下载、采集、转码与素材 CLI | 近90天有提交 | 211503 | 73 | 2026-11-24 | 87.96 |
-| [Konva](https://github.com/konvajs/konva) | 动画、3D 与编码基础组件 | 近90天有提交 | 15068 | 219 | 2026-11-25 | 87.73 |
-| [Lemo Opuscar](https://github.com/lemomo-ai/lemo-opuscar) | Code-to-video 与动效 | 近90天有提交 | 22608 | 151 | 2026-11-26 | 87.29 |
-| [Claude Code Video Toolkit](https://github.com/digitalsamba/claude-code-video-toolkit) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 2826 | 539 | 2026-11-27 | 86.94 |
-| [CozyClay](https://github.com/HaD0Yun/CozyClay) | 视频编辑器与制作工作台 | 近90天有提交 | 1850 | 2154 | 2026-11-29 | 86.06 |
-| [Manim Community](https://github.com/ManimCommunity/manim) | Code-to-video 与动效 | 近90天有提交 | 43088 | 80 | 2026-11-26 | 86.02 |
-| [Streamlink](https://github.com/streamlink/streamlink) | 下载、采集、转码与素材 CLI | 近90天有提交 | 12010 | 151 | 2026-11-27 | 85.49 |
-| [Editroom](https://github.com/robbietilton/Editroom) | 视频编辑器与制作工作台 | 近90天有提交 | 1153 | 473 | 2026-11-29 | 84.12 |
-| [Downvid](https://github.com/Downvid/downvid) | 下载、采集、转码与素材 CLI | 近90天有提交 | 1701 | 358 | 2026-11-28 | 83.69 |
-| [VRGameDevGirl AI Video Builder](https://github.com/vrgamegirl19/comfyui-vrgamedevgirl) | ComfyUI 与开源视频生成 | 近90天有提交 | 909 | 661 | 2026-11-28 | 83.54 |
-| [Video Shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 23403 | 57 | 2026-11-29 | 82.76 |
-| [火宝短剧 Huobao Drama](https://github.com/chatfire-AI/huobao-drama) | 视频编辑器与制作工作台 | 近90天有提交 | 18095 | 95 | 2026-11-21 | 82.59 |
-| [OpenChatCut](https://github.com/0xsline/OpenChatCut) | 视频编辑器与制作工作台 | 近90天有提交 | 3400 | 338 | 2026-11-12 | 81.76 |
-| [Remocn](https://github.com/Remocn/remocn) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 2019 | 192 | 2026-11-29 | 81.07 |
-| [OpenDirector](https://github.com/ThinkFlowLab/OpenDirector) | 视频编辑器与制作工作台 | 近90天有提交 | 483 | 382 | 2026-11-29 | 79.93 |
-| [Kinocut](https://github.com/KyaniteLabs/kinocut) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 290 | 693 | 2026-11-25 | 78.58 |
-| [AID Studio](https://github.com/shijue-aid/aid-studio) | 视频编辑器与制作工作台 | 近90天有提交 | 1855 | 114 | 2026-11-27 | 77.42 |
-| [VidBee](https://github.com/nexmoe/VidBee) | 下载、采集、转码与素材 CLI | 近90天有提交 | 11231 | 49 | 2026-11-21 | 77.26 |
-| [NeonClipping](https://github.com/iamajmeena/neonclipping) | 知识类短视频、切片与讲解 | 近90天有提交 | 3054 | 89 | 2026-11-24 | 76.89 |
-| [漫剧老李 Skill](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 3384 | 53 | 2026-11-26 | 74.9 |
-| [Two.js](https://github.com/jonobr1/two.js) | 动画、3D 与编码基础组件 | 近90天有提交 | 8825 | 44 | 2026-11-17 | 74.83 |
-| [Remotion Agent Skills](https://github.com/remotion-dev/skills) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 8330 | 30 | 2026-11-24 | 74.42 |
-| [Clipmint](https://github.com/kleZ799/clipmint) | 知识类短视频、切片与讲解 | 近90天有提交 | 75 | 601 | 2026-11-26 | 74.32 |
-| [CutVoke](https://github.com/frankShan001/CutVoke) | 视频编辑器与制作工作台 | 近90天有提交 | 54 | 559 | 2026-11-29 | 73.88 |
-| [ChrisHKAI Video](https://github.com/ChrisHKAI/ChrisHKAI-Video) | 知识类短视频、切片与讲解 | 近90天有提交 | 169 | 208 | 2026-11-27 | 72.32 |
-| [LiveTalking](https://github.com/lipku/LiveTalking) | 数字人、肖像动画与唇同步 | 近90天有提交 | 11464 | 13 | 2026-11-29 | 72.26 |
-| [GiveMotion](https://github.com/givemotion/givemotion) | Code-to-video 与动效 | 近90天有提交 | 111 | 255 | 2026-11-27 | 71.97 |
-| [OpenReel Video](https://github.com/Augani/openreel-video) | 视频编辑器与制作工作台 | 近90天有提交 | 6605 | 16 | 2026-11-28 | 71.15 |
-| [AI Video Production Editor](https://github.com/LudwigKienle/ai-video-production-editor) | 视频编辑器与制作工作台 | 近90天有提交 | 197 | 144 | 2026-11-20 | 69.0 |
-| [Lanshu AI Presenter Video](https://github.com/cclank/lanshu-create-ai-presenter-video) | 知识类短视频、切片与讲解 | 近90天有提交 | 3092 | 17 | 2026-11-26 | 68.52 |
-| [Video Autopilot Kit](https://github.com/Hao0321/video-autopilot-kit) | Agent 视频生产与自动化 | 近90天有提交 | 2377 | 33 | 2026-11-13 | 67.72 |
-| [pixelfx](https://github.com/patch-gg/pixelfx) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 9826 | 10 | 2026-11-12 | 66.12 |
-| [MakeMyClip Editor](https://github.com/MakeMyClip/editor) | 视频编辑器与制作工作台 | 近90天有提交 | 58 | 153 | 2026-11-16 | 64.1 |
-| [Wallstreet Explainer](https://github.com/HeyChengC/wallstreet-explainer) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 1405 | 16 | 2026-11-20 | 63.77 |
-| [Video Director](https://github.com/win4r/video-director) | Agent 视频生产与自动化 | 近90天有提交 | 557 | 20 | 2026-11-26 | 63.25 |
-| [Shifty](https://github.com/jeremyckahn/shifty) | 动画、3D 与编码基础组件 | 近90天有提交 | 1657 | 14 | 2026-11-14 | 62.29 |
-| [ReelBench Skills](https://github.com/eternityspring/reelbench-skills) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 1265 | 21 | 2026-11-09 | 62.28 |
-| [Video Agent Skills](https://github.com/Melvynx/video-agent-skills) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 228 | 27 | 2026-11-28 | 62.27 |
-| [OpenKatana](https://github.com/rk0neki/OpenKatana) | 视频编辑器与制作工作台 | 近90天有提交 | 92 | 126 | 2026-11-04 | 61.87 |
-| [Awesome Motion Design Agent Skills](https://github.com/frankxai/awesome-motion-design-agent-skills) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 309 | 20 | 2026-11-28 | 61.77 |
-| [OpenScene](https://github.com/Theorvane/OpenScene) | 视频编辑器与制作工作台 | 近90天有提交 | 10 | 112 | 2026-11-29 | 59.85 |
-| [ScriptCut](https://github.com/FernandoAbishai/ScriptCut) | 视频编辑器与制作工作台 | 近90天有提交 | 23 | 66 | 2026-11-27 | 59.12 |
-| [LTX-Video](https://github.com/Lightricks/LTX-Video) | ComfyUI 与开源视频生成 | 近90天有提交 | 11529 | 2 | 2026-11-02 | 57.27 |
-| [MuseTalk](https://github.com/TMElyralab/MuseTalk) | 数字人、肖像动画与唇同步 | 近90天有提交 | 7073 | 1 | 2026-11-19 | 57.05 |
-| [Video Use](https://github.com/browser-use/video-use) | Agent 视频生产与自动化 | 近90天有提交 | 31726 | 2 | 2026-10-08 | 56.3 |
-| [Waoowaoo](https://github.com/waooAI/waoowaoo) | 视频编辑器与制作工作台 | 近90天有提交 | 15016 | 6 | 2026-09-21 | 55.98 |
-| [SenseNova Code2Video](https://github.com/OpenSenseNova/SenseNova-6.8-Code2Video) | Code-to-video 与动效 | 近90天有提交 | 792 | 3 | 2026-11-26 | 55.14 |
-| [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) | ComfyUI 与开源视频生成 | 近90天有提交 | 12842 | 3 | 2026-10-08 | 54.69 |
-| [Claude Animated Shorts](https://github.com/mromidev/claude-animated-shorts) | 知识类短视频、切片与讲解 | 近90天有提交 | 5489 | 2 | 2026-11-01 | 54.38 |
-| [Manim](https://github.com/3b1b/manim) | Code-to-video 与动效 | 近90天有提交 | 97068 | 1 | 2026-09-09 | 53.99 |
-| [SeeCut](https://github.com/YeJe-cpu/SeeCut) | 视频编辑器与制作工作台 | 近90天有提交 | 497 | 11 | 2026-10-30 | 53.47 |
-| [WeVisCut](https://github.com/Tencent/WeVisCut) | Agent 视频生产与自动化 | 近90天有提交 | 118 | 27 | 2026-10-30 | 53.2 |
-| [Wan2.2](https://github.com/Wan-Video/Wan2.2) | ComfyUI 与开源视频生成 | 近90天有提交 | 19004 | 2 | 2026-09-21 | 52.01 |
-| [Aurora / AgentEdit-Bench](https://github.com/yeates/Aurora) | 评测、研究与外部索引 | 近90天有提交 | 470 | 4 | 2026-11-13 | 51.5 |
-| [Mochi](https://github.com/genmoai/mochi) | ComfyUI 与开源视频生成 | 近90天有提交 | 3769 | 2 | 2026-10-22 | 51.28 |
-| [Ola](https://github.com/franciscop/ola) | 动画、3D 与编码基础组件 | 近90天有提交 | 1942 | 3 | 2026-10-24 | 50.93 |
-| [Awesome AI Video for Creators](https://github.com/sasateguh/awesome-ai-video-for-creators) | 评测、研究与外部索引 | 近90天有提交 | 27 | 15 | 2026-11-24 | 50.9 |
-| [AI Filmmaking Camera Control (Seedance 2.5)](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 436 | 5 | 2026-11-07 | 50.89 |
-| [Vibe Knowledge](https://github.com/andyhuo520/vibe-knowledge) | 知识类短视频、切片与讲解 | 近90天有提交 | 866 | 3 | 2026-10-28 | 48.87 |
-| [Vox Director](https://github.com/alisa0808/vox-director) | 知识类短视频、切片与讲解 | 近90天有提交 | 3272 | 1 | 2026-10-05 | 45.63 |
-| [Cutline](https://github.com/Aepzie/cutline) | 视频编辑器与制作工作台 | 近90天有提交 | 1 | 109 | 2026-10-16 | 44.21 |
-| [HyperFrames Motion Library](https://github.com/nutllwhy/hyperframes-motion-library) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 341 | 2 | 2026-10-28 | 44.02 |
-| [Video Editing Skill](https://github.com/social-media-skills/video-editing-skill) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 15 | 3 | 2026-11-11 | 37.97 |
-| [CutCraft Bench](https://github.com/AlibabaResearch/cut-craft-bench) | 评测、研究与外部索引 | 近90天有提交 | 45 | 5 | 2026-09-14 | 34.12 |
-| [Video to Shorts Skill](https://github.com/social-media-skills/video-to-shorts-skill) | 知识类短视频、切片与讲解 | 近90天有提交 | 4 | 3 | 2026-11-11 | 33.93 |
-| [Awesome Video Editing](https://github.com/devanasolver/awesome-video-editing) | 评测、研究与外部索引 | 近90天有提交 | 6 | 2 | 2026-10-17 | 28.51 |
-| [Awesome AI Video](https://github.com/thoxakihiko/awesome-ai-video) | 评测、研究与外部索引 | 近90天有提交 | 3 | 3 | 2026-09-27 | 25.08 |
-| [Anime.js](https://github.com/juliangarnier/anime) | 动画、3D 与编码基础组件 | 91–365天未提交 | 75242 | 0 | 2026-08-09 | 46.23 |
-| [Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video) | 知识类短视频、切片与讲解 | 91–365天未提交 | 30603 | 0 | 2026-06-14 | 39.76 |
-| [Motion Canvas](https://github.com/motion-canvas/motion-canvas) | Code-to-video 与动效 | 91–365天未提交 | 20543 | 0 | 2026-07-02 | 39.24 |
-| [cobalt](https://github.com/imputnet/cobalt) | 下载、采集、转码与素材 CLI | 91–365天未提交 | 47607 | 0 | 2026-04-06 | 39.22 |
-| [魔因漫创 Moyin Creator](https://github.com/MemeCalculate/moyin-creator) | 视频编辑器与制作工作台 | 91–365天未提交 | 4890 | 0 | 2026-08-27 | 38.31 |
-| [LivePortrait](https://github.com/KlingAIResearch/LivePortrait) | 数字人、肖像动画与唇同步 | 91–365天未提交 | 19607 | 0 | 2026-06-01 | 37.7 |
-| [Open-Sora](https://github.com/hpcaitech/Open-Sora) | ComfyUI 与开源视频生成 | 91–365天未提交 | 29959 | 0 | 2026-04-09 | 37.66 |
-| [Lux](https://github.com/iawia002/lux) | 下载、采集、转码与素材 CLI | 91–365天未提交 | 31861 | 0 | 2025-12-29 | 36.63 |
-| [GSAP Skills](https://github.com/greensock/gsap-skills) | Agent Skills、MCP 与剪辑工具 | 91–365天未提交 | 19255 | 0 | 2026-04-21 | 36.41 |
-| [Narrator AI CLI Skill](https://github.com/NarratorAI-Studio/narrator-ai-cli-skill) | Agent Skills、MCP 与剪辑工具 | 91–365天未提交 | 3353 | 0 | 2026-07-05 | 33.09 |
-| [Bernini](https://github.com/bytedance/Bernini) | ComfyUI 与开源视频生成 | 91–365天未提交 | 1371 | 0 | 2026-08-13 | 32.63 |
-| [Proton](https://github.com/drawcall/Proton) | 动画、3D 与编码基础组件 | 91–365天未提交 | 2584 | 0 | 2026-03-06 | 28.57 |
-| [HunyuanVideo-I2V](https://github.com/Tencent-Hunyuan/HunyuanVideo-I2V) | ComfyUI 与开源视频生成 | 91–365天未提交 | 1858 | 0 | 2026-04-07 | 27.97 |
-| [VEFX-Bench](https://github.com/Visko-Platform/VEFX-Bench) | 评测、研究与外部索引 | 91–365天未提交 | 177 | 0 | 2026-05-16 | 20.81 |
-| [OpenClip Agent Skills](https://github.com/OpenClip-App/agent-skills) | Agent Skills、MCP 与剪辑工具 | 91–365天未提交 | 3 | 0 | 2026-08-07 | 11.86 |
-| [Atlas Explainer](https://github.com/AtlasCloudAI/atlas-explainer) | 知识类短视频、切片与讲解 | 91–365天未提交 | 3 | 0 | 2026-07-10 | 9.97 |
-| [MCP Video Editing](https://github.com/mfortne/mcp-video-editing) | Agent Skills、MCP 与剪辑工具 | 91–365天未提交 | 2 | 0 | 2026-06-04 | 7.29 |
-| [you-get](https://github.com/soimort/you-get) | 下载、采集、转码与素材 CLI | 超过365天未提交 | 56853 | 0 | 2025-04-27 | 38.08 |
-| [Lottie Web](https://github.com/airbnb/lottie-web) | 动画、3D 与编码基础组件 | 超过365天未提交 | 32679 | 0 | 2024-11-19 | 36.12 |
-| [CogVideo / CogVideoX](https://github.com/zai-org/CogVideo) | ComfyUI 与开源视频生成 | 超过365天未提交 | 13235 | 0 | 2025-11-04 | 33.3 |
-| [SadTalker](https://github.com/OpenTalker/SadTalker) | 数字人、肖像动画与唇同步 | 超过365天未提交 | 14227 | 0 | 2023-10-10 | 33.23 |
-| [Wav2Lip](https://github.com/Rudrabha/Wav2Lip) | 数字人、肖像动画与唇同步 | 超过365天未提交 | 13294 | 0 | 2025-06-22 | 33.06 |
-| [TweenJS](https://github.com/CreateJS/TweenJS) | 动画、3D 与编码基础组件 | 超过365天未提交 | 3625 | 0 | 2021-03-27 | 28.48 |
-| [LUME](https://github.com/lume/lume) | 动画、3D 与编码基础组件 | 超过365天未提交 | 1624 | 0 | 2025-10-14 | 25.95 |
-| [gifenc](https://github.com/mattdesl/gifenc) | 动画、3D 与编码基础组件 | 超过365天未提交 | 426 | 0 | 2024-09-19 | 21.05 |
+| [three.js](https://github.com/mrdoob/three.js) | 动画、3D 与编码基础组件 | 近90天有提交 | 119839 | 888 | 2026-11-30 | 99.99 |
+| [HyperFrames](https://github.com/heygen-com/hyperframes) | Code-to-video 与动效 | 近90天有提交 | 92997 | 4249 | 2026-11-30 | 99.73 |
+| [Remotion](https://github.com/remotion-dev/remotion) | Code-to-video 与动效 | 近90天有提交 | 76711 | 6766 | 2026-11-30 | 99.08 |
+| [Godot](https://github.com/godotengine/godot) | 动画、3D 与编码基础组件 | 近90天有提交 | 121206 | 1815 | 2026-11-26 | 99.06 |
+| [FFmpeg](https://github.com/FFmpeg/FFmpeg) | 下载、采集、转码与素材 CLI | 近90天有提交 | 68481 | 3033 | 2026-11-30 | 98.64 |
+| [Motion](https://github.com/motiondivision/motion) | 动画、3D 与编码基础组件 | 近90天有提交 | 35850 | 1395 | 2026-11-26 | 95.4 |
+| [Concat](https://github.com/jub0t/Concat) | 视频编辑器与制作工作台 | 近90天有提交 | 23476 | 1634 | 2026-11-30 | 94.96 |
+| [Blender](https://github.com/blender/blender) | 动画、3D 与编码基础组件 | 近90天有提交 | 22825 | 3327 | 2026-11-30 | 94.86 |
+| [Hypit](https://github.com/hypit-ai/hypit) | Agent 视频生产与自动化 | 近90天有提交 | 31923 | 616 | 2026-11-25 | 94.64 |
+| [OpenMotion](https://github.com/nexu-io/openmotion) | Agent 视频生产与自动化 | 近90天有提交 | 17727 | 865 | 2026-11-30 | 93.98 |
+| [Babylon.js](https://github.com/BabylonJS/Babylon.js) | 动画、3D 与编码基础组件 | 近90天有提交 | 26543 | 342 | 2026-11-30 | 93.25 |
+| [FFmpeg Skill](https://github.com/kajisho5/ffmpeg-skill) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 12839 | 1090 | 2026-11-30 | 92.82 |
+| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | Agent 视频生产与自动化 | 近90天有提交 | 84414 | 262 | 2026-11-16 | 92.15 |
+| [Jellyfish](https://github.com/Forget-C/Jellyfish) | 视频编辑器与制作工作台 | 近90天有提交 | 7470 | 1955 | 2026-11-28 | 90.4 |
+| [raea](https://github.com/shinyobjectz/raea) | Code-to-video 与动效 | 近90天有提交 | 5518 | 1631 | 2026-11-30 | 89.84 |
+| [OpenFilm](https://github.com/openfilm/openfilm) | Agent 视频生产与自动化 | 近90天有提交 | 9893 | 308 | 2026-11-30 | 89.13 |
+| [Rea Video](https://github.com/JuneYaooo/rea-video) | Agent 视频生产与自动化 | 近90天有提交 | 14871 | 236 | 2026-11-30 | 89.07 |
+| [Clypra](https://github.com/AIEraDev/Clypra) | 视频编辑器与制作工作台 | 近90天有提交 | 3394 | 1497 | 2026-11-29 | 87.95 |
+| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | 下载、采集、转码与素材 CLI | 近90天有提交 | 211759 | 73 | 2026-11-24 | 87.7 |
+| [Agent Video Toolkit](https://github.com/digitalsamba/agent-video-toolkit) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 2851 | 543 | 2026-11-29 | 87.5 |
+| [Konva](https://github.com/konvajs/konva) | 动画、3D 与编码基础组件 | 近90天有提交 | 15076 | 219 | 2026-11-25 | 87.47 |
+| [Lemo Opuscar](https://github.com/lemomo-ai/lemo-opuscar) | Code-to-video 与动效 | 近90天有提交 | 23018 | 151 | 2026-11-26 | 87.09 |
+| [Manim Community](https://github.com/ManimCommunity/manim) | Code-to-video 与动效 | 近90天有提交 | 43146 | 81 | 2026-11-30 | 86.89 |
+| [CozyClay](https://github.com/HaD0Yun/CozyClay) | 视频编辑器与制作工作台 | 近90天有提交 | 1863 | 2167 | 2026-11-29 | 85.99 |
+| [Streamlink](https://github.com/streamlink/streamlink) | 下载、采集、转码与素材 CLI | 近90天有提交 | 12015 | 146 | 2026-11-27 | 85.03 |
+| [Editroom](https://github.com/robbietilton/Editroom) | 视频编辑器与制作工作台 | 近90天有提交 | 1227 | 489 | 2026-11-30 | 84.52 |
+| [Downvid](https://github.com/Downvid/downvid) | 下载、采集、转码与素材 CLI | 近90天有提交 | 1709 | 349 | 2026-11-28 | 83.29 |
+| [VRGameDevGirl AI Video Builder](https://github.com/vrgamegirl19/comfyui-vrgamedevgirl) | ComfyUI 与开源视频生成 | 近90天有提交 | 913 | 659 | 2026-11-28 | 83.29 |
+| [Video Shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 23696 | 56 | 2026-11-29 | 82.43 |
+| [火宝短剧 Huobao Drama](https://github.com/chatfire-AI/huobao-drama) | 视频编辑器与制作工作台 | 近90天有提交 | 18119 | 94 | 2026-11-21 | 82.29 |
+| [OpenChatCut](https://github.com/0xsline/OpenChatCut) | 视频编辑器与制作工作台 | 近90天有提交 | 3420 | 334 | 2026-11-12 | 81.49 |
+| [Remocn](https://github.com/Remocn/remocn) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 2035 | 202 | 2026-11-30 | 81.38 |
+| [OpenDirector](https://github.com/ThinkFlowLab/OpenDirector) | 视频编辑器与制作工作台 | 近90天有提交 | 493 | 391 | 2026-11-30 | 80.16 |
+| [OpenReel Video](https://github.com/Augani/openreel-video) | 视频编辑器与制作工作台 | 近90天有提交 | 6625 | 59 | 2026-11-30 | 78.51 |
+| [Kinocut](https://github.com/KyaniteLabs/kinocut) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 291 | 680 | 2026-11-25 | 78.33 |
+| [AID Studio](https://github.com/shijue-aid/aid-studio) | 视频编辑器与制作工作台 | 近90天有提交 | 1875 | 114 | 2026-11-27 | 77.19 |
+| [VidBee](https://github.com/nexmoe/VidBee) | 下载、采集、转码与素材 CLI | 近90天有提交 | 11235 | 49 | 2026-11-21 | 77.01 |
+| [NeonClipping](https://github.com/iamajmeena/neonclipping) | 知识类短视频、切片与讲解 | 近90天有提交 | 3113 | 89 | 2026-11-24 | 76.7 |
+| [漫剧老李 Skill](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 3458 | 53 | 2026-11-26 | 74.71 |
+| [Two.js](https://github.com/jonobr1/two.js) | 动画、3D 与编码基础组件 | 近90天有提交 | 8829 | 44 | 2026-11-17 | 74.59 |
+| [Clipmint](https://github.com/kleZ799/clipmint) | 知识类短视频、切片与讲解 | 近90天有提交 | 76 | 587 | 2026-11-26 | 74.1 |
+| [CutVoke](https://github.com/frankShan001/CutVoke) | 视频编辑器与制作工作台 | 近90天有提交 | 55 | 565 | 2026-11-30 | 73.87 |
+| [Remotion Agent Skills](https://github.com/remotion-dev/skills) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 8444 | 28 | 2026-11-24 | 73.83 |
+| [ChrisHKAI Video](https://github.com/ChrisHKAI/ChrisHKAI-Video) | 知识类短视频、切片与讲解 | 近90天有提交 | 169 | 211 | 2026-11-30 | 72.99 |
+| [LiveTalking](https://github.com/lipku/LiveTalking) | 数字人、肖像动画与唇同步 | 近90天有提交 | 11508 | 14 | 2026-11-30 | 72.7 |
+| [GiveMotion](https://github.com/givemotion/givemotion) | Code-to-video 与动效 | 近90天有提交 | 113 | 255 | 2026-11-27 | 71.76 |
+| [AI Video Production Editor](https://github.com/LudwigKienle/ai-video-production-editor) | 视频编辑器与制作工作台 | 近90天有提交 | 199 | 144 | 2026-11-20 | 68.79 |
+| [Lanshu AI Presenter Video](https://github.com/cclank/lanshu-create-ai-presenter-video) | 知识类短视频、切片与讲解 | 近90天有提交 | 3095 | 17 | 2026-11-26 | 68.26 |
+| [Video Autopilot Kit](https://github.com/Hao0321/video-autopilot-kit) | Agent 视频生产与自动化 | 近90天有提交 | 2382 | 33 | 2026-11-13 | 67.5 |
+| [pixelfx](https://github.com/patch-gg/pixelfx) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 10088 | 10 | 2026-11-12 | 65.98 |
+| [ComfyReel](https://github.com/jtydhr88/ComfyReel) | 视频编辑器与制作工作台 | 近90天有提交 | 119 | 73 | 2026-11-30 | 65.78 |
+| [MakeMyClip Editor](https://github.com/MakeMyClip/editor) | 视频编辑器与制作工作台 | 近90天有提交 | 60 | 153 | 2026-11-16 | 63.98 |
+| [Wallstreet Explainer](https://github.com/HeyChengC/wallstreet-explainer) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 1425 | 16 | 2026-11-20 | 63.58 |
+| [Video Agent Skills](https://github.com/Melvynx/video-agent-skills) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 236 | 29 | 2026-11-30 | 63.07 |
+| [Video Director](https://github.com/win4r/video-director) | Agent 视频生产与自动化 | 近90天有提交 | 562 | 20 | 2026-11-26 | 63.02 |
+| [ReelBench Skills](https://github.com/eternityspring/reelbench-skills) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 1268 | 21 | 2026-11-09 | 62.07 |
+| [Shifty](https://github.com/jeremyckahn/shifty) | 动画、3D 与编码基础组件 | 近90天有提交 | 1662 | 14 | 2026-11-14 | 62.06 |
+| [MuseTalk](https://github.com/TMElyralab/MuseTalk) | 数字人、肖像动画与唇同步 | 近90天有提交 | 7087 | 2 | 2026-11-30 | 61.98 |
+| [OpenKatana](https://github.com/rk0neki/OpenKatana) | 视频编辑器与制作工作台 | 近90天有提交 | 93 | 126 | 2026-11-04 | 61.7 |
+| [Awesome Motion Design Agent Skills](https://github.com/frankxai/awesome-motion-design-agent-skills) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 314 | 20 | 2026-11-28 | 61.56 |
+| [OpenScene](https://github.com/Theorvane/OpenScene) | 视频编辑器与制作工作台 | 近90天有提交 | 10 | 113 | 2026-11-30 | 59.97 |
+| [ScriptCut](https://github.com/FernandoAbishai/ScriptCut) | 视频编辑器与制作工作台 | 近90天有提交 | 23 | 62 | 2026-11-27 | 58.5 |
+| [魔因漫创 Moyin Creator](https://github.com/MemeCalculate/moyin-creator) | 视频编辑器与制作工作台 | 近90天有提交 | 4896 | 1 | 2026-11-30 | 58.4 |
+| [LTX-Video](https://github.com/Lightricks/LTX-Video) | ComfyUI 与开源视频生成 | 近90天有提交 | 11541 | 2 | 2026-11-02 | 57.07 |
+| [Video Use](https://github.com/browser-use/video-use) | Agent 视频生产与自动化 | 近90天有提交 | 31750 | 2 | 2026-10-08 | 56.15 |
+| [Waoowaoo](https://github.com/waooAI/waoowaoo) | 视频编辑器与制作工作台 | 近90天有提交 | 15016 | 6 | 2026-09-21 | 55.85 |
+| [SenseNova Code2Video](https://github.com/OpenSenseNova/SenseNova-6.8-Code2Video) | Code-to-video 与动效 | 近90天有提交 | 798 | 3 | 2026-11-26 | 54.91 |
+| [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) | ComfyUI 与开源视频生成 | 近90天有提交 | 12849 | 3 | 2026-10-08 | 54.54 |
+| [Claude Animated Shorts](https://github.com/mromidev/claude-animated-shorts) | 知识类短视频、切片与讲解 | 近90天有提交 | 5640 | 2 | 2026-11-01 | 54.27 |
+| [Manim](https://github.com/3b1b/manim) | Code-to-video 与动效 | 近90天有提交 | 97113 | 1 | 2026-09-09 | 53.88 |
+| [SeeCut](https://github.com/YeJe-cpu/SeeCut) | 视频编辑器与制作工作台 | 近90天有提交 | 501 | 11 | 2026-10-30 | 53.3 |
+| [WeVisCut](https://github.com/Tencent/WeVisCut) | Agent 视频生产与自动化 | 近90天有提交 | 122 | 25 | 2026-10-30 | 52.71 |
+| [Wan2.2](https://github.com/Wan-Video/Wan2.2) | ComfyUI 与开源视频生成 | 近90天有提交 | 19045 | 2 | 2026-09-21 | 51.89 |
+| [Aurora / AgentEdit-Bench](https://github.com/yeates/Aurora) | 评测、研究与外部索引 | 近90天有提交 | 470 | 4 | 2026-11-13 | 51.27 |
+| [Mochi](https://github.com/genmoai/mochi) | ComfyUI 与开源视频生成 | 近90天有提交 | 3769 | 2 | 2026-10-22 | 51.1 |
+| [Ola](https://github.com/franciscop/ola) | 动画、3D 与编码基础组件 | 近90天有提交 | 1948 | 3 | 2026-10-24 | 50.76 |
+| [AI Filmmaking Camera Control (Seedance 2.5)](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 444 | 5 | 2026-11-07 | 50.74 |
+| [Awesome AI Video for Creators](https://github.com/sasateguh/awesome-ai-video-for-creators) | 评测、研究与外部索引 | 近90天有提交 | 27 | 15 | 2026-11-24 | 50.64 |
+| [Vibe Knowledge](https://github.com/andyhuo520/vibe-knowledge) | 知识类短视频、切片与讲解 | 近90天有提交 | 933 | 3 | 2026-10-28 | 48.93 |
+| [Vox Director](https://github.com/alisa0808/vox-director) | 知识类短视频、切片与讲解 | 近90天有提交 | 3302 | 1 | 2026-10-05 | 45.51 |
+| [Cutline](https://github.com/Aepzie/cutline) | 视频编辑器与制作工作台 | 近90天有提交 | 1 | 109 | 2026-10-16 | 44.04 |
+| [HyperFrames Motion Library](https://github.com/nutllwhy/hyperframes-motion-library) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 345 | 2 | 2026-10-28 | 43.87 |
+| [Video Editing Skill](https://github.com/social-media-skills/video-editing-skill) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 17 | 3 | 2026-11-11 | 38.15 |
+| [CutCraft Bench](https://github.com/AlibabaResearch/cut-craft-bench) | 评测、研究与外部索引 | 近90天有提交 | 45 | 5 | 2026-09-14 | 34.0 |
+| [Video to Shorts Skill](https://github.com/social-media-skills/video-to-shorts-skill) | 知识类短视频、切片与讲解 | 近90天有提交 | 4 | 3 | 2026-11-11 | 33.7 |
+| [Awesome Video Editing](https://github.com/devanasolver/awesome-video-editing) | 评测、研究与外部索引 | 近90天有提交 | 6 | 2 | 2026-10-17 | 28.34 |
+| [Awesome AI Video](https://github.com/thoxakihiko/awesome-ai-video) | 评测、研究与外部索引 | 近90天有提交 | 3 | 3 | 2026-09-27 | 24.94 |
+| [Anime.js](https://github.com/juliangarnier/anime) | 动画、3D 与编码基础组件 | 91–365天未提交 | 75276 | 0 | 2026-08-09 | 46.16 |
+| [Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video) | 知识类短视频、切片与讲解 | 91–365天未提交 | 30631 | 0 | 2026-06-14 | 39.72 |
+| [cobalt](https://github.com/imputnet/cobalt) | 下载、采集、转码与素材 CLI | 91–365天未提交 | 47647 | 0 | 2026-04-06 | 39.2 |
+| [Motion Canvas](https://github.com/motion-canvas/motion-canvas) | Code-to-video 与动效 | 91–365天未提交 | 20589 | 0 | 2026-07-02 | 39.2 |
+| [LivePortrait](https://github.com/KlingAIResearch/LivePortrait) | 数字人、肖像动画与唇同步 | 91–365天未提交 | 19627 | 0 | 2026-06-01 | 37.66 |
+| [Open-Sora](https://github.com/hpcaitech/Open-Sora) | ComfyUI 与开源视频生成 | 91–365天未提交 | 29966 | 0 | 2026-04-09 | 37.64 |
+| [Lux](https://github.com/iawia002/lux) | 下载、采集、转码与素材 CLI | 91–365天未提交 | 31862 | 0 | 2025-12-29 | 36.62 |
+| [GSAP Skills](https://github.com/greensock/gsap-skills) | Agent Skills、MCP 与剪辑工具 | 91–365天未提交 | 19316 | 0 | 2026-04-21 | 36.4 |
+| [Narrator AI CLI Skill](https://github.com/NarratorAI-Studio/narrator-ai-cli-skill) | Agent Skills、MCP 与剪辑工具 | 91–365天未提交 | 3365 | 0 | 2026-07-05 | 33.05 |
+| [Bernini](https://github.com/bytedance/Bernini) | ComfyUI 与开源视频生成 | 91–365天未提交 | 1374 | 0 | 2026-08-13 | 32.56 |
+| [Proton](https://github.com/drawcall/Proton) | 动画、3D 与编码基础组件 | 91–365天未提交 | 2588 | 0 | 2026-03-06 | 28.56 |
+| [HunyuanVideo-I2V](https://github.com/Tencent-Hunyuan/HunyuanVideo-I2V) | ComfyUI 与开源视频生成 | 91–365天未提交 | 1857 | 0 | 2026-04-07 | 27.94 |
+| [VEFX-Bench](https://github.com/Visko-Platform/VEFX-Bench) | 评测、研究与外部索引 | 91–365天未提交 | 177 | 0 | 2026-05-16 | 20.78 |
+| [OpenClip Agent Skills](https://github.com/OpenClip-App/agent-skills) | Agent Skills、MCP 与剪辑工具 | 91–365天未提交 | 4 | 0 | 2026-08-07 | 12.56 |
+| [Atlas Explainer](https://github.com/AtlasCloudAI/atlas-explainer) | 知识类短视频、切片与讲解 | 91–365天未提交 | 3 | 0 | 2026-07-10 | 9.91 |
+| [MCP Video Editing](https://github.com/mfortne/mcp-video-editing) | Agent Skills、MCP 与剪辑工具 | 91–365天未提交 | 2 | 0 | 2026-06-04 | 7.25 |
+| [you-get](https://github.com/soimort/you-get) | 下载、采集、转码与素材 CLI | 超过365天未提交 | 56845 | 0 | 2025-04-27 | 38.08 |
+| [Lottie Web](https://github.com/airbnb/lottie-web) | 动画、3D 与编码基础组件 | 超过365天未提交 | 32723 | 0 | 2024-11-19 | 36.13 |
+| [CogVideo / CogVideoX](https://github.com/zai-org/CogVideo) | ComfyUI 与开源视频生成 | 超过365天未提交 | 13237 | 0 | 2025-11-04 | 33.3 |
+| [SadTalker](https://github.com/OpenTalker/SadTalker) | 数字人、肖像动画与唇同步 | 超过365天未提交 | 14232 | 0 | 2023-10-10 | 33.23 |
+| [Wav2Lip](https://github.com/Rudrabha/Wav2Lip) | 数字人、肖像动画与唇同步 | 超过365天未提交 | 13296 | 0 | 2025-06-22 | 33.06 |
+| [TweenJS](https://github.com/CreateJS/TweenJS) | 动画、3D 与编码基础组件 | 超过365天未提交 | 3629 | 0 | 2021-03-27 | 28.48 |
+| [LUME](https://github.com/lume/lume) | 动画、3D 与编码基础组件 | 超过365天未提交 | 1628 | 0 | 2025-10-14 | 25.95 |
+| [gifenc](https://github.com/mattdesl/gifenc) | 动画、3D 与编码基础组件 | 超过365天未提交 | 431 | 0 | 2024-09-19 | 21.09 |
 | [EditVerse](https://github.com/adobe-research/EditVerse) | 评测、研究与外部索引 | 超过365天未提交 | 140 | 0 | 2025-10-09 | 17.44 |
 | [Video-Bench](https://github.com/Video-Bench/Video-Bench) | 评测、研究与外部索引 | 超过365天未提交 | 82 | 0 | 2025-06-09 | 15.42 |
-| [Palmier Pro](https://github.com/palmier-io/palmier-pro) | 历史与受限版本 | 归档 / 历史 | 14821 | 9 | 2026-11-26 | 70.42 |
+| [Palmier Pro](https://github.com/palmier-io/palmier-pro) | 历史与受限版本 | 归档 / 历史 | 14825 | 9 | 2026-11-26 | 70.16 |
 
 ## Star 优先
 
 | 项目 | 分类 | 维护层 | Stars | 90天提交 | 最近提交 UTC | 维护分 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | 下载、采集、转码与素材 CLI | 近90天有提交 | 211503 | 73 | 2026-11-24 | 87.96 |
-| [Godot](https://github.com/godotengine/godot) | 动画、3D 与编码基础组件 | 近90天有提交 | 121134 | 1865 | 2026-11-26 | 99.33 |
-| [three.js](https://github.com/mrdoob/three.js) | 动画、3D 与编码基础组件 | 近90天有提交 | 119704 | 886 | 2026-11-28 | 99.83 |
-| [Manim](https://github.com/3b1b/manim) | Code-to-video 与动效 | 近90天有提交 | 97068 | 1 | 2026-09-09 | 53.99 |
-| [HyperFrames](https://github.com/heygen-com/hyperframes) | Code-to-video 与动效 | 近90天有提交 | 92338 | 4209 | 2026-11-29 | 99.71 |
-| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | Agent 视频生产与自动化 | 近90天有提交 | 84173 | 265 | 2026-11-16 | 92.44 |
-| [Remotion](https://github.com/remotion-dev/remotion) | Code-to-video 与动效 | 近90天有提交 | 76467 | 6820 | 2026-11-28 | 98.81 |
-| [FFmpeg](https://github.com/FFmpeg/FFmpeg) | 下载、采集、转码与素材 CLI | 近90天有提交 | 68356 | 3060 | 2026-11-29 | 98.68 |
-| [Manim Community](https://github.com/ManimCommunity/manim) | Code-to-video 与动效 | 近90天有提交 | 43088 | 80 | 2026-11-26 | 86.02 |
-| [Motion](https://github.com/motiondivision/motion) | 动画、3D 与编码基础组件 | 近90天有提交 | 35786 | 1395 | 2026-11-26 | 95.66 |
-| [Hypit](https://github.com/hypit-ai/hypit) | Agent 视频生产与自动化 | 近90天有提交 | 31832 | 641 | 2026-11-25 | 94.89 |
-| [Video Use](https://github.com/browser-use/video-use) | Agent 视频生产与自动化 | 近90天有提交 | 31726 | 2 | 2026-10-08 | 56.3 |
-| [Babylon.js](https://github.com/BabylonJS/Babylon.js) | 动画、3D 与编码基础组件 | 近90天有提交 | 26527 | 341 | 2026-11-27 | 92.7 |
-| [Video Shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 23403 | 57 | 2026-11-29 | 82.76 |
-| [Concat](https://github.com/jub0t/Concat) | 视频编辑器与制作工作台 | 近90天有提交 | 23060 | 1606 | 2026-11-27 | 94.34 |
-| [Blender](https://github.com/blender/blender) | 动画、3D 与编码基础组件 | 近90天有提交 | 22773 | 3341 | 2026-11-28 | 94.71 |
-| [Lemo Opuscar](https://github.com/lemomo-ai/lemo-opuscar) | Code-to-video 与动效 | 近90天有提交 | 22608 | 151 | 2026-11-26 | 87.29 |
-| [Wan2.2](https://github.com/Wan-Video/Wan2.2) | ComfyUI 与开源视频生成 | 近90天有提交 | 19004 | 2 | 2026-09-21 | 52.01 |
-| [火宝短剧 Huobao Drama](https://github.com/chatfire-AI/huobao-drama) | 视频编辑器与制作工作台 | 近90天有提交 | 18095 | 95 | 2026-11-21 | 82.59 |
-| [OpenMotion](https://github.com/nexu-io/openmotion) | Agent 视频生产与自动化 | 近90天有提交 | 17388 | 857 | 2026-11-27 | 93.45 |
-| [Konva](https://github.com/konvajs/konva) | 动画、3D 与编码基础组件 | 近90天有提交 | 15068 | 219 | 2026-11-25 | 87.73 |
-| [Waoowaoo](https://github.com/waooAI/waoowaoo) | 视频编辑器与制作工作台 | 近90天有提交 | 15016 | 6 | 2026-09-21 | 55.98 |
-| [Rea Video](https://github.com/JuneYaooo/rea-video) | Agent 视频生产与自动化 | 近90天有提交 | 14343 | 222 | 2026-11-28 | 88.32 |
-| [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) | ComfyUI 与开源视频生成 | 近90天有提交 | 12842 | 3 | 2026-10-08 | 54.69 |
-| [FFmpeg Skill](https://github.com/kajisho5/ffmpeg-skill) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 12448 | 1074 | 2026-11-29 | 92.74 |
-| [Streamlink](https://github.com/streamlink/streamlink) | 下载、采集、转码与素材 CLI | 近90天有提交 | 12010 | 151 | 2026-11-27 | 85.49 |
-| [LTX-Video](https://github.com/Lightricks/LTX-Video) | ComfyUI 与开源视频生成 | 近90天有提交 | 11529 | 2 | 2026-11-02 | 57.27 |
-| [LiveTalking](https://github.com/lipku/LiveTalking) | 数字人、肖像动画与唇同步 | 近90天有提交 | 11464 | 13 | 2026-11-29 | 72.26 |
-| [VidBee](https://github.com/nexmoe/VidBee) | 下载、采集、转码与素材 CLI | 近90天有提交 | 11231 | 49 | 2026-11-21 | 77.26 |
-| [pixelfx](https://github.com/patch-gg/pixelfx) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 9826 | 10 | 2026-11-12 | 66.12 |
-| [OpenFilm](https://github.com/openfilm/openfilm) | Agent 视频生产与自动化 | 近90天有提交 | 9756 | 307 | 2026-11-27 | 88.67 |
-| [Two.js](https://github.com/jonobr1/two.js) | 动画、3D 与编码基础组件 | 近90天有提交 | 8825 | 44 | 2026-11-17 | 74.83 |
-| [Remotion Agent Skills](https://github.com/remotion-dev/skills) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 8330 | 30 | 2026-11-24 | 74.42 |
-| [Jellyfish](https://github.com/Forget-C/Jellyfish) | 视频编辑器与制作工作台 | 近90天有提交 | 7445 | 1955 | 2026-11-28 | 90.66 |
-| [MuseTalk](https://github.com/TMElyralab/MuseTalk) | 数字人、肖像动画与唇同步 | 近90天有提交 | 7073 | 1 | 2026-11-19 | 57.05 |
-| [OpenReel Video](https://github.com/Augani/openreel-video) | 视频编辑器与制作工作台 | 近90天有提交 | 6605 | 16 | 2026-11-28 | 71.15 |
-| [Claude Animated Shorts](https://github.com/mromidev/claude-animated-shorts) | 知识类短视频、切片与讲解 | 近90天有提交 | 5489 | 2 | 2026-11-01 | 54.38 |
-| [raea](https://github.com/shinyobjectz/raea) | Code-to-video 与动效 | 近90天有提交 | 5454 | 1619 | 2026-11-28 | 89.76 |
-| [Mochi](https://github.com/genmoai/mochi) | ComfyUI 与开源视频生成 | 近90天有提交 | 3769 | 2 | 2026-10-22 | 51.28 |
-| [OpenChatCut](https://github.com/0xsline/OpenChatCut) | 视频编辑器与制作工作台 | 近90天有提交 | 3400 | 338 | 2026-11-12 | 81.76 |
-| [Clypra](https://github.com/AIEraDev/Clypra) | 视频编辑器与制作工作台 | 近90天有提交 | 3394 | 1591 | 2026-11-29 | 88.23 |
-| [漫剧老李 Skill](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 3384 | 53 | 2026-11-26 | 74.9 |
-| [Vox Director](https://github.com/alisa0808/vox-director) | 知识类短视频、切片与讲解 | 近90天有提交 | 3272 | 1 | 2026-10-05 | 45.63 |
-| [Lanshu AI Presenter Video](https://github.com/cclank/lanshu-create-ai-presenter-video) | 知识类短视频、切片与讲解 | 近90天有提交 | 3092 | 17 | 2026-11-26 | 68.52 |
-| [NeonClipping](https://github.com/iamajmeena/neonclipping) | 知识类短视频、切片与讲解 | 近90天有提交 | 3054 | 89 | 2026-11-24 | 76.89 |
-| [Claude Code Video Toolkit](https://github.com/digitalsamba/claude-code-video-toolkit) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 2826 | 539 | 2026-11-27 | 86.94 |
-| [Video Autopilot Kit](https://github.com/Hao0321/video-autopilot-kit) | Agent 视频生产与自动化 | 近90天有提交 | 2377 | 33 | 2026-11-13 | 67.72 |
-| [Remocn](https://github.com/Remocn/remocn) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 2019 | 192 | 2026-11-29 | 81.07 |
-| [Ola](https://github.com/franciscop/ola) | 动画、3D 与编码基础组件 | 近90天有提交 | 1942 | 3 | 2026-10-24 | 50.93 |
-| [AID Studio](https://github.com/shijue-aid/aid-studio) | 视频编辑器与制作工作台 | 近90天有提交 | 1855 | 114 | 2026-11-27 | 77.42 |
-| [CozyClay](https://github.com/HaD0Yun/CozyClay) | 视频编辑器与制作工作台 | 近90天有提交 | 1850 | 2154 | 2026-11-29 | 86.06 |
-| [Downvid](https://github.com/Downvid/downvid) | 下载、采集、转码与素材 CLI | 近90天有提交 | 1701 | 358 | 2026-11-28 | 83.69 |
-| [Shifty](https://github.com/jeremyckahn/shifty) | 动画、3D 与编码基础组件 | 近90天有提交 | 1657 | 14 | 2026-11-14 | 62.29 |
-| [Wallstreet Explainer](https://github.com/HeyChengC/wallstreet-explainer) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 1405 | 16 | 2026-11-20 | 63.77 |
-| [ReelBench Skills](https://github.com/eternityspring/reelbench-skills) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 1265 | 21 | 2026-11-09 | 62.28 |
-| [Editroom](https://github.com/robbietilton/Editroom) | 视频编辑器与制作工作台 | 近90天有提交 | 1153 | 473 | 2026-11-29 | 84.12 |
-| [VRGameDevGirl AI Video Builder](https://github.com/vrgamegirl19/comfyui-vrgamedevgirl) | ComfyUI 与开源视频生成 | 近90天有提交 | 909 | 661 | 2026-11-28 | 83.54 |
-| [Vibe Knowledge](https://github.com/andyhuo520/vibe-knowledge) | 知识类短视频、切片与讲解 | 近90天有提交 | 866 | 3 | 2026-10-28 | 48.87 |
-| [SenseNova Code2Video](https://github.com/OpenSenseNova/SenseNova-6.8-Code2Video) | Code-to-video 与动效 | 近90天有提交 | 792 | 3 | 2026-11-26 | 55.14 |
-| [Video Director](https://github.com/win4r/video-director) | Agent 视频生产与自动化 | 近90天有提交 | 557 | 20 | 2026-11-26 | 63.25 |
-| [SeeCut](https://github.com/YeJe-cpu/SeeCut) | 视频编辑器与制作工作台 | 近90天有提交 | 497 | 11 | 2026-10-30 | 53.47 |
-| [OpenDirector](https://github.com/ThinkFlowLab/OpenDirector) | 视频编辑器与制作工作台 | 近90天有提交 | 483 | 382 | 2026-11-29 | 79.93 |
-| [Aurora / AgentEdit-Bench](https://github.com/yeates/Aurora) | 评测、研究与外部索引 | 近90天有提交 | 470 | 4 | 2026-11-13 | 51.5 |
-| [AI Filmmaking Camera Control (Seedance 2.5)](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 436 | 5 | 2026-11-07 | 50.89 |
-| [HyperFrames Motion Library](https://github.com/nutllwhy/hyperframes-motion-library) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 341 | 2 | 2026-10-28 | 44.02 |
-| [Awesome Motion Design Agent Skills](https://github.com/frankxai/awesome-motion-design-agent-skills) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 309 | 20 | 2026-11-28 | 61.77 |
-| [Kinocut](https://github.com/KyaniteLabs/kinocut) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 290 | 693 | 2026-11-25 | 78.58 |
-| [Video Agent Skills](https://github.com/Melvynx/video-agent-skills) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 228 | 27 | 2026-11-28 | 62.27 |
-| [AI Video Production Editor](https://github.com/LudwigKienle/ai-video-production-editor) | 视频编辑器与制作工作台 | 近90天有提交 | 197 | 144 | 2026-11-20 | 69.0 |
-| [ChrisHKAI Video](https://github.com/ChrisHKAI/ChrisHKAI-Video) | 知识类短视频、切片与讲解 | 近90天有提交 | 169 | 208 | 2026-11-27 | 72.32 |
-| [WeVisCut](https://github.com/Tencent/WeVisCut) | Agent 视频生产与自动化 | 近90天有提交 | 118 | 27 | 2026-10-30 | 53.2 |
-| [GiveMotion](https://github.com/givemotion/givemotion) | Code-to-video 与动效 | 近90天有提交 | 111 | 255 | 2026-11-27 | 71.97 |
-| [OpenKatana](https://github.com/rk0neki/OpenKatana) | 视频编辑器与制作工作台 | 近90天有提交 | 92 | 126 | 2026-11-04 | 61.87 |
-| [Clipmint](https://github.com/kleZ799/clipmint) | 知识类短视频、切片与讲解 | 近90天有提交 | 75 | 601 | 2026-11-26 | 74.32 |
-| [MakeMyClip Editor](https://github.com/MakeMyClip/editor) | 视频编辑器与制作工作台 | 近90天有提交 | 58 | 153 | 2026-11-16 | 64.1 |
-| [CutVoke](https://github.com/frankShan001/CutVoke) | 视频编辑器与制作工作台 | 近90天有提交 | 54 | 559 | 2026-11-29 | 73.88 |
-| [CutCraft Bench](https://github.com/AlibabaResearch/cut-craft-bench) | 评测、研究与外部索引 | 近90天有提交 | 45 | 5 | 2026-09-14 | 34.12 |
-| [Awesome AI Video for Creators](https://github.com/sasateguh/awesome-ai-video-for-creators) | 评测、研究与外部索引 | 近90天有提交 | 27 | 15 | 2026-11-24 | 50.9 |
-| [ScriptCut](https://github.com/FernandoAbishai/ScriptCut) | 视频编辑器与制作工作台 | 近90天有提交 | 23 | 66 | 2026-11-27 | 59.12 |
-| [Video Editing Skill](https://github.com/social-media-skills/video-editing-skill) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 15 | 3 | 2026-11-11 | 37.97 |
-| [OpenScene](https://github.com/Theorvane/OpenScene) | 视频编辑器与制作工作台 | 近90天有提交 | 10 | 112 | 2026-11-29 | 59.85 |
-| [Awesome Video Editing](https://github.com/devanasolver/awesome-video-editing) | 评测、研究与外部索引 | 近90天有提交 | 6 | 2 | 2026-10-17 | 28.51 |
-| [Video to Shorts Skill](https://github.com/social-media-skills/video-to-shorts-skill) | 知识类短视频、切片与讲解 | 近90天有提交 | 4 | 3 | 2026-11-11 | 33.93 |
-| [Awesome AI Video](https://github.com/thoxakihiko/awesome-ai-video) | 评测、研究与外部索引 | 近90天有提交 | 3 | 3 | 2026-09-27 | 25.08 |
-| [Cutline](https://github.com/Aepzie/cutline) | 视频编辑器与制作工作台 | 近90天有提交 | 1 | 109 | 2026-10-16 | 44.21 |
-| [Anime.js](https://github.com/juliangarnier/anime) | 动画、3D 与编码基础组件 | 91–365天未提交 | 75242 | 0 | 2026-08-09 | 46.23 |
-| [cobalt](https://github.com/imputnet/cobalt) | 下载、采集、转码与素材 CLI | 91–365天未提交 | 47607 | 0 | 2026-04-06 | 39.22 |
-| [Lux](https://github.com/iawia002/lux) | 下载、采集、转码与素材 CLI | 91–365天未提交 | 31861 | 0 | 2025-12-29 | 36.63 |
-| [Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video) | 知识类短视频、切片与讲解 | 91–365天未提交 | 30603 | 0 | 2026-06-14 | 39.76 |
-| [Open-Sora](https://github.com/hpcaitech/Open-Sora) | ComfyUI 与开源视频生成 | 91–365天未提交 | 29959 | 0 | 2026-04-09 | 37.66 |
-| [Motion Canvas](https://github.com/motion-canvas/motion-canvas) | Code-to-video 与动效 | 91–365天未提交 | 20543 | 0 | 2026-07-02 | 39.24 |
-| [LivePortrait](https://github.com/KlingAIResearch/LivePortrait) | 数字人、肖像动画与唇同步 | 91–365天未提交 | 19607 | 0 | 2026-06-01 | 37.7 |
-| [GSAP Skills](https://github.com/greensock/gsap-skills) | Agent Skills、MCP 与剪辑工具 | 91–365天未提交 | 19255 | 0 | 2026-04-21 | 36.41 |
-| [魔因漫创 Moyin Creator](https://github.com/MemeCalculate/moyin-creator) | 视频编辑器与制作工作台 | 91–365天未提交 | 4890 | 0 | 2026-08-27 | 38.31 |
-| [Narrator AI CLI Skill](https://github.com/NarratorAI-Studio/narrator-ai-cli-skill) | Agent Skills、MCP 与剪辑工具 | 91–365天未提交 | 3353 | 0 | 2026-07-05 | 33.09 |
-| [Proton](https://github.com/drawcall/Proton) | 动画、3D 与编码基础组件 | 91–365天未提交 | 2584 | 0 | 2026-03-06 | 28.57 |
-| [HunyuanVideo-I2V](https://github.com/Tencent-Hunyuan/HunyuanVideo-I2V) | ComfyUI 与开源视频生成 | 91–365天未提交 | 1858 | 0 | 2026-04-07 | 27.97 |
-| [Bernini](https://github.com/bytedance/Bernini) | ComfyUI 与开源视频生成 | 91–365天未提交 | 1371 | 0 | 2026-08-13 | 32.63 |
-| [VEFX-Bench](https://github.com/Visko-Platform/VEFX-Bench) | 评测、研究与外部索引 | 91–365天未提交 | 177 | 0 | 2026-05-16 | 20.81 |
-| [Atlas Explainer](https://github.com/AtlasCloudAI/atlas-explainer) | 知识类短视频、切片与讲解 | 91–365天未提交 | 3 | 0 | 2026-07-10 | 9.97 |
-| [OpenClip Agent Skills](https://github.com/OpenClip-App/agent-skills) | Agent Skills、MCP 与剪辑工具 | 91–365天未提交 | 3 | 0 | 2026-08-07 | 11.86 |
-| [MCP Video Editing](https://github.com/mfortne/mcp-video-editing) | Agent Skills、MCP 与剪辑工具 | 91–365天未提交 | 2 | 0 | 2026-06-04 | 7.29 |
-| [you-get](https://github.com/soimort/you-get) | 下载、采集、转码与素材 CLI | 超过365天未提交 | 56853 | 0 | 2025-04-27 | 38.08 |
-| [Lottie Web](https://github.com/airbnb/lottie-web) | 动画、3D 与编码基础组件 | 超过365天未提交 | 32679 | 0 | 2024-11-19 | 36.12 |
-| [SadTalker](https://github.com/OpenTalker/SadTalker) | 数字人、肖像动画与唇同步 | 超过365天未提交 | 14227 | 0 | 2023-10-10 | 33.23 |
-| [Wav2Lip](https://github.com/Rudrabha/Wav2Lip) | 数字人、肖像动画与唇同步 | 超过365天未提交 | 13294 | 0 | 2025-06-22 | 33.06 |
-| [CogVideo / CogVideoX](https://github.com/zai-org/CogVideo) | ComfyUI 与开源视频生成 | 超过365天未提交 | 13235 | 0 | 2025-11-04 | 33.3 |
-| [TweenJS](https://github.com/CreateJS/TweenJS) | 动画、3D 与编码基础组件 | 超过365天未提交 | 3625 | 0 | 2021-03-27 | 28.48 |
-| [LUME](https://github.com/lume/lume) | 动画、3D 与编码基础组件 | 超过365天未提交 | 1624 | 0 | 2025-10-14 | 25.95 |
-| [gifenc](https://github.com/mattdesl/gifenc) | 动画、3D 与编码基础组件 | 超过365天未提交 | 426 | 0 | 2024-09-19 | 21.05 |
+| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | 下载、采集、转码与素材 CLI | 近90天有提交 | 211759 | 73 | 2026-11-24 | 87.7 |
+| [Godot](https://github.com/godotengine/godot) | 动画、3D 与编码基础组件 | 近90天有提交 | 121206 | 1815 | 2026-11-26 | 99.06 |
+| [three.js](https://github.com/mrdoob/three.js) | 动画、3D 与编码基础组件 | 近90天有提交 | 119839 | 888 | 2026-11-30 | 99.99 |
+| [Manim](https://github.com/3b1b/manim) | Code-to-video 与动效 | 近90天有提交 | 97113 | 1 | 2026-09-09 | 53.88 |
+| [HyperFrames](https://github.com/heygen-com/hyperframes) | Code-to-video 与动效 | 近90天有提交 | 92997 | 4249 | 2026-11-30 | 99.73 |
+| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | Agent 视频生产与自动化 | 近90天有提交 | 84414 | 262 | 2026-11-16 | 92.15 |
+| [Remotion](https://github.com/remotion-dev/remotion) | Code-to-video 与动效 | 近90天有提交 | 76711 | 6766 | 2026-11-30 | 99.08 |
+| [FFmpeg](https://github.com/FFmpeg/FFmpeg) | 下载、采集、转码与素材 CLI | 近90天有提交 | 68481 | 3033 | 2026-11-30 | 98.64 |
+| [Manim Community](https://github.com/ManimCommunity/manim) | Code-to-video 与动效 | 近90天有提交 | 43146 | 81 | 2026-11-30 | 86.89 |
+| [Motion](https://github.com/motiondivision/motion) | 动画、3D 与编码基础组件 | 近90天有提交 | 35850 | 1395 | 2026-11-26 | 95.4 |
+| [Hypit](https://github.com/hypit-ai/hypit) | Agent 视频生产与自动化 | 近90天有提交 | 31923 | 616 | 2026-11-25 | 94.64 |
+| [Video Use](https://github.com/browser-use/video-use) | Agent 视频生产与自动化 | 近90天有提交 | 31750 | 2 | 2026-10-08 | 56.15 |
+| [Babylon.js](https://github.com/BabylonJS/Babylon.js) | 动画、3D 与编码基础组件 | 近90天有提交 | 26543 | 342 | 2026-11-30 | 93.25 |
+| [Video Shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 23696 | 56 | 2026-11-29 | 82.43 |
+| [Concat](https://github.com/jub0t/Concat) | 视频编辑器与制作工作台 | 近90天有提交 | 23476 | 1634 | 2026-11-30 | 94.96 |
+| [Lemo Opuscar](https://github.com/lemomo-ai/lemo-opuscar) | Code-to-video 与动效 | 近90天有提交 | 23018 | 151 | 2026-11-26 | 87.09 |
+| [Blender](https://github.com/blender/blender) | 动画、3D 与编码基础组件 | 近90天有提交 | 22825 | 3327 | 2026-11-30 | 94.86 |
+| [Wan2.2](https://github.com/Wan-Video/Wan2.2) | ComfyUI 与开源视频生成 | 近90天有提交 | 19045 | 2 | 2026-09-21 | 51.89 |
+| [火宝短剧 Huobao Drama](https://github.com/chatfire-AI/huobao-drama) | 视频编辑器与制作工作台 | 近90天有提交 | 18119 | 94 | 2026-11-21 | 82.29 |
+| [OpenMotion](https://github.com/nexu-io/openmotion) | Agent 视频生产与自动化 | 近90天有提交 | 17727 | 865 | 2026-11-30 | 93.98 |
+| [Konva](https://github.com/konvajs/konva) | 动画、3D 与编码基础组件 | 近90天有提交 | 15076 | 219 | 2026-11-25 | 87.47 |
+| [Waoowaoo](https://github.com/waooAI/waoowaoo) | 视频编辑器与制作工作台 | 近90天有提交 | 15016 | 6 | 2026-09-21 | 55.85 |
+| [Rea Video](https://github.com/JuneYaooo/rea-video) | Agent 视频生产与自动化 | 近90天有提交 | 14871 | 236 | 2026-11-30 | 89.07 |
+| [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) | ComfyUI 与开源视频生成 | 近90天有提交 | 12849 | 3 | 2026-10-08 | 54.54 |
+| [FFmpeg Skill](https://github.com/kajisho5/ffmpeg-skill) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 12839 | 1090 | 2026-11-30 | 92.82 |
+| [Streamlink](https://github.com/streamlink/streamlink) | 下载、采集、转码与素材 CLI | 近90天有提交 | 12015 | 146 | 2026-11-27 | 85.03 |
+| [LTX-Video](https://github.com/Lightricks/LTX-Video) | ComfyUI 与开源视频生成 | 近90天有提交 | 11541 | 2 | 2026-11-02 | 57.07 |
+| [LiveTalking](https://github.com/lipku/LiveTalking) | 数字人、肖像动画与唇同步 | 近90天有提交 | 11508 | 14 | 2026-11-30 | 72.7 |
+| [VidBee](https://github.com/nexmoe/VidBee) | 下载、采集、转码与素材 CLI | 近90天有提交 | 11235 | 49 | 2026-11-21 | 77.01 |
+| [pixelfx](https://github.com/patch-gg/pixelfx) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 10088 | 10 | 2026-11-12 | 65.98 |
+| [OpenFilm](https://github.com/openfilm/openfilm) | Agent 视频生产与自动化 | 近90天有提交 | 9893 | 308 | 2026-11-30 | 89.13 |
+| [Two.js](https://github.com/jonobr1/two.js) | 动画、3D 与编码基础组件 | 近90天有提交 | 8829 | 44 | 2026-11-17 | 74.59 |
+| [Remotion Agent Skills](https://github.com/remotion-dev/skills) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 8444 | 28 | 2026-11-24 | 73.83 |
+| [Jellyfish](https://github.com/Forget-C/Jellyfish) | 视频编辑器与制作工作台 | 近90天有提交 | 7470 | 1955 | 2026-11-28 | 90.4 |
+| [MuseTalk](https://github.com/TMElyralab/MuseTalk) | 数字人、肖像动画与唇同步 | 近90天有提交 | 7087 | 2 | 2026-11-30 | 61.98 |
+| [OpenReel Video](https://github.com/Augani/openreel-video) | 视频编辑器与制作工作台 | 近90天有提交 | 6625 | 59 | 2026-11-30 | 78.51 |
+| [Claude Animated Shorts](https://github.com/mromidev/claude-animated-shorts) | 知识类短视频、切片与讲解 | 近90天有提交 | 5640 | 2 | 2026-11-01 | 54.27 |
+| [raea](https://github.com/shinyobjectz/raea) | Code-to-video 与动效 | 近90天有提交 | 5518 | 1631 | 2026-11-30 | 89.84 |
+| [魔因漫创 Moyin Creator](https://github.com/MemeCalculate/moyin-creator) | 视频编辑器与制作工作台 | 近90天有提交 | 4896 | 1 | 2026-11-30 | 58.4 |
+| [Mochi](https://github.com/genmoai/mochi) | ComfyUI 与开源视频生成 | 近90天有提交 | 3769 | 2 | 2026-10-22 | 51.1 |
+| [漫剧老李 Skill](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 3458 | 53 | 2026-11-26 | 74.71 |
+| [OpenChatCut](https://github.com/0xsline/OpenChatCut) | 视频编辑器与制作工作台 | 近90天有提交 | 3420 | 334 | 2026-11-12 | 81.49 |
+| [Clypra](https://github.com/AIEraDev/Clypra) | 视频编辑器与制作工作台 | 近90天有提交 | 3394 | 1497 | 2026-11-29 | 87.95 |
+| [Vox Director](https://github.com/alisa0808/vox-director) | 知识类短视频、切片与讲解 | 近90天有提交 | 3302 | 1 | 2026-10-05 | 45.51 |
+| [NeonClipping](https://github.com/iamajmeena/neonclipping) | 知识类短视频、切片与讲解 | 近90天有提交 | 3113 | 89 | 2026-11-24 | 76.7 |
+| [Lanshu AI Presenter Video](https://github.com/cclank/lanshu-create-ai-presenter-video) | 知识类短视频、切片与讲解 | 近90天有提交 | 3095 | 17 | 2026-11-26 | 68.26 |
+| [Agent Video Toolkit](https://github.com/digitalsamba/agent-video-toolkit) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 2851 | 543 | 2026-11-29 | 87.5 |
+| [Video Autopilot Kit](https://github.com/Hao0321/video-autopilot-kit) | Agent 视频生产与自动化 | 近90天有提交 | 2382 | 33 | 2026-11-13 | 67.5 |
+| [Remocn](https://github.com/Remocn/remocn) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 2035 | 202 | 2026-11-30 | 81.38 |
+| [Ola](https://github.com/franciscop/ola) | 动画、3D 与编码基础组件 | 近90天有提交 | 1948 | 3 | 2026-10-24 | 50.76 |
+| [AID Studio](https://github.com/shijue-aid/aid-studio) | 视频编辑器与制作工作台 | 近90天有提交 | 1875 | 114 | 2026-11-27 | 77.19 |
+| [CozyClay](https://github.com/HaD0Yun/CozyClay) | 视频编辑器与制作工作台 | 近90天有提交 | 1863 | 2167 | 2026-11-29 | 85.99 |
+| [Downvid](https://github.com/Downvid/downvid) | 下载、采集、转码与素材 CLI | 近90天有提交 | 1709 | 349 | 2026-11-28 | 83.29 |
+| [Shifty](https://github.com/jeremyckahn/shifty) | 动画、3D 与编码基础组件 | 近90天有提交 | 1662 | 14 | 2026-11-14 | 62.06 |
+| [Wallstreet Explainer](https://github.com/HeyChengC/wallstreet-explainer) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 1425 | 16 | 2026-11-20 | 63.58 |
+| [ReelBench Skills](https://github.com/eternityspring/reelbench-skills) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 1268 | 21 | 2026-11-09 | 62.07 |
+| [Editroom](https://github.com/robbietilton/Editroom) | 视频编辑器与制作工作台 | 近90天有提交 | 1227 | 489 | 2026-11-30 | 84.52 |
+| [Vibe Knowledge](https://github.com/andyhuo520/vibe-knowledge) | 知识类短视频、切片与讲解 | 近90天有提交 | 933 | 3 | 2026-10-28 | 48.93 |
+| [VRGameDevGirl AI Video Builder](https://github.com/vrgamegirl19/comfyui-vrgamedevgirl) | ComfyUI 与开源视频生成 | 近90天有提交 | 913 | 659 | 2026-11-28 | 83.29 |
+| [SenseNova Code2Video](https://github.com/OpenSenseNova/SenseNova-6.8-Code2Video) | Code-to-video 与动效 | 近90天有提交 | 798 | 3 | 2026-11-26 | 54.91 |
+| [Video Director](https://github.com/win4r/video-director) | Agent 视频生产与自动化 | 近90天有提交 | 562 | 20 | 2026-11-26 | 63.02 |
+| [SeeCut](https://github.com/YeJe-cpu/SeeCut) | 视频编辑器与制作工作台 | 近90天有提交 | 501 | 11 | 2026-10-30 | 53.3 |
+| [OpenDirector](https://github.com/ThinkFlowLab/OpenDirector) | 视频编辑器与制作工作台 | 近90天有提交 | 493 | 391 | 2026-11-30 | 80.16 |
+| [Aurora / AgentEdit-Bench](https://github.com/yeates/Aurora) | 评测、研究与外部索引 | 近90天有提交 | 470 | 4 | 2026-11-13 | 51.27 |
+| [AI Filmmaking Camera Control (Seedance 2.5)](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 444 | 5 | 2026-11-07 | 50.74 |
+| [HyperFrames Motion Library](https://github.com/nutllwhy/hyperframes-motion-library) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 345 | 2 | 2026-10-28 | 43.87 |
+| [Awesome Motion Design Agent Skills](https://github.com/frankxai/awesome-motion-design-agent-skills) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 314 | 20 | 2026-11-28 | 61.56 |
+| [Kinocut](https://github.com/KyaniteLabs/kinocut) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 291 | 680 | 2026-11-25 | 78.33 |
+| [Video Agent Skills](https://github.com/Melvynx/video-agent-skills) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 236 | 29 | 2026-11-30 | 63.07 |
+| [AI Video Production Editor](https://github.com/LudwigKienle/ai-video-production-editor) | 视频编辑器与制作工作台 | 近90天有提交 | 199 | 144 | 2026-11-20 | 68.79 |
+| [ChrisHKAI Video](https://github.com/ChrisHKAI/ChrisHKAI-Video) | 知识类短视频、切片与讲解 | 近90天有提交 | 169 | 211 | 2026-11-30 | 72.99 |
+| [WeVisCut](https://github.com/Tencent/WeVisCut) | Agent 视频生产与自动化 | 近90天有提交 | 122 | 25 | 2026-10-30 | 52.71 |
+| [ComfyReel](https://github.com/jtydhr88/ComfyReel) | 视频编辑器与制作工作台 | 近90天有提交 | 119 | 73 | 2026-11-30 | 65.78 |
+| [GiveMotion](https://github.com/givemotion/givemotion) | Code-to-video 与动效 | 近90天有提交 | 113 | 255 | 2026-11-27 | 71.76 |
+| [OpenKatana](https://github.com/rk0neki/OpenKatana) | 视频编辑器与制作工作台 | 近90天有提交 | 93 | 126 | 2026-11-04 | 61.7 |
+| [Clipmint](https://github.com/kleZ799/clipmint) | 知识类短视频、切片与讲解 | 近90天有提交 | 76 | 587 | 2026-11-26 | 74.1 |
+| [MakeMyClip Editor](https://github.com/MakeMyClip/editor) | 视频编辑器与制作工作台 | 近90天有提交 | 60 | 153 | 2026-11-16 | 63.98 |
+| [CutVoke](https://github.com/frankShan001/CutVoke) | 视频编辑器与制作工作台 | 近90天有提交 | 55 | 565 | 2026-11-30 | 73.87 |
+| [CutCraft Bench](https://github.com/AlibabaResearch/cut-craft-bench) | 评测、研究与外部索引 | 近90天有提交 | 45 | 5 | 2026-09-14 | 34.0 |
+| [Awesome AI Video for Creators](https://github.com/sasateguh/awesome-ai-video-for-creators) | 评测、研究与外部索引 | 近90天有提交 | 27 | 15 | 2026-11-24 | 50.64 |
+| [ScriptCut](https://github.com/FernandoAbishai/ScriptCut) | 视频编辑器与制作工作台 | 近90天有提交 | 23 | 62 | 2026-11-27 | 58.5 |
+| [Video Editing Skill](https://github.com/social-media-skills/video-editing-skill) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 17 | 3 | 2026-11-11 | 38.15 |
+| [OpenScene](https://github.com/Theorvane/OpenScene) | 视频编辑器与制作工作台 | 近90天有提交 | 10 | 113 | 2026-11-30 | 59.97 |
+| [Awesome Video Editing](https://github.com/devanasolver/awesome-video-editing) | 评测、研究与外部索引 | 近90天有提交 | 6 | 2 | 2026-10-17 | 28.34 |
+| [Video to Shorts Skill](https://github.com/social-media-skills/video-to-shorts-skill) | 知识类短视频、切片与讲解 | 近90天有提交 | 4 | 3 | 2026-11-11 | 33.7 |
+| [Awesome AI Video](https://github.com/thoxakihiko/awesome-ai-video) | 评测、研究与外部索引 | 近90天有提交 | 3 | 3 | 2026-09-27 | 24.94 |
+| [Cutline](https://github.com/Aepzie/cutline) | 视频编辑器与制作工作台 | 近90天有提交 | 1 | 109 | 2026-10-16 | 44.04 |
+| [Anime.js](https://github.com/juliangarnier/anime) | 动画、3D 与编码基础组件 | 91–365天未提交 | 75276 | 0 | 2026-08-09 | 46.16 |
+| [cobalt](https://github.com/imputnet/cobalt) | 下载、采集、转码与素材 CLI | 91–365天未提交 | 47647 | 0 | 2026-04-06 | 39.2 |
+| [Lux](https://github.com/iawia002/lux) | 下载、采集、转码与素材 CLI | 91–365天未提交 | 31862 | 0 | 2025-12-29 | 36.62 |
+| [Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video) | 知识类短视频、切片与讲解 | 91–365天未提交 | 30631 | 0 | 2026-06-14 | 39.72 |
+| [Open-Sora](https://github.com/hpcaitech/Open-Sora) | ComfyUI 与开源视频生成 | 91–365天未提交 | 29966 | 0 | 2026-04-09 | 37.64 |
+| [Motion Canvas](https://github.com/motion-canvas/motion-canvas) | Code-to-video 与动效 | 91–365天未提交 | 20589 | 0 | 2026-07-02 | 39.2 |
+| [LivePortrait](https://github.com/KlingAIResearch/LivePortrait) | 数字人、肖像动画与唇同步 | 91–365天未提交 | 19627 | 0 | 2026-06-01 | 37.66 |
+| [GSAP Skills](https://github.com/greensock/gsap-skills) | Agent Skills、MCP 与剪辑工具 | 91–365天未提交 | 19316 | 0 | 2026-04-21 | 36.4 |
+| [Narrator AI CLI Skill](https://github.com/NarratorAI-Studio/narrator-ai-cli-skill) | Agent Skills、MCP 与剪辑工具 | 91–365天未提交 | 3365 | 0 | 2026-07-05 | 33.05 |
+| [Proton](https://github.com/drawcall/Proton) | 动画、3D 与编码基础组件 | 91–365天未提交 | 2588 | 0 | 2026-03-06 | 28.56 |
+| [HunyuanVideo-I2V](https://github.com/Tencent-Hunyuan/HunyuanVideo-I2V) | ComfyUI 与开源视频生成 | 91–365天未提交 | 1857 | 0 | 2026-04-07 | 27.94 |
+| [Bernini](https://github.com/bytedance/Bernini) | ComfyUI 与开源视频生成 | 91–365天未提交 | 1374 | 0 | 2026-08-13 | 32.56 |
+| [VEFX-Bench](https://github.com/Visko-Platform/VEFX-Bench) | 评测、研究与外部索引 | 91–365天未提交 | 177 | 0 | 2026-05-16 | 20.78 |
+| [OpenClip Agent Skills](https://github.com/OpenClip-App/agent-skills) | Agent Skills、MCP 与剪辑工具 | 91–365天未提交 | 4 | 0 | 2026-08-07 | 12.56 |
+| [Atlas Explainer](https://github.com/AtlasCloudAI/atlas-explainer) | 知识类短视频、切片与讲解 | 91–365天未提交 | 3 | 0 | 2026-07-10 | 9.91 |
+| [MCP Video Editing](https://github.com/mfortne/mcp-video-editing) | Agent Skills、MCP 与剪辑工具 | 91–365天未提交 | 2 | 0 | 2026-06-04 | 7.25 |
+| [you-get](https://github.com/soimort/you-get) | 下载、采集、转码与素材 CLI | 超过365天未提交 | 56845 | 0 | 2025-04-27 | 38.08 |
+| [Lottie Web](https://github.com/airbnb/lottie-web) | 动画、3D 与编码基础组件 | 超过365天未提交 | 32723 | 0 | 2024-11-19 | 36.13 |
+| [SadTalker](https://github.com/OpenTalker/SadTalker) | 数字人、肖像动画与唇同步 | 超过365天未提交 | 14232 | 0 | 2023-10-10 | 33.23 |
+| [Wav2Lip](https://github.com/Rudrabha/Wav2Lip) | 数字人、肖像动画与唇同步 | 超过365天未提交 | 13296 | 0 | 2025-06-22 | 33.06 |
+| [CogVideo / CogVideoX](https://github.com/zai-org/CogVideo) | ComfyUI 与开源视频生成 | 超过365天未提交 | 13237 | 0 | 2025-11-04 | 33.3 |
+| [TweenJS](https://github.com/CreateJS/TweenJS) | 动画、3D 与编码基础组件 | 超过365天未提交 | 3629 | 0 | 2021-03-27 | 28.48 |
+| [LUME](https://github.com/lume/lume) | 动画、3D 与编码基础组件 | 超过365天未提交 | 1628 | 0 | 2025-10-14 | 25.95 |
+| [gifenc](https://github.com/mattdesl/gifenc) | 动画、3D 与编码基础组件 | 超过365天未提交 | 431 | 0 | 2024-09-19 | 21.09 |
 | [EditVerse](https://github.com/adobe-research/EditVerse) | 评测、研究与外部索引 | 超过365天未提交 | 140 | 0 | 2025-10-09 | 17.44 |
 | [Video-Bench](https://github.com/Video-Bench/Video-Bench) | 评测、研究与外部索引 | 超过365天未提交 | 82 | 0 | 2025-06-09 | 15.42 |
-| [Palmier Pro](https://github.com/palmier-io/palmier-pro) | 历史与受限版本 | 归档 / 历史 | 14821 | 9 | 2026-11-26 | 70.42 |
+| [Palmier Pro](https://github.com/palmier-io/palmier-pro) | 历史与受限版本 | 归档 / 历史 | 14825 | 9 | 2026-11-26 | 70.16 |
 
 ## 90 天提交优先
 
 | 项目 | 分类 | 维护层 | Stars | 90天提交 | 最近提交 UTC | 维护分 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Remotion](https://github.com/remotion-dev/remotion) | Code-to-video 与动效 | 近90天有提交 | 76467 | 6820 | 2026-11-28 | 98.81 |
-| [HyperFrames](https://github.com/heygen-com/hyperframes) | Code-to-video 与动效 | 近90天有提交 | 92338 | 4209 | 2026-11-29 | 99.71 |
-| [Blender](https://github.com/blender/blender) | 动画、3D 与编码基础组件 | 近90天有提交 | 22773 | 3341 | 2026-11-28 | 94.71 |
-| [FFmpeg](https://github.com/FFmpeg/FFmpeg) | 下载、采集、转码与素材 CLI | 近90天有提交 | 68356 | 3060 | 2026-11-29 | 98.68 |
-| [CozyClay](https://github.com/HaD0Yun/CozyClay) | 视频编辑器与制作工作台 | 近90天有提交 | 1850 | 2154 | 2026-11-29 | 86.06 |
-| [Jellyfish](https://github.com/Forget-C/Jellyfish) | 视频编辑器与制作工作台 | 近90天有提交 | 7445 | 1955 | 2026-11-28 | 90.66 |
-| [Godot](https://github.com/godotengine/godot) | 动画、3D 与编码基础组件 | 近90天有提交 | 121134 | 1865 | 2026-11-26 | 99.33 |
-| [raea](https://github.com/shinyobjectz/raea) | Code-to-video 与动效 | 近90天有提交 | 5454 | 1619 | 2026-11-28 | 89.76 |
-| [Concat](https://github.com/jub0t/Concat) | 视频编辑器与制作工作台 | 近90天有提交 | 23060 | 1606 | 2026-11-27 | 94.34 |
-| [Clypra](https://github.com/AIEraDev/Clypra) | 视频编辑器与制作工作台 | 近90天有提交 | 3394 | 1591 | 2026-11-29 | 88.23 |
-| [Motion](https://github.com/motiondivision/motion) | 动画、3D 与编码基础组件 | 近90天有提交 | 35786 | 1395 | 2026-11-26 | 95.66 |
-| [FFmpeg Skill](https://github.com/kajisho5/ffmpeg-skill) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 12448 | 1074 | 2026-11-29 | 92.74 |
-| [three.js](https://github.com/mrdoob/three.js) | 动画、3D 与编码基础组件 | 近90天有提交 | 119704 | 886 | 2026-11-28 | 99.83 |
-| [OpenMotion](https://github.com/nexu-io/openmotion) | Agent 视频生产与自动化 | 近90天有提交 | 17388 | 857 | 2026-11-27 | 93.45 |
-| [Kinocut](https://github.com/KyaniteLabs/kinocut) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 290 | 693 | 2026-11-25 | 78.58 |
-| [VRGameDevGirl AI Video Builder](https://github.com/vrgamegirl19/comfyui-vrgamedevgirl) | ComfyUI 与开源视频生成 | 近90天有提交 | 909 | 661 | 2026-11-28 | 83.54 |
-| [Hypit](https://github.com/hypit-ai/hypit) | Agent 视频生产与自动化 | 近90天有提交 | 31832 | 641 | 2026-11-25 | 94.89 |
-| [Clipmint](https://github.com/kleZ799/clipmint) | 知识类短视频、切片与讲解 | 近90天有提交 | 75 | 601 | 2026-11-26 | 74.32 |
-| [CutVoke](https://github.com/frankShan001/CutVoke) | 视频编辑器与制作工作台 | 近90天有提交 | 54 | 559 | 2026-11-29 | 73.88 |
-| [Claude Code Video Toolkit](https://github.com/digitalsamba/claude-code-video-toolkit) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 2826 | 539 | 2026-11-27 | 86.94 |
-| [Editroom](https://github.com/robbietilton/Editroom) | 视频编辑器与制作工作台 | 近90天有提交 | 1153 | 473 | 2026-11-29 | 84.12 |
-| [OpenDirector](https://github.com/ThinkFlowLab/OpenDirector) | 视频编辑器与制作工作台 | 近90天有提交 | 483 | 382 | 2026-11-29 | 79.93 |
-| [Downvid](https://github.com/Downvid/downvid) | 下载、采集、转码与素材 CLI | 近90天有提交 | 1701 | 358 | 2026-11-28 | 83.69 |
-| [Babylon.js](https://github.com/BabylonJS/Babylon.js) | 动画、3D 与编码基础组件 | 近90天有提交 | 26527 | 341 | 2026-11-27 | 92.7 |
-| [OpenChatCut](https://github.com/0xsline/OpenChatCut) | 视频编辑器与制作工作台 | 近90天有提交 | 3400 | 338 | 2026-11-12 | 81.76 |
-| [OpenFilm](https://github.com/openfilm/openfilm) | Agent 视频生产与自动化 | 近90天有提交 | 9756 | 307 | 2026-11-27 | 88.67 |
-| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | Agent 视频生产与自动化 | 近90天有提交 | 84173 | 265 | 2026-11-16 | 92.44 |
-| [GiveMotion](https://github.com/givemotion/givemotion) | Code-to-video 与动效 | 近90天有提交 | 111 | 255 | 2026-11-27 | 71.97 |
-| [Rea Video](https://github.com/JuneYaooo/rea-video) | Agent 视频生产与自动化 | 近90天有提交 | 14343 | 222 | 2026-11-28 | 88.32 |
-| [Konva](https://github.com/konvajs/konva) | 动画、3D 与编码基础组件 | 近90天有提交 | 15068 | 219 | 2026-11-25 | 87.73 |
-| [ChrisHKAI Video](https://github.com/ChrisHKAI/ChrisHKAI-Video) | 知识类短视频、切片与讲解 | 近90天有提交 | 169 | 208 | 2026-11-27 | 72.32 |
-| [Remocn](https://github.com/Remocn/remocn) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 2019 | 192 | 2026-11-29 | 81.07 |
-| [MakeMyClip Editor](https://github.com/MakeMyClip/editor) | 视频编辑器与制作工作台 | 近90天有提交 | 58 | 153 | 2026-11-16 | 64.1 |
-| [Lemo Opuscar](https://github.com/lemomo-ai/lemo-opuscar) | Code-to-video 与动效 | 近90天有提交 | 22608 | 151 | 2026-11-26 | 87.29 |
-| [Streamlink](https://github.com/streamlink/streamlink) | 下载、采集、转码与素材 CLI | 近90天有提交 | 12010 | 151 | 2026-11-27 | 85.49 |
-| [AI Video Production Editor](https://github.com/LudwigKienle/ai-video-production-editor) | 视频编辑器与制作工作台 | 近90天有提交 | 197 | 144 | 2026-11-20 | 69.0 |
-| [OpenKatana](https://github.com/rk0neki/OpenKatana) | 视频编辑器与制作工作台 | 近90天有提交 | 92 | 126 | 2026-11-04 | 61.87 |
-| [AID Studio](https://github.com/shijue-aid/aid-studio) | 视频编辑器与制作工作台 | 近90天有提交 | 1855 | 114 | 2026-11-27 | 77.42 |
-| [OpenScene](https://github.com/Theorvane/OpenScene) | 视频编辑器与制作工作台 | 近90天有提交 | 10 | 112 | 2026-11-29 | 59.85 |
-| [Cutline](https://github.com/Aepzie/cutline) | 视频编辑器与制作工作台 | 近90天有提交 | 1 | 109 | 2026-10-16 | 44.21 |
-| [火宝短剧 Huobao Drama](https://github.com/chatfire-AI/huobao-drama) | 视频编辑器与制作工作台 | 近90天有提交 | 18095 | 95 | 2026-11-21 | 82.59 |
-| [NeonClipping](https://github.com/iamajmeena/neonclipping) | 知识类短视频、切片与讲解 | 近90天有提交 | 3054 | 89 | 2026-11-24 | 76.89 |
-| [Manim Community](https://github.com/ManimCommunity/manim) | Code-to-video 与动效 | 近90天有提交 | 43088 | 80 | 2026-11-26 | 86.02 |
-| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | 下载、采集、转码与素材 CLI | 近90天有提交 | 211503 | 73 | 2026-11-24 | 87.96 |
-| [ScriptCut](https://github.com/FernandoAbishai/ScriptCut) | 视频编辑器与制作工作台 | 近90天有提交 | 23 | 66 | 2026-11-27 | 59.12 |
-| [Video Shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 23403 | 57 | 2026-11-29 | 82.76 |
-| [漫剧老李 Skill](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 3384 | 53 | 2026-11-26 | 74.9 |
-| [VidBee](https://github.com/nexmoe/VidBee) | 下载、采集、转码与素材 CLI | 近90天有提交 | 11231 | 49 | 2026-11-21 | 77.26 |
-| [Two.js](https://github.com/jonobr1/two.js) | 动画、3D 与编码基础组件 | 近90天有提交 | 8825 | 44 | 2026-11-17 | 74.83 |
-| [Video Autopilot Kit](https://github.com/Hao0321/video-autopilot-kit) | Agent 视频生产与自动化 | 近90天有提交 | 2377 | 33 | 2026-11-13 | 67.72 |
-| [Remotion Agent Skills](https://github.com/remotion-dev/skills) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 8330 | 30 | 2026-11-24 | 74.42 |
-| [Video Agent Skills](https://github.com/Melvynx/video-agent-skills) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 228 | 27 | 2026-11-28 | 62.27 |
-| [WeVisCut](https://github.com/Tencent/WeVisCut) | Agent 视频生产与自动化 | 近90天有提交 | 118 | 27 | 2026-10-30 | 53.2 |
-| [ReelBench Skills](https://github.com/eternityspring/reelbench-skills) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 1265 | 21 | 2026-11-09 | 62.28 |
-| [Video Director](https://github.com/win4r/video-director) | Agent 视频生产与自动化 | 近90天有提交 | 557 | 20 | 2026-11-26 | 63.25 |
-| [Awesome Motion Design Agent Skills](https://github.com/frankxai/awesome-motion-design-agent-skills) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 309 | 20 | 2026-11-28 | 61.77 |
-| [Lanshu AI Presenter Video](https://github.com/cclank/lanshu-create-ai-presenter-video) | 知识类短视频、切片与讲解 | 近90天有提交 | 3092 | 17 | 2026-11-26 | 68.52 |
-| [OpenReel Video](https://github.com/Augani/openreel-video) | 视频编辑器与制作工作台 | 近90天有提交 | 6605 | 16 | 2026-11-28 | 71.15 |
-| [Wallstreet Explainer](https://github.com/HeyChengC/wallstreet-explainer) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 1405 | 16 | 2026-11-20 | 63.77 |
-| [Awesome AI Video for Creators](https://github.com/sasateguh/awesome-ai-video-for-creators) | 评测、研究与外部索引 | 近90天有提交 | 27 | 15 | 2026-11-24 | 50.9 |
-| [Shifty](https://github.com/jeremyckahn/shifty) | 动画、3D 与编码基础组件 | 近90天有提交 | 1657 | 14 | 2026-11-14 | 62.29 |
-| [LiveTalking](https://github.com/lipku/LiveTalking) | 数字人、肖像动画与唇同步 | 近90天有提交 | 11464 | 13 | 2026-11-29 | 72.26 |
-| [SeeCut](https://github.com/YeJe-cpu/SeeCut) | 视频编辑器与制作工作台 | 近90天有提交 | 497 | 11 | 2026-10-30 | 53.47 |
-| [pixelfx](https://github.com/patch-gg/pixelfx) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 9826 | 10 | 2026-11-12 | 66.12 |
-| [Waoowaoo](https://github.com/waooAI/waoowaoo) | 视频编辑器与制作工作台 | 近90天有提交 | 15016 | 6 | 2026-09-21 | 55.98 |
-| [AI Filmmaking Camera Control (Seedance 2.5)](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 436 | 5 | 2026-11-07 | 50.89 |
-| [CutCraft Bench](https://github.com/AlibabaResearch/cut-craft-bench) | 评测、研究与外部索引 | 近90天有提交 | 45 | 5 | 2026-09-14 | 34.12 |
-| [Aurora / AgentEdit-Bench](https://github.com/yeates/Aurora) | 评测、研究与外部索引 | 近90天有提交 | 470 | 4 | 2026-11-13 | 51.5 |
-| [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) | ComfyUI 与开源视频生成 | 近90天有提交 | 12842 | 3 | 2026-10-08 | 54.69 |
-| [Ola](https://github.com/franciscop/ola) | 动画、3D 与编码基础组件 | 近90天有提交 | 1942 | 3 | 2026-10-24 | 50.93 |
-| [Vibe Knowledge](https://github.com/andyhuo520/vibe-knowledge) | 知识类短视频、切片与讲解 | 近90天有提交 | 866 | 3 | 2026-10-28 | 48.87 |
-| [SenseNova Code2Video](https://github.com/OpenSenseNova/SenseNova-6.8-Code2Video) | Code-to-video 与动效 | 近90天有提交 | 792 | 3 | 2026-11-26 | 55.14 |
-| [Video Editing Skill](https://github.com/social-media-skills/video-editing-skill) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 15 | 3 | 2026-11-11 | 37.97 |
-| [Video to Shorts Skill](https://github.com/social-media-skills/video-to-shorts-skill) | 知识类短视频、切片与讲解 | 近90天有提交 | 4 | 3 | 2026-11-11 | 33.93 |
-| [Awesome AI Video](https://github.com/thoxakihiko/awesome-ai-video) | 评测、研究与外部索引 | 近90天有提交 | 3 | 3 | 2026-09-27 | 25.08 |
-| [Video Use](https://github.com/browser-use/video-use) | Agent 视频生产与自动化 | 近90天有提交 | 31726 | 2 | 2026-10-08 | 56.3 |
-| [Wan2.2](https://github.com/Wan-Video/Wan2.2) | ComfyUI 与开源视频生成 | 近90天有提交 | 19004 | 2 | 2026-09-21 | 52.01 |
-| [LTX-Video](https://github.com/Lightricks/LTX-Video) | ComfyUI 与开源视频生成 | 近90天有提交 | 11529 | 2 | 2026-11-02 | 57.27 |
-| [Claude Animated Shorts](https://github.com/mromidev/claude-animated-shorts) | 知识类短视频、切片与讲解 | 近90天有提交 | 5489 | 2 | 2026-11-01 | 54.38 |
-| [Mochi](https://github.com/genmoai/mochi) | ComfyUI 与开源视频生成 | 近90天有提交 | 3769 | 2 | 2026-10-22 | 51.28 |
-| [HyperFrames Motion Library](https://github.com/nutllwhy/hyperframes-motion-library) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 341 | 2 | 2026-10-28 | 44.02 |
-| [Awesome Video Editing](https://github.com/devanasolver/awesome-video-editing) | 评测、研究与外部索引 | 近90天有提交 | 6 | 2 | 2026-10-17 | 28.51 |
-| [Manim](https://github.com/3b1b/manim) | Code-to-video 与动效 | 近90天有提交 | 97068 | 1 | 2026-09-09 | 53.99 |
-| [MuseTalk](https://github.com/TMElyralab/MuseTalk) | 数字人、肖像动画与唇同步 | 近90天有提交 | 7073 | 1 | 2026-11-19 | 57.05 |
-| [Vox Director](https://github.com/alisa0808/vox-director) | 知识类短视频、切片与讲解 | 近90天有提交 | 3272 | 1 | 2026-10-05 | 45.63 |
-| [Anime.js](https://github.com/juliangarnier/anime) | 动画、3D 与编码基础组件 | 91–365天未提交 | 75242 | 0 | 2026-08-09 | 46.23 |
-| [cobalt](https://github.com/imputnet/cobalt) | 下载、采集、转码与素材 CLI | 91–365天未提交 | 47607 | 0 | 2026-04-06 | 39.22 |
-| [Lux](https://github.com/iawia002/lux) | 下载、采集、转码与素材 CLI | 91–365天未提交 | 31861 | 0 | 2025-12-29 | 36.63 |
-| [Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video) | 知识类短视频、切片与讲解 | 91–365天未提交 | 30603 | 0 | 2026-06-14 | 39.76 |
-| [Open-Sora](https://github.com/hpcaitech/Open-Sora) | ComfyUI 与开源视频生成 | 91–365天未提交 | 29959 | 0 | 2026-04-09 | 37.66 |
-| [Motion Canvas](https://github.com/motion-canvas/motion-canvas) | Code-to-video 与动效 | 91–365天未提交 | 20543 | 0 | 2026-07-02 | 39.24 |
-| [LivePortrait](https://github.com/KlingAIResearch/LivePortrait) | 数字人、肖像动画与唇同步 | 91–365天未提交 | 19607 | 0 | 2026-06-01 | 37.7 |
-| [GSAP Skills](https://github.com/greensock/gsap-skills) | Agent Skills、MCP 与剪辑工具 | 91–365天未提交 | 19255 | 0 | 2026-04-21 | 36.41 |
-| [魔因漫创 Moyin Creator](https://github.com/MemeCalculate/moyin-creator) | 视频编辑器与制作工作台 | 91–365天未提交 | 4890 | 0 | 2026-08-27 | 38.31 |
-| [Narrator AI CLI Skill](https://github.com/NarratorAI-Studio/narrator-ai-cli-skill) | Agent Skills、MCP 与剪辑工具 | 91–365天未提交 | 3353 | 0 | 2026-07-05 | 33.09 |
-| [Proton](https://github.com/drawcall/Proton) | 动画、3D 与编码基础组件 | 91–365天未提交 | 2584 | 0 | 2026-03-06 | 28.57 |
-| [HunyuanVideo-I2V](https://github.com/Tencent-Hunyuan/HunyuanVideo-I2V) | ComfyUI 与开源视频生成 | 91–365天未提交 | 1858 | 0 | 2026-04-07 | 27.97 |
-| [Bernini](https://github.com/bytedance/Bernini) | ComfyUI 与开源视频生成 | 91–365天未提交 | 1371 | 0 | 2026-08-13 | 32.63 |
-| [VEFX-Bench](https://github.com/Visko-Platform/VEFX-Bench) | 评测、研究与外部索引 | 91–365天未提交 | 177 | 0 | 2026-05-16 | 20.81 |
-| [Atlas Explainer](https://github.com/AtlasCloudAI/atlas-explainer) | 知识类短视频、切片与讲解 | 91–365天未提交 | 3 | 0 | 2026-07-10 | 9.97 |
-| [OpenClip Agent Skills](https://github.com/OpenClip-App/agent-skills) | Agent Skills、MCP 与剪辑工具 | 91–365天未提交 | 3 | 0 | 2026-08-07 | 11.86 |
-| [MCP Video Editing](https://github.com/mfortne/mcp-video-editing) | Agent Skills、MCP 与剪辑工具 | 91–365天未提交 | 2 | 0 | 2026-06-04 | 7.29 |
-| [you-get](https://github.com/soimort/you-get) | 下载、采集、转码与素材 CLI | 超过365天未提交 | 56853 | 0 | 2025-04-27 | 38.08 |
-| [Lottie Web](https://github.com/airbnb/lottie-web) | 动画、3D 与编码基础组件 | 超过365天未提交 | 32679 | 0 | 2024-11-19 | 36.12 |
-| [SadTalker](https://github.com/OpenTalker/SadTalker) | 数字人、肖像动画与唇同步 | 超过365天未提交 | 14227 | 0 | 2023-10-10 | 33.23 |
-| [Wav2Lip](https://github.com/Rudrabha/Wav2Lip) | 数字人、肖像动画与唇同步 | 超过365天未提交 | 13294 | 0 | 2025-06-22 | 33.06 |
-| [CogVideo / CogVideoX](https://github.com/zai-org/CogVideo) | ComfyUI 与开源视频生成 | 超过365天未提交 | 13235 | 0 | 2025-11-04 | 33.3 |
-| [TweenJS](https://github.com/CreateJS/TweenJS) | 动画、3D 与编码基础组件 | 超过365天未提交 | 3625 | 0 | 2021-03-27 | 28.48 |
-| [LUME](https://github.com/lume/lume) | 动画、3D 与编码基础组件 | 超过365天未提交 | 1624 | 0 | 2025-10-14 | 25.95 |
-| [gifenc](https://github.com/mattdesl/gifenc) | 动画、3D 与编码基础组件 | 超过365天未提交 | 426 | 0 | 2024-09-19 | 21.05 |
+| [Remotion](https://github.com/remotion-dev/remotion) | Code-to-video 与动效 | 近90天有提交 | 76711 | 6766 | 2026-11-30 | 99.08 |
+| [HyperFrames](https://github.com/heygen-com/hyperframes) | Code-to-video 与动效 | 近90天有提交 | 92997 | 4249 | 2026-11-30 | 99.73 |
+| [Blender](https://github.com/blender/blender) | 动画、3D 与编码基础组件 | 近90天有提交 | 22825 | 3327 | 2026-11-30 | 94.86 |
+| [FFmpeg](https://github.com/FFmpeg/FFmpeg) | 下载、采集、转码与素材 CLI | 近90天有提交 | 68481 | 3033 | 2026-11-30 | 98.64 |
+| [CozyClay](https://github.com/HaD0Yun/CozyClay) | 视频编辑器与制作工作台 | 近90天有提交 | 1863 | 2167 | 2026-11-29 | 85.99 |
+| [Jellyfish](https://github.com/Forget-C/Jellyfish) | 视频编辑器与制作工作台 | 近90天有提交 | 7470 | 1955 | 2026-11-28 | 90.4 |
+| [Godot](https://github.com/godotengine/godot) | 动画、3D 与编码基础组件 | 近90天有提交 | 121206 | 1815 | 2026-11-26 | 99.06 |
+| [Concat](https://github.com/jub0t/Concat) | 视频编辑器与制作工作台 | 近90天有提交 | 23476 | 1634 | 2026-11-30 | 94.96 |
+| [raea](https://github.com/shinyobjectz/raea) | Code-to-video 与动效 | 近90天有提交 | 5518 | 1631 | 2026-11-30 | 89.84 |
+| [Clypra](https://github.com/AIEraDev/Clypra) | 视频编辑器与制作工作台 | 近90天有提交 | 3394 | 1497 | 2026-11-29 | 87.95 |
+| [Motion](https://github.com/motiondivision/motion) | 动画、3D 与编码基础组件 | 近90天有提交 | 35850 | 1395 | 2026-11-26 | 95.4 |
+| [FFmpeg Skill](https://github.com/kajisho5/ffmpeg-skill) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 12839 | 1090 | 2026-11-30 | 92.82 |
+| [three.js](https://github.com/mrdoob/three.js) | 动画、3D 与编码基础组件 | 近90天有提交 | 119839 | 888 | 2026-11-30 | 99.99 |
+| [OpenMotion](https://github.com/nexu-io/openmotion) | Agent 视频生产与自动化 | 近90天有提交 | 17727 | 865 | 2026-11-30 | 93.98 |
+| [Kinocut](https://github.com/KyaniteLabs/kinocut) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 291 | 680 | 2026-11-25 | 78.33 |
+| [VRGameDevGirl AI Video Builder](https://github.com/vrgamegirl19/comfyui-vrgamedevgirl) | ComfyUI 与开源视频生成 | 近90天有提交 | 913 | 659 | 2026-11-28 | 83.29 |
+| [Hypit](https://github.com/hypit-ai/hypit) | Agent 视频生产与自动化 | 近90天有提交 | 31923 | 616 | 2026-11-25 | 94.64 |
+| [Clipmint](https://github.com/kleZ799/clipmint) | 知识类短视频、切片与讲解 | 近90天有提交 | 76 | 587 | 2026-11-26 | 74.1 |
+| [CutVoke](https://github.com/frankShan001/CutVoke) | 视频编辑器与制作工作台 | 近90天有提交 | 55 | 565 | 2026-11-30 | 73.87 |
+| [Agent Video Toolkit](https://github.com/digitalsamba/agent-video-toolkit) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 2851 | 543 | 2026-11-29 | 87.5 |
+| [Editroom](https://github.com/robbietilton/Editroom) | 视频编辑器与制作工作台 | 近90天有提交 | 1227 | 489 | 2026-11-30 | 84.52 |
+| [OpenDirector](https://github.com/ThinkFlowLab/OpenDirector) | 视频编辑器与制作工作台 | 近90天有提交 | 493 | 391 | 2026-11-30 | 80.16 |
+| [Downvid](https://github.com/Downvid/downvid) | 下载、采集、转码与素材 CLI | 近90天有提交 | 1709 | 349 | 2026-11-28 | 83.29 |
+| [Babylon.js](https://github.com/BabylonJS/Babylon.js) | 动画、3D 与编码基础组件 | 近90天有提交 | 26543 | 342 | 2026-11-30 | 93.25 |
+| [OpenChatCut](https://github.com/0xsline/OpenChatCut) | 视频编辑器与制作工作台 | 近90天有提交 | 3420 | 334 | 2026-11-12 | 81.49 |
+| [OpenFilm](https://github.com/openfilm/openfilm) | Agent 视频生产与自动化 | 近90天有提交 | 9893 | 308 | 2026-11-30 | 89.13 |
+| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | Agent 视频生产与自动化 | 近90天有提交 | 84414 | 262 | 2026-11-16 | 92.15 |
+| [GiveMotion](https://github.com/givemotion/givemotion) | Code-to-video 与动效 | 近90天有提交 | 113 | 255 | 2026-11-27 | 71.76 |
+| [Rea Video](https://github.com/JuneYaooo/rea-video) | Agent 视频生产与自动化 | 近90天有提交 | 14871 | 236 | 2026-11-30 | 89.07 |
+| [Konva](https://github.com/konvajs/konva) | 动画、3D 与编码基础组件 | 近90天有提交 | 15076 | 219 | 2026-11-25 | 87.47 |
+| [ChrisHKAI Video](https://github.com/ChrisHKAI/ChrisHKAI-Video) | 知识类短视频、切片与讲解 | 近90天有提交 | 169 | 211 | 2026-11-30 | 72.99 |
+| [Remocn](https://github.com/Remocn/remocn) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 2035 | 202 | 2026-11-30 | 81.38 |
+| [MakeMyClip Editor](https://github.com/MakeMyClip/editor) | 视频编辑器与制作工作台 | 近90天有提交 | 60 | 153 | 2026-11-16 | 63.98 |
+| [Lemo Opuscar](https://github.com/lemomo-ai/lemo-opuscar) | Code-to-video 与动效 | 近90天有提交 | 23018 | 151 | 2026-11-26 | 87.09 |
+| [Streamlink](https://github.com/streamlink/streamlink) | 下载、采集、转码与素材 CLI | 近90天有提交 | 12015 | 146 | 2026-11-27 | 85.03 |
+| [AI Video Production Editor](https://github.com/LudwigKienle/ai-video-production-editor) | 视频编辑器与制作工作台 | 近90天有提交 | 199 | 144 | 2026-11-20 | 68.79 |
+| [OpenKatana](https://github.com/rk0neki/OpenKatana) | 视频编辑器与制作工作台 | 近90天有提交 | 93 | 126 | 2026-11-04 | 61.7 |
+| [AID Studio](https://github.com/shijue-aid/aid-studio) | 视频编辑器与制作工作台 | 近90天有提交 | 1875 | 114 | 2026-11-27 | 77.19 |
+| [OpenScene](https://github.com/Theorvane/OpenScene) | 视频编辑器与制作工作台 | 近90天有提交 | 10 | 113 | 2026-11-30 | 59.97 |
+| [Cutline](https://github.com/Aepzie/cutline) | 视频编辑器与制作工作台 | 近90天有提交 | 1 | 109 | 2026-10-16 | 44.04 |
+| [火宝短剧 Huobao Drama](https://github.com/chatfire-AI/huobao-drama) | 视频编辑器与制作工作台 | 近90天有提交 | 18119 | 94 | 2026-11-21 | 82.29 |
+| [NeonClipping](https://github.com/iamajmeena/neonclipping) | 知识类短视频、切片与讲解 | 近90天有提交 | 3113 | 89 | 2026-11-24 | 76.7 |
+| [Manim Community](https://github.com/ManimCommunity/manim) | Code-to-video 与动效 | 近90天有提交 | 43146 | 81 | 2026-11-30 | 86.89 |
+| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | 下载、采集、转码与素材 CLI | 近90天有提交 | 211759 | 73 | 2026-11-24 | 87.7 |
+| [ComfyReel](https://github.com/jtydhr88/ComfyReel) | 视频编辑器与制作工作台 | 近90天有提交 | 119 | 73 | 2026-11-30 | 65.78 |
+| [ScriptCut](https://github.com/FernandoAbishai/ScriptCut) | 视频编辑器与制作工作台 | 近90天有提交 | 23 | 62 | 2026-11-27 | 58.5 |
+| [OpenReel Video](https://github.com/Augani/openreel-video) | 视频编辑器与制作工作台 | 近90天有提交 | 6625 | 59 | 2026-11-30 | 78.51 |
+| [Video Shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 23696 | 56 | 2026-11-29 | 82.43 |
+| [漫剧老李 Skill](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 3458 | 53 | 2026-11-26 | 74.71 |
+| [VidBee](https://github.com/nexmoe/VidBee) | 下载、采集、转码与素材 CLI | 近90天有提交 | 11235 | 49 | 2026-11-21 | 77.01 |
+| [Two.js](https://github.com/jonobr1/two.js) | 动画、3D 与编码基础组件 | 近90天有提交 | 8829 | 44 | 2026-11-17 | 74.59 |
+| [Video Autopilot Kit](https://github.com/Hao0321/video-autopilot-kit) | Agent 视频生产与自动化 | 近90天有提交 | 2382 | 33 | 2026-11-13 | 67.5 |
+| [Video Agent Skills](https://github.com/Melvynx/video-agent-skills) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 236 | 29 | 2026-11-30 | 63.07 |
+| [Remotion Agent Skills](https://github.com/remotion-dev/skills) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 8444 | 28 | 2026-11-24 | 73.83 |
+| [WeVisCut](https://github.com/Tencent/WeVisCut) | Agent 视频生产与自动化 | 近90天有提交 | 122 | 25 | 2026-10-30 | 52.71 |
+| [ReelBench Skills](https://github.com/eternityspring/reelbench-skills) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 1268 | 21 | 2026-11-09 | 62.07 |
+| [Video Director](https://github.com/win4r/video-director) | Agent 视频生产与自动化 | 近90天有提交 | 562 | 20 | 2026-11-26 | 63.02 |
+| [Awesome Motion Design Agent Skills](https://github.com/frankxai/awesome-motion-design-agent-skills) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 314 | 20 | 2026-11-28 | 61.56 |
+| [Lanshu AI Presenter Video](https://github.com/cclank/lanshu-create-ai-presenter-video) | 知识类短视频、切片与讲解 | 近90天有提交 | 3095 | 17 | 2026-11-26 | 68.26 |
+| [Wallstreet Explainer](https://github.com/HeyChengC/wallstreet-explainer) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 1425 | 16 | 2026-11-20 | 63.58 |
+| [Awesome AI Video for Creators](https://github.com/sasateguh/awesome-ai-video-for-creators) | 评测、研究与外部索引 | 近90天有提交 | 27 | 15 | 2026-11-24 | 50.64 |
+| [LiveTalking](https://github.com/lipku/LiveTalking) | 数字人、肖像动画与唇同步 | 近90天有提交 | 11508 | 14 | 2026-11-30 | 72.7 |
+| [Shifty](https://github.com/jeremyckahn/shifty) | 动画、3D 与编码基础组件 | 近90天有提交 | 1662 | 14 | 2026-11-14 | 62.06 |
+| [SeeCut](https://github.com/YeJe-cpu/SeeCut) | 视频编辑器与制作工作台 | 近90天有提交 | 501 | 11 | 2026-10-30 | 53.3 |
+| [pixelfx](https://github.com/patch-gg/pixelfx) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 10088 | 10 | 2026-11-12 | 65.98 |
+| [Waoowaoo](https://github.com/waooAI/waoowaoo) | 视频编辑器与制作工作台 | 近90天有提交 | 15016 | 6 | 2026-09-21 | 55.85 |
+| [AI Filmmaking Camera Control (Seedance 2.5)](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 444 | 5 | 2026-11-07 | 50.74 |
+| [CutCraft Bench](https://github.com/AlibabaResearch/cut-craft-bench) | 评测、研究与外部索引 | 近90天有提交 | 45 | 5 | 2026-09-14 | 34.0 |
+| [Aurora / AgentEdit-Bench](https://github.com/yeates/Aurora) | 评测、研究与外部索引 | 近90天有提交 | 470 | 4 | 2026-11-13 | 51.27 |
+| [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) | ComfyUI 与开源视频生成 | 近90天有提交 | 12849 | 3 | 2026-10-08 | 54.54 |
+| [Ola](https://github.com/franciscop/ola) | 动画、3D 与编码基础组件 | 近90天有提交 | 1948 | 3 | 2026-10-24 | 50.76 |
+| [Vibe Knowledge](https://github.com/andyhuo520/vibe-knowledge) | 知识类短视频、切片与讲解 | 近90天有提交 | 933 | 3 | 2026-10-28 | 48.93 |
+| [SenseNova Code2Video](https://github.com/OpenSenseNova/SenseNova-6.8-Code2Video) | Code-to-video 与动效 | 近90天有提交 | 798 | 3 | 2026-11-26 | 54.91 |
+| [Video Editing Skill](https://github.com/social-media-skills/video-editing-skill) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 17 | 3 | 2026-11-11 | 38.15 |
+| [Video to Shorts Skill](https://github.com/social-media-skills/video-to-shorts-skill) | 知识类短视频、切片与讲解 | 近90天有提交 | 4 | 3 | 2026-11-11 | 33.7 |
+| [Awesome AI Video](https://github.com/thoxakihiko/awesome-ai-video) | 评测、研究与外部索引 | 近90天有提交 | 3 | 3 | 2026-09-27 | 24.94 |
+| [Video Use](https://github.com/browser-use/video-use) | Agent 视频生产与自动化 | 近90天有提交 | 31750 | 2 | 2026-10-08 | 56.15 |
+| [Wan2.2](https://github.com/Wan-Video/Wan2.2) | ComfyUI 与开源视频生成 | 近90天有提交 | 19045 | 2 | 2026-09-21 | 51.89 |
+| [LTX-Video](https://github.com/Lightricks/LTX-Video) | ComfyUI 与开源视频生成 | 近90天有提交 | 11541 | 2 | 2026-11-02 | 57.07 |
+| [MuseTalk](https://github.com/TMElyralab/MuseTalk) | 数字人、肖像动画与唇同步 | 近90天有提交 | 7087 | 2 | 2026-11-30 | 61.98 |
+| [Claude Animated Shorts](https://github.com/mromidev/claude-animated-shorts) | 知识类短视频、切片与讲解 | 近90天有提交 | 5640 | 2 | 2026-11-01 | 54.27 |
+| [Mochi](https://github.com/genmoai/mochi) | ComfyUI 与开源视频生成 | 近90天有提交 | 3769 | 2 | 2026-10-22 | 51.1 |
+| [HyperFrames Motion Library](https://github.com/nutllwhy/hyperframes-motion-library) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 345 | 2 | 2026-10-28 | 43.87 |
+| [Awesome Video Editing](https://github.com/devanasolver/awesome-video-editing) | 评测、研究与外部索引 | 近90天有提交 | 6 | 2 | 2026-10-17 | 28.34 |
+| [Manim](https://github.com/3b1b/manim) | Code-to-video 与动效 | 近90天有提交 | 97113 | 1 | 2026-09-09 | 53.88 |
+| [魔因漫创 Moyin Creator](https://github.com/MemeCalculate/moyin-creator) | 视频编辑器与制作工作台 | 近90天有提交 | 4896 | 1 | 2026-11-30 | 58.4 |
+| [Vox Director](https://github.com/alisa0808/vox-director) | 知识类短视频、切片与讲解 | 近90天有提交 | 3302 | 1 | 2026-10-05 | 45.51 |
+| [Anime.js](https://github.com/juliangarnier/anime) | 动画、3D 与编码基础组件 | 91–365天未提交 | 75276 | 0 | 2026-08-09 | 46.16 |
+| [cobalt](https://github.com/imputnet/cobalt) | 下载、采集、转码与素材 CLI | 91–365天未提交 | 47647 | 0 | 2026-04-06 | 39.2 |
+| [Lux](https://github.com/iawia002/lux) | 下载、采集、转码与素材 CLI | 91–365天未提交 | 31862 | 0 | 2025-12-29 | 36.62 |
+| [Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video) | 知识类短视频、切片与讲解 | 91–365天未提交 | 30631 | 0 | 2026-06-14 | 39.72 |
+| [Open-Sora](https://github.com/hpcaitech/Open-Sora) | ComfyUI 与开源视频生成 | 91–365天未提交 | 29966 | 0 | 2026-04-09 | 37.64 |
+| [Motion Canvas](https://github.com/motion-canvas/motion-canvas) | Code-to-video 与动效 | 91–365天未提交 | 20589 | 0 | 2026-07-02 | 39.2 |
+| [LivePortrait](https://github.com/KlingAIResearch/LivePortrait) | 数字人、肖像动画与唇同步 | 91–365天未提交 | 19627 | 0 | 2026-06-01 | 37.66 |
+| [GSAP Skills](https://github.com/greensock/gsap-skills) | Agent Skills、MCP 与剪辑工具 | 91–365天未提交 | 19316 | 0 | 2026-04-21 | 36.4 |
+| [Narrator AI CLI Skill](https://github.com/NarratorAI-Studio/narrator-ai-cli-skill) | Agent Skills、MCP 与剪辑工具 | 91–365天未提交 | 3365 | 0 | 2026-07-05 | 33.05 |
+| [Proton](https://github.com/drawcall/Proton) | 动画、3D 与编码基础组件 | 91–365天未提交 | 2588 | 0 | 2026-03-06 | 28.56 |
+| [HunyuanVideo-I2V](https://github.com/Tencent-Hunyuan/HunyuanVideo-I2V) | ComfyUI 与开源视频生成 | 91–365天未提交 | 1857 | 0 | 2026-04-07 | 27.94 |
+| [Bernini](https://github.com/bytedance/Bernini) | ComfyUI 与开源视频生成 | 91–365天未提交 | 1374 | 0 | 2026-08-13 | 32.56 |
+| [VEFX-Bench](https://github.com/Visko-Platform/VEFX-Bench) | 评测、研究与外部索引 | 91–365天未提交 | 177 | 0 | 2026-05-16 | 20.78 |
+| [OpenClip Agent Skills](https://github.com/OpenClip-App/agent-skills) | Agent Skills、MCP 与剪辑工具 | 91–365天未提交 | 4 | 0 | 2026-08-07 | 12.56 |
+| [Atlas Explainer](https://github.com/AtlasCloudAI/atlas-explainer) | 知识类短视频、切片与讲解 | 91–365天未提交 | 3 | 0 | 2026-07-10 | 9.91 |
+| [MCP Video Editing](https://github.com/mfortne/mcp-video-editing) | Agent Skills、MCP 与剪辑工具 | 91–365天未提交 | 2 | 0 | 2026-06-04 | 7.25 |
+| [you-get](https://github.com/soimort/you-get) | 下载、采集、转码与素材 CLI | 超过365天未提交 | 56845 | 0 | 2025-04-27 | 38.08 |
+| [Lottie Web](https://github.com/airbnb/lottie-web) | 动画、3D 与编码基础组件 | 超过365天未提交 | 32723 | 0 | 2024-11-19 | 36.13 |
+| [SadTalker](https://github.com/OpenTalker/SadTalker) | 数字人、肖像动画与唇同步 | 超过365天未提交 | 14232 | 0 | 2023-10-10 | 33.23 |
+| [Wav2Lip](https://github.com/Rudrabha/Wav2Lip) | 数字人、肖像动画与唇同步 | 超过365天未提交 | 13296 | 0 | 2025-06-22 | 33.06 |
+| [CogVideo / CogVideoX](https://github.com/zai-org/CogVideo) | ComfyUI 与开源视频生成 | 超过365天未提交 | 13237 | 0 | 2025-11-04 | 33.3 |
+| [TweenJS](https://github.com/CreateJS/TweenJS) | 动画、3D 与编码基础组件 | 超过365天未提交 | 3629 | 0 | 2021-03-27 | 28.48 |
+| [LUME](https://github.com/lume/lume) | 动画、3D 与编码基础组件 | 超过365天未提交 | 1628 | 0 | 2025-10-14 | 25.95 |
+| [gifenc](https://github.com/mattdesl/gifenc) | 动画、3D 与编码基础组件 | 超过365天未提交 | 431 | 0 | 2024-09-19 | 21.09 |
 | [EditVerse](https://github.com/adobe-research/EditVerse) | 评测、研究与外部索引 | 超过365天未提交 | 140 | 0 | 2025-10-09 | 17.44 |
 | [Video-Bench](https://github.com/Video-Bench/Video-Bench) | 评测、研究与外部索引 | 超过365天未提交 | 82 | 0 | 2025-06-09 | 15.42 |
-| [Palmier Pro](https://github.com/palmier-io/palmier-pro) | 历史与受限版本 | 归档 / 历史 | 14821 | 9 | 2026-11-26 | 70.42 |
+| [Palmier Pro](https://github.com/palmier-io/palmier-pro) | 历史与受限版本 | 归档 / 历史 | 14825 | 9 | 2026-11-26 | 70.16 |
 
 ## 最近默认分支提交优先
 
 | 项目 | 分类 | 维护层 | Stars | 90天提交 | 最近提交 UTC | 维护分 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [FFmpeg](https://github.com/FFmpeg/FFmpeg) | 下载、采集、转码与素材 CLI | 近90天有提交 | 68356 | 3060 | 2026-11-29 | 98.68 |
-| [Remocn](https://github.com/Remocn/remocn) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 2019 | 192 | 2026-11-29 | 81.07 |
-| [HyperFrames](https://github.com/heygen-com/hyperframes) | Code-to-video 与动效 | 近90天有提交 | 92338 | 4209 | 2026-11-29 | 99.71 |
-| [Clypra](https://github.com/AIEraDev/Clypra) | 视频编辑器与制作工作台 | 近90天有提交 | 3394 | 1591 | 2026-11-29 | 88.23 |
-| [FFmpeg Skill](https://github.com/kajisho5/ffmpeg-skill) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 12448 | 1074 | 2026-11-29 | 92.74 |
-| [OpenDirector](https://github.com/ThinkFlowLab/OpenDirector) | 视频编辑器与制作工作台 | 近90天有提交 | 483 | 382 | 2026-11-29 | 79.93 |
-| [CutVoke](https://github.com/frankShan001/CutVoke) | 视频编辑器与制作工作台 | 近90天有提交 | 54 | 559 | 2026-11-29 | 73.88 |
-| [Video Shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 23403 | 57 | 2026-11-29 | 82.76 |
-| [Editroom](https://github.com/robbietilton/Editroom) | 视频编辑器与制作工作台 | 近90天有提交 | 1153 | 473 | 2026-11-29 | 84.12 |
-| [LiveTalking](https://github.com/lipku/LiveTalking) | 数字人、肖像动画与唇同步 | 近90天有提交 | 11464 | 13 | 2026-11-29 | 72.26 |
-| [CozyClay](https://github.com/HaD0Yun/CozyClay) | 视频编辑器与制作工作台 | 近90天有提交 | 1850 | 2154 | 2026-11-29 | 86.06 |
-| [OpenScene](https://github.com/Theorvane/OpenScene) | 视频编辑器与制作工作台 | 近90天有提交 | 10 | 112 | 2026-11-29 | 59.85 |
-| [VRGameDevGirl AI Video Builder](https://github.com/vrgamegirl19/comfyui-vrgamedevgirl) | ComfyUI 与开源视频生成 | 近90天有提交 | 909 | 661 | 2026-11-28 | 83.54 |
-| [raea](https://github.com/shinyobjectz/raea) | Code-to-video 与动效 | 近90天有提交 | 5454 | 1619 | 2026-11-28 | 89.76 |
-| [Blender](https://github.com/blender/blender) | 动画、3D 与编码基础组件 | 近90天有提交 | 22773 | 3341 | 2026-11-28 | 94.71 |
-| [three.js](https://github.com/mrdoob/three.js) | 动画、3D 与编码基础组件 | 近90天有提交 | 119704 | 886 | 2026-11-28 | 99.83 |
-| [Remotion](https://github.com/remotion-dev/remotion) | Code-to-video 与动效 | 近90天有提交 | 76467 | 6820 | 2026-11-28 | 98.81 |
-| [Downvid](https://github.com/Downvid/downvid) | 下载、采集、转码与素材 CLI | 近90天有提交 | 1701 | 358 | 2026-11-28 | 83.69 |
-| [Awesome Motion Design Agent Skills](https://github.com/frankxai/awesome-motion-design-agent-skills) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 309 | 20 | 2026-11-28 | 61.77 |
-| [Jellyfish](https://github.com/Forget-C/Jellyfish) | 视频编辑器与制作工作台 | 近90天有提交 | 7445 | 1955 | 2026-11-28 | 90.66 |
-| [OpenReel Video](https://github.com/Augani/openreel-video) | 视频编辑器与制作工作台 | 近90天有提交 | 6605 | 16 | 2026-11-28 | 71.15 |
-| [Video Agent Skills](https://github.com/Melvynx/video-agent-skills) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 228 | 27 | 2026-11-28 | 62.27 |
-| [Rea Video](https://github.com/JuneYaooo/rea-video) | Agent 视频生产与自动化 | 近90天有提交 | 14343 | 222 | 2026-11-28 | 88.32 |
-| [Streamlink](https://github.com/streamlink/streamlink) | 下载、采集、转码与素材 CLI | 近90天有提交 | 12010 | 151 | 2026-11-27 | 85.49 |
-| [AID Studio](https://github.com/shijue-aid/aid-studio) | 视频编辑器与制作工作台 | 近90天有提交 | 1855 | 114 | 2026-11-27 | 77.42 |
-| [OpenMotion](https://github.com/nexu-io/openmotion) | Agent 视频生产与自动化 | 近90天有提交 | 17388 | 857 | 2026-11-27 | 93.45 |
-| [OpenFilm](https://github.com/openfilm/openfilm) | Agent 视频生产与自动化 | 近90天有提交 | 9756 | 307 | 2026-11-27 | 88.67 |
-| [Babylon.js](https://github.com/BabylonJS/Babylon.js) | 动画、3D 与编码基础组件 | 近90天有提交 | 26527 | 341 | 2026-11-27 | 92.7 |
-| [Concat](https://github.com/jub0t/Concat) | 视频编辑器与制作工作台 | 近90天有提交 | 23060 | 1606 | 2026-11-27 | 94.34 |
-| [ScriptCut](https://github.com/FernandoAbishai/ScriptCut) | 视频编辑器与制作工作台 | 近90天有提交 | 23 | 66 | 2026-11-27 | 59.12 |
-| [ChrisHKAI Video](https://github.com/ChrisHKAI/ChrisHKAI-Video) | 知识类短视频、切片与讲解 | 近90天有提交 | 169 | 208 | 2026-11-27 | 72.32 |
-| [GiveMotion](https://github.com/givemotion/givemotion) | Code-to-video 与动效 | 近90天有提交 | 111 | 255 | 2026-11-27 | 71.97 |
-| [Claude Code Video Toolkit](https://github.com/digitalsamba/claude-code-video-toolkit) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 2826 | 539 | 2026-11-27 | 86.94 |
-| [Lanshu AI Presenter Video](https://github.com/cclank/lanshu-create-ai-presenter-video) | 知识类短视频、切片与讲解 | 近90天有提交 | 3092 | 17 | 2026-11-26 | 68.52 |
-| [Godot](https://github.com/godotengine/godot) | 动画、3D 与编码基础组件 | 近90天有提交 | 121134 | 1865 | 2026-11-26 | 99.33 |
-| [Clipmint](https://github.com/kleZ799/clipmint) | 知识类短视频、切片与讲解 | 近90天有提交 | 75 | 601 | 2026-11-26 | 74.32 |
-| [Motion](https://github.com/motiondivision/motion) | 动画、3D 与编码基础组件 | 近90天有提交 | 35786 | 1395 | 2026-11-26 | 95.66 |
-| [Manim Community](https://github.com/ManimCommunity/manim) | Code-to-video 与动效 | 近90天有提交 | 43088 | 80 | 2026-11-26 | 86.02 |
-| [漫剧老李 Skill](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 3384 | 53 | 2026-11-26 | 74.9 |
-| [Lemo Opuscar](https://github.com/lemomo-ai/lemo-opuscar) | Code-to-video 与动效 | 近90天有提交 | 22608 | 151 | 2026-11-26 | 87.29 |
-| [SenseNova Code2Video](https://github.com/OpenSenseNova/SenseNova-6.8-Code2Video) | Code-to-video 与动效 | 近90天有提交 | 792 | 3 | 2026-11-26 | 55.14 |
-| [Video Director](https://github.com/win4r/video-director) | Agent 视频生产与自动化 | 近90天有提交 | 557 | 20 | 2026-11-26 | 63.25 |
-| [Konva](https://github.com/konvajs/konva) | 动画、3D 与编码基础组件 | 近90天有提交 | 15068 | 219 | 2026-11-25 | 87.73 |
-| [Kinocut](https://github.com/KyaniteLabs/kinocut) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 290 | 693 | 2026-11-25 | 78.58 |
-| [Hypit](https://github.com/hypit-ai/hypit) | Agent 视频生产与自动化 | 近90天有提交 | 31832 | 641 | 2026-11-25 | 94.89 |
-| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | 下载、采集、转码与素材 CLI | 近90天有提交 | 211503 | 73 | 2026-11-24 | 87.96 |
-| [Remotion Agent Skills](https://github.com/remotion-dev/skills) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 8330 | 30 | 2026-11-24 | 74.42 |
-| [Awesome AI Video for Creators](https://github.com/sasateguh/awesome-ai-video-for-creators) | 评测、研究与外部索引 | 近90天有提交 | 27 | 15 | 2026-11-24 | 50.9 |
-| [NeonClipping](https://github.com/iamajmeena/neonclipping) | 知识类短视频、切片与讲解 | 近90天有提交 | 3054 | 89 | 2026-11-24 | 76.89 |
-| [火宝短剧 Huobao Drama](https://github.com/chatfire-AI/huobao-drama) | 视频编辑器与制作工作台 | 近90天有提交 | 18095 | 95 | 2026-11-21 | 82.59 |
-| [VidBee](https://github.com/nexmoe/VidBee) | 下载、采集、转码与素材 CLI | 近90天有提交 | 11231 | 49 | 2026-11-21 | 77.26 |
-| [Wallstreet Explainer](https://github.com/HeyChengC/wallstreet-explainer) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 1405 | 16 | 2026-11-20 | 63.77 |
-| [AI Video Production Editor](https://github.com/LudwigKienle/ai-video-production-editor) | 视频编辑器与制作工作台 | 近90天有提交 | 197 | 144 | 2026-11-20 | 69.0 |
-| [MuseTalk](https://github.com/TMElyralab/MuseTalk) | 数字人、肖像动画与唇同步 | 近90天有提交 | 7073 | 1 | 2026-11-19 | 57.05 |
-| [Two.js](https://github.com/jonobr1/two.js) | 动画、3D 与编码基础组件 | 近90天有提交 | 8825 | 44 | 2026-11-17 | 74.83 |
-| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | Agent 视频生产与自动化 | 近90天有提交 | 84173 | 265 | 2026-11-16 | 92.44 |
-| [MakeMyClip Editor](https://github.com/MakeMyClip/editor) | 视频编辑器与制作工作台 | 近90天有提交 | 58 | 153 | 2026-11-16 | 64.1 |
-| [Shifty](https://github.com/jeremyckahn/shifty) | 动画、3D 与编码基础组件 | 近90天有提交 | 1657 | 14 | 2026-11-14 | 62.29 |
-| [Aurora / AgentEdit-Bench](https://github.com/yeates/Aurora) | 评测、研究与外部索引 | 近90天有提交 | 470 | 4 | 2026-11-13 | 51.5 |
-| [Video Autopilot Kit](https://github.com/Hao0321/video-autopilot-kit) | Agent 视频生产与自动化 | 近90天有提交 | 2377 | 33 | 2026-11-13 | 67.72 |
-| [OpenChatCut](https://github.com/0xsline/OpenChatCut) | 视频编辑器与制作工作台 | 近90天有提交 | 3400 | 338 | 2026-11-12 | 81.76 |
-| [pixelfx](https://github.com/patch-gg/pixelfx) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 9826 | 10 | 2026-11-12 | 66.12 |
-| [Video to Shorts Skill](https://github.com/social-media-skills/video-to-shorts-skill) | 知识类短视频、切片与讲解 | 近90天有提交 | 4 | 3 | 2026-11-11 | 33.93 |
-| [Video Editing Skill](https://github.com/social-media-skills/video-editing-skill) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 15 | 3 | 2026-11-11 | 37.97 |
-| [ReelBench Skills](https://github.com/eternityspring/reelbench-skills) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 1265 | 21 | 2026-11-09 | 62.28 |
-| [AI Filmmaking Camera Control (Seedance 2.5)](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 436 | 5 | 2026-11-07 | 50.89 |
-| [OpenKatana](https://github.com/rk0neki/OpenKatana) | 视频编辑器与制作工作台 | 近90天有提交 | 92 | 126 | 2026-11-04 | 61.87 |
-| [LTX-Video](https://github.com/Lightricks/LTX-Video) | ComfyUI 与开源视频生成 | 近90天有提交 | 11529 | 2 | 2026-11-02 | 57.27 |
-| [Claude Animated Shorts](https://github.com/mromidev/claude-animated-shorts) | 知识类短视频、切片与讲解 | 近90天有提交 | 5489 | 2 | 2026-11-01 | 54.38 |
-| [SeeCut](https://github.com/YeJe-cpu/SeeCut) | 视频编辑器与制作工作台 | 近90天有提交 | 497 | 11 | 2026-10-30 | 53.47 |
-| [WeVisCut](https://github.com/Tencent/WeVisCut) | Agent 视频生产与自动化 | 近90天有提交 | 118 | 27 | 2026-10-30 | 53.2 |
-| [HyperFrames Motion Library](https://github.com/nutllwhy/hyperframes-motion-library) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 341 | 2 | 2026-10-28 | 44.02 |
-| [Vibe Knowledge](https://github.com/andyhuo520/vibe-knowledge) | 知识类短视频、切片与讲解 | 近90天有提交 | 866 | 3 | 2026-10-28 | 48.87 |
-| [Ola](https://github.com/franciscop/ola) | 动画、3D 与编码基础组件 | 近90天有提交 | 1942 | 3 | 2026-10-24 | 50.93 |
-| [Mochi](https://github.com/genmoai/mochi) | ComfyUI 与开源视频生成 | 近90天有提交 | 3769 | 2 | 2026-10-22 | 51.28 |
-| [Awesome Video Editing](https://github.com/devanasolver/awesome-video-editing) | 评测、研究与外部索引 | 近90天有提交 | 6 | 2 | 2026-10-17 | 28.51 |
-| [Cutline](https://github.com/Aepzie/cutline) | 视频编辑器与制作工作台 | 近90天有提交 | 1 | 109 | 2026-10-16 | 44.21 |
-| [Video Use](https://github.com/browser-use/video-use) | Agent 视频生产与自动化 | 近90天有提交 | 31726 | 2 | 2026-10-08 | 56.3 |
-| [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) | ComfyUI 与开源视频生成 | 近90天有提交 | 12842 | 3 | 2026-10-08 | 54.69 |
-| [Vox Director](https://github.com/alisa0808/vox-director) | 知识类短视频、切片与讲解 | 近90天有提交 | 3272 | 1 | 2026-10-05 | 45.63 |
-| [Awesome AI Video](https://github.com/thoxakihiko/awesome-ai-video) | 评测、研究与外部索引 | 近90天有提交 | 3 | 3 | 2026-09-27 | 25.08 |
-| [Waoowaoo](https://github.com/waooAI/waoowaoo) | 视频编辑器与制作工作台 | 近90天有提交 | 15016 | 6 | 2026-09-21 | 55.98 |
-| [Wan2.2](https://github.com/Wan-Video/Wan2.2) | ComfyUI 与开源视频生成 | 近90天有提交 | 19004 | 2 | 2026-09-21 | 52.01 |
-| [CutCraft Bench](https://github.com/AlibabaResearch/cut-craft-bench) | 评测、研究与外部索引 | 近90天有提交 | 45 | 5 | 2026-09-14 | 34.12 |
-| [Manim](https://github.com/3b1b/manim) | Code-to-video 与动效 | 近90天有提交 | 97068 | 1 | 2026-09-09 | 53.99 |
-| [魔因漫创 Moyin Creator](https://github.com/MemeCalculate/moyin-creator) | 视频编辑器与制作工作台 | 91–365天未提交 | 4890 | 0 | 2026-08-27 | 38.31 |
-| [Bernini](https://github.com/bytedance/Bernini) | ComfyUI 与开源视频生成 | 91–365天未提交 | 1371 | 0 | 2026-08-13 | 32.63 |
-| [Anime.js](https://github.com/juliangarnier/anime) | 动画、3D 与编码基础组件 | 91–365天未提交 | 75242 | 0 | 2026-08-09 | 46.23 |
-| [OpenClip Agent Skills](https://github.com/OpenClip-App/agent-skills) | Agent Skills、MCP 与剪辑工具 | 91–365天未提交 | 3 | 0 | 2026-08-07 | 11.86 |
-| [Atlas Explainer](https://github.com/AtlasCloudAI/atlas-explainer) | 知识类短视频、切片与讲解 | 91–365天未提交 | 3 | 0 | 2026-07-10 | 9.97 |
-| [Narrator AI CLI Skill](https://github.com/NarratorAI-Studio/narrator-ai-cli-skill) | Agent Skills、MCP 与剪辑工具 | 91–365天未提交 | 3353 | 0 | 2026-07-05 | 33.09 |
-| [Motion Canvas](https://github.com/motion-canvas/motion-canvas) | Code-to-video 与动效 | 91–365天未提交 | 20543 | 0 | 2026-07-02 | 39.24 |
-| [Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video) | 知识类短视频、切片与讲解 | 91–365天未提交 | 30603 | 0 | 2026-06-14 | 39.76 |
-| [MCP Video Editing](https://github.com/mfortne/mcp-video-editing) | Agent Skills、MCP 与剪辑工具 | 91–365天未提交 | 2 | 0 | 2026-06-04 | 7.29 |
-| [LivePortrait](https://github.com/KlingAIResearch/LivePortrait) | 数字人、肖像动画与唇同步 | 91–365天未提交 | 19607 | 0 | 2026-06-01 | 37.7 |
-| [VEFX-Bench](https://github.com/Visko-Platform/VEFX-Bench) | 评测、研究与外部索引 | 91–365天未提交 | 177 | 0 | 2026-05-16 | 20.81 |
-| [GSAP Skills](https://github.com/greensock/gsap-skills) | Agent Skills、MCP 与剪辑工具 | 91–365天未提交 | 19255 | 0 | 2026-04-21 | 36.41 |
-| [Open-Sora](https://github.com/hpcaitech/Open-Sora) | ComfyUI 与开源视频生成 | 91–365天未提交 | 29959 | 0 | 2026-04-09 | 37.66 |
-| [HunyuanVideo-I2V](https://github.com/Tencent-Hunyuan/HunyuanVideo-I2V) | ComfyUI 与开源视频生成 | 91–365天未提交 | 1858 | 0 | 2026-04-07 | 27.97 |
-| [cobalt](https://github.com/imputnet/cobalt) | 下载、采集、转码与素材 CLI | 91–365天未提交 | 47607 | 0 | 2026-04-06 | 39.22 |
-| [Proton](https://github.com/drawcall/Proton) | 动画、3D 与编码基础组件 | 91–365天未提交 | 2584 | 0 | 2026-03-06 | 28.57 |
-| [Lux](https://github.com/iawia002/lux) | 下载、采集、转码与素材 CLI | 91–365天未提交 | 31861 | 0 | 2025-12-29 | 36.63 |
-| [CogVideo / CogVideoX](https://github.com/zai-org/CogVideo) | ComfyUI 与开源视频生成 | 超过365天未提交 | 13235 | 0 | 2025-11-04 | 33.3 |
-| [LUME](https://github.com/lume/lume) | 动画、3D 与编码基础组件 | 超过365天未提交 | 1624 | 0 | 2025-10-14 | 25.95 |
+| [Remotion](https://github.com/remotion-dev/remotion) | Code-to-video 与动效 | 近90天有提交 | 76711 | 6766 | 2026-11-30 | 99.08 |
+| [Manim Community](https://github.com/ManimCommunity/manim) | Code-to-video 与动效 | 近90天有提交 | 43146 | 81 | 2026-11-30 | 86.89 |
+| [Remocn](https://github.com/Remocn/remocn) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 2035 | 202 | 2026-11-30 | 81.38 |
+| [Blender](https://github.com/blender/blender) | 动画、3D 与编码基础组件 | 近90天有提交 | 22825 | 3327 | 2026-11-30 | 94.86 |
+| [three.js](https://github.com/mrdoob/three.js) | 动画、3D 与编码基础组件 | 近90天有提交 | 119839 | 888 | 2026-11-30 | 99.99 |
+| [MuseTalk](https://github.com/TMElyralab/MuseTalk) | 数字人、肖像动画与唇同步 | 近90天有提交 | 7087 | 2 | 2026-11-30 | 61.98 |
+| [Concat](https://github.com/jub0t/Concat) | 视频编辑器与制作工作台 | 近90天有提交 | 23476 | 1634 | 2026-11-30 | 94.96 |
+| [ChrisHKAI Video](https://github.com/ChrisHKAI/ChrisHKAI-Video) | 知识类短视频、切片与讲解 | 近90天有提交 | 169 | 211 | 2026-11-30 | 72.99 |
+| [OpenDirector](https://github.com/ThinkFlowLab/OpenDirector) | 视频编辑器与制作工作台 | 近90天有提交 | 493 | 391 | 2026-11-30 | 80.16 |
+| [Babylon.js](https://github.com/BabylonJS/Babylon.js) | 动画、3D 与编码基础组件 | 近90天有提交 | 26543 | 342 | 2026-11-30 | 93.25 |
+| [OpenMotion](https://github.com/nexu-io/openmotion) | Agent 视频生产与自动化 | 近90天有提交 | 17727 | 865 | 2026-11-30 | 93.98 |
+| [HyperFrames](https://github.com/heygen-com/hyperframes) | Code-to-video 与动效 | 近90天有提交 | 92997 | 4249 | 2026-11-30 | 99.73 |
+| [魔因漫创 Moyin Creator](https://github.com/MemeCalculate/moyin-creator) | 视频编辑器与制作工作台 | 近90天有提交 | 4896 | 1 | 2026-11-30 | 58.4 |
+| [OpenScene](https://github.com/Theorvane/OpenScene) | 视频编辑器与制作工作台 | 近90天有提交 | 10 | 113 | 2026-11-30 | 59.97 |
+| [LiveTalking](https://github.com/lipku/LiveTalking) | 数字人、肖像动画与唇同步 | 近90天有提交 | 11508 | 14 | 2026-11-30 | 72.7 |
+| [FFmpeg](https://github.com/FFmpeg/FFmpeg) | 下载、采集、转码与素材 CLI | 近90天有提交 | 68481 | 3033 | 2026-11-30 | 98.64 |
+| [FFmpeg Skill](https://github.com/kajisho5/ffmpeg-skill) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 12839 | 1090 | 2026-11-30 | 92.82 |
+| [Editroom](https://github.com/robbietilton/Editroom) | 视频编辑器与制作工作台 | 近90天有提交 | 1227 | 489 | 2026-11-30 | 84.52 |
+| [Video Agent Skills](https://github.com/Melvynx/video-agent-skills) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 236 | 29 | 2026-11-30 | 63.07 |
+| [ComfyReel](https://github.com/jtydhr88/ComfyReel) | 视频编辑器与制作工作台 | 近90天有提交 | 119 | 73 | 2026-11-30 | 65.78 |
+| [raea](https://github.com/shinyobjectz/raea) | Code-to-video 与动效 | 近90天有提交 | 5518 | 1631 | 2026-11-30 | 89.84 |
+| [Rea Video](https://github.com/JuneYaooo/rea-video) | Agent 视频生产与自动化 | 近90天有提交 | 14871 | 236 | 2026-11-30 | 89.07 |
+| [OpenReel Video](https://github.com/Augani/openreel-video) | 视频编辑器与制作工作台 | 近90天有提交 | 6625 | 59 | 2026-11-30 | 78.51 |
+| [OpenFilm](https://github.com/openfilm/openfilm) | Agent 视频生产与自动化 | 近90天有提交 | 9893 | 308 | 2026-11-30 | 89.13 |
+| [CutVoke](https://github.com/frankShan001/CutVoke) | 视频编辑器与制作工作台 | 近90天有提交 | 55 | 565 | 2026-11-30 | 73.87 |
+| [Agent Video Toolkit](https://github.com/digitalsamba/agent-video-toolkit) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 2851 | 543 | 2026-11-29 | 87.5 |
+| [CozyClay](https://github.com/HaD0Yun/CozyClay) | 视频编辑器与制作工作台 | 近90天有提交 | 1863 | 2167 | 2026-11-29 | 85.99 |
+| [Clypra](https://github.com/AIEraDev/Clypra) | 视频编辑器与制作工作台 | 近90天有提交 | 3394 | 1497 | 2026-11-29 | 87.95 |
+| [Video Shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 23696 | 56 | 2026-11-29 | 82.43 |
+| [VRGameDevGirl AI Video Builder](https://github.com/vrgamegirl19/comfyui-vrgamedevgirl) | ComfyUI 与开源视频生成 | 近90天有提交 | 913 | 659 | 2026-11-28 | 83.29 |
+| [Downvid](https://github.com/Downvid/downvid) | 下载、采集、转码与素材 CLI | 近90天有提交 | 1709 | 349 | 2026-11-28 | 83.29 |
+| [Awesome Motion Design Agent Skills](https://github.com/frankxai/awesome-motion-design-agent-skills) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 314 | 20 | 2026-11-28 | 61.56 |
+| [Jellyfish](https://github.com/Forget-C/Jellyfish) | 视频编辑器与制作工作台 | 近90天有提交 | 7470 | 1955 | 2026-11-28 | 90.4 |
+| [Streamlink](https://github.com/streamlink/streamlink) | 下载、采集、转码与素材 CLI | 近90天有提交 | 12015 | 146 | 2026-11-27 | 85.03 |
+| [AID Studio](https://github.com/shijue-aid/aid-studio) | 视频编辑器与制作工作台 | 近90天有提交 | 1875 | 114 | 2026-11-27 | 77.19 |
+| [ScriptCut](https://github.com/FernandoAbishai/ScriptCut) | 视频编辑器与制作工作台 | 近90天有提交 | 23 | 62 | 2026-11-27 | 58.5 |
+| [GiveMotion](https://github.com/givemotion/givemotion) | Code-to-video 与动效 | 近90天有提交 | 113 | 255 | 2026-11-27 | 71.76 |
+| [Lanshu AI Presenter Video](https://github.com/cclank/lanshu-create-ai-presenter-video) | 知识类短视频、切片与讲解 | 近90天有提交 | 3095 | 17 | 2026-11-26 | 68.26 |
+| [Godot](https://github.com/godotengine/godot) | 动画、3D 与编码基础组件 | 近90天有提交 | 121206 | 1815 | 2026-11-26 | 99.06 |
+| [Clipmint](https://github.com/kleZ799/clipmint) | 知识类短视频、切片与讲解 | 近90天有提交 | 76 | 587 | 2026-11-26 | 74.1 |
+| [Motion](https://github.com/motiondivision/motion) | 动画、3D 与编码基础组件 | 近90天有提交 | 35850 | 1395 | 2026-11-26 | 95.4 |
+| [漫剧老李 Skill](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 3458 | 53 | 2026-11-26 | 74.71 |
+| [Lemo Opuscar](https://github.com/lemomo-ai/lemo-opuscar) | Code-to-video 与动效 | 近90天有提交 | 23018 | 151 | 2026-11-26 | 87.09 |
+| [SenseNova Code2Video](https://github.com/OpenSenseNova/SenseNova-6.8-Code2Video) | Code-to-video 与动效 | 近90天有提交 | 798 | 3 | 2026-11-26 | 54.91 |
+| [Video Director](https://github.com/win4r/video-director) | Agent 视频生产与自动化 | 近90天有提交 | 562 | 20 | 2026-11-26 | 63.02 |
+| [Konva](https://github.com/konvajs/konva) | 动画、3D 与编码基础组件 | 近90天有提交 | 15076 | 219 | 2026-11-25 | 87.47 |
+| [Kinocut](https://github.com/KyaniteLabs/kinocut) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 291 | 680 | 2026-11-25 | 78.33 |
+| [Hypit](https://github.com/hypit-ai/hypit) | Agent 视频生产与自动化 | 近90天有提交 | 31923 | 616 | 2026-11-25 | 94.64 |
+| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | 下载、采集、转码与素材 CLI | 近90天有提交 | 211759 | 73 | 2026-11-24 | 87.7 |
+| [Remotion Agent Skills](https://github.com/remotion-dev/skills) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 8444 | 28 | 2026-11-24 | 73.83 |
+| [Awesome AI Video for Creators](https://github.com/sasateguh/awesome-ai-video-for-creators) | 评测、研究与外部索引 | 近90天有提交 | 27 | 15 | 2026-11-24 | 50.64 |
+| [NeonClipping](https://github.com/iamajmeena/neonclipping) | 知识类短视频、切片与讲解 | 近90天有提交 | 3113 | 89 | 2026-11-24 | 76.7 |
+| [火宝短剧 Huobao Drama](https://github.com/chatfire-AI/huobao-drama) | 视频编辑器与制作工作台 | 近90天有提交 | 18119 | 94 | 2026-11-21 | 82.29 |
+| [VidBee](https://github.com/nexmoe/VidBee) | 下载、采集、转码与素材 CLI | 近90天有提交 | 11235 | 49 | 2026-11-21 | 77.01 |
+| [Wallstreet Explainer](https://github.com/HeyChengC/wallstreet-explainer) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 1425 | 16 | 2026-11-20 | 63.58 |
+| [AI Video Production Editor](https://github.com/LudwigKienle/ai-video-production-editor) | 视频编辑器与制作工作台 | 近90天有提交 | 199 | 144 | 2026-11-20 | 68.79 |
+| [Two.js](https://github.com/jonobr1/two.js) | 动画、3D 与编码基础组件 | 近90天有提交 | 8829 | 44 | 2026-11-17 | 74.59 |
+| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | Agent 视频生产与自动化 | 近90天有提交 | 84414 | 262 | 2026-11-16 | 92.15 |
+| [MakeMyClip Editor](https://github.com/MakeMyClip/editor) | 视频编辑器与制作工作台 | 近90天有提交 | 60 | 153 | 2026-11-16 | 63.98 |
+| [Shifty](https://github.com/jeremyckahn/shifty) | 动画、3D 与编码基础组件 | 近90天有提交 | 1662 | 14 | 2026-11-14 | 62.06 |
+| [Aurora / AgentEdit-Bench](https://github.com/yeates/Aurora) | 评测、研究与外部索引 | 近90天有提交 | 470 | 4 | 2026-11-13 | 51.27 |
+| [Video Autopilot Kit](https://github.com/Hao0321/video-autopilot-kit) | Agent 视频生产与自动化 | 近90天有提交 | 2382 | 33 | 2026-11-13 | 67.5 |
+| [OpenChatCut](https://github.com/0xsline/OpenChatCut) | 视频编辑器与制作工作台 | 近90天有提交 | 3420 | 334 | 2026-11-12 | 81.49 |
+| [pixelfx](https://github.com/patch-gg/pixelfx) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 10088 | 10 | 2026-11-12 | 65.98 |
+| [Video to Shorts Skill](https://github.com/social-media-skills/video-to-shorts-skill) | 知识类短视频、切片与讲解 | 近90天有提交 | 4 | 3 | 2026-11-11 | 33.7 |
+| [Video Editing Skill](https://github.com/social-media-skills/video-editing-skill) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 17 | 3 | 2026-11-11 | 38.15 |
+| [ReelBench Skills](https://github.com/eternityspring/reelbench-skills) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 1268 | 21 | 2026-11-09 | 62.07 |
+| [AI Filmmaking Camera Control (Seedance 2.5)](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 444 | 5 | 2026-11-07 | 50.74 |
+| [OpenKatana](https://github.com/rk0neki/OpenKatana) | 视频编辑器与制作工作台 | 近90天有提交 | 93 | 126 | 2026-11-04 | 61.7 |
+| [LTX-Video](https://github.com/Lightricks/LTX-Video) | ComfyUI 与开源视频生成 | 近90天有提交 | 11541 | 2 | 2026-11-02 | 57.07 |
+| [Claude Animated Shorts](https://github.com/mromidev/claude-animated-shorts) | 知识类短视频、切片与讲解 | 近90天有提交 | 5640 | 2 | 2026-11-01 | 54.27 |
+| [SeeCut](https://github.com/YeJe-cpu/SeeCut) | 视频编辑器与制作工作台 | 近90天有提交 | 501 | 11 | 2026-10-30 | 53.3 |
+| [WeVisCut](https://github.com/Tencent/WeVisCut) | Agent 视频生产与自动化 | 近90天有提交 | 122 | 25 | 2026-10-30 | 52.71 |
+| [HyperFrames Motion Library](https://github.com/nutllwhy/hyperframes-motion-library) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 345 | 2 | 2026-10-28 | 43.87 |
+| [Vibe Knowledge](https://github.com/andyhuo520/vibe-knowledge) | 知识类短视频、切片与讲解 | 近90天有提交 | 933 | 3 | 2026-10-28 | 48.93 |
+| [Ola](https://github.com/franciscop/ola) | 动画、3D 与编码基础组件 | 近90天有提交 | 1948 | 3 | 2026-10-24 | 50.76 |
+| [Mochi](https://github.com/genmoai/mochi) | ComfyUI 与开源视频生成 | 近90天有提交 | 3769 | 2 | 2026-10-22 | 51.1 |
+| [Awesome Video Editing](https://github.com/devanasolver/awesome-video-editing) | 评测、研究与外部索引 | 近90天有提交 | 6 | 2 | 2026-10-17 | 28.34 |
+| [Cutline](https://github.com/Aepzie/cutline) | 视频编辑器与制作工作台 | 近90天有提交 | 1 | 109 | 2026-10-16 | 44.04 |
+| [Video Use](https://github.com/browser-use/video-use) | Agent 视频生产与自动化 | 近90天有提交 | 31750 | 2 | 2026-10-08 | 56.15 |
+| [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) | ComfyUI 与开源视频生成 | 近90天有提交 | 12849 | 3 | 2026-10-08 | 54.54 |
+| [Vox Director](https://github.com/alisa0808/vox-director) | 知识类短视频、切片与讲解 | 近90天有提交 | 3302 | 1 | 2026-10-05 | 45.51 |
+| [Awesome AI Video](https://github.com/thoxakihiko/awesome-ai-video) | 评测、研究与外部索引 | 近90天有提交 | 3 | 3 | 2026-09-27 | 24.94 |
+| [Waoowaoo](https://github.com/waooAI/waoowaoo) | 视频编辑器与制作工作台 | 近90天有提交 | 15016 | 6 | 2026-09-21 | 55.85 |
+| [Wan2.2](https://github.com/Wan-Video/Wan2.2) | ComfyUI 与开源视频生成 | 近90天有提交 | 19045 | 2 | 2026-09-21 | 51.89 |
+| [CutCraft Bench](https://github.com/AlibabaResearch/cut-craft-bench) | 评测、研究与外部索引 | 近90天有提交 | 45 | 5 | 2026-09-14 | 34.0 |
+| [Manim](https://github.com/3b1b/manim) | Code-to-video 与动效 | 近90天有提交 | 97113 | 1 | 2026-09-09 | 53.88 |
+| [Bernini](https://github.com/bytedance/Bernini) | ComfyUI 与开源视频生成 | 91–365天未提交 | 1374 | 0 | 2026-08-13 | 32.56 |
+| [Anime.js](https://github.com/juliangarnier/anime) | 动画、3D 与编码基础组件 | 91–365天未提交 | 75276 | 0 | 2026-08-09 | 46.16 |
+| [OpenClip Agent Skills](https://github.com/OpenClip-App/agent-skills) | Agent Skills、MCP 与剪辑工具 | 91–365天未提交 | 4 | 0 | 2026-08-07 | 12.56 |
+| [Atlas Explainer](https://github.com/AtlasCloudAI/atlas-explainer) | 知识类短视频、切片与讲解 | 91–365天未提交 | 3 | 0 | 2026-07-10 | 9.91 |
+| [Narrator AI CLI Skill](https://github.com/NarratorAI-Studio/narrator-ai-cli-skill) | Agent Skills、MCP 与剪辑工具 | 91–365天未提交 | 3365 | 0 | 2026-07-05 | 33.05 |
+| [Motion Canvas](https://github.com/motion-canvas/motion-canvas) | Code-to-video 与动效 | 91–365天未提交 | 20589 | 0 | 2026-07-02 | 39.2 |
+| [Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video) | 知识类短视频、切片与讲解 | 91–365天未提交 | 30631 | 0 | 2026-06-14 | 39.72 |
+| [MCP Video Editing](https://github.com/mfortne/mcp-video-editing) | Agent Skills、MCP 与剪辑工具 | 91–365天未提交 | 2 | 0 | 2026-06-04 | 7.25 |
+| [LivePortrait](https://github.com/KlingAIResearch/LivePortrait) | 数字人、肖像动画与唇同步 | 91–365天未提交 | 19627 | 0 | 2026-06-01 | 37.66 |
+| [VEFX-Bench](https://github.com/Visko-Platform/VEFX-Bench) | 评测、研究与外部索引 | 91–365天未提交 | 177 | 0 | 2026-05-16 | 20.78 |
+| [GSAP Skills](https://github.com/greensock/gsap-skills) | Agent Skills、MCP 与剪辑工具 | 91–365天未提交 | 19316 | 0 | 2026-04-21 | 36.4 |
+| [Open-Sora](https://github.com/hpcaitech/Open-Sora) | ComfyUI 与开源视频生成 | 91–365天未提交 | 29966 | 0 | 2026-04-09 | 37.64 |
+| [HunyuanVideo-I2V](https://github.com/Tencent-Hunyuan/HunyuanVideo-I2V) | ComfyUI 与开源视频生成 | 91–365天未提交 | 1857 | 0 | 2026-04-07 | 27.94 |
+| [cobalt](https://github.com/imputnet/cobalt) | 下载、采集、转码与素材 CLI | 91–365天未提交 | 47647 | 0 | 2026-04-06 | 39.2 |
+| [Proton](https://github.com/drawcall/Proton) | 动画、3D 与编码基础组件 | 91–365天未提交 | 2588 | 0 | 2026-03-06 | 28.56 |
+| [Lux](https://github.com/iawia002/lux) | 下载、采集、转码与素材 CLI | 91–365天未提交 | 31862 | 0 | 2025-12-29 | 36.62 |
+| [CogVideo / CogVideoX](https://github.com/zai-org/CogVideo) | ComfyUI 与开源视频生成 | 超过365天未提交 | 13237 | 0 | 2025-11-04 | 33.3 |
+| [LUME](https://github.com/lume/lume) | 动画、3D 与编码基础组件 | 超过365天未提交 | 1628 | 0 | 2025-10-14 | 25.95 |
 | [EditVerse](https://github.com/adobe-research/EditVerse) | 评测、研究与外部索引 | 超过365天未提交 | 140 | 0 | 2025-10-09 | 17.44 |
-| [Wav2Lip](https://github.com/Rudrabha/Wav2Lip) | 数字人、肖像动画与唇同步 | 超过365天未提交 | 13294 | 0 | 2025-06-22 | 33.06 |
+| [Wav2Lip](https://github.com/Rudrabha/Wav2Lip) | 数字人、肖像动画与唇同步 | 超过365天未提交 | 13296 | 0 | 2025-06-22 | 33.06 |
 | [Video-Bench](https://github.com/Video-Bench/Video-Bench) | 评测、研究与外部索引 | 超过365天未提交 | 82 | 0 | 2025-06-09 | 15.42 |
-| [you-get](https://github.com/soimort/you-get) | 下载、采集、转码与素材 CLI | 超过365天未提交 | 56853 | 0 | 2025-04-27 | 38.08 |
-| [Lottie Web](https://github.com/airbnb/lottie-web) | 动画、3D 与编码基础组件 | 超过365天未提交 | 32679 | 0 | 2024-11-19 | 36.12 |
-| [gifenc](https://github.com/mattdesl/gifenc) | 动画、3D 与编码基础组件 | 超过365天未提交 | 426 | 0 | 2024-09-19 | 21.05 |
-| [SadTalker](https://github.com/OpenTalker/SadTalker) | 数字人、肖像动画与唇同步 | 超过365天未提交 | 14227 | 0 | 2023-10-10 | 33.23 |
-| [TweenJS](https://github.com/CreateJS/TweenJS) | 动画、3D 与编码基础组件 | 超过365天未提交 | 3625 | 0 | 2021-03-27 | 28.48 |
-| [Palmier Pro](https://github.com/palmier-io/palmier-pro) | 历史与受限版本 | 归档 / 历史 | 14821 | 9 | 2026-11-26 | 70.42 |
+| [you-get](https://github.com/soimort/you-get) | 下载、采集、转码与素材 CLI | 超过365天未提交 | 56845 | 0 | 2025-04-27 | 38.08 |
+| [Lottie Web](https://github.com/airbnb/lottie-web) | 动画、3D 与编码基础组件 | 超过365天未提交 | 32723 | 0 | 2024-11-19 | 36.13 |
+| [gifenc](https://github.com/mattdesl/gifenc) | 动画、3D 与编码基础组件 | 超过365天未提交 | 431 | 0 | 2024-09-19 | 21.09 |
+| [SadTalker](https://github.com/OpenTalker/SadTalker) | 数字人、肖像动画与唇同步 | 超过365天未提交 | 14232 | 0 | 2023-10-10 | 33.23 |
+| [TweenJS](https://github.com/CreateJS/TweenJS) | 动画、3D 与编码基础组件 | 超过365天未提交 | 3629 | 0 | 2021-03-27 | 28.48 |
+| [Palmier Pro](https://github.com/palmier-io/palmier-pro) | 历史与受限版本 | 归档 / 历史 | 14825 | 9 | 2026-11-26 | 70.16 |

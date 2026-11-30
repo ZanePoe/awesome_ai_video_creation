@@ -2004,12 +2004,12 @@
     }
   },
   {
-    "repo": "digitalsamba/claude-code-video-toolkit",
-    "name": "Claude Code Video Toolkit",
+    "repo": "digitalsamba/agent-video-toolkit",
+    "name": "Agent Video Toolkit",
     "category": "skills_mcp",
     "scope": "core",
     "description": "为 Claude Code 提供脚本、配音、音乐、图像与视频生成、质检、渲染和发布的 Skills、模板、命令与工具，并可迁移到 Codex、Kiro CLI。",
-    "boundary": "需要 Node 22+ 与 Claude Code，AI 模型部署在你自己的 Modal/RunPod 云 GPU 账户按成本计费；README 的 $0.33 成本与示例片为作者自测；社区插件、第三方设计 Skill 与托管发布服务各有许可与条款；生成内容、克隆声音和素材授权需自行核验。",
+    "boundary": "需要 Node 22+ 与 Claude Code，AI 模型部署在你自己的 Modal/RunPod 云 GPU 账户按成本计费；README 的 $0.33 成本与示例片为作者自测；社区插件、第三方设计 Skill 与托管发布服务各有许可与条款；生成内容、克隆声音和素材授权需自行核验。2026-11-30 上游将仓库由 claude-code-video-toolkit 更名为 agent-video-toolkit，新 README 改为面向多种 coding agent 并声明旧链接与克隆仍可用；本条功能证据仍固定于更名前提交 b3437fcd，未因更名重新核验。",
     "baseline": false,
     "reviewed_at": "2026-11-24",
     "readme_path": "README.md",
@@ -2017,19 +2017,19 @@
       {
         "path": "README.md",
         "line": 9,
-        "url": "https://github.com/digitalsamba/claude-code-video-toolkit/blob/b3437fcd462c23b3c46cfd28f8cb61b71039269b/README.md#L9",
+        "url": "https://github.com/digitalsamba/agent-video-toolkit/blob/b3437fcd462c23b3c46cfd28f8cb61b71039269b/README.md#L9",
         "note": "官方 README 的「说出需求即产出脚本、配音、画面与渲染」定位；非实机测试"
       },
       {
         "path": "README.md",
         "line": 12,
-        "url": "https://github.com/digitalsamba/claude-code-video-toolkit/blob/b3437fcd462c23b3c46cfd28f8cb61b71039269b/README.md#L12",
+        "url": "https://github.com/digitalsamba/agent-video-toolkit/blob/b3437fcd462c23b3c46cfd28f8cb61b71039269b/README.md#L12",
         "note": "官方 README 的开源模型自托管云 GPU 与按成本计费说明"
       },
       {
         "path": "README.md",
         "line": 66,
-        "url": "https://github.com/digitalsamba/claude-code-video-toolkit/blob/b3437fcd462c23b3c46cfd28f8cb61b71039269b/README.md#L66",
+        "url": "https://github.com/digitalsamba/agent-video-toolkit/blob/b3437fcd462c23b3c46cfd28f8cb61b71039269b/README.md#L66",
         "note": "官方 README 的模板、Skills、工具与品牌四类构成；非实机测试"
       }
     ],
@@ -2037,7 +2037,7 @@
     "license_review": {
       "status": "verified",
       "label": "MIT",
-      "source": "https://github.com/digitalsamba/claude-code-video-toolkit/blob/b3437fcd462c23b3c46cfd28f8cb61b71039269b/LICENSE",
+      "source": "https://github.com/digitalsamba/agent-video-toolkit/blob/b3437fcd462c23b3c46cfd28f8cb61b71039269b/LICENSE",
       "note": "仓库根 LICENSE 为 MIT（版权 Digital Samba）；调用的 Qwen3-TTS、FLUX.2、Ideogram 4、ACE-Step、LTX-Video 等模型权重、ElevenLabs 等外部服务、Remotion 渲染器与社区插件（如 PolyForm Perimeter 的 arkiv）许可各自独立"
     }
   },
@@ -3163,6 +3163,56 @@
       "label": "MIT（代码/提示词/笔记/pill 片段）+ Remotion 自有许可、Quaternius CC0、第三方素材除外",
       "source": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/blob/602aa2348b0ae67589ce533fff571adced724811/NOTICE.md",
       "note": "仓库根 LICENSE 为 MIT，但只覆盖代码、提示词、笔记与自制的 pill 片段；NOTICE.md 另列 Quaternius 动画 rig（CC0，附原文与校验和）、Remotion 4.0.522（个人、≤3 人营利组织与非营利免费，更大营利团队需公司许可）、three.js/React/three-gpu-pathtracer（MIT）与 Rapier（Apache-2.0）；示例中的真人面孔与声音、带品牌标记的产品照、以及蒸馏自受版权电影的 33 条相机曲线均不在 MIT 授权范围，商用前需自行核验数据集与服务条款"
+    }
+  },
+  {
+    "repo": "jtydhr88/ComfyReel",
+    "name": "ComfyReel",
+    "category": "workbenches",
+    "scope": "core",
+    "description": "跑在自己 ComfyUI 里的开源无限画布影视工作台：剧本、角色、镜头、片段、音乐与配音都是节点，含 3D Director、多轨时间线 Smart Edit 与可驱动全部功能的 Agent/MCP。",
+    "boundary": "以 custom_nodes 形式安装，需自备 ComfyUI 与所用模型权重（Qwen Image 2.1、Z-Image Turbo、MiniMax H3，以及 Kokoro、CosyVoice 3、IndexTTS 2、VoxCPM2、Hybrid Demucs 等），首次使用会自动下载字体库与模型，存在网络外发；官方自陈限制：MiniMax H3 每段 5–15 秒，视频编辑、主体替换与重制只吃 ≤15 秒片段，框选或涂抹式编辑要求固定机位，字幕擦除仅处理烧录的中英文字幕，语音停顿实际短于文本；Smart Edit 可导出 MP4、Premiere 或 CapCut；接入网络内其他 ComfyUI 机器需以 --listen 暴露端口，结果回传到本机画布；ComfyReel Agent 与 MCP 能直接改动画布并调用生成，声音克隆与真人角色参考的授权需使用者自行确认；未实机安装，功能与限制取自固定提交的 README 与 docs-site 文档。",
+    "baseline": false,
+    "reviewed_at": "2026-11-30",
+    "readme_path": "README.md",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 7,
+        "url": "https://github.com/jtydhr88/ComfyReel/blob/4c854433cef3ec15f4b2f8ddc74a24756b6030a7/README.md#L7",
+        "note": "官方 README 的「运行在自己 ComfyUI 内的开源影视频画布」定位；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 21,
+        "url": "https://github.com/jtydhr88/ComfyReel/blob/4c854433cef3ec15f4b2f8ddc74a24756b6030a7/README.md#L21",
+        "note": "官方 README 的多轨时间线 Smart Edit 与 MP4/Premiere/CapCut 导出；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 24,
+        "url": "https://github.com/jtydhr88/ComfyReel/blob/4c854433cef3ec15f4b2f8ddc74a24756b6030a7/README.md#L24",
+        "note": "官方 README 的 ComfyReel Agent 与 MCP 可驱动全部功能；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 52,
+        "url": "https://github.com/jtydhr88/ComfyReel/blob/4c854433cef3ec15f4b2f8ddc74a24756b6030a7/README.md#L52",
+        "note": "官方 README「Known limits」的单段时长与长视频路径；非实机测试"
+      },
+      {
+        "path": "docs-site/guides/comfyui-instances.mdx",
+        "line": 5,
+        "url": "https://github.com/jtydhr88/ComfyReel/blob/4c854433cef3ec15f4b2f8ddc74a24756b6030a7/docs-site/guides/comfyui-instances.mdx#L5",
+        "note": "官方文档的网络内其他 ComfyUI 机器执行任务与结果回传说明；非实机测试"
+      }
+    ],
+    "evidence_commit": "4c854433cef3ec15f4b2f8ddc74a24756b6030a7",
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://github.com/jtydhr88/ComfyReel/blob/4c854433cef3ec15f4b2f8ddc74a24756b6030a7/LICENSE",
+      "note": "仓库根 LICENSE 为 MIT；nodes/vendor/mossformer2/ 移植自 ClearerVoice-Studio（Apache-2.0），nodes/vendor/torchaudio_ports/ 的 Hybrid Demucs 分离与相位声码器来自 torchaudio（MIT 与 BSD-2-Clause），许可与声明文件在各自目录内保留；Qwen、MiniMax、Kokoro、CosyVoice、IndexTTS、VoxCPM 等模型权重与素材遵循各自许可，生成结果能否发布需按模型条款与素材授权核验"
     }
   }
 ]
