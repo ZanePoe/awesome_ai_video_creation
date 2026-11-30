@@ -9,7 +9,7 @@
 
 - 分类：视频编辑器与制作工作台；核心候选。
 - 适用边界：离线模型需首次下载；产品内 AI 与完整生成式工作流不是同一范围。
-- 维护状态：近90天有提交；30 天提交 508 次，90 天提交 1634 次。
+- 维护状态：近90天有提交；30 天提交 514 次，90 天提交 1640 次。
 - 许可：[AGPL-3.0](https://api.github.com/repos/jub0t/Concat/license)；开放许可证已核验。GitHub licenseInfo 识别；模型权重、素材、字体、第三方依赖和托管服务许可另计
 - 功能核验：2026-11-12；[来源1](https://github.com/jub0t/Concat/blob/504a814ebe61d4f47bba4cd7949dc2580ecc405c/README.md#L6)。
 
@@ -29,7 +29,7 @@ Rust/Tauri/React 构建的硬件加速跨平台视频编辑器。
 
 - 分类：视频编辑器与制作工作台；核心候选。
 - 适用边界：通用编辑器为主；AI 功能范围和移动端成熟度需按版本验证。
-- 维护状态：近90天有提交；30 天提交 310 次，90 天提交 1497 次。
+- 维护状态：近90天有提交；30 天提交 310 次，90 天提交 1485 次。
 - 许可：[MIT](https://api.github.com/repos/AIEraDev/Clypra/license)；开放许可证已核验。GitHub licenseInfo 识别；模型权重、素材、字体、第三方依赖和托管服务许可另计
 - 功能核验：2026-11-12；[来源1](https://github.com/AIEraDev/Clypra/blob/aa6b9c619cf98f7a1dfab6446345ec5f5660b93c/README.md#L9)。
 
@@ -39,7 +39,7 @@ Rust/Tauri/React 构建的硬件加速跨平台视频编辑器。
 
 - 分类：视频编辑器与制作工作台；核心候选。
 - 适用边界：输出主要是 previs 和镜头参考，最终生成质量取决于外部视频模型。
-- 维护状态：近90天有提交；30 天提交 265 次，90 天提交 2167 次。
+- 维护状态：近90天有提交；30 天提交 265 次，90 天提交 2154 次。
 - 许可：[AGPL-3.0](https://api.github.com/repos/HaD0Yun/CozyClay/license)；开放许可证已核验。GitHub licenseInfo 识别；模型权重、素材、字体、第三方依赖和托管服务许可另计
 - 功能核验：2026-11-12；[来源1](https://github.com/HaD0Yun/CozyClay/blob/297dd2a8a077613b329962d68e2a9bb4355be091/README.md#L6)。
 
@@ -79,7 +79,7 @@ macOS 原生 Swift 视频编辑器：4K 实时剪辑不建代理，内置调色�
 
 - 分类：视频编辑器与制作工作台；核心候选。
 - 适用边界：首版项目；完整生产稳定性和模型成本需实测。
-- 维护状态：近90天有提交；30 天提交 325 次，90 天提交 391 次。
+- 维护状态：近90天有提交；30 天提交 322 次，90 天提交 391 次。
 - 许可：[Apache-2.0](https://api.github.com/repos/ThinkFlowLab/OpenDirector/license)；开放许可证已核验。GitHub licenseInfo 识别；模型权重、素材、字体、第三方依赖和托管服务许可另计
 - 功能核验：2026-11-12；[来源1](https://github.com/ThinkFlowLab/OpenDirector/blob/39288dfdf4f816798e5479c53363258fceeb6e11/README.md#L18)。
 
@@ -129,7 +129,7 @@ macOS 原生 Swift 视频编辑器：4K 实时剪辑不建代理，内置调色�
 
 - 分类：视频编辑器与制作工作台；核心候选。
 - 适用边界：以 custom_nodes 形式安装，需自备 ComfyUI 与所用模型权重（Qwen Image 2.1、Z-Image Turbo、MiniMax H3，以及 Kokoro、CosyVoice 3、IndexTTS 2、VoxCPM2、Hybrid Demucs 等），首次使用会自动下载字体库与模型，存在网络外发；官方自陈限制：MiniMax H3 每段 5–15 秒，视频编辑、主体替换与重制只吃 ≤15 秒片段，框选或涂抹式编辑要求固定机位，字幕擦除仅处理烧录的中英文字幕，语音停顿实际短于文本；Smart Edit 可导出 MP4、Premiere 或 CapCut；接入网络内其他 ComfyUI 机器需以 --listen 暴露端口，结果回传到本机画布；ComfyReel Agent 与 MCP 能直接改动画布并调用生成，声音克隆与真人角色参考的授权需使用者自行确认；未实机安装，功能与限制取自固定提交的 README 与 docs-site 文档。
-- 维护状态：近90天有提交；30 天提交 73 次，90 天提交 73 次。
+- 维护状态：近90天有提交；30 天提交 76 次，90 天提交 76 次。
 - 许可：[MIT](https://github.com/jtydhr88/ComfyReel/blob/4c854433cef3ec15f4b2f8ddc74a24756b6030a7/LICENSE)；开放许可证已核验。仓库根 LICENSE 为 MIT；nodes/vendor/mossformer2/ 移植自 ClearerVoice-Studio（Apache-2.0），nodes/vendor/torchaudio_ports/ 的 Hybrid Demucs 分离与相位声码器来自 torchaudio（MIT 与 BSD-2-Clause），许可与声明文件在各自目录内保留；Qwen、MiniMax、Kokoro、CosyVoice、IndexTTS、VoxCPM 等模型权重与素材遵循各自许可，生成结果能否发布需按模型条款与素材授权核验
 - 功能核验：2026-11-30；[来源1](https://github.com/jtydhr88/ComfyReel/blob/4c854433cef3ec15f4b2f8ddc74a24756b6030a7/README.md#L7) · [来源2](https://github.com/jtydhr88/ComfyReel/blob/4c854433cef3ec15f4b2f8ddc74a24756b6030a7/README.md#L21) · [来源3](https://github.com/jtydhr88/ComfyReel/blob/4c854433cef3ec15f4b2f8ddc74a24756b6030a7/README.md#L24) · [来源4](https://github.com/jtydhr88/ComfyReel/blob/4c854433cef3ec15f4b2f8ddc74a24756b6030a7/README.md#L52) · [来源5](https://github.com/jtydhr88/ComfyReel/blob/4c854433cef3ec15f4b2f8ddc74a24756b6030a7/docs-site/guides/comfyui-instances.mdx#L5)。
 
@@ -189,7 +189,7 @@ AI 图片与视频创作工作台，通过画布和 Assistant 管理参考素材
 
 - 分类：视频编辑器与制作工作台；受限许可。
 - 适用边界：当前为测试版，图像与视频能力取决于模型；OpenRouter 等外部模型调用可能收费。
-- 维护状态：近90天有提交；30 天提交 0 次，90 天提交 6 次。
+- 维护状态：近90天有提交；30 天提交 0 次，90 天提交 5 次。
 - 许可：[Elastic License 2.0](https://github.com/waooAI/waoowaoo/blob/dfec20e32298ed675050329e4a41477024148399/LICENSE)；源码可见但非 OSI 开源。自 v0.5.0-beta.1 起采用 ELv2，禁止未经许可向第三方提供主要功能的托管服务；不是 OSI 开源许可，旧版本许可可能不同。
 - 功能核验：2026-11-20；[来源1](https://github.com/waooAI/waoowaoo/blob/dfec20e32298ed675050329e4a41477024148399/README_zh.md#L24)。
 
@@ -219,7 +219,7 @@ AI 图片与视频创作工作台，通过画布和 Assistant 管理参考素材
 
 - 分类：Agent 视频生产与自动化；受限许可。
 - 适用边界：热门视频复刻涉及原视频、人物、音乐、素材和品牌授权；生成模型与 API 为可选外部服务，费用和数据路径依各提供商。
-- 维护状态：近90天有提交；30 天提交 15 次，90 天提交 616 次。
+- 维护状态：近90天有提交；30 天提交 18 次，90 天提交 611 次。
 - 许可：[Hypit Open Source License（修改版 Apache-2.0）](https://github.com/hypit-ai/hypit/blob/6bacce093695ccc2bde5aa5d7de230e9682ffa79/LICENSE)；源码可见但非 OSI 开源。限制多租户托管、商业再分发及移除品牌/版权信息；需要这些用途时须取得商业许可，不是标准 Apache-2.0
 - 功能核验：2026-11-13；[来源1](https://github.com/hypit-ai/hypit/blob/6bacce093695ccc2bde5aa5d7de230e9682ffa79/README.md#L51) · [来源2](https://github.com/hypit-ai/hypit/blob/6bacce093695ccc2bde5aa5d7de230e9682ffa79/README.md#L164) · [来源3](https://github.com/hypit-ai/hypit/blob/6bacce093695ccc2bde5aa5d7de230e9682ffa79/README.md#L338)。
 
@@ -319,7 +319,7 @@ AI 图片与视频创作工作台，通过画布和 Assistant 管理参考素材
 
 - 分类：知识类短视频、切片与讲解；核心候选。
 - 适用边界：亮点识别、裁切和上传依赖本地模型及平台配置。
-- 维护状态：近90天有提交；30 天提交 180 次，90 天提交 587 次。
+- 维护状态：近90天有提交；30 天提交 180 次，90 天提交 570 次。
 - 许可：[MIT](https://api.github.com/repos/kleZ799/clipmint/license)；开放许可证已核验。GitHub licenseInfo 识别；模型权重、素材、字体、第三方依赖和托管服务许可另计
 - 功能核验：2026-11-12；[来源1](https://github.com/kleZ799/clipmint/blob/f2f7ed16871a390d0fd5274fb28b157f22ac57e3/README.md#L7)。
 
@@ -329,7 +329,7 @@ AI 图片与视频创作工作台，通过画布和 Assistant 管理参考素材
 
 - 分类：知识类短视频、切片与讲解；核心候选。
 - 适用边界：Codex 完整成片质量尚未验证；公开资料使用和肖像授权需由用户负责。
-- 维护状态：近90天有提交；30 天提交 127 次，90 天提交 211 次。
+- 维护状态：近90天有提交；30 天提交 126 次，90 天提交 211 次。
 - 许可：[MIT](https://api.github.com/repos/ChrisHKAI/ChrisHKAI-Video/license)；开放许可证已核验。GitHub licenseInfo 识别；模型权重、素材、字体、第三方依赖和托管服务许可另计
 - 功能核验：2026-11-12；[来源1](https://github.com/ChrisHKAI/ChrisHKAI-Video/blob/15b66ee613e621f82ba781d27547a67e76c55f50/README.md#L7)。
 
@@ -429,7 +429,7 @@ AI 图片与视频创作工作台，通过画布和 Assistant 管理参考素材
 
 - 分类：Agent Skills、MCP 与剪辑工具；核心候选。
 - 适用边界：镜头库是创作方法和代码资产，不能替代通用时间线编辑器。
-- 维护状态：近90天有提交；30 天提交 37 次，90 天提交 56 次。
+- 维护状态：近90天有提交；30 天提交 37 次，90 天提交 55 次。
 - 许可：[Apache-2.0](https://api.github.com/repos/Vincentwei1021/video-shotcraft/license)；开放许可证已核验。GitHub licenseInfo 识别；模型权重、素材、字体、第三方依赖和托管服务许可另计
 - 功能核验：2026-11-12；[来源1](https://github.com/Vincentwei1021/video-shotcraft/blob/6700db2ba80572ebc777b99d72049679fed9840c/README.md#L26)。
 
@@ -449,7 +449,7 @@ AI 图片与视频创作工作台，通过画布和 Assistant 管理参考素材
 
 - 分类：Agent Skills、MCP 与剪辑工具；核心候选。
 - 适用边界：包装 FFmpeg 和可选 Whisper/HyperFrames；类型化工具不保证剪辑审美。
-- 维护状态：近90天有提交；30 天提交 371 次，90 天提交 680 次。
+- 维护状态：近90天有提交；30 天提交 371 次，90 天提交 678 次。
 - 许可：[Apache-2.0](https://api.github.com/repos/KyaniteLabs/kinocut/license)；开放许可证已核验。GitHub licenseInfo 识别；模型权重、素材、字体、第三方依赖和托管服务许可另计
 - 功能核验：2026-11-12；[来源1](https://github.com/KyaniteLabs/kinocut/blob/4ad02dba114cf12163663e7cd39da92d4f735212/README.md#L13)。
 
@@ -599,7 +599,7 @@ AI 图片与视频创作工作台，通过画布和 Assistant 管理参考素材
 
 - 分类：Code-to-video 与动效；核心候选。
 - 适用边界：项目与 HeyGen 托管生成服务是不同层级；具体模板和外部素材许可另计。
-- 维护状态：近90天有提交；30 天提交 1814 次，90 天提交 4249 次。
+- 维护状态：近90天有提交；30 天提交 1817 次，90 天提交 4252 次。
 - 许可：[Apache-2.0](https://api.github.com/repos/heygen-com/hyperframes/license)；开放许可证已核验。GitHub licenseInfo 识别；模型权重、素材、字体、第三方依赖和托管服务许可另计
 - 功能核验：2026-11-12；[来源1](https://github.com/heygen-com/hyperframes/blob/234fb1aeef13f8d86b4f7f4cb1af624db3a81ec2/README.md#L5)。
 
@@ -609,7 +609,7 @@ AI 图片与视频创作工作台，通过画布和 Assistant 管理参考素材
 
 - 分类：Code-to-video 与动效；受限许可。
 - 适用边界：是通用代码视频基础设施，不自带 Agent 规划或生成模型。
-- 维护状态：近90天有提交；30 天提交 2337 次，90 天提交 6766 次。
+- 维护状态：近90天有提交；30 天提交 2345 次，90 天提交 6762 次。
 - 许可：[Remotion License](https://github.com/remotion-dev/remotion/blob/51fd2b4a06a2b2ff0d4eb058dfe4db2b7275bac3/LICENSE.md)；源码可见但非 OSI 开源。个人、非营利及小型组织可免费使用；达到条件的营利组织需要公司许可，不是常规 OSI 开源
 - 功能核验：2026-11-12；[来源1](https://github.com/remotion-dev/remotion/blob/51fd2b4a06a2b2ff0d4eb058dfe4db2b7275bac3/README.md#L2)。
 
@@ -689,7 +689,7 @@ JavaScript 三维场景和渲染库，可为代码动效提供 3D 内容。
 
 - 分类：动画、3D 与编码基础组件；相邻基础设施。
 - 适用边界：通用渲染库，不自动输出视频；素材和 WebGL/WebGPU 环境需自行处理。
-- 维护状态：近90天有提交；30 天提交 292 次，90 天提交 888 次。
+- 维护状态：近90天有提交；30 天提交 293 次，90 天提交 889 次。
 - 许可：[MIT](https://github.com/mrdoob/three.js/blob/8b92052852735b67cfa8393f78e707b3f07a0eec/LICENSE)；开放许可证已核验。已核验项目许可文件；第三方组件、素材与托管服务另计。
 - 功能核验：2026-11-20；[来源1](https://github.com/mrdoob/three.js/blob/8b92052852735b67cfa8393f78e707b3f07a0eec/README.md#L11)。
 
@@ -709,7 +709,7 @@ JavaScript 三维场景和渲染库，可为代码动效提供 3D 内容。
 
 - 分类：动画、3D 与编码基础组件；相邻基础设施。
 - 适用边界：通用动效组件；与视频渲染器配合使用，不直接提供视频 Agent。
-- 维护状态：近90天有提交；30 天提交 394 次，90 天提交 1395 次。
+- 维护状态：近90天有提交；30 天提交 394 次，90 天提交 1393 次。
 - 许可：[MIT](https://github.com/motiondivision/motion/blob/cd009de7a4314e065d4d9df683057124792d5b34/LICENSE.md)；开放许可证已核验。已核验项目许可文件；第三方组件、素材与托管服务另计。
 - 功能核验：2026-11-20；[来源1](https://github.com/motiondivision/motion/blob/cd009de7a4314e065d4d9df683057124792d5b34/README.md#L3)。
 
@@ -719,7 +719,7 @@ JavaScript 三维场景和渲染库，可为代码动效提供 3D 内容。
 
 - 分类：动画、3D 与编码基础组件；相邻基础设施。
 - 适用边界：GitHub 仓库是官方镜像；第三方插件、模型和素材遵循各自许可。
-- 维护状态：近90天有提交；30 天提交 1037 次，90 天提交 3327 次。
+- 维护状态：近90天有提交；30 天提交 1039 次，90 天提交 3328 次。
 - 许可：[GPL-2.0-or-later](https://github.com/blender/blender/blob/611d97903ad34434934f4cb1e586155c03eddd66/COPYING)；开放许可证已核验。COPYING 指向 GPL 许可正文；第三方资产和组件另计。
 - 功能核验：2026-11-20；[来源1](https://github.com/blender/blender/blob/611d97903ad34434934f4cb1e586155c03eddd66/.github/README.md#L14)。
 
@@ -979,7 +979,7 @@ Genmo 的开源视频生成模型与推理代码。
 
 - 分类：下载、采集、转码与素材 CLI；相邻基础设施。
 - 适用边界：许可证随构建选项可能为 LGPL/GPL；大量上层项目只是对其封装。
-- 维护状态：近90天有提交；30 天提交 491 次，90 天提交 3033 次。
+- 维护状态：近90天有提交；30 天提交 491 次，90 天提交 3022 次。
 - 许可：[LGPL-2.1+；启用 GPL 组件后为 GPL-2.0+](https://github.com/FFmpeg/FFmpeg/blob/23c454005319dee4a5bcae5c370f75fdeb325230/LICENSE.md)；复合/条件许可。最终许可取决于编译选项和链接组件
 - 功能核验：2026-11-12；[来源1](https://github.com/FFmpeg/FFmpeg/blob/23c454005319dee4a5bcae5c370f75fdeb325230/README.md#L1)。
 

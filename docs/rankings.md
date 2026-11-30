@@ -1,479 +1,479 @@
 # Ranking views
 
-Snapshot: `2026-11-30T10:33:48+00:00`. This is a ranking of GitHub maintenance metadata, not a video-quality leaderboard. All views tier by maintenance status first.
+Snapshot: `2026-11-30T12:01:45+00:00`. This is a ranking of GitHub maintenance metadata, not a video-quality leaderboard. All views tier by maintenance status first.
 
 ## Balanced maintenance score
 
 | Project | Category | Maintenance tier | Stars | 90-day commits | Last commit (UTC) | Maintenance score |
 | --- | --- | --- | --- | --- | --- | --- |
-| [three.js](https://github.com/mrdoob/three.js) | Animation, 3D and coding building blocks | Commits within the last 90 days | 119839 | 888 | 2026-11-30 | 99.99 |
-| [HyperFrames](https://github.com/heygen-com/hyperframes) | Code-to-video and motion graphics | Commits within the last 90 days | 92997 | 4249 | 2026-11-30 | 99.73 |
-| [Remotion](https://github.com/remotion-dev/remotion) | Code-to-video and motion graphics | Commits within the last 90 days | 76711 | 6766 | 2026-11-30 | 99.08 |
-| [Godot](https://github.com/godotengine/godot) | Animation, 3D and coding building blocks | Commits within the last 90 days | 121206 | 1815 | 2026-11-26 | 99.06 |
-| [FFmpeg](https://github.com/FFmpeg/FFmpeg) | Download, capture, transcoding and media CLIs | Commits within the last 90 days | 68481 | 3033 | 2026-11-30 | 98.64 |
-| [Motion](https://github.com/motiondivision/motion) | Animation, 3D and coding building blocks | Commits within the last 90 days | 35850 | 1395 | 2026-11-26 | 95.4 |
-| [Concat](https://github.com/jub0t/Concat) | Video editors and production workbenches | Commits within the last 90 days | 23476 | 1634 | 2026-11-30 | 94.96 |
-| [Blender](https://github.com/blender/blender) | Animation, 3D and coding building blocks | Commits within the last 90 days | 22825 | 3327 | 2026-11-30 | 94.86 |
-| [Hypit](https://github.com/hypit-ai/hypit) | Agent video production and automation | Commits within the last 90 days | 31923 | 616 | 2026-11-25 | 94.64 |
-| [OpenMotion](https://github.com/nexu-io/openmotion) | Agent video production and automation | Commits within the last 90 days | 17727 | 865 | 2026-11-30 | 93.98 |
-| [Babylon.js](https://github.com/BabylonJS/Babylon.js) | Animation, 3D and coding building blocks | Commits within the last 90 days | 26543 | 342 | 2026-11-30 | 93.25 |
-| [FFmpeg Skill](https://github.com/kajisho5/ffmpeg-skill) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 12839 | 1090 | 2026-11-30 | 92.82 |
-| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | Agent video production and automation | Commits within the last 90 days | 84414 | 262 | 2026-11-16 | 92.15 |
-| [Jellyfish](https://github.com/Forget-C/Jellyfish) | Video editors and production workbenches | Commits within the last 90 days | 7470 | 1955 | 2026-11-28 | 90.4 |
-| [raea](https://github.com/shinyobjectz/raea) | Code-to-video and motion graphics | Commits within the last 90 days | 5518 | 1631 | 2026-11-30 | 89.84 |
-| [OpenFilm](https://github.com/openfilm/openfilm) | Agent video production and automation | Commits within the last 90 days | 9893 | 308 | 2026-11-30 | 89.13 |
-| [Rea Video](https://github.com/JuneYaooo/rea-video) | Agent video production and automation | Commits within the last 90 days | 14871 | 236 | 2026-11-30 | 89.07 |
-| [Clypra](https://github.com/AIEraDev/Clypra) | Video editors and production workbenches | Commits within the last 90 days | 3394 | 1497 | 2026-11-29 | 87.95 |
-| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | Download, capture, transcoding and media CLIs | Commits within the last 90 days | 211759 | 73 | 2026-11-24 | 87.7 |
-| [Agent Video Toolkit](https://github.com/digitalsamba/agent-video-toolkit) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 2851 | 543 | 2026-11-29 | 87.5 |
-| [Konva](https://github.com/konvajs/konva) | Animation, 3D and coding building blocks | Commits within the last 90 days | 15076 | 219 | 2026-11-25 | 87.47 |
-| [Lemo Opuscar](https://github.com/lemomo-ai/lemo-opuscar) | Code-to-video and motion graphics | Commits within the last 90 days | 23018 | 151 | 2026-11-26 | 87.09 |
-| [Manim Community](https://github.com/ManimCommunity/manim) | Code-to-video and motion graphics | Commits within the last 90 days | 43146 | 81 | 2026-11-30 | 86.89 |
-| [CozyClay](https://github.com/HaD0Yun/CozyClay) | Video editors and production workbenches | Commits within the last 90 days | 1863 | 2167 | 2026-11-29 | 85.99 |
-| [Streamlink](https://github.com/streamlink/streamlink) | Download, capture, transcoding and media CLIs | Commits within the last 90 days | 12015 | 146 | 2026-11-27 | 85.03 |
-| [Editroom](https://github.com/robbietilton/Editroom) | Video editors and production workbenches | Commits within the last 90 days | 1227 | 489 | 2026-11-30 | 84.52 |
-| [Downvid](https://github.com/Downvid/downvid) | Download, capture, transcoding and media CLIs | Commits within the last 90 days | 1709 | 349 | 2026-11-28 | 83.29 |
-| [VRGameDevGirl AI Video Builder](https://github.com/vrgamegirl19/comfyui-vrgamedevgirl) | ComfyUI and open-source video generation | Commits within the last 90 days | 913 | 659 | 2026-11-28 | 83.29 |
-| [Video Shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 23696 | 56 | 2026-11-29 | 82.43 |
-| [Huobao Drama](https://github.com/chatfire-AI/huobao-drama) | Video editors and production workbenches | Commits within the last 90 days | 18119 | 94 | 2026-11-21 | 82.29 |
-| [OpenChatCut](https://github.com/0xsline/OpenChatCut) | Video editors and production workbenches | Commits within the last 90 days | 3420 | 334 | 2026-11-12 | 81.49 |
-| [Remocn](https://github.com/Remocn/remocn) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 2035 | 202 | 2026-11-30 | 81.38 |
-| [OpenDirector](https://github.com/ThinkFlowLab/OpenDirector) | Video editors and production workbenches | Commits within the last 90 days | 493 | 391 | 2026-11-30 | 80.16 |
-| [OpenReel Video](https://github.com/Augani/openreel-video) | Video editors and production workbenches | Commits within the last 90 days | 6625 | 59 | 2026-11-30 | 78.51 |
-| [Kinocut](https://github.com/KyaniteLabs/kinocut) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 291 | 680 | 2026-11-25 | 78.33 |
-| [AID Studio](https://github.com/shijue-aid/aid-studio) | Video editors and production workbenches | Commits within the last 90 days | 1875 | 114 | 2026-11-27 | 77.19 |
-| [VidBee](https://github.com/nexmoe/VidBee) | Download, capture, transcoding and media CLIs | Commits within the last 90 days | 11235 | 49 | 2026-11-21 | 77.01 |
-| [NeonClipping](https://github.com/iamajmeena/neonclipping) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 3113 | 89 | 2026-11-24 | 76.7 |
-| [Manju Laoli Skill](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 3458 | 53 | 2026-11-26 | 74.71 |
-| [Two.js](https://github.com/jonobr1/two.js) | Animation, 3D and coding building blocks | Commits within the last 90 days | 8829 | 44 | 2026-11-17 | 74.59 |
-| [Clipmint](https://github.com/kleZ799/clipmint) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 76 | 587 | 2026-11-26 | 74.1 |
-| [CutVoke](https://github.com/frankShan001/CutVoke) | Video editors and production workbenches | Commits within the last 90 days | 55 | 565 | 2026-11-30 | 73.87 |
-| [Remotion Agent Skills](https://github.com/remotion-dev/skills) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 8444 | 28 | 2026-11-24 | 73.83 |
-| [ChrisHKAI Video](https://github.com/ChrisHKAI/ChrisHKAI-Video) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 169 | 211 | 2026-11-30 | 72.99 |
-| [LiveTalking](https://github.com/lipku/LiveTalking) | Digital humans, portrait animation and lip sync | Commits within the last 90 days | 11508 | 14 | 2026-11-30 | 72.7 |
-| [GiveMotion](https://github.com/givemotion/givemotion) | Code-to-video and motion graphics | Commits within the last 90 days | 113 | 255 | 2026-11-27 | 71.76 |
-| [AI Video Production Editor](https://github.com/LudwigKienle/ai-video-production-editor) | Video editors and production workbenches | Commits within the last 90 days | 199 | 144 | 2026-11-20 | 68.79 |
-| [Lanshu AI Presenter Video](https://github.com/cclank/lanshu-create-ai-presenter-video) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 3095 | 17 | 2026-11-26 | 68.26 |
-| [Video Autopilot Kit](https://github.com/Hao0321/video-autopilot-kit) | Agent video production and automation | Commits within the last 90 days | 2382 | 33 | 2026-11-13 | 67.5 |
-| [pixelfx](https://github.com/patch-gg/pixelfx) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 10088 | 10 | 2026-11-12 | 65.98 |
-| [ComfyReel](https://github.com/jtydhr88/ComfyReel) | Video editors and production workbenches | Commits within the last 90 days | 119 | 73 | 2026-11-30 | 65.78 |
-| [MakeMyClip Editor](https://github.com/MakeMyClip/editor) | Video editors and production workbenches | Commits within the last 90 days | 60 | 153 | 2026-11-16 | 63.98 |
-| [Wallstreet Explainer](https://github.com/HeyChengC/wallstreet-explainer) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 1425 | 16 | 2026-11-20 | 63.58 |
-| [Video Agent Skills](https://github.com/Melvynx/video-agent-skills) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 236 | 29 | 2026-11-30 | 63.07 |
-| [Video Director](https://github.com/win4r/video-director) | Agent video production and automation | Commits within the last 90 days | 562 | 20 | 2026-11-26 | 63.02 |
-| [ReelBench Skills](https://github.com/eternityspring/reelbench-skills) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 1268 | 21 | 2026-11-09 | 62.07 |
-| [Shifty](https://github.com/jeremyckahn/shifty) | Animation, 3D and coding building blocks | Commits within the last 90 days | 1662 | 14 | 2026-11-14 | 62.06 |
-| [MuseTalk](https://github.com/TMElyralab/MuseTalk) | Digital humans, portrait animation and lip sync | Commits within the last 90 days | 7087 | 2 | 2026-11-30 | 61.98 |
-| [OpenKatana](https://github.com/rk0neki/OpenKatana) | Video editors and production workbenches | Commits within the last 90 days | 93 | 126 | 2026-11-04 | 61.7 |
-| [Awesome Motion Design Agent Skills](https://github.com/frankxai/awesome-motion-design-agent-skills) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 314 | 20 | 2026-11-28 | 61.56 |
-| [OpenScene](https://github.com/Theorvane/OpenScene) | Video editors and production workbenches | Commits within the last 90 days | 10 | 113 | 2026-11-30 | 59.97 |
-| [ScriptCut](https://github.com/FernandoAbishai/ScriptCut) | Video editors and production workbenches | Commits within the last 90 days | 23 | 62 | 2026-11-27 | 58.5 |
-| [Moyin Creator](https://github.com/MemeCalculate/moyin-creator) | Video editors and production workbenches | Commits within the last 90 days | 4896 | 1 | 2026-11-30 | 58.4 |
-| [LTX-Video](https://github.com/Lightricks/LTX-Video) | ComfyUI and open-source video generation | Commits within the last 90 days | 11541 | 2 | 2026-11-02 | 57.07 |
-| [Video Use](https://github.com/browser-use/video-use) | Agent video production and automation | Commits within the last 90 days | 31750 | 2 | 2026-10-08 | 56.15 |
-| [Waoowaoo](https://github.com/waooAI/waoowaoo) | Video editors and production workbenches | Commits within the last 90 days | 15016 | 6 | 2026-09-21 | 55.85 |
-| [SenseNova Code2Video](https://github.com/OpenSenseNova/SenseNova-6.8-Code2Video) | Code-to-video and motion graphics | Commits within the last 90 days | 798 | 3 | 2026-11-26 | 54.91 |
-| [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) | ComfyUI and open-source video generation | Commits within the last 90 days | 12849 | 3 | 2026-10-08 | 54.54 |
-| [Claude Animated Shorts](https://github.com/mromidev/claude-animated-shorts) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 5640 | 2 | 2026-11-01 | 54.27 |
-| [Manim](https://github.com/3b1b/manim) | Code-to-video and motion graphics | Commits within the last 90 days | 97113 | 1 | 2026-09-09 | 53.88 |
-| [SeeCut](https://github.com/YeJe-cpu/SeeCut) | Video editors and production workbenches | Commits within the last 90 days | 501 | 11 | 2026-10-30 | 53.3 |
-| [WeVisCut](https://github.com/Tencent/WeVisCut) | Agent video production and automation | Commits within the last 90 days | 122 | 25 | 2026-10-30 | 52.71 |
-| [Wan2.2](https://github.com/Wan-Video/Wan2.2) | ComfyUI and open-source video generation | Commits within the last 90 days | 19045 | 2 | 2026-09-21 | 51.89 |
-| [Aurora / AgentEdit-Bench](https://github.com/yeates/Aurora) | Benchmarks, research and external indexes | Commits within the last 90 days | 470 | 4 | 2026-11-13 | 51.27 |
-| [Mochi](https://github.com/genmoai/mochi) | ComfyUI and open-source video generation | Commits within the last 90 days | 3769 | 2 | 2026-10-22 | 51.1 |
-| [Ola](https://github.com/franciscop/ola) | Animation, 3D and coding building blocks | Commits within the last 90 days | 1948 | 3 | 2026-10-24 | 50.76 |
-| [AI Filmmaking Camera Control (Seedance 2.5)](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 444 | 5 | 2026-11-07 | 50.74 |
-| [Awesome AI Video for Creators](https://github.com/sasateguh/awesome-ai-video-for-creators) | Benchmarks, research and external indexes | Commits within the last 90 days | 27 | 15 | 2026-11-24 | 50.64 |
-| [Vibe Knowledge](https://github.com/andyhuo520/vibe-knowledge) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 933 | 3 | 2026-10-28 | 48.93 |
-| [Vox Director](https://github.com/alisa0808/vox-director) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 3302 | 1 | 2026-10-05 | 45.51 |
-| [Cutline](https://github.com/Aepzie/cutline) | Video editors and production workbenches | Commits within the last 90 days | 1 | 109 | 2026-10-16 | 44.04 |
-| [HyperFrames Motion Library](https://github.com/nutllwhy/hyperframes-motion-library) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 345 | 2 | 2026-10-28 | 43.87 |
-| [Video Editing Skill](https://github.com/social-media-skills/video-editing-skill) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 17 | 3 | 2026-11-11 | 38.15 |
-| [CutCraft Bench](https://github.com/AlibabaResearch/cut-craft-bench) | Benchmarks, research and external indexes | Commits within the last 90 days | 45 | 5 | 2026-09-14 | 34.0 |
-| [Video to Shorts Skill](https://github.com/social-media-skills/video-to-shorts-skill) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 4 | 3 | 2026-11-11 | 33.7 |
-| [Awesome Video Editing](https://github.com/devanasolver/awesome-video-editing) | Benchmarks, research and external indexes | Commits within the last 90 days | 6 | 2 | 2026-10-17 | 28.34 |
-| [Awesome AI Video](https://github.com/thoxakihiko/awesome-ai-video) | Benchmarks, research and external indexes | Commits within the last 90 days | 3 | 3 | 2026-09-27 | 24.94 |
-| [Anime.js](https://github.com/juliangarnier/anime) | Animation, 3D and coding building blocks | No commits for 91–365 days | 75276 | 0 | 2026-08-09 | 46.16 |
-| [Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video) | Knowledge shorts, clipping and explainers | No commits for 91–365 days | 30631 | 0 | 2026-06-14 | 39.72 |
-| [cobalt](https://github.com/imputnet/cobalt) | Download, capture, transcoding and media CLIs | No commits for 91–365 days | 47647 | 0 | 2026-04-06 | 39.2 |
-| [Motion Canvas](https://github.com/motion-canvas/motion-canvas) | Code-to-video and motion graphics | No commits for 91–365 days | 20589 | 0 | 2026-07-02 | 39.2 |
+| [three.js](https://github.com/mrdoob/three.js) | Animation, 3D and coding building blocks | Commits within the last 90 days | 119841 | 889 | 2026-11-30 | 99.99 |
+| [HyperFrames](https://github.com/heygen-com/hyperframes) | Code-to-video and motion graphics | Commits within the last 90 days | 93027 | 4252 | 2026-11-30 | 99.74 |
+| [Remotion](https://github.com/remotion-dev/remotion) | Code-to-video and motion graphics | Commits within the last 90 days | 76725 | 6762 | 2026-11-30 | 99.07 |
+| [Godot](https://github.com/godotengine/godot) | Animation, 3D and coding building blocks | Commits within the last 90 days | 121206 | 1815 | 2026-11-26 | 99.04 |
+| [FFmpeg](https://github.com/FFmpeg/FFmpeg) | Download, capture, transcoding and media CLIs | Commits within the last 90 days | 68487 | 3022 | 2026-11-30 | 98.62 |
+| [Hypit](https://github.com/hypit-ai/hypit) | Agent video production and automation | Commits within the last 90 days | 31929 | 611 | 2026-11-30 | 96.03 |
+| [Motion](https://github.com/motiondivision/motion) | Animation, 3D and coding building blocks | Commits within the last 90 days | 35856 | 1393 | 2026-11-26 | 95.39 |
+| [Concat](https://github.com/jub0t/Concat) | Video editors and production workbenches | Commits within the last 90 days | 23495 | 1640 | 2026-11-30 | 94.96 |
+| [Blender](https://github.com/blender/blender) | Animation, 3D and coding building blocks | Commits within the last 90 days | 22827 | 3328 | 2026-11-30 | 94.87 |
+| [OpenMotion](https://github.com/nexu-io/openmotion) | Agent video production and automation | Commits within the last 90 days | 17746 | 865 | 2026-11-30 | 93.97 |
+| [Babylon.js](https://github.com/BabylonJS/Babylon.js) | Animation, 3D and coding building blocks | Commits within the last 90 days | 26542 | 342 | 2026-11-30 | 93.23 |
+| [FFmpeg Skill](https://github.com/kajisho5/ffmpeg-skill) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 12854 | 1090 | 2026-11-30 | 92.81 |
+| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | Agent video production and automation | Commits within the last 90 days | 84432 | 262 | 2026-11-16 | 92.13 |
+| [Jellyfish](https://github.com/Forget-C/Jellyfish) | Video editors and production workbenches | Commits within the last 90 days | 7470 | 1955 | 2026-11-28 | 90.39 |
+| [raea](https://github.com/shinyobjectz/raea) | Code-to-video and motion graphics | Commits within the last 90 days | 5522 | 1631 | 2026-11-30 | 89.83 |
+| [OpenFilm](https://github.com/openfilm/openfilm) | Agent video production and automation | Commits within the last 90 days | 9896 | 308 | 2026-11-30 | 89.12 |
+| [Rea Video](https://github.com/JuneYaooo/rea-video) | Agent video production and automation | Commits within the last 90 days | 14898 | 236 | 2026-11-30 | 89.06 |
+| [Clypra](https://github.com/AIEraDev/Clypra) | Video editors and production workbenches | Commits within the last 90 days | 3394 | 1485 | 2026-11-29 | 87.94 |
+| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | Download, capture, transcoding and media CLIs | Commits within the last 90 days | 211780 | 73 | 2026-11-24 | 87.69 |
+| [Agent Video Toolkit](https://github.com/digitalsamba/agent-video-toolkit) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 2854 | 543 | 2026-11-29 | 87.49 |
+| [Konva](https://github.com/konvajs/konva) | Animation, 3D and coding building blocks | Commits within the last 90 days | 15076 | 219 | 2026-11-25 | 87.45 |
+| [Lemo Opuscar](https://github.com/lemomo-ai/lemo-opuscar) | Code-to-video and motion graphics | Commits within the last 90 days | 23037 | 151 | 2026-11-26 | 87.07 |
+| [Manim Community](https://github.com/ManimCommunity/manim) | Code-to-video and motion graphics | Commits within the last 90 days | 43147 | 81 | 2026-11-30 | 86.87 |
+| [CozyClay](https://github.com/HaD0Yun/CozyClay) | Video editors and production workbenches | Commits within the last 90 days | 1864 | 2154 | 2026-11-29 | 85.97 |
+| [Streamlink](https://github.com/streamlink/streamlink) | Download, capture, transcoding and media CLIs | Commits within the last 90 days | 12016 | 146 | 2026-11-27 | 85.02 |
+| [Editroom](https://github.com/robbietilton/Editroom) | Video editors and production workbenches | Commits within the last 90 days | 1228 | 489 | 2026-11-30 | 84.5 |
+| [Downvid](https://github.com/Downvid/downvid) | Download, capture, transcoding and media CLIs | Commits within the last 90 days | 1709 | 349 | 2026-11-28 | 83.27 |
+| [VRGameDevGirl AI Video Builder](https://github.com/vrgamegirl19/comfyui-vrgamedevgirl) | ComfyUI and open-source video generation | Commits within the last 90 days | 913 | 659 | 2026-11-28 | 83.27 |
+| [Video Shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 23712 | 55 | 2026-11-29 | 82.32 |
+| [Huobao Drama](https://github.com/chatfire-AI/huobao-drama) | Video editors and production workbenches | Commits within the last 90 days | 18120 | 94 | 2026-11-21 | 82.27 |
+| [OpenChatCut](https://github.com/0xsline/OpenChatCut) | Video editors and production workbenches | Commits within the last 90 days | 3421 | 334 | 2026-11-12 | 81.48 |
+| [Remocn](https://github.com/Remocn/remocn) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 2036 | 202 | 2026-11-30 | 81.36 |
+| [OpenDirector](https://github.com/ThinkFlowLab/OpenDirector) | Video editors and production workbenches | Commits within the last 90 days | 493 | 391 | 2026-11-30 | 80.14 |
+| [OpenReel Video](https://github.com/Augani/openreel-video) | Video editors and production workbenches | Commits within the last 90 days | 6627 | 59 | 2026-11-30 | 78.5 |
+| [Kinocut](https://github.com/KyaniteLabs/kinocut) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 291 | 678 | 2026-11-25 | 78.31 |
+| [AID Studio](https://github.com/shijue-aid/aid-studio) | Video editors and production workbenches | Commits within the last 90 days | 1875 | 114 | 2026-11-27 | 77.17 |
+| [VidBee](https://github.com/nexmoe/VidBee) | Download, capture, transcoding and media CLIs | Commits within the last 90 days | 11235 | 49 | 2026-11-21 | 77.0 |
+| [NeonClipping](https://github.com/iamajmeena/neonclipping) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 3116 | 89 | 2026-11-24 | 76.69 |
+| [Manju Laoli Skill](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 3465 | 53 | 2026-11-26 | 74.7 |
+| [Two.js](https://github.com/jonobr1/two.js) | Animation, 3D and coding building blocks | Commits within the last 90 days | 8829 | 44 | 2026-11-17 | 74.58 |
+| [Clipmint](https://github.com/kleZ799/clipmint) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 76 | 570 | 2026-11-26 | 74.08 |
+| [CutVoke](https://github.com/frankShan001/CutVoke) | Video editors and production workbenches | Commits within the last 90 days | 55 | 565 | 2026-11-30 | 73.86 |
+| [Remotion Agent Skills](https://github.com/remotion-dev/skills) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 8447 | 28 | 2026-11-24 | 73.82 |
+| [ChrisHKAI Video](https://github.com/ChrisHKAI/ChrisHKAI-Video) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 169 | 211 | 2026-11-30 | 72.98 |
+| [LiveTalking](https://github.com/lipku/LiveTalking) | Digital humans, portrait animation and lip sync | Commits within the last 90 days | 11510 | 14 | 2026-11-30 | 72.68 |
+| [GiveMotion](https://github.com/givemotion/givemotion) | Code-to-video and motion graphics | Commits within the last 90 days | 113 | 255 | 2026-11-27 | 71.75 |
+| [AI Video Production Editor](https://github.com/LudwigKienle/ai-video-production-editor) | Video editors and production workbenches | Commits within the last 90 days | 199 | 144 | 2026-11-20 | 68.78 |
+| [Lanshu AI Presenter Video](https://github.com/cclank/lanshu-create-ai-presenter-video) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 3096 | 17 | 2026-11-26 | 68.25 |
+| [Video Autopilot Kit](https://github.com/Hao0321/video-autopilot-kit) | Agent video production and automation | Commits within the last 90 days | 2382 | 33 | 2026-11-13 | 67.49 |
+| [ComfyReel](https://github.com/jtydhr88/ComfyReel) | Video editors and production workbenches | Commits within the last 90 days | 125 | 76 | 2026-11-30 | 66.25 |
+| [pixelfx](https://github.com/patch-gg/pixelfx) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 10108 | 10 | 2026-11-12 | 65.97 |
+| [MakeMyClip Editor](https://github.com/MakeMyClip/editor) | Video editors and production workbenches | Commits within the last 90 days | 60 | 153 | 2026-11-16 | 63.97 |
+| [Wallstreet Explainer](https://github.com/HeyChengC/wallstreet-explainer) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 1426 | 16 | 2026-11-20 | 63.56 |
+| [Video Agent Skills](https://github.com/Melvynx/video-agent-skills) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 236 | 29 | 2026-11-30 | 63.06 |
+| [Video Director](https://github.com/win4r/video-director) | Agent video production and automation | Commits within the last 90 days | 562 | 20 | 2026-11-26 | 63.0 |
+| [Shifty](https://github.com/jeremyckahn/shifty) | Animation, 3D and coding building blocks | Commits within the last 90 days | 1662 | 14 | 2026-11-14 | 62.05 |
+| [ReelBench Skills](https://github.com/eternityspring/reelbench-skills) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 1268 | 21 | 2026-11-09 | 62.05 |
+| [MuseTalk](https://github.com/TMElyralab/MuseTalk) | Digital humans, portrait animation and lip sync | Commits within the last 90 days | 7090 | 2 | 2026-11-30 | 61.97 |
+| [OpenKatana](https://github.com/rk0neki/OpenKatana) | Video editors and production workbenches | Commits within the last 90 days | 93 | 126 | 2026-11-04 | 61.69 |
+| [Awesome Motion Design Agent Skills](https://github.com/frankxai/awesome-motion-design-agent-skills) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 314 | 20 | 2026-11-28 | 61.54 |
+| [OpenScene](https://github.com/Theorvane/OpenScene) | Video editors and production workbenches | Commits within the last 90 days | 10 | 113 | 2026-11-30 | 59.95 |
+| [ScriptCut](https://github.com/FernandoAbishai/ScriptCut) | Video editors and production workbenches | Commits within the last 90 days | 23 | 62 | 2026-11-27 | 58.49 |
+| [Moyin Creator](https://github.com/MemeCalculate/moyin-creator) | Video editors and production workbenches | Commits within the last 90 days | 4896 | 1 | 2026-11-30 | 58.39 |
+| [LTX-Video](https://github.com/Lightricks/LTX-Video) | ComfyUI and open-source video generation | Commits within the last 90 days | 11542 | 2 | 2026-11-02 | 57.06 |
+| [Video Use](https://github.com/browser-use/video-use) | Agent video production and automation | Commits within the last 90 days | 31752 | 2 | 2026-10-08 | 56.14 |
+| [Waoowaoo](https://github.com/waooAI/waoowaoo) | Video editors and production workbenches | Commits within the last 90 days | 15016 | 5 | 2026-09-21 | 54.98 |
+| [SenseNova Code2Video](https://github.com/OpenSenseNova/SenseNova-6.8-Code2Video) | Code-to-video and motion graphics | Commits within the last 90 days | 799 | 3 | 2026-11-26 | 54.89 |
+| [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) | ComfyUI and open-source video generation | Commits within the last 90 days | 12849 | 3 | 2026-10-08 | 54.53 |
+| [Claude Animated Shorts](https://github.com/mromidev/claude-animated-shorts) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 5648 | 2 | 2026-11-01 | 54.26 |
+| [Manim](https://github.com/3b1b/manim) | Code-to-video and motion graphics | Commits within the last 90 days | 97113 | 1 | 2026-09-09 | 53.87 |
+| [SeeCut](https://github.com/YeJe-cpu/SeeCut) | Video editors and production workbenches | Commits within the last 90 days | 501 | 11 | 2026-10-30 | 53.29 |
+| [WeVisCut](https://github.com/Tencent/WeVisCut) | Agent video production and automation | Commits within the last 90 days | 122 | 25 | 2026-10-30 | 52.7 |
+| [Wan2.2](https://github.com/Wan-Video/Wan2.2) | ComfyUI and open-source video generation | Commits within the last 90 days | 19046 | 2 | 2026-09-21 | 51.88 |
+| [Aurora / AgentEdit-Bench](https://github.com/yeates/Aurora) | Benchmarks, research and external indexes | Commits within the last 90 days | 470 | 4 | 2026-11-13 | 51.26 |
+| [Mochi](https://github.com/genmoai/mochi) | ComfyUI and open-source video generation | Commits within the last 90 days | 3769 | 2 | 2026-10-22 | 51.09 |
+| [Ola](https://github.com/franciscop/ola) | Animation, 3D and coding building blocks | Commits within the last 90 days | 1948 | 3 | 2026-10-24 | 50.75 |
+| [AI Filmmaking Camera Control (Seedance 2.5)](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 444 | 5 | 2026-11-07 | 50.72 |
+| [Awesome AI Video for Creators](https://github.com/sasateguh/awesome-ai-video-for-creators) | Benchmarks, research and external indexes | Commits within the last 90 days | 27 | 15 | 2026-11-24 | 50.62 |
+| [Vibe Knowledge](https://github.com/andyhuo520/vibe-knowledge) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 935 | 3 | 2026-10-28 | 48.93 |
+| [Vox Director](https://github.com/alisa0808/vox-director) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 3303 | 1 | 2026-10-05 | 45.5 |
+| [Cutline](https://github.com/Aepzie/cutline) | Video editors and production workbenches | Commits within the last 90 days | 1 | 109 | 2026-10-16 | 44.03 |
+| [HyperFrames Motion Library](https://github.com/nutllwhy/hyperframes-motion-library) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 345 | 2 | 2026-10-28 | 43.86 |
+| [Video Editing Skill](https://github.com/social-media-skills/video-editing-skill) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 17 | 3 | 2026-11-11 | 38.14 |
+| [CutCraft Bench](https://github.com/AlibabaResearch/cut-craft-bench) | Benchmarks, research and external indexes | Commits within the last 90 days | 45 | 5 | 2026-09-14 | 33.99 |
+| [Video to Shorts Skill](https://github.com/social-media-skills/video-to-shorts-skill) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 4 | 3 | 2026-11-11 | 33.69 |
+| [Awesome Video Editing](https://github.com/devanasolver/awesome-video-editing) | Benchmarks, research and external indexes | Commits within the last 90 days | 6 | 2 | 2026-10-17 | 28.33 |
+| [Awesome AI Video](https://github.com/thoxakihiko/awesome-ai-video) | Benchmarks, research and external indexes | Commits within the last 90 days | 3 | 3 | 2026-09-27 | 24.93 |
+| [Anime.js](https://github.com/juliangarnier/anime) | Animation, 3D and coding building blocks | No commits for 91–365 days | 75276 | 0 | 2026-08-09 | 46.15 |
+| [Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video) | Knowledge shorts, clipping and explainers | No commits for 91–365 days | 30632 | 0 | 2026-06-14 | 39.71 |
+| [cobalt](https://github.com/imputnet/cobalt) | Download, capture, transcoding and media CLIs | No commits for 91–365 days | 47651 | 0 | 2026-04-06 | 39.2 |
+| [Motion Canvas](https://github.com/motion-canvas/motion-canvas) | Code-to-video and motion graphics | No commits for 91–365 days | 20591 | 0 | 2026-07-02 | 39.2 |
 | [LivePortrait](https://github.com/KlingAIResearch/LivePortrait) | Digital humans, portrait animation and lip sync | No commits for 91–365 days | 19627 | 0 | 2026-06-01 | 37.66 |
-| [Open-Sora](https://github.com/hpcaitech/Open-Sora) | ComfyUI and open-source video generation | No commits for 91–365 days | 29966 | 0 | 2026-04-09 | 37.64 |
+| [Open-Sora](https://github.com/hpcaitech/Open-Sora) | ComfyUI and open-source video generation | No commits for 91–365 days | 29967 | 0 | 2026-04-09 | 37.64 |
 | [Lux](https://github.com/iawia002/lux) | Download, capture, transcoding and media CLIs | No commits for 91–365 days | 31862 | 0 | 2025-12-29 | 36.62 |
-| [GSAP Skills](https://github.com/greensock/gsap-skills) | Agent Skills, MCP and editing tools | No commits for 91–365 days | 19316 | 0 | 2026-04-21 | 36.4 |
+| [GSAP Skills](https://github.com/greensock/gsap-skills) | Agent Skills, MCP and editing tools | No commits for 91–365 days | 19320 | 0 | 2026-04-21 | 36.4 |
 | [Narrator AI CLI Skill](https://github.com/NarratorAI-Studio/narrator-ai-cli-skill) | Agent Skills, MCP and editing tools | No commits for 91–365 days | 3365 | 0 | 2026-07-05 | 33.05 |
-| [Bernini](https://github.com/bytedance/Bernini) | ComfyUI and open-source video generation | No commits for 91–365 days | 1374 | 0 | 2026-08-13 | 32.56 |
+| [Bernini](https://github.com/bytedance/Bernini) | ComfyUI and open-source video generation | No commits for 91–365 days | 1374 | 0 | 2026-08-13 | 32.55 |
 | [Proton](https://github.com/drawcall/Proton) | Animation, 3D and coding building blocks | No commits for 91–365 days | 2588 | 0 | 2026-03-06 | 28.56 |
 | [HunyuanVideo-I2V](https://github.com/Tencent-Hunyuan/HunyuanVideo-I2V) | ComfyUI and open-source video generation | No commits for 91–365 days | 1857 | 0 | 2026-04-07 | 27.94 |
 | [VEFX-Bench](https://github.com/Visko-Platform/VEFX-Bench) | Benchmarks, research and external indexes | No commits for 91–365 days | 177 | 0 | 2026-05-16 | 20.78 |
-| [OpenClip Agent Skills](https://github.com/OpenClip-App/agent-skills) | Agent Skills, MCP and editing tools | No commits for 91–365 days | 4 | 0 | 2026-08-07 | 12.56 |
+| [OpenClip Agent Skills](https://github.com/OpenClip-App/agent-skills) | Agent Skills, MCP and editing tools | No commits for 91–365 days | 4 | 0 | 2026-08-07 | 12.55 |
 | [Atlas Explainer](https://github.com/AtlasCloudAI/atlas-explainer) | Knowledge shorts, clipping and explainers | No commits for 91–365 days | 3 | 0 | 2026-07-10 | 9.91 |
 | [MCP Video Editing](https://github.com/mfortne/mcp-video-editing) | Agent Skills, MCP and editing tools | No commits for 91–365 days | 2 | 0 | 2026-06-04 | 7.25 |
 | [you-get](https://github.com/soimort/you-get) | Download, capture, transcoding and media CLIs | No commits for over 365 days | 56845 | 0 | 2025-04-27 | 38.08 |
 | [Lottie Web](https://github.com/airbnb/lottie-web) | Animation, 3D and coding building blocks | No commits for over 365 days | 32723 | 0 | 2024-11-19 | 36.13 |
 | [CogVideo / CogVideoX](https://github.com/zai-org/CogVideo) | ComfyUI and open-source video generation | No commits for over 365 days | 13237 | 0 | 2025-11-04 | 33.3 |
 | [SadTalker](https://github.com/OpenTalker/SadTalker) | Digital humans, portrait animation and lip sync | No commits for over 365 days | 14232 | 0 | 2023-10-10 | 33.23 |
-| [Wav2Lip](https://github.com/Rudrabha/Wav2Lip) | Digital humans, portrait animation and lip sync | No commits for over 365 days | 13296 | 0 | 2025-06-22 | 33.06 |
+| [Wav2Lip](https://github.com/Rudrabha/Wav2Lip) | Digital humans, portrait animation and lip sync | No commits for over 365 days | 13297 | 0 | 2025-06-22 | 33.06 |
 | [TweenJS](https://github.com/CreateJS/TweenJS) | Animation, 3D and coding building blocks | No commits for over 365 days | 3629 | 0 | 2021-03-27 | 28.48 |
 | [LUME](https://github.com/lume/lume) | Animation, 3D and coding building blocks | No commits for over 365 days | 1628 | 0 | 2025-10-14 | 25.95 |
 | [gifenc](https://github.com/mattdesl/gifenc) | Animation, 3D and coding building blocks | No commits for over 365 days | 431 | 0 | 2024-09-19 | 21.09 |
 | [EditVerse](https://github.com/adobe-research/EditVerse) | Benchmarks, research and external indexes | No commits for over 365 days | 140 | 0 | 2025-10-09 | 17.44 |
 | [Video-Bench](https://github.com/Video-Bench/Video-Bench) | Benchmarks, research and external indexes | No commits for over 365 days | 82 | 0 | 2025-06-09 | 15.42 |
-| [Palmier Pro](https://github.com/palmier-io/palmier-pro) | Historical and restricted versions | Archived / historical | 14825 | 9 | 2026-11-26 | 70.16 |
+| [Palmier Pro](https://github.com/palmier-io/palmier-pro) | Historical and restricted versions | Archived / historical | 14825 | 9 | 2026-11-26 | 70.14 |
 
 ## Star priority
 
 | Project | Category | Maintenance tier | Stars | 90-day commits | Last commit (UTC) | Maintenance score |
 | --- | --- | --- | --- | --- | --- | --- |
-| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | Download, capture, transcoding and media CLIs | Commits within the last 90 days | 211759 | 73 | 2026-11-24 | 87.7 |
-| [Godot](https://github.com/godotengine/godot) | Animation, 3D and coding building blocks | Commits within the last 90 days | 121206 | 1815 | 2026-11-26 | 99.06 |
-| [three.js](https://github.com/mrdoob/three.js) | Animation, 3D and coding building blocks | Commits within the last 90 days | 119839 | 888 | 2026-11-30 | 99.99 |
-| [Manim](https://github.com/3b1b/manim) | Code-to-video and motion graphics | Commits within the last 90 days | 97113 | 1 | 2026-09-09 | 53.88 |
-| [HyperFrames](https://github.com/heygen-com/hyperframes) | Code-to-video and motion graphics | Commits within the last 90 days | 92997 | 4249 | 2026-11-30 | 99.73 |
-| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | Agent video production and automation | Commits within the last 90 days | 84414 | 262 | 2026-11-16 | 92.15 |
-| [Remotion](https://github.com/remotion-dev/remotion) | Code-to-video and motion graphics | Commits within the last 90 days | 76711 | 6766 | 2026-11-30 | 99.08 |
-| [FFmpeg](https://github.com/FFmpeg/FFmpeg) | Download, capture, transcoding and media CLIs | Commits within the last 90 days | 68481 | 3033 | 2026-11-30 | 98.64 |
-| [Manim Community](https://github.com/ManimCommunity/manim) | Code-to-video and motion graphics | Commits within the last 90 days | 43146 | 81 | 2026-11-30 | 86.89 |
-| [Motion](https://github.com/motiondivision/motion) | Animation, 3D and coding building blocks | Commits within the last 90 days | 35850 | 1395 | 2026-11-26 | 95.4 |
-| [Hypit](https://github.com/hypit-ai/hypit) | Agent video production and automation | Commits within the last 90 days | 31923 | 616 | 2026-11-25 | 94.64 |
-| [Video Use](https://github.com/browser-use/video-use) | Agent video production and automation | Commits within the last 90 days | 31750 | 2 | 2026-10-08 | 56.15 |
-| [Babylon.js](https://github.com/BabylonJS/Babylon.js) | Animation, 3D and coding building blocks | Commits within the last 90 days | 26543 | 342 | 2026-11-30 | 93.25 |
-| [Video Shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 23696 | 56 | 2026-11-29 | 82.43 |
-| [Concat](https://github.com/jub0t/Concat) | Video editors and production workbenches | Commits within the last 90 days | 23476 | 1634 | 2026-11-30 | 94.96 |
-| [Lemo Opuscar](https://github.com/lemomo-ai/lemo-opuscar) | Code-to-video and motion graphics | Commits within the last 90 days | 23018 | 151 | 2026-11-26 | 87.09 |
-| [Blender](https://github.com/blender/blender) | Animation, 3D and coding building blocks | Commits within the last 90 days | 22825 | 3327 | 2026-11-30 | 94.86 |
-| [Wan2.2](https://github.com/Wan-Video/Wan2.2) | ComfyUI and open-source video generation | Commits within the last 90 days | 19045 | 2 | 2026-09-21 | 51.89 |
-| [Huobao Drama](https://github.com/chatfire-AI/huobao-drama) | Video editors and production workbenches | Commits within the last 90 days | 18119 | 94 | 2026-11-21 | 82.29 |
-| [OpenMotion](https://github.com/nexu-io/openmotion) | Agent video production and automation | Commits within the last 90 days | 17727 | 865 | 2026-11-30 | 93.98 |
-| [Konva](https://github.com/konvajs/konva) | Animation, 3D and coding building blocks | Commits within the last 90 days | 15076 | 219 | 2026-11-25 | 87.47 |
-| [Waoowaoo](https://github.com/waooAI/waoowaoo) | Video editors and production workbenches | Commits within the last 90 days | 15016 | 6 | 2026-09-21 | 55.85 |
-| [Rea Video](https://github.com/JuneYaooo/rea-video) | Agent video production and automation | Commits within the last 90 days | 14871 | 236 | 2026-11-30 | 89.07 |
-| [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) | ComfyUI and open-source video generation | Commits within the last 90 days | 12849 | 3 | 2026-10-08 | 54.54 |
-| [FFmpeg Skill](https://github.com/kajisho5/ffmpeg-skill) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 12839 | 1090 | 2026-11-30 | 92.82 |
-| [Streamlink](https://github.com/streamlink/streamlink) | Download, capture, transcoding and media CLIs | Commits within the last 90 days | 12015 | 146 | 2026-11-27 | 85.03 |
-| [LTX-Video](https://github.com/Lightricks/LTX-Video) | ComfyUI and open-source video generation | Commits within the last 90 days | 11541 | 2 | 2026-11-02 | 57.07 |
-| [LiveTalking](https://github.com/lipku/LiveTalking) | Digital humans, portrait animation and lip sync | Commits within the last 90 days | 11508 | 14 | 2026-11-30 | 72.7 |
-| [VidBee](https://github.com/nexmoe/VidBee) | Download, capture, transcoding and media CLIs | Commits within the last 90 days | 11235 | 49 | 2026-11-21 | 77.01 |
-| [pixelfx](https://github.com/patch-gg/pixelfx) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 10088 | 10 | 2026-11-12 | 65.98 |
-| [OpenFilm](https://github.com/openfilm/openfilm) | Agent video production and automation | Commits within the last 90 days | 9893 | 308 | 2026-11-30 | 89.13 |
-| [Two.js](https://github.com/jonobr1/two.js) | Animation, 3D and coding building blocks | Commits within the last 90 days | 8829 | 44 | 2026-11-17 | 74.59 |
-| [Remotion Agent Skills](https://github.com/remotion-dev/skills) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 8444 | 28 | 2026-11-24 | 73.83 |
-| [Jellyfish](https://github.com/Forget-C/Jellyfish) | Video editors and production workbenches | Commits within the last 90 days | 7470 | 1955 | 2026-11-28 | 90.4 |
-| [MuseTalk](https://github.com/TMElyralab/MuseTalk) | Digital humans, portrait animation and lip sync | Commits within the last 90 days | 7087 | 2 | 2026-11-30 | 61.98 |
-| [OpenReel Video](https://github.com/Augani/openreel-video) | Video editors and production workbenches | Commits within the last 90 days | 6625 | 59 | 2026-11-30 | 78.51 |
-| [Claude Animated Shorts](https://github.com/mromidev/claude-animated-shorts) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 5640 | 2 | 2026-11-01 | 54.27 |
-| [raea](https://github.com/shinyobjectz/raea) | Code-to-video and motion graphics | Commits within the last 90 days | 5518 | 1631 | 2026-11-30 | 89.84 |
-| [Moyin Creator](https://github.com/MemeCalculate/moyin-creator) | Video editors and production workbenches | Commits within the last 90 days | 4896 | 1 | 2026-11-30 | 58.4 |
-| [Mochi](https://github.com/genmoai/mochi) | ComfyUI and open-source video generation | Commits within the last 90 days | 3769 | 2 | 2026-10-22 | 51.1 |
-| [Manju Laoli Skill](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 3458 | 53 | 2026-11-26 | 74.71 |
-| [OpenChatCut](https://github.com/0xsline/OpenChatCut) | Video editors and production workbenches | Commits within the last 90 days | 3420 | 334 | 2026-11-12 | 81.49 |
-| [Clypra](https://github.com/AIEraDev/Clypra) | Video editors and production workbenches | Commits within the last 90 days | 3394 | 1497 | 2026-11-29 | 87.95 |
-| [Vox Director](https://github.com/alisa0808/vox-director) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 3302 | 1 | 2026-10-05 | 45.51 |
-| [NeonClipping](https://github.com/iamajmeena/neonclipping) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 3113 | 89 | 2026-11-24 | 76.7 |
-| [Lanshu AI Presenter Video](https://github.com/cclank/lanshu-create-ai-presenter-video) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 3095 | 17 | 2026-11-26 | 68.26 |
-| [Agent Video Toolkit](https://github.com/digitalsamba/agent-video-toolkit) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 2851 | 543 | 2026-11-29 | 87.5 |
-| [Video Autopilot Kit](https://github.com/Hao0321/video-autopilot-kit) | Agent video production and automation | Commits within the last 90 days | 2382 | 33 | 2026-11-13 | 67.5 |
-| [Remocn](https://github.com/Remocn/remocn) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 2035 | 202 | 2026-11-30 | 81.38 |
-| [Ola](https://github.com/franciscop/ola) | Animation, 3D and coding building blocks | Commits within the last 90 days | 1948 | 3 | 2026-10-24 | 50.76 |
-| [AID Studio](https://github.com/shijue-aid/aid-studio) | Video editors and production workbenches | Commits within the last 90 days | 1875 | 114 | 2026-11-27 | 77.19 |
-| [CozyClay](https://github.com/HaD0Yun/CozyClay) | Video editors and production workbenches | Commits within the last 90 days | 1863 | 2167 | 2026-11-29 | 85.99 |
-| [Downvid](https://github.com/Downvid/downvid) | Download, capture, transcoding and media CLIs | Commits within the last 90 days | 1709 | 349 | 2026-11-28 | 83.29 |
-| [Shifty](https://github.com/jeremyckahn/shifty) | Animation, 3D and coding building blocks | Commits within the last 90 days | 1662 | 14 | 2026-11-14 | 62.06 |
-| [Wallstreet Explainer](https://github.com/HeyChengC/wallstreet-explainer) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 1425 | 16 | 2026-11-20 | 63.58 |
-| [ReelBench Skills](https://github.com/eternityspring/reelbench-skills) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 1268 | 21 | 2026-11-09 | 62.07 |
-| [Editroom](https://github.com/robbietilton/Editroom) | Video editors and production workbenches | Commits within the last 90 days | 1227 | 489 | 2026-11-30 | 84.52 |
-| [Vibe Knowledge](https://github.com/andyhuo520/vibe-knowledge) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 933 | 3 | 2026-10-28 | 48.93 |
-| [VRGameDevGirl AI Video Builder](https://github.com/vrgamegirl19/comfyui-vrgamedevgirl) | ComfyUI and open-source video generation | Commits within the last 90 days | 913 | 659 | 2026-11-28 | 83.29 |
-| [SenseNova Code2Video](https://github.com/OpenSenseNova/SenseNova-6.8-Code2Video) | Code-to-video and motion graphics | Commits within the last 90 days | 798 | 3 | 2026-11-26 | 54.91 |
-| [Video Director](https://github.com/win4r/video-director) | Agent video production and automation | Commits within the last 90 days | 562 | 20 | 2026-11-26 | 63.02 |
-| [SeeCut](https://github.com/YeJe-cpu/SeeCut) | Video editors and production workbenches | Commits within the last 90 days | 501 | 11 | 2026-10-30 | 53.3 |
-| [OpenDirector](https://github.com/ThinkFlowLab/OpenDirector) | Video editors and production workbenches | Commits within the last 90 days | 493 | 391 | 2026-11-30 | 80.16 |
-| [Aurora / AgentEdit-Bench](https://github.com/yeates/Aurora) | Benchmarks, research and external indexes | Commits within the last 90 days | 470 | 4 | 2026-11-13 | 51.27 |
-| [AI Filmmaking Camera Control (Seedance 2.5)](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 444 | 5 | 2026-11-07 | 50.74 |
-| [HyperFrames Motion Library](https://github.com/nutllwhy/hyperframes-motion-library) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 345 | 2 | 2026-10-28 | 43.87 |
-| [Awesome Motion Design Agent Skills](https://github.com/frankxai/awesome-motion-design-agent-skills) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 314 | 20 | 2026-11-28 | 61.56 |
-| [Kinocut](https://github.com/KyaniteLabs/kinocut) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 291 | 680 | 2026-11-25 | 78.33 |
-| [Video Agent Skills](https://github.com/Melvynx/video-agent-skills) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 236 | 29 | 2026-11-30 | 63.07 |
-| [AI Video Production Editor](https://github.com/LudwigKienle/ai-video-production-editor) | Video editors and production workbenches | Commits within the last 90 days | 199 | 144 | 2026-11-20 | 68.79 |
-| [ChrisHKAI Video](https://github.com/ChrisHKAI/ChrisHKAI-Video) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 169 | 211 | 2026-11-30 | 72.99 |
-| [WeVisCut](https://github.com/Tencent/WeVisCut) | Agent video production and automation | Commits within the last 90 days | 122 | 25 | 2026-10-30 | 52.71 |
-| [ComfyReel](https://github.com/jtydhr88/ComfyReel) | Video editors and production workbenches | Commits within the last 90 days | 119 | 73 | 2026-11-30 | 65.78 |
-| [GiveMotion](https://github.com/givemotion/givemotion) | Code-to-video and motion graphics | Commits within the last 90 days | 113 | 255 | 2026-11-27 | 71.76 |
-| [OpenKatana](https://github.com/rk0neki/OpenKatana) | Video editors and production workbenches | Commits within the last 90 days | 93 | 126 | 2026-11-04 | 61.7 |
-| [Clipmint](https://github.com/kleZ799/clipmint) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 76 | 587 | 2026-11-26 | 74.1 |
-| [MakeMyClip Editor](https://github.com/MakeMyClip/editor) | Video editors and production workbenches | Commits within the last 90 days | 60 | 153 | 2026-11-16 | 63.98 |
-| [CutVoke](https://github.com/frankShan001/CutVoke) | Video editors and production workbenches | Commits within the last 90 days | 55 | 565 | 2026-11-30 | 73.87 |
-| [CutCraft Bench](https://github.com/AlibabaResearch/cut-craft-bench) | Benchmarks, research and external indexes | Commits within the last 90 days | 45 | 5 | 2026-09-14 | 34.0 |
-| [Awesome AI Video for Creators](https://github.com/sasateguh/awesome-ai-video-for-creators) | Benchmarks, research and external indexes | Commits within the last 90 days | 27 | 15 | 2026-11-24 | 50.64 |
-| [ScriptCut](https://github.com/FernandoAbishai/ScriptCut) | Video editors and production workbenches | Commits within the last 90 days | 23 | 62 | 2026-11-27 | 58.5 |
-| [Video Editing Skill](https://github.com/social-media-skills/video-editing-skill) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 17 | 3 | 2026-11-11 | 38.15 |
-| [OpenScene](https://github.com/Theorvane/OpenScene) | Video editors and production workbenches | Commits within the last 90 days | 10 | 113 | 2026-11-30 | 59.97 |
-| [Awesome Video Editing](https://github.com/devanasolver/awesome-video-editing) | Benchmarks, research and external indexes | Commits within the last 90 days | 6 | 2 | 2026-10-17 | 28.34 |
-| [Video to Shorts Skill](https://github.com/social-media-skills/video-to-shorts-skill) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 4 | 3 | 2026-11-11 | 33.7 |
-| [Awesome AI Video](https://github.com/thoxakihiko/awesome-ai-video) | Benchmarks, research and external indexes | Commits within the last 90 days | 3 | 3 | 2026-09-27 | 24.94 |
-| [Cutline](https://github.com/Aepzie/cutline) | Video editors and production workbenches | Commits within the last 90 days | 1 | 109 | 2026-10-16 | 44.04 |
-| [Anime.js](https://github.com/juliangarnier/anime) | Animation, 3D and coding building blocks | No commits for 91–365 days | 75276 | 0 | 2026-08-09 | 46.16 |
-| [cobalt](https://github.com/imputnet/cobalt) | Download, capture, transcoding and media CLIs | No commits for 91–365 days | 47647 | 0 | 2026-04-06 | 39.2 |
+| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | Download, capture, transcoding and media CLIs | Commits within the last 90 days | 211780 | 73 | 2026-11-24 | 87.69 |
+| [Godot](https://github.com/godotengine/godot) | Animation, 3D and coding building blocks | Commits within the last 90 days | 121206 | 1815 | 2026-11-26 | 99.04 |
+| [three.js](https://github.com/mrdoob/three.js) | Animation, 3D and coding building blocks | Commits within the last 90 days | 119841 | 889 | 2026-11-30 | 99.99 |
+| [Manim](https://github.com/3b1b/manim) | Code-to-video and motion graphics | Commits within the last 90 days | 97113 | 1 | 2026-09-09 | 53.87 |
+| [HyperFrames](https://github.com/heygen-com/hyperframes) | Code-to-video and motion graphics | Commits within the last 90 days | 93027 | 4252 | 2026-11-30 | 99.74 |
+| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | Agent video production and automation | Commits within the last 90 days | 84432 | 262 | 2026-11-16 | 92.13 |
+| [Remotion](https://github.com/remotion-dev/remotion) | Code-to-video and motion graphics | Commits within the last 90 days | 76725 | 6762 | 2026-11-30 | 99.07 |
+| [FFmpeg](https://github.com/FFmpeg/FFmpeg) | Download, capture, transcoding and media CLIs | Commits within the last 90 days | 68487 | 3022 | 2026-11-30 | 98.62 |
+| [Manim Community](https://github.com/ManimCommunity/manim) | Code-to-video and motion graphics | Commits within the last 90 days | 43147 | 81 | 2026-11-30 | 86.87 |
+| [Motion](https://github.com/motiondivision/motion) | Animation, 3D and coding building blocks | Commits within the last 90 days | 35856 | 1393 | 2026-11-26 | 95.39 |
+| [Hypit](https://github.com/hypit-ai/hypit) | Agent video production and automation | Commits within the last 90 days | 31929 | 611 | 2026-11-30 | 96.03 |
+| [Video Use](https://github.com/browser-use/video-use) | Agent video production and automation | Commits within the last 90 days | 31752 | 2 | 2026-10-08 | 56.14 |
+| [Babylon.js](https://github.com/BabylonJS/Babylon.js) | Animation, 3D and coding building blocks | Commits within the last 90 days | 26542 | 342 | 2026-11-30 | 93.23 |
+| [Video Shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 23712 | 55 | 2026-11-29 | 82.32 |
+| [Concat](https://github.com/jub0t/Concat) | Video editors and production workbenches | Commits within the last 90 days | 23495 | 1640 | 2026-11-30 | 94.96 |
+| [Lemo Opuscar](https://github.com/lemomo-ai/lemo-opuscar) | Code-to-video and motion graphics | Commits within the last 90 days | 23037 | 151 | 2026-11-26 | 87.07 |
+| [Blender](https://github.com/blender/blender) | Animation, 3D and coding building blocks | Commits within the last 90 days | 22827 | 3328 | 2026-11-30 | 94.87 |
+| [Wan2.2](https://github.com/Wan-Video/Wan2.2) | ComfyUI and open-source video generation | Commits within the last 90 days | 19046 | 2 | 2026-09-21 | 51.88 |
+| [Huobao Drama](https://github.com/chatfire-AI/huobao-drama) | Video editors and production workbenches | Commits within the last 90 days | 18120 | 94 | 2026-11-21 | 82.27 |
+| [OpenMotion](https://github.com/nexu-io/openmotion) | Agent video production and automation | Commits within the last 90 days | 17746 | 865 | 2026-11-30 | 93.97 |
+| [Konva](https://github.com/konvajs/konva) | Animation, 3D and coding building blocks | Commits within the last 90 days | 15076 | 219 | 2026-11-25 | 87.45 |
+| [Waoowaoo](https://github.com/waooAI/waoowaoo) | Video editors and production workbenches | Commits within the last 90 days | 15016 | 5 | 2026-09-21 | 54.98 |
+| [Rea Video](https://github.com/JuneYaooo/rea-video) | Agent video production and automation | Commits within the last 90 days | 14898 | 236 | 2026-11-30 | 89.06 |
+| [FFmpeg Skill](https://github.com/kajisho5/ffmpeg-skill) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 12854 | 1090 | 2026-11-30 | 92.81 |
+| [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) | ComfyUI and open-source video generation | Commits within the last 90 days | 12849 | 3 | 2026-10-08 | 54.53 |
+| [Streamlink](https://github.com/streamlink/streamlink) | Download, capture, transcoding and media CLIs | Commits within the last 90 days | 12016 | 146 | 2026-11-27 | 85.02 |
+| [LTX-Video](https://github.com/Lightricks/LTX-Video) | ComfyUI and open-source video generation | Commits within the last 90 days | 11542 | 2 | 2026-11-02 | 57.06 |
+| [LiveTalking](https://github.com/lipku/LiveTalking) | Digital humans, portrait animation and lip sync | Commits within the last 90 days | 11510 | 14 | 2026-11-30 | 72.68 |
+| [VidBee](https://github.com/nexmoe/VidBee) | Download, capture, transcoding and media CLIs | Commits within the last 90 days | 11235 | 49 | 2026-11-21 | 77.0 |
+| [pixelfx](https://github.com/patch-gg/pixelfx) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 10108 | 10 | 2026-11-12 | 65.97 |
+| [OpenFilm](https://github.com/openfilm/openfilm) | Agent video production and automation | Commits within the last 90 days | 9896 | 308 | 2026-11-30 | 89.12 |
+| [Two.js](https://github.com/jonobr1/two.js) | Animation, 3D and coding building blocks | Commits within the last 90 days | 8829 | 44 | 2026-11-17 | 74.58 |
+| [Remotion Agent Skills](https://github.com/remotion-dev/skills) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 8447 | 28 | 2026-11-24 | 73.82 |
+| [Jellyfish](https://github.com/Forget-C/Jellyfish) | Video editors and production workbenches | Commits within the last 90 days | 7470 | 1955 | 2026-11-28 | 90.39 |
+| [MuseTalk](https://github.com/TMElyralab/MuseTalk) | Digital humans, portrait animation and lip sync | Commits within the last 90 days | 7090 | 2 | 2026-11-30 | 61.97 |
+| [OpenReel Video](https://github.com/Augani/openreel-video) | Video editors and production workbenches | Commits within the last 90 days | 6627 | 59 | 2026-11-30 | 78.5 |
+| [Claude Animated Shorts](https://github.com/mromidev/claude-animated-shorts) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 5648 | 2 | 2026-11-01 | 54.26 |
+| [raea](https://github.com/shinyobjectz/raea) | Code-to-video and motion graphics | Commits within the last 90 days | 5522 | 1631 | 2026-11-30 | 89.83 |
+| [Moyin Creator](https://github.com/MemeCalculate/moyin-creator) | Video editors and production workbenches | Commits within the last 90 days | 4896 | 1 | 2026-11-30 | 58.39 |
+| [Mochi](https://github.com/genmoai/mochi) | ComfyUI and open-source video generation | Commits within the last 90 days | 3769 | 2 | 2026-10-22 | 51.09 |
+| [Manju Laoli Skill](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 3465 | 53 | 2026-11-26 | 74.7 |
+| [OpenChatCut](https://github.com/0xsline/OpenChatCut) | Video editors and production workbenches | Commits within the last 90 days | 3421 | 334 | 2026-11-12 | 81.48 |
+| [Clypra](https://github.com/AIEraDev/Clypra) | Video editors and production workbenches | Commits within the last 90 days | 3394 | 1485 | 2026-11-29 | 87.94 |
+| [Vox Director](https://github.com/alisa0808/vox-director) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 3303 | 1 | 2026-10-05 | 45.5 |
+| [NeonClipping](https://github.com/iamajmeena/neonclipping) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 3116 | 89 | 2026-11-24 | 76.69 |
+| [Lanshu AI Presenter Video](https://github.com/cclank/lanshu-create-ai-presenter-video) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 3096 | 17 | 2026-11-26 | 68.25 |
+| [Agent Video Toolkit](https://github.com/digitalsamba/agent-video-toolkit) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 2854 | 543 | 2026-11-29 | 87.49 |
+| [Video Autopilot Kit](https://github.com/Hao0321/video-autopilot-kit) | Agent video production and automation | Commits within the last 90 days | 2382 | 33 | 2026-11-13 | 67.49 |
+| [Remocn](https://github.com/Remocn/remocn) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 2036 | 202 | 2026-11-30 | 81.36 |
+| [Ola](https://github.com/franciscop/ola) | Animation, 3D and coding building blocks | Commits within the last 90 days | 1948 | 3 | 2026-10-24 | 50.75 |
+| [AID Studio](https://github.com/shijue-aid/aid-studio) | Video editors and production workbenches | Commits within the last 90 days | 1875 | 114 | 2026-11-27 | 77.17 |
+| [CozyClay](https://github.com/HaD0Yun/CozyClay) | Video editors and production workbenches | Commits within the last 90 days | 1864 | 2154 | 2026-11-29 | 85.97 |
+| [Downvid](https://github.com/Downvid/downvid) | Download, capture, transcoding and media CLIs | Commits within the last 90 days | 1709 | 349 | 2026-11-28 | 83.27 |
+| [Shifty](https://github.com/jeremyckahn/shifty) | Animation, 3D and coding building blocks | Commits within the last 90 days | 1662 | 14 | 2026-11-14 | 62.05 |
+| [Wallstreet Explainer](https://github.com/HeyChengC/wallstreet-explainer) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 1426 | 16 | 2026-11-20 | 63.56 |
+| [ReelBench Skills](https://github.com/eternityspring/reelbench-skills) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 1268 | 21 | 2026-11-09 | 62.05 |
+| [Editroom](https://github.com/robbietilton/Editroom) | Video editors and production workbenches | Commits within the last 90 days | 1228 | 489 | 2026-11-30 | 84.5 |
+| [Vibe Knowledge](https://github.com/andyhuo520/vibe-knowledge) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 935 | 3 | 2026-10-28 | 48.93 |
+| [VRGameDevGirl AI Video Builder](https://github.com/vrgamegirl19/comfyui-vrgamedevgirl) | ComfyUI and open-source video generation | Commits within the last 90 days | 913 | 659 | 2026-11-28 | 83.27 |
+| [SenseNova Code2Video](https://github.com/OpenSenseNova/SenseNova-6.8-Code2Video) | Code-to-video and motion graphics | Commits within the last 90 days | 799 | 3 | 2026-11-26 | 54.89 |
+| [Video Director](https://github.com/win4r/video-director) | Agent video production and automation | Commits within the last 90 days | 562 | 20 | 2026-11-26 | 63.0 |
+| [SeeCut](https://github.com/YeJe-cpu/SeeCut) | Video editors and production workbenches | Commits within the last 90 days | 501 | 11 | 2026-10-30 | 53.29 |
+| [OpenDirector](https://github.com/ThinkFlowLab/OpenDirector) | Video editors and production workbenches | Commits within the last 90 days | 493 | 391 | 2026-11-30 | 80.14 |
+| [Aurora / AgentEdit-Bench](https://github.com/yeates/Aurora) | Benchmarks, research and external indexes | Commits within the last 90 days | 470 | 4 | 2026-11-13 | 51.26 |
+| [AI Filmmaking Camera Control (Seedance 2.5)](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 444 | 5 | 2026-11-07 | 50.72 |
+| [HyperFrames Motion Library](https://github.com/nutllwhy/hyperframes-motion-library) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 345 | 2 | 2026-10-28 | 43.86 |
+| [Awesome Motion Design Agent Skills](https://github.com/frankxai/awesome-motion-design-agent-skills) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 314 | 20 | 2026-11-28 | 61.54 |
+| [Kinocut](https://github.com/KyaniteLabs/kinocut) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 291 | 678 | 2026-11-25 | 78.31 |
+| [Video Agent Skills](https://github.com/Melvynx/video-agent-skills) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 236 | 29 | 2026-11-30 | 63.06 |
+| [AI Video Production Editor](https://github.com/LudwigKienle/ai-video-production-editor) | Video editors and production workbenches | Commits within the last 90 days | 199 | 144 | 2026-11-20 | 68.78 |
+| [ChrisHKAI Video](https://github.com/ChrisHKAI/ChrisHKAI-Video) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 169 | 211 | 2026-11-30 | 72.98 |
+| [ComfyReel](https://github.com/jtydhr88/ComfyReel) | Video editors and production workbenches | Commits within the last 90 days | 125 | 76 | 2026-11-30 | 66.25 |
+| [WeVisCut](https://github.com/Tencent/WeVisCut) | Agent video production and automation | Commits within the last 90 days | 122 | 25 | 2026-10-30 | 52.7 |
+| [GiveMotion](https://github.com/givemotion/givemotion) | Code-to-video and motion graphics | Commits within the last 90 days | 113 | 255 | 2026-11-27 | 71.75 |
+| [OpenKatana](https://github.com/rk0neki/OpenKatana) | Video editors and production workbenches | Commits within the last 90 days | 93 | 126 | 2026-11-04 | 61.69 |
+| [Clipmint](https://github.com/kleZ799/clipmint) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 76 | 570 | 2026-11-26 | 74.08 |
+| [MakeMyClip Editor](https://github.com/MakeMyClip/editor) | Video editors and production workbenches | Commits within the last 90 days | 60 | 153 | 2026-11-16 | 63.97 |
+| [CutVoke](https://github.com/frankShan001/CutVoke) | Video editors and production workbenches | Commits within the last 90 days | 55 | 565 | 2026-11-30 | 73.86 |
+| [CutCraft Bench](https://github.com/AlibabaResearch/cut-craft-bench) | Benchmarks, research and external indexes | Commits within the last 90 days | 45 | 5 | 2026-09-14 | 33.99 |
+| [Awesome AI Video for Creators](https://github.com/sasateguh/awesome-ai-video-for-creators) | Benchmarks, research and external indexes | Commits within the last 90 days | 27 | 15 | 2026-11-24 | 50.62 |
+| [ScriptCut](https://github.com/FernandoAbishai/ScriptCut) | Video editors and production workbenches | Commits within the last 90 days | 23 | 62 | 2026-11-27 | 58.49 |
+| [Video Editing Skill](https://github.com/social-media-skills/video-editing-skill) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 17 | 3 | 2026-11-11 | 38.14 |
+| [OpenScene](https://github.com/Theorvane/OpenScene) | Video editors and production workbenches | Commits within the last 90 days | 10 | 113 | 2026-11-30 | 59.95 |
+| [Awesome Video Editing](https://github.com/devanasolver/awesome-video-editing) | Benchmarks, research and external indexes | Commits within the last 90 days | 6 | 2 | 2026-10-17 | 28.33 |
+| [Video to Shorts Skill](https://github.com/social-media-skills/video-to-shorts-skill) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 4 | 3 | 2026-11-11 | 33.69 |
+| [Awesome AI Video](https://github.com/thoxakihiko/awesome-ai-video) | Benchmarks, research and external indexes | Commits within the last 90 days | 3 | 3 | 2026-09-27 | 24.93 |
+| [Cutline](https://github.com/Aepzie/cutline) | Video editors and production workbenches | Commits within the last 90 days | 1 | 109 | 2026-10-16 | 44.03 |
+| [Anime.js](https://github.com/juliangarnier/anime) | Animation, 3D and coding building blocks | No commits for 91–365 days | 75276 | 0 | 2026-08-09 | 46.15 |
+| [cobalt](https://github.com/imputnet/cobalt) | Download, capture, transcoding and media CLIs | No commits for 91–365 days | 47651 | 0 | 2026-04-06 | 39.2 |
 | [Lux](https://github.com/iawia002/lux) | Download, capture, transcoding and media CLIs | No commits for 91–365 days | 31862 | 0 | 2025-12-29 | 36.62 |
-| [Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video) | Knowledge shorts, clipping and explainers | No commits for 91–365 days | 30631 | 0 | 2026-06-14 | 39.72 |
-| [Open-Sora](https://github.com/hpcaitech/Open-Sora) | ComfyUI and open-source video generation | No commits for 91–365 days | 29966 | 0 | 2026-04-09 | 37.64 |
-| [Motion Canvas](https://github.com/motion-canvas/motion-canvas) | Code-to-video and motion graphics | No commits for 91–365 days | 20589 | 0 | 2026-07-02 | 39.2 |
+| [Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video) | Knowledge shorts, clipping and explainers | No commits for 91–365 days | 30632 | 0 | 2026-06-14 | 39.71 |
+| [Open-Sora](https://github.com/hpcaitech/Open-Sora) | ComfyUI and open-source video generation | No commits for 91–365 days | 29967 | 0 | 2026-04-09 | 37.64 |
+| [Motion Canvas](https://github.com/motion-canvas/motion-canvas) | Code-to-video and motion graphics | No commits for 91–365 days | 20591 | 0 | 2026-07-02 | 39.2 |
 | [LivePortrait](https://github.com/KlingAIResearch/LivePortrait) | Digital humans, portrait animation and lip sync | No commits for 91–365 days | 19627 | 0 | 2026-06-01 | 37.66 |
-| [GSAP Skills](https://github.com/greensock/gsap-skills) | Agent Skills, MCP and editing tools | No commits for 91–365 days | 19316 | 0 | 2026-04-21 | 36.4 |
+| [GSAP Skills](https://github.com/greensock/gsap-skills) | Agent Skills, MCP and editing tools | No commits for 91–365 days | 19320 | 0 | 2026-04-21 | 36.4 |
 | [Narrator AI CLI Skill](https://github.com/NarratorAI-Studio/narrator-ai-cli-skill) | Agent Skills, MCP and editing tools | No commits for 91–365 days | 3365 | 0 | 2026-07-05 | 33.05 |
 | [Proton](https://github.com/drawcall/Proton) | Animation, 3D and coding building blocks | No commits for 91–365 days | 2588 | 0 | 2026-03-06 | 28.56 |
 | [HunyuanVideo-I2V](https://github.com/Tencent-Hunyuan/HunyuanVideo-I2V) | ComfyUI and open-source video generation | No commits for 91–365 days | 1857 | 0 | 2026-04-07 | 27.94 |
-| [Bernini](https://github.com/bytedance/Bernini) | ComfyUI and open-source video generation | No commits for 91–365 days | 1374 | 0 | 2026-08-13 | 32.56 |
+| [Bernini](https://github.com/bytedance/Bernini) | ComfyUI and open-source video generation | No commits for 91–365 days | 1374 | 0 | 2026-08-13 | 32.55 |
 | [VEFX-Bench](https://github.com/Visko-Platform/VEFX-Bench) | Benchmarks, research and external indexes | No commits for 91–365 days | 177 | 0 | 2026-05-16 | 20.78 |
-| [OpenClip Agent Skills](https://github.com/OpenClip-App/agent-skills) | Agent Skills, MCP and editing tools | No commits for 91–365 days | 4 | 0 | 2026-08-07 | 12.56 |
+| [OpenClip Agent Skills](https://github.com/OpenClip-App/agent-skills) | Agent Skills, MCP and editing tools | No commits for 91–365 days | 4 | 0 | 2026-08-07 | 12.55 |
 | [Atlas Explainer](https://github.com/AtlasCloudAI/atlas-explainer) | Knowledge shorts, clipping and explainers | No commits for 91–365 days | 3 | 0 | 2026-07-10 | 9.91 |
 | [MCP Video Editing](https://github.com/mfortne/mcp-video-editing) | Agent Skills, MCP and editing tools | No commits for 91–365 days | 2 | 0 | 2026-06-04 | 7.25 |
 | [you-get](https://github.com/soimort/you-get) | Download, capture, transcoding and media CLIs | No commits for over 365 days | 56845 | 0 | 2025-04-27 | 38.08 |
 | [Lottie Web](https://github.com/airbnb/lottie-web) | Animation, 3D and coding building blocks | No commits for over 365 days | 32723 | 0 | 2024-11-19 | 36.13 |
 | [SadTalker](https://github.com/OpenTalker/SadTalker) | Digital humans, portrait animation and lip sync | No commits for over 365 days | 14232 | 0 | 2023-10-10 | 33.23 |
-| [Wav2Lip](https://github.com/Rudrabha/Wav2Lip) | Digital humans, portrait animation and lip sync | No commits for over 365 days | 13296 | 0 | 2025-06-22 | 33.06 |
+| [Wav2Lip](https://github.com/Rudrabha/Wav2Lip) | Digital humans, portrait animation and lip sync | No commits for over 365 days | 13297 | 0 | 2025-06-22 | 33.06 |
 | [CogVideo / CogVideoX](https://github.com/zai-org/CogVideo) | ComfyUI and open-source video generation | No commits for over 365 days | 13237 | 0 | 2025-11-04 | 33.3 |
 | [TweenJS](https://github.com/CreateJS/TweenJS) | Animation, 3D and coding building blocks | No commits for over 365 days | 3629 | 0 | 2021-03-27 | 28.48 |
 | [LUME](https://github.com/lume/lume) | Animation, 3D and coding building blocks | No commits for over 365 days | 1628 | 0 | 2025-10-14 | 25.95 |
 | [gifenc](https://github.com/mattdesl/gifenc) | Animation, 3D and coding building blocks | No commits for over 365 days | 431 | 0 | 2024-09-19 | 21.09 |
 | [EditVerse](https://github.com/adobe-research/EditVerse) | Benchmarks, research and external indexes | No commits for over 365 days | 140 | 0 | 2025-10-09 | 17.44 |
 | [Video-Bench](https://github.com/Video-Bench/Video-Bench) | Benchmarks, research and external indexes | No commits for over 365 days | 82 | 0 | 2025-06-09 | 15.42 |
-| [Palmier Pro](https://github.com/palmier-io/palmier-pro) | Historical and restricted versions | Archived / historical | 14825 | 9 | 2026-11-26 | 70.16 |
+| [Palmier Pro](https://github.com/palmier-io/palmier-pro) | Historical and restricted versions | Archived / historical | 14825 | 9 | 2026-11-26 | 70.14 |
 
 ## 90-day commits priority
 
 | Project | Category | Maintenance tier | Stars | 90-day commits | Last commit (UTC) | Maintenance score |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Remotion](https://github.com/remotion-dev/remotion) | Code-to-video and motion graphics | Commits within the last 90 days | 76711 | 6766 | 2026-11-30 | 99.08 |
-| [HyperFrames](https://github.com/heygen-com/hyperframes) | Code-to-video and motion graphics | Commits within the last 90 days | 92997 | 4249 | 2026-11-30 | 99.73 |
-| [Blender](https://github.com/blender/blender) | Animation, 3D and coding building blocks | Commits within the last 90 days | 22825 | 3327 | 2026-11-30 | 94.86 |
-| [FFmpeg](https://github.com/FFmpeg/FFmpeg) | Download, capture, transcoding and media CLIs | Commits within the last 90 days | 68481 | 3033 | 2026-11-30 | 98.64 |
-| [CozyClay](https://github.com/HaD0Yun/CozyClay) | Video editors and production workbenches | Commits within the last 90 days | 1863 | 2167 | 2026-11-29 | 85.99 |
-| [Jellyfish](https://github.com/Forget-C/Jellyfish) | Video editors and production workbenches | Commits within the last 90 days | 7470 | 1955 | 2026-11-28 | 90.4 |
-| [Godot](https://github.com/godotengine/godot) | Animation, 3D and coding building blocks | Commits within the last 90 days | 121206 | 1815 | 2026-11-26 | 99.06 |
-| [Concat](https://github.com/jub0t/Concat) | Video editors and production workbenches | Commits within the last 90 days | 23476 | 1634 | 2026-11-30 | 94.96 |
-| [raea](https://github.com/shinyobjectz/raea) | Code-to-video and motion graphics | Commits within the last 90 days | 5518 | 1631 | 2026-11-30 | 89.84 |
-| [Clypra](https://github.com/AIEraDev/Clypra) | Video editors and production workbenches | Commits within the last 90 days | 3394 | 1497 | 2026-11-29 | 87.95 |
-| [Motion](https://github.com/motiondivision/motion) | Animation, 3D and coding building blocks | Commits within the last 90 days | 35850 | 1395 | 2026-11-26 | 95.4 |
-| [FFmpeg Skill](https://github.com/kajisho5/ffmpeg-skill) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 12839 | 1090 | 2026-11-30 | 92.82 |
-| [three.js](https://github.com/mrdoob/three.js) | Animation, 3D and coding building blocks | Commits within the last 90 days | 119839 | 888 | 2026-11-30 | 99.99 |
-| [OpenMotion](https://github.com/nexu-io/openmotion) | Agent video production and automation | Commits within the last 90 days | 17727 | 865 | 2026-11-30 | 93.98 |
-| [Kinocut](https://github.com/KyaniteLabs/kinocut) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 291 | 680 | 2026-11-25 | 78.33 |
-| [VRGameDevGirl AI Video Builder](https://github.com/vrgamegirl19/comfyui-vrgamedevgirl) | ComfyUI and open-source video generation | Commits within the last 90 days | 913 | 659 | 2026-11-28 | 83.29 |
-| [Hypit](https://github.com/hypit-ai/hypit) | Agent video production and automation | Commits within the last 90 days | 31923 | 616 | 2026-11-25 | 94.64 |
-| [Clipmint](https://github.com/kleZ799/clipmint) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 76 | 587 | 2026-11-26 | 74.1 |
-| [CutVoke](https://github.com/frankShan001/CutVoke) | Video editors and production workbenches | Commits within the last 90 days | 55 | 565 | 2026-11-30 | 73.87 |
-| [Agent Video Toolkit](https://github.com/digitalsamba/agent-video-toolkit) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 2851 | 543 | 2026-11-29 | 87.5 |
-| [Editroom](https://github.com/robbietilton/Editroom) | Video editors and production workbenches | Commits within the last 90 days | 1227 | 489 | 2026-11-30 | 84.52 |
-| [OpenDirector](https://github.com/ThinkFlowLab/OpenDirector) | Video editors and production workbenches | Commits within the last 90 days | 493 | 391 | 2026-11-30 | 80.16 |
-| [Downvid](https://github.com/Downvid/downvid) | Download, capture, transcoding and media CLIs | Commits within the last 90 days | 1709 | 349 | 2026-11-28 | 83.29 |
-| [Babylon.js](https://github.com/BabylonJS/Babylon.js) | Animation, 3D and coding building blocks | Commits within the last 90 days | 26543 | 342 | 2026-11-30 | 93.25 |
-| [OpenChatCut](https://github.com/0xsline/OpenChatCut) | Video editors and production workbenches | Commits within the last 90 days | 3420 | 334 | 2026-11-12 | 81.49 |
-| [OpenFilm](https://github.com/openfilm/openfilm) | Agent video production and automation | Commits within the last 90 days | 9893 | 308 | 2026-11-30 | 89.13 |
-| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | Agent video production and automation | Commits within the last 90 days | 84414 | 262 | 2026-11-16 | 92.15 |
-| [GiveMotion](https://github.com/givemotion/givemotion) | Code-to-video and motion graphics | Commits within the last 90 days | 113 | 255 | 2026-11-27 | 71.76 |
-| [Rea Video](https://github.com/JuneYaooo/rea-video) | Agent video production and automation | Commits within the last 90 days | 14871 | 236 | 2026-11-30 | 89.07 |
-| [Konva](https://github.com/konvajs/konva) | Animation, 3D and coding building blocks | Commits within the last 90 days | 15076 | 219 | 2026-11-25 | 87.47 |
-| [ChrisHKAI Video](https://github.com/ChrisHKAI/ChrisHKAI-Video) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 169 | 211 | 2026-11-30 | 72.99 |
-| [Remocn](https://github.com/Remocn/remocn) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 2035 | 202 | 2026-11-30 | 81.38 |
-| [MakeMyClip Editor](https://github.com/MakeMyClip/editor) | Video editors and production workbenches | Commits within the last 90 days | 60 | 153 | 2026-11-16 | 63.98 |
-| [Lemo Opuscar](https://github.com/lemomo-ai/lemo-opuscar) | Code-to-video and motion graphics | Commits within the last 90 days | 23018 | 151 | 2026-11-26 | 87.09 |
-| [Streamlink](https://github.com/streamlink/streamlink) | Download, capture, transcoding and media CLIs | Commits within the last 90 days | 12015 | 146 | 2026-11-27 | 85.03 |
-| [AI Video Production Editor](https://github.com/LudwigKienle/ai-video-production-editor) | Video editors and production workbenches | Commits within the last 90 days | 199 | 144 | 2026-11-20 | 68.79 |
-| [OpenKatana](https://github.com/rk0neki/OpenKatana) | Video editors and production workbenches | Commits within the last 90 days | 93 | 126 | 2026-11-04 | 61.7 |
-| [AID Studio](https://github.com/shijue-aid/aid-studio) | Video editors and production workbenches | Commits within the last 90 days | 1875 | 114 | 2026-11-27 | 77.19 |
-| [OpenScene](https://github.com/Theorvane/OpenScene) | Video editors and production workbenches | Commits within the last 90 days | 10 | 113 | 2026-11-30 | 59.97 |
-| [Cutline](https://github.com/Aepzie/cutline) | Video editors and production workbenches | Commits within the last 90 days | 1 | 109 | 2026-10-16 | 44.04 |
-| [Huobao Drama](https://github.com/chatfire-AI/huobao-drama) | Video editors and production workbenches | Commits within the last 90 days | 18119 | 94 | 2026-11-21 | 82.29 |
-| [NeonClipping](https://github.com/iamajmeena/neonclipping) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 3113 | 89 | 2026-11-24 | 76.7 |
-| [Manim Community](https://github.com/ManimCommunity/manim) | Code-to-video and motion graphics | Commits within the last 90 days | 43146 | 81 | 2026-11-30 | 86.89 |
-| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | Download, capture, transcoding and media CLIs | Commits within the last 90 days | 211759 | 73 | 2026-11-24 | 87.7 |
-| [ComfyReel](https://github.com/jtydhr88/ComfyReel) | Video editors and production workbenches | Commits within the last 90 days | 119 | 73 | 2026-11-30 | 65.78 |
-| [ScriptCut](https://github.com/FernandoAbishai/ScriptCut) | Video editors and production workbenches | Commits within the last 90 days | 23 | 62 | 2026-11-27 | 58.5 |
-| [OpenReel Video](https://github.com/Augani/openreel-video) | Video editors and production workbenches | Commits within the last 90 days | 6625 | 59 | 2026-11-30 | 78.51 |
-| [Video Shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 23696 | 56 | 2026-11-29 | 82.43 |
-| [Manju Laoli Skill](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 3458 | 53 | 2026-11-26 | 74.71 |
-| [VidBee](https://github.com/nexmoe/VidBee) | Download, capture, transcoding and media CLIs | Commits within the last 90 days | 11235 | 49 | 2026-11-21 | 77.01 |
-| [Two.js](https://github.com/jonobr1/two.js) | Animation, 3D and coding building blocks | Commits within the last 90 days | 8829 | 44 | 2026-11-17 | 74.59 |
-| [Video Autopilot Kit](https://github.com/Hao0321/video-autopilot-kit) | Agent video production and automation | Commits within the last 90 days | 2382 | 33 | 2026-11-13 | 67.5 |
-| [Video Agent Skills](https://github.com/Melvynx/video-agent-skills) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 236 | 29 | 2026-11-30 | 63.07 |
-| [Remotion Agent Skills](https://github.com/remotion-dev/skills) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 8444 | 28 | 2026-11-24 | 73.83 |
-| [WeVisCut](https://github.com/Tencent/WeVisCut) | Agent video production and automation | Commits within the last 90 days | 122 | 25 | 2026-10-30 | 52.71 |
-| [ReelBench Skills](https://github.com/eternityspring/reelbench-skills) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 1268 | 21 | 2026-11-09 | 62.07 |
-| [Video Director](https://github.com/win4r/video-director) | Agent video production and automation | Commits within the last 90 days | 562 | 20 | 2026-11-26 | 63.02 |
-| [Awesome Motion Design Agent Skills](https://github.com/frankxai/awesome-motion-design-agent-skills) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 314 | 20 | 2026-11-28 | 61.56 |
-| [Lanshu AI Presenter Video](https://github.com/cclank/lanshu-create-ai-presenter-video) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 3095 | 17 | 2026-11-26 | 68.26 |
-| [Wallstreet Explainer](https://github.com/HeyChengC/wallstreet-explainer) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 1425 | 16 | 2026-11-20 | 63.58 |
-| [Awesome AI Video for Creators](https://github.com/sasateguh/awesome-ai-video-for-creators) | Benchmarks, research and external indexes | Commits within the last 90 days | 27 | 15 | 2026-11-24 | 50.64 |
-| [LiveTalking](https://github.com/lipku/LiveTalking) | Digital humans, portrait animation and lip sync | Commits within the last 90 days | 11508 | 14 | 2026-11-30 | 72.7 |
-| [Shifty](https://github.com/jeremyckahn/shifty) | Animation, 3D and coding building blocks | Commits within the last 90 days | 1662 | 14 | 2026-11-14 | 62.06 |
-| [SeeCut](https://github.com/YeJe-cpu/SeeCut) | Video editors and production workbenches | Commits within the last 90 days | 501 | 11 | 2026-10-30 | 53.3 |
-| [pixelfx](https://github.com/patch-gg/pixelfx) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 10088 | 10 | 2026-11-12 | 65.98 |
-| [Waoowaoo](https://github.com/waooAI/waoowaoo) | Video editors and production workbenches | Commits within the last 90 days | 15016 | 6 | 2026-09-21 | 55.85 |
-| [AI Filmmaking Camera Control (Seedance 2.5)](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 444 | 5 | 2026-11-07 | 50.74 |
-| [CutCraft Bench](https://github.com/AlibabaResearch/cut-craft-bench) | Benchmarks, research and external indexes | Commits within the last 90 days | 45 | 5 | 2026-09-14 | 34.0 |
-| [Aurora / AgentEdit-Bench](https://github.com/yeates/Aurora) | Benchmarks, research and external indexes | Commits within the last 90 days | 470 | 4 | 2026-11-13 | 51.27 |
-| [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) | ComfyUI and open-source video generation | Commits within the last 90 days | 12849 | 3 | 2026-10-08 | 54.54 |
-| [Ola](https://github.com/franciscop/ola) | Animation, 3D and coding building blocks | Commits within the last 90 days | 1948 | 3 | 2026-10-24 | 50.76 |
-| [Vibe Knowledge](https://github.com/andyhuo520/vibe-knowledge) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 933 | 3 | 2026-10-28 | 48.93 |
-| [SenseNova Code2Video](https://github.com/OpenSenseNova/SenseNova-6.8-Code2Video) | Code-to-video and motion graphics | Commits within the last 90 days | 798 | 3 | 2026-11-26 | 54.91 |
-| [Video Editing Skill](https://github.com/social-media-skills/video-editing-skill) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 17 | 3 | 2026-11-11 | 38.15 |
-| [Video to Shorts Skill](https://github.com/social-media-skills/video-to-shorts-skill) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 4 | 3 | 2026-11-11 | 33.7 |
-| [Awesome AI Video](https://github.com/thoxakihiko/awesome-ai-video) | Benchmarks, research and external indexes | Commits within the last 90 days | 3 | 3 | 2026-09-27 | 24.94 |
-| [Video Use](https://github.com/browser-use/video-use) | Agent video production and automation | Commits within the last 90 days | 31750 | 2 | 2026-10-08 | 56.15 |
-| [Wan2.2](https://github.com/Wan-Video/Wan2.2) | ComfyUI and open-source video generation | Commits within the last 90 days | 19045 | 2 | 2026-09-21 | 51.89 |
-| [LTX-Video](https://github.com/Lightricks/LTX-Video) | ComfyUI and open-source video generation | Commits within the last 90 days | 11541 | 2 | 2026-11-02 | 57.07 |
-| [MuseTalk](https://github.com/TMElyralab/MuseTalk) | Digital humans, portrait animation and lip sync | Commits within the last 90 days | 7087 | 2 | 2026-11-30 | 61.98 |
-| [Claude Animated Shorts](https://github.com/mromidev/claude-animated-shorts) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 5640 | 2 | 2026-11-01 | 54.27 |
-| [Mochi](https://github.com/genmoai/mochi) | ComfyUI and open-source video generation | Commits within the last 90 days | 3769 | 2 | 2026-10-22 | 51.1 |
-| [HyperFrames Motion Library](https://github.com/nutllwhy/hyperframes-motion-library) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 345 | 2 | 2026-10-28 | 43.87 |
-| [Awesome Video Editing](https://github.com/devanasolver/awesome-video-editing) | Benchmarks, research and external indexes | Commits within the last 90 days | 6 | 2 | 2026-10-17 | 28.34 |
-| [Manim](https://github.com/3b1b/manim) | Code-to-video and motion graphics | Commits within the last 90 days | 97113 | 1 | 2026-09-09 | 53.88 |
-| [Moyin Creator](https://github.com/MemeCalculate/moyin-creator) | Video editors and production workbenches | Commits within the last 90 days | 4896 | 1 | 2026-11-30 | 58.4 |
-| [Vox Director](https://github.com/alisa0808/vox-director) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 3302 | 1 | 2026-10-05 | 45.51 |
-| [Anime.js](https://github.com/juliangarnier/anime) | Animation, 3D and coding building blocks | No commits for 91–365 days | 75276 | 0 | 2026-08-09 | 46.16 |
-| [cobalt](https://github.com/imputnet/cobalt) | Download, capture, transcoding and media CLIs | No commits for 91–365 days | 47647 | 0 | 2026-04-06 | 39.2 |
+| [Remotion](https://github.com/remotion-dev/remotion) | Code-to-video and motion graphics | Commits within the last 90 days | 76725 | 6762 | 2026-11-30 | 99.07 |
+| [HyperFrames](https://github.com/heygen-com/hyperframes) | Code-to-video and motion graphics | Commits within the last 90 days | 93027 | 4252 | 2026-11-30 | 99.74 |
+| [Blender](https://github.com/blender/blender) | Animation, 3D and coding building blocks | Commits within the last 90 days | 22827 | 3328 | 2026-11-30 | 94.87 |
+| [FFmpeg](https://github.com/FFmpeg/FFmpeg) | Download, capture, transcoding and media CLIs | Commits within the last 90 days | 68487 | 3022 | 2026-11-30 | 98.62 |
+| [CozyClay](https://github.com/HaD0Yun/CozyClay) | Video editors and production workbenches | Commits within the last 90 days | 1864 | 2154 | 2026-11-29 | 85.97 |
+| [Jellyfish](https://github.com/Forget-C/Jellyfish) | Video editors and production workbenches | Commits within the last 90 days | 7470 | 1955 | 2026-11-28 | 90.39 |
+| [Godot](https://github.com/godotengine/godot) | Animation, 3D and coding building blocks | Commits within the last 90 days | 121206 | 1815 | 2026-11-26 | 99.04 |
+| [Concat](https://github.com/jub0t/Concat) | Video editors and production workbenches | Commits within the last 90 days | 23495 | 1640 | 2026-11-30 | 94.96 |
+| [raea](https://github.com/shinyobjectz/raea) | Code-to-video and motion graphics | Commits within the last 90 days | 5522 | 1631 | 2026-11-30 | 89.83 |
+| [Clypra](https://github.com/AIEraDev/Clypra) | Video editors and production workbenches | Commits within the last 90 days | 3394 | 1485 | 2026-11-29 | 87.94 |
+| [Motion](https://github.com/motiondivision/motion) | Animation, 3D and coding building blocks | Commits within the last 90 days | 35856 | 1393 | 2026-11-26 | 95.39 |
+| [FFmpeg Skill](https://github.com/kajisho5/ffmpeg-skill) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 12854 | 1090 | 2026-11-30 | 92.81 |
+| [three.js](https://github.com/mrdoob/three.js) | Animation, 3D and coding building blocks | Commits within the last 90 days | 119841 | 889 | 2026-11-30 | 99.99 |
+| [OpenMotion](https://github.com/nexu-io/openmotion) | Agent video production and automation | Commits within the last 90 days | 17746 | 865 | 2026-11-30 | 93.97 |
+| [Kinocut](https://github.com/KyaniteLabs/kinocut) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 291 | 678 | 2026-11-25 | 78.31 |
+| [VRGameDevGirl AI Video Builder](https://github.com/vrgamegirl19/comfyui-vrgamedevgirl) | ComfyUI and open-source video generation | Commits within the last 90 days | 913 | 659 | 2026-11-28 | 83.27 |
+| [Hypit](https://github.com/hypit-ai/hypit) | Agent video production and automation | Commits within the last 90 days | 31929 | 611 | 2026-11-30 | 96.03 |
+| [Clipmint](https://github.com/kleZ799/clipmint) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 76 | 570 | 2026-11-26 | 74.08 |
+| [CutVoke](https://github.com/frankShan001/CutVoke) | Video editors and production workbenches | Commits within the last 90 days | 55 | 565 | 2026-11-30 | 73.86 |
+| [Agent Video Toolkit](https://github.com/digitalsamba/agent-video-toolkit) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 2854 | 543 | 2026-11-29 | 87.49 |
+| [Editroom](https://github.com/robbietilton/Editroom) | Video editors and production workbenches | Commits within the last 90 days | 1228 | 489 | 2026-11-30 | 84.5 |
+| [OpenDirector](https://github.com/ThinkFlowLab/OpenDirector) | Video editors and production workbenches | Commits within the last 90 days | 493 | 391 | 2026-11-30 | 80.14 |
+| [Downvid](https://github.com/Downvid/downvid) | Download, capture, transcoding and media CLIs | Commits within the last 90 days | 1709 | 349 | 2026-11-28 | 83.27 |
+| [Babylon.js](https://github.com/BabylonJS/Babylon.js) | Animation, 3D and coding building blocks | Commits within the last 90 days | 26542 | 342 | 2026-11-30 | 93.23 |
+| [OpenChatCut](https://github.com/0xsline/OpenChatCut) | Video editors and production workbenches | Commits within the last 90 days | 3421 | 334 | 2026-11-12 | 81.48 |
+| [OpenFilm](https://github.com/openfilm/openfilm) | Agent video production and automation | Commits within the last 90 days | 9896 | 308 | 2026-11-30 | 89.12 |
+| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | Agent video production and automation | Commits within the last 90 days | 84432 | 262 | 2026-11-16 | 92.13 |
+| [GiveMotion](https://github.com/givemotion/givemotion) | Code-to-video and motion graphics | Commits within the last 90 days | 113 | 255 | 2026-11-27 | 71.75 |
+| [Rea Video](https://github.com/JuneYaooo/rea-video) | Agent video production and automation | Commits within the last 90 days | 14898 | 236 | 2026-11-30 | 89.06 |
+| [Konva](https://github.com/konvajs/konva) | Animation, 3D and coding building blocks | Commits within the last 90 days | 15076 | 219 | 2026-11-25 | 87.45 |
+| [ChrisHKAI Video](https://github.com/ChrisHKAI/ChrisHKAI-Video) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 169 | 211 | 2026-11-30 | 72.98 |
+| [Remocn](https://github.com/Remocn/remocn) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 2036 | 202 | 2026-11-30 | 81.36 |
+| [MakeMyClip Editor](https://github.com/MakeMyClip/editor) | Video editors and production workbenches | Commits within the last 90 days | 60 | 153 | 2026-11-16 | 63.97 |
+| [Lemo Opuscar](https://github.com/lemomo-ai/lemo-opuscar) | Code-to-video and motion graphics | Commits within the last 90 days | 23037 | 151 | 2026-11-26 | 87.07 |
+| [Streamlink](https://github.com/streamlink/streamlink) | Download, capture, transcoding and media CLIs | Commits within the last 90 days | 12016 | 146 | 2026-11-27 | 85.02 |
+| [AI Video Production Editor](https://github.com/LudwigKienle/ai-video-production-editor) | Video editors and production workbenches | Commits within the last 90 days | 199 | 144 | 2026-11-20 | 68.78 |
+| [OpenKatana](https://github.com/rk0neki/OpenKatana) | Video editors and production workbenches | Commits within the last 90 days | 93 | 126 | 2026-11-04 | 61.69 |
+| [AID Studio](https://github.com/shijue-aid/aid-studio) | Video editors and production workbenches | Commits within the last 90 days | 1875 | 114 | 2026-11-27 | 77.17 |
+| [OpenScene](https://github.com/Theorvane/OpenScene) | Video editors and production workbenches | Commits within the last 90 days | 10 | 113 | 2026-11-30 | 59.95 |
+| [Cutline](https://github.com/Aepzie/cutline) | Video editors and production workbenches | Commits within the last 90 days | 1 | 109 | 2026-10-16 | 44.03 |
+| [Huobao Drama](https://github.com/chatfire-AI/huobao-drama) | Video editors and production workbenches | Commits within the last 90 days | 18120 | 94 | 2026-11-21 | 82.27 |
+| [NeonClipping](https://github.com/iamajmeena/neonclipping) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 3116 | 89 | 2026-11-24 | 76.69 |
+| [Manim Community](https://github.com/ManimCommunity/manim) | Code-to-video and motion graphics | Commits within the last 90 days | 43147 | 81 | 2026-11-30 | 86.87 |
+| [ComfyReel](https://github.com/jtydhr88/ComfyReel) | Video editors and production workbenches | Commits within the last 90 days | 125 | 76 | 2026-11-30 | 66.25 |
+| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | Download, capture, transcoding and media CLIs | Commits within the last 90 days | 211780 | 73 | 2026-11-24 | 87.69 |
+| [ScriptCut](https://github.com/FernandoAbishai/ScriptCut) | Video editors and production workbenches | Commits within the last 90 days | 23 | 62 | 2026-11-27 | 58.49 |
+| [OpenReel Video](https://github.com/Augani/openreel-video) | Video editors and production workbenches | Commits within the last 90 days | 6627 | 59 | 2026-11-30 | 78.5 |
+| [Video Shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 23712 | 55 | 2026-11-29 | 82.32 |
+| [Manju Laoli Skill](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 3465 | 53 | 2026-11-26 | 74.7 |
+| [VidBee](https://github.com/nexmoe/VidBee) | Download, capture, transcoding and media CLIs | Commits within the last 90 days | 11235 | 49 | 2026-11-21 | 77.0 |
+| [Two.js](https://github.com/jonobr1/two.js) | Animation, 3D and coding building blocks | Commits within the last 90 days | 8829 | 44 | 2026-11-17 | 74.58 |
+| [Video Autopilot Kit](https://github.com/Hao0321/video-autopilot-kit) | Agent video production and automation | Commits within the last 90 days | 2382 | 33 | 2026-11-13 | 67.49 |
+| [Video Agent Skills](https://github.com/Melvynx/video-agent-skills) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 236 | 29 | 2026-11-30 | 63.06 |
+| [Remotion Agent Skills](https://github.com/remotion-dev/skills) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 8447 | 28 | 2026-11-24 | 73.82 |
+| [WeVisCut](https://github.com/Tencent/WeVisCut) | Agent video production and automation | Commits within the last 90 days | 122 | 25 | 2026-10-30 | 52.7 |
+| [ReelBench Skills](https://github.com/eternityspring/reelbench-skills) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 1268 | 21 | 2026-11-09 | 62.05 |
+| [Video Director](https://github.com/win4r/video-director) | Agent video production and automation | Commits within the last 90 days | 562 | 20 | 2026-11-26 | 63.0 |
+| [Awesome Motion Design Agent Skills](https://github.com/frankxai/awesome-motion-design-agent-skills) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 314 | 20 | 2026-11-28 | 61.54 |
+| [Lanshu AI Presenter Video](https://github.com/cclank/lanshu-create-ai-presenter-video) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 3096 | 17 | 2026-11-26 | 68.25 |
+| [Wallstreet Explainer](https://github.com/HeyChengC/wallstreet-explainer) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 1426 | 16 | 2026-11-20 | 63.56 |
+| [Awesome AI Video for Creators](https://github.com/sasateguh/awesome-ai-video-for-creators) | Benchmarks, research and external indexes | Commits within the last 90 days | 27 | 15 | 2026-11-24 | 50.62 |
+| [LiveTalking](https://github.com/lipku/LiveTalking) | Digital humans, portrait animation and lip sync | Commits within the last 90 days | 11510 | 14 | 2026-11-30 | 72.68 |
+| [Shifty](https://github.com/jeremyckahn/shifty) | Animation, 3D and coding building blocks | Commits within the last 90 days | 1662 | 14 | 2026-11-14 | 62.05 |
+| [SeeCut](https://github.com/YeJe-cpu/SeeCut) | Video editors and production workbenches | Commits within the last 90 days | 501 | 11 | 2026-10-30 | 53.29 |
+| [pixelfx](https://github.com/patch-gg/pixelfx) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 10108 | 10 | 2026-11-12 | 65.97 |
+| [Waoowaoo](https://github.com/waooAI/waoowaoo) | Video editors and production workbenches | Commits within the last 90 days | 15016 | 5 | 2026-09-21 | 54.98 |
+| [AI Filmmaking Camera Control (Seedance 2.5)](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 444 | 5 | 2026-11-07 | 50.72 |
+| [CutCraft Bench](https://github.com/AlibabaResearch/cut-craft-bench) | Benchmarks, research and external indexes | Commits within the last 90 days | 45 | 5 | 2026-09-14 | 33.99 |
+| [Aurora / AgentEdit-Bench](https://github.com/yeates/Aurora) | Benchmarks, research and external indexes | Commits within the last 90 days | 470 | 4 | 2026-11-13 | 51.26 |
+| [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) | ComfyUI and open-source video generation | Commits within the last 90 days | 12849 | 3 | 2026-10-08 | 54.53 |
+| [Ola](https://github.com/franciscop/ola) | Animation, 3D and coding building blocks | Commits within the last 90 days | 1948 | 3 | 2026-10-24 | 50.75 |
+| [Vibe Knowledge](https://github.com/andyhuo520/vibe-knowledge) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 935 | 3 | 2026-10-28 | 48.93 |
+| [SenseNova Code2Video](https://github.com/OpenSenseNova/SenseNova-6.8-Code2Video) | Code-to-video and motion graphics | Commits within the last 90 days | 799 | 3 | 2026-11-26 | 54.89 |
+| [Video Editing Skill](https://github.com/social-media-skills/video-editing-skill) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 17 | 3 | 2026-11-11 | 38.14 |
+| [Video to Shorts Skill](https://github.com/social-media-skills/video-to-shorts-skill) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 4 | 3 | 2026-11-11 | 33.69 |
+| [Awesome AI Video](https://github.com/thoxakihiko/awesome-ai-video) | Benchmarks, research and external indexes | Commits within the last 90 days | 3 | 3 | 2026-09-27 | 24.93 |
+| [Video Use](https://github.com/browser-use/video-use) | Agent video production and automation | Commits within the last 90 days | 31752 | 2 | 2026-10-08 | 56.14 |
+| [Wan2.2](https://github.com/Wan-Video/Wan2.2) | ComfyUI and open-source video generation | Commits within the last 90 days | 19046 | 2 | 2026-09-21 | 51.88 |
+| [LTX-Video](https://github.com/Lightricks/LTX-Video) | ComfyUI and open-source video generation | Commits within the last 90 days | 11542 | 2 | 2026-11-02 | 57.06 |
+| [MuseTalk](https://github.com/TMElyralab/MuseTalk) | Digital humans, portrait animation and lip sync | Commits within the last 90 days | 7090 | 2 | 2026-11-30 | 61.97 |
+| [Claude Animated Shorts](https://github.com/mromidev/claude-animated-shorts) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 5648 | 2 | 2026-11-01 | 54.26 |
+| [Mochi](https://github.com/genmoai/mochi) | ComfyUI and open-source video generation | Commits within the last 90 days | 3769 | 2 | 2026-10-22 | 51.09 |
+| [HyperFrames Motion Library](https://github.com/nutllwhy/hyperframes-motion-library) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 345 | 2 | 2026-10-28 | 43.86 |
+| [Awesome Video Editing](https://github.com/devanasolver/awesome-video-editing) | Benchmarks, research and external indexes | Commits within the last 90 days | 6 | 2 | 2026-10-17 | 28.33 |
+| [Manim](https://github.com/3b1b/manim) | Code-to-video and motion graphics | Commits within the last 90 days | 97113 | 1 | 2026-09-09 | 53.87 |
+| [Moyin Creator](https://github.com/MemeCalculate/moyin-creator) | Video editors and production workbenches | Commits within the last 90 days | 4896 | 1 | 2026-11-30 | 58.39 |
+| [Vox Director](https://github.com/alisa0808/vox-director) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 3303 | 1 | 2026-10-05 | 45.5 |
+| [Anime.js](https://github.com/juliangarnier/anime) | Animation, 3D and coding building blocks | No commits for 91–365 days | 75276 | 0 | 2026-08-09 | 46.15 |
+| [cobalt](https://github.com/imputnet/cobalt) | Download, capture, transcoding and media CLIs | No commits for 91–365 days | 47651 | 0 | 2026-04-06 | 39.2 |
 | [Lux](https://github.com/iawia002/lux) | Download, capture, transcoding and media CLIs | No commits for 91–365 days | 31862 | 0 | 2025-12-29 | 36.62 |
-| [Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video) | Knowledge shorts, clipping and explainers | No commits for 91–365 days | 30631 | 0 | 2026-06-14 | 39.72 |
-| [Open-Sora](https://github.com/hpcaitech/Open-Sora) | ComfyUI and open-source video generation | No commits for 91–365 days | 29966 | 0 | 2026-04-09 | 37.64 |
-| [Motion Canvas](https://github.com/motion-canvas/motion-canvas) | Code-to-video and motion graphics | No commits for 91–365 days | 20589 | 0 | 2026-07-02 | 39.2 |
+| [Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video) | Knowledge shorts, clipping and explainers | No commits for 91–365 days | 30632 | 0 | 2026-06-14 | 39.71 |
+| [Open-Sora](https://github.com/hpcaitech/Open-Sora) | ComfyUI and open-source video generation | No commits for 91–365 days | 29967 | 0 | 2026-04-09 | 37.64 |
+| [Motion Canvas](https://github.com/motion-canvas/motion-canvas) | Code-to-video and motion graphics | No commits for 91–365 days | 20591 | 0 | 2026-07-02 | 39.2 |
 | [LivePortrait](https://github.com/KlingAIResearch/LivePortrait) | Digital humans, portrait animation and lip sync | No commits for 91–365 days | 19627 | 0 | 2026-06-01 | 37.66 |
-| [GSAP Skills](https://github.com/greensock/gsap-skills) | Agent Skills, MCP and editing tools | No commits for 91–365 days | 19316 | 0 | 2026-04-21 | 36.4 |
+| [GSAP Skills](https://github.com/greensock/gsap-skills) | Agent Skills, MCP and editing tools | No commits for 91–365 days | 19320 | 0 | 2026-04-21 | 36.4 |
 | [Narrator AI CLI Skill](https://github.com/NarratorAI-Studio/narrator-ai-cli-skill) | Agent Skills, MCP and editing tools | No commits for 91–365 days | 3365 | 0 | 2026-07-05 | 33.05 |
 | [Proton](https://github.com/drawcall/Proton) | Animation, 3D and coding building blocks | No commits for 91–365 days | 2588 | 0 | 2026-03-06 | 28.56 |
 | [HunyuanVideo-I2V](https://github.com/Tencent-Hunyuan/HunyuanVideo-I2V) | ComfyUI and open-source video generation | No commits for 91–365 days | 1857 | 0 | 2026-04-07 | 27.94 |
-| [Bernini](https://github.com/bytedance/Bernini) | ComfyUI and open-source video generation | No commits for 91–365 days | 1374 | 0 | 2026-08-13 | 32.56 |
+| [Bernini](https://github.com/bytedance/Bernini) | ComfyUI and open-source video generation | No commits for 91–365 days | 1374 | 0 | 2026-08-13 | 32.55 |
 | [VEFX-Bench](https://github.com/Visko-Platform/VEFX-Bench) | Benchmarks, research and external indexes | No commits for 91–365 days | 177 | 0 | 2026-05-16 | 20.78 |
-| [OpenClip Agent Skills](https://github.com/OpenClip-App/agent-skills) | Agent Skills, MCP and editing tools | No commits for 91–365 days | 4 | 0 | 2026-08-07 | 12.56 |
+| [OpenClip Agent Skills](https://github.com/OpenClip-App/agent-skills) | Agent Skills, MCP and editing tools | No commits for 91–365 days | 4 | 0 | 2026-08-07 | 12.55 |
 | [Atlas Explainer](https://github.com/AtlasCloudAI/atlas-explainer) | Knowledge shorts, clipping and explainers | No commits for 91–365 days | 3 | 0 | 2026-07-10 | 9.91 |
 | [MCP Video Editing](https://github.com/mfortne/mcp-video-editing) | Agent Skills, MCP and editing tools | No commits for 91–365 days | 2 | 0 | 2026-06-04 | 7.25 |
 | [you-get](https://github.com/soimort/you-get) | Download, capture, transcoding and media CLIs | No commits for over 365 days | 56845 | 0 | 2025-04-27 | 38.08 |
 | [Lottie Web](https://github.com/airbnb/lottie-web) | Animation, 3D and coding building blocks | No commits for over 365 days | 32723 | 0 | 2024-11-19 | 36.13 |
 | [SadTalker](https://github.com/OpenTalker/SadTalker) | Digital humans, portrait animation and lip sync | No commits for over 365 days | 14232 | 0 | 2023-10-10 | 33.23 |
-| [Wav2Lip](https://github.com/Rudrabha/Wav2Lip) | Digital humans, portrait animation and lip sync | No commits for over 365 days | 13296 | 0 | 2025-06-22 | 33.06 |
+| [Wav2Lip](https://github.com/Rudrabha/Wav2Lip) | Digital humans, portrait animation and lip sync | No commits for over 365 days | 13297 | 0 | 2025-06-22 | 33.06 |
 | [CogVideo / CogVideoX](https://github.com/zai-org/CogVideo) | ComfyUI and open-source video generation | No commits for over 365 days | 13237 | 0 | 2025-11-04 | 33.3 |
 | [TweenJS](https://github.com/CreateJS/TweenJS) | Animation, 3D and coding building blocks | No commits for over 365 days | 3629 | 0 | 2021-03-27 | 28.48 |
 | [LUME](https://github.com/lume/lume) | Animation, 3D and coding building blocks | No commits for over 365 days | 1628 | 0 | 2025-10-14 | 25.95 |
 | [gifenc](https://github.com/mattdesl/gifenc) | Animation, 3D and coding building blocks | No commits for over 365 days | 431 | 0 | 2024-09-19 | 21.09 |
 | [EditVerse](https://github.com/adobe-research/EditVerse) | Benchmarks, research and external indexes | No commits for over 365 days | 140 | 0 | 2025-10-09 | 17.44 |
 | [Video-Bench](https://github.com/Video-Bench/Video-Bench) | Benchmarks, research and external indexes | No commits for over 365 days | 82 | 0 | 2025-06-09 | 15.42 |
-| [Palmier Pro](https://github.com/palmier-io/palmier-pro) | Historical and restricted versions | Archived / historical | 14825 | 9 | 2026-11-26 | 70.16 |
+| [Palmier Pro](https://github.com/palmier-io/palmier-pro) | Historical and restricted versions | Archived / historical | 14825 | 9 | 2026-11-26 | 70.14 |
 
 ## Most recent default-branch commit priority
 
 | Project | Category | Maintenance tier | Stars | 90-day commits | Last commit (UTC) | Maintenance score |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Remotion](https://github.com/remotion-dev/remotion) | Code-to-video and motion graphics | Commits within the last 90 days | 76711 | 6766 | 2026-11-30 | 99.08 |
-| [Manim Community](https://github.com/ManimCommunity/manim) | Code-to-video and motion graphics | Commits within the last 90 days | 43146 | 81 | 2026-11-30 | 86.89 |
-| [Remocn](https://github.com/Remocn/remocn) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 2035 | 202 | 2026-11-30 | 81.38 |
-| [Blender](https://github.com/blender/blender) | Animation, 3D and coding building blocks | Commits within the last 90 days | 22825 | 3327 | 2026-11-30 | 94.86 |
-| [three.js](https://github.com/mrdoob/three.js) | Animation, 3D and coding building blocks | Commits within the last 90 days | 119839 | 888 | 2026-11-30 | 99.99 |
-| [MuseTalk](https://github.com/TMElyralab/MuseTalk) | Digital humans, portrait animation and lip sync | Commits within the last 90 days | 7087 | 2 | 2026-11-30 | 61.98 |
-| [Concat](https://github.com/jub0t/Concat) | Video editors and production workbenches | Commits within the last 90 days | 23476 | 1634 | 2026-11-30 | 94.96 |
-| [ChrisHKAI Video](https://github.com/ChrisHKAI/ChrisHKAI-Video) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 169 | 211 | 2026-11-30 | 72.99 |
-| [OpenDirector](https://github.com/ThinkFlowLab/OpenDirector) | Video editors and production workbenches | Commits within the last 90 days | 493 | 391 | 2026-11-30 | 80.16 |
-| [Babylon.js](https://github.com/BabylonJS/Babylon.js) | Animation, 3D and coding building blocks | Commits within the last 90 days | 26543 | 342 | 2026-11-30 | 93.25 |
-| [OpenMotion](https://github.com/nexu-io/openmotion) | Agent video production and automation | Commits within the last 90 days | 17727 | 865 | 2026-11-30 | 93.98 |
-| [HyperFrames](https://github.com/heygen-com/hyperframes) | Code-to-video and motion graphics | Commits within the last 90 days | 92997 | 4249 | 2026-11-30 | 99.73 |
-| [Moyin Creator](https://github.com/MemeCalculate/moyin-creator) | Video editors and production workbenches | Commits within the last 90 days | 4896 | 1 | 2026-11-30 | 58.4 |
-| [OpenScene](https://github.com/Theorvane/OpenScene) | Video editors and production workbenches | Commits within the last 90 days | 10 | 113 | 2026-11-30 | 59.97 |
-| [LiveTalking](https://github.com/lipku/LiveTalking) | Digital humans, portrait animation and lip sync | Commits within the last 90 days | 11508 | 14 | 2026-11-30 | 72.7 |
-| [FFmpeg](https://github.com/FFmpeg/FFmpeg) | Download, capture, transcoding and media CLIs | Commits within the last 90 days | 68481 | 3033 | 2026-11-30 | 98.64 |
-| [FFmpeg Skill](https://github.com/kajisho5/ffmpeg-skill) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 12839 | 1090 | 2026-11-30 | 92.82 |
-| [Editroom](https://github.com/robbietilton/Editroom) | Video editors and production workbenches | Commits within the last 90 days | 1227 | 489 | 2026-11-30 | 84.52 |
-| [Video Agent Skills](https://github.com/Melvynx/video-agent-skills) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 236 | 29 | 2026-11-30 | 63.07 |
-| [ComfyReel](https://github.com/jtydhr88/ComfyReel) | Video editors and production workbenches | Commits within the last 90 days | 119 | 73 | 2026-11-30 | 65.78 |
-| [raea](https://github.com/shinyobjectz/raea) | Code-to-video and motion graphics | Commits within the last 90 days | 5518 | 1631 | 2026-11-30 | 89.84 |
-| [Rea Video](https://github.com/JuneYaooo/rea-video) | Agent video production and automation | Commits within the last 90 days | 14871 | 236 | 2026-11-30 | 89.07 |
-| [OpenReel Video](https://github.com/Augani/openreel-video) | Video editors and production workbenches | Commits within the last 90 days | 6625 | 59 | 2026-11-30 | 78.51 |
-| [OpenFilm](https://github.com/openfilm/openfilm) | Agent video production and automation | Commits within the last 90 days | 9893 | 308 | 2026-11-30 | 89.13 |
-| [CutVoke](https://github.com/frankShan001/CutVoke) | Video editors and production workbenches | Commits within the last 90 days | 55 | 565 | 2026-11-30 | 73.87 |
-| [Agent Video Toolkit](https://github.com/digitalsamba/agent-video-toolkit) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 2851 | 543 | 2026-11-29 | 87.5 |
-| [CozyClay](https://github.com/HaD0Yun/CozyClay) | Video editors and production workbenches | Commits within the last 90 days | 1863 | 2167 | 2026-11-29 | 85.99 |
-| [Clypra](https://github.com/AIEraDev/Clypra) | Video editors and production workbenches | Commits within the last 90 days | 3394 | 1497 | 2026-11-29 | 87.95 |
-| [Video Shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 23696 | 56 | 2026-11-29 | 82.43 |
-| [VRGameDevGirl AI Video Builder](https://github.com/vrgamegirl19/comfyui-vrgamedevgirl) | ComfyUI and open-source video generation | Commits within the last 90 days | 913 | 659 | 2026-11-28 | 83.29 |
-| [Downvid](https://github.com/Downvid/downvid) | Download, capture, transcoding and media CLIs | Commits within the last 90 days | 1709 | 349 | 2026-11-28 | 83.29 |
-| [Awesome Motion Design Agent Skills](https://github.com/frankxai/awesome-motion-design-agent-skills) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 314 | 20 | 2026-11-28 | 61.56 |
-| [Jellyfish](https://github.com/Forget-C/Jellyfish) | Video editors and production workbenches | Commits within the last 90 days | 7470 | 1955 | 2026-11-28 | 90.4 |
-| [Streamlink](https://github.com/streamlink/streamlink) | Download, capture, transcoding and media CLIs | Commits within the last 90 days | 12015 | 146 | 2026-11-27 | 85.03 |
-| [AID Studio](https://github.com/shijue-aid/aid-studio) | Video editors and production workbenches | Commits within the last 90 days | 1875 | 114 | 2026-11-27 | 77.19 |
-| [ScriptCut](https://github.com/FernandoAbishai/ScriptCut) | Video editors and production workbenches | Commits within the last 90 days | 23 | 62 | 2026-11-27 | 58.5 |
-| [GiveMotion](https://github.com/givemotion/givemotion) | Code-to-video and motion graphics | Commits within the last 90 days | 113 | 255 | 2026-11-27 | 71.76 |
-| [Lanshu AI Presenter Video](https://github.com/cclank/lanshu-create-ai-presenter-video) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 3095 | 17 | 2026-11-26 | 68.26 |
-| [Godot](https://github.com/godotengine/godot) | Animation, 3D and coding building blocks | Commits within the last 90 days | 121206 | 1815 | 2026-11-26 | 99.06 |
-| [Clipmint](https://github.com/kleZ799/clipmint) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 76 | 587 | 2026-11-26 | 74.1 |
-| [Motion](https://github.com/motiondivision/motion) | Animation, 3D and coding building blocks | Commits within the last 90 days | 35850 | 1395 | 2026-11-26 | 95.4 |
-| [Manju Laoli Skill](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 3458 | 53 | 2026-11-26 | 74.71 |
-| [Lemo Opuscar](https://github.com/lemomo-ai/lemo-opuscar) | Code-to-video and motion graphics | Commits within the last 90 days | 23018 | 151 | 2026-11-26 | 87.09 |
-| [SenseNova Code2Video](https://github.com/OpenSenseNova/SenseNova-6.8-Code2Video) | Code-to-video and motion graphics | Commits within the last 90 days | 798 | 3 | 2026-11-26 | 54.91 |
-| [Video Director](https://github.com/win4r/video-director) | Agent video production and automation | Commits within the last 90 days | 562 | 20 | 2026-11-26 | 63.02 |
-| [Konva](https://github.com/konvajs/konva) | Animation, 3D and coding building blocks | Commits within the last 90 days | 15076 | 219 | 2026-11-25 | 87.47 |
-| [Kinocut](https://github.com/KyaniteLabs/kinocut) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 291 | 680 | 2026-11-25 | 78.33 |
-| [Hypit](https://github.com/hypit-ai/hypit) | Agent video production and automation | Commits within the last 90 days | 31923 | 616 | 2026-11-25 | 94.64 |
-| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | Download, capture, transcoding and media CLIs | Commits within the last 90 days | 211759 | 73 | 2026-11-24 | 87.7 |
-| [Remotion Agent Skills](https://github.com/remotion-dev/skills) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 8444 | 28 | 2026-11-24 | 73.83 |
-| [Awesome AI Video for Creators](https://github.com/sasateguh/awesome-ai-video-for-creators) | Benchmarks, research and external indexes | Commits within the last 90 days | 27 | 15 | 2026-11-24 | 50.64 |
-| [NeonClipping](https://github.com/iamajmeena/neonclipping) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 3113 | 89 | 2026-11-24 | 76.7 |
-| [Huobao Drama](https://github.com/chatfire-AI/huobao-drama) | Video editors and production workbenches | Commits within the last 90 days | 18119 | 94 | 2026-11-21 | 82.29 |
-| [VidBee](https://github.com/nexmoe/VidBee) | Download, capture, transcoding and media CLIs | Commits within the last 90 days | 11235 | 49 | 2026-11-21 | 77.01 |
-| [Wallstreet Explainer](https://github.com/HeyChengC/wallstreet-explainer) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 1425 | 16 | 2026-11-20 | 63.58 |
-| [AI Video Production Editor](https://github.com/LudwigKienle/ai-video-production-editor) | Video editors and production workbenches | Commits within the last 90 days | 199 | 144 | 2026-11-20 | 68.79 |
-| [Two.js](https://github.com/jonobr1/two.js) | Animation, 3D and coding building blocks | Commits within the last 90 days | 8829 | 44 | 2026-11-17 | 74.59 |
-| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | Agent video production and automation | Commits within the last 90 days | 84414 | 262 | 2026-11-16 | 92.15 |
-| [MakeMyClip Editor](https://github.com/MakeMyClip/editor) | Video editors and production workbenches | Commits within the last 90 days | 60 | 153 | 2026-11-16 | 63.98 |
-| [Shifty](https://github.com/jeremyckahn/shifty) | Animation, 3D and coding building blocks | Commits within the last 90 days | 1662 | 14 | 2026-11-14 | 62.06 |
-| [Aurora / AgentEdit-Bench](https://github.com/yeates/Aurora) | Benchmarks, research and external indexes | Commits within the last 90 days | 470 | 4 | 2026-11-13 | 51.27 |
-| [Video Autopilot Kit](https://github.com/Hao0321/video-autopilot-kit) | Agent video production and automation | Commits within the last 90 days | 2382 | 33 | 2026-11-13 | 67.5 |
-| [OpenChatCut](https://github.com/0xsline/OpenChatCut) | Video editors and production workbenches | Commits within the last 90 days | 3420 | 334 | 2026-11-12 | 81.49 |
-| [pixelfx](https://github.com/patch-gg/pixelfx) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 10088 | 10 | 2026-11-12 | 65.98 |
-| [Video to Shorts Skill](https://github.com/social-media-skills/video-to-shorts-skill) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 4 | 3 | 2026-11-11 | 33.7 |
-| [Video Editing Skill](https://github.com/social-media-skills/video-editing-skill) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 17 | 3 | 2026-11-11 | 38.15 |
-| [ReelBench Skills](https://github.com/eternityspring/reelbench-skills) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 1268 | 21 | 2026-11-09 | 62.07 |
-| [AI Filmmaking Camera Control (Seedance 2.5)](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 444 | 5 | 2026-11-07 | 50.74 |
-| [OpenKatana](https://github.com/rk0neki/OpenKatana) | Video editors and production workbenches | Commits within the last 90 days | 93 | 126 | 2026-11-04 | 61.7 |
-| [LTX-Video](https://github.com/Lightricks/LTX-Video) | ComfyUI and open-source video generation | Commits within the last 90 days | 11541 | 2 | 2026-11-02 | 57.07 |
-| [Claude Animated Shorts](https://github.com/mromidev/claude-animated-shorts) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 5640 | 2 | 2026-11-01 | 54.27 |
-| [SeeCut](https://github.com/YeJe-cpu/SeeCut) | Video editors and production workbenches | Commits within the last 90 days | 501 | 11 | 2026-10-30 | 53.3 |
-| [WeVisCut](https://github.com/Tencent/WeVisCut) | Agent video production and automation | Commits within the last 90 days | 122 | 25 | 2026-10-30 | 52.71 |
-| [HyperFrames Motion Library](https://github.com/nutllwhy/hyperframes-motion-library) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 345 | 2 | 2026-10-28 | 43.87 |
-| [Vibe Knowledge](https://github.com/andyhuo520/vibe-knowledge) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 933 | 3 | 2026-10-28 | 48.93 |
-| [Ola](https://github.com/franciscop/ola) | Animation, 3D and coding building blocks | Commits within the last 90 days | 1948 | 3 | 2026-10-24 | 50.76 |
-| [Mochi](https://github.com/genmoai/mochi) | ComfyUI and open-source video generation | Commits within the last 90 days | 3769 | 2 | 2026-10-22 | 51.1 |
-| [Awesome Video Editing](https://github.com/devanasolver/awesome-video-editing) | Benchmarks, research and external indexes | Commits within the last 90 days | 6 | 2 | 2026-10-17 | 28.34 |
-| [Cutline](https://github.com/Aepzie/cutline) | Video editors and production workbenches | Commits within the last 90 days | 1 | 109 | 2026-10-16 | 44.04 |
-| [Video Use](https://github.com/browser-use/video-use) | Agent video production and automation | Commits within the last 90 days | 31750 | 2 | 2026-10-08 | 56.15 |
-| [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) | ComfyUI and open-source video generation | Commits within the last 90 days | 12849 | 3 | 2026-10-08 | 54.54 |
-| [Vox Director](https://github.com/alisa0808/vox-director) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 3302 | 1 | 2026-10-05 | 45.51 |
-| [Awesome AI Video](https://github.com/thoxakihiko/awesome-ai-video) | Benchmarks, research and external indexes | Commits within the last 90 days | 3 | 3 | 2026-09-27 | 24.94 |
-| [Waoowaoo](https://github.com/waooAI/waoowaoo) | Video editors and production workbenches | Commits within the last 90 days | 15016 | 6 | 2026-09-21 | 55.85 |
-| [Wan2.2](https://github.com/Wan-Video/Wan2.2) | ComfyUI and open-source video generation | Commits within the last 90 days | 19045 | 2 | 2026-09-21 | 51.89 |
-| [CutCraft Bench](https://github.com/AlibabaResearch/cut-craft-bench) | Benchmarks, research and external indexes | Commits within the last 90 days | 45 | 5 | 2026-09-14 | 34.0 |
-| [Manim](https://github.com/3b1b/manim) | Code-to-video and motion graphics | Commits within the last 90 days | 97113 | 1 | 2026-09-09 | 53.88 |
-| [Bernini](https://github.com/bytedance/Bernini) | ComfyUI and open-source video generation | No commits for 91–365 days | 1374 | 0 | 2026-08-13 | 32.56 |
-| [Anime.js](https://github.com/juliangarnier/anime) | Animation, 3D and coding building blocks | No commits for 91–365 days | 75276 | 0 | 2026-08-09 | 46.16 |
-| [OpenClip Agent Skills](https://github.com/OpenClip-App/agent-skills) | Agent Skills, MCP and editing tools | No commits for 91–365 days | 4 | 0 | 2026-08-07 | 12.56 |
+| [Blender](https://github.com/blender/blender) | Animation, 3D and coding building blocks | Commits within the last 90 days | 22827 | 3328 | 2026-11-30 | 94.87 |
+| [Hypit](https://github.com/hypit-ai/hypit) | Agent video production and automation | Commits within the last 90 days | 31929 | 611 | 2026-11-30 | 96.03 |
+| [Remotion](https://github.com/remotion-dev/remotion) | Code-to-video and motion graphics | Commits within the last 90 days | 76725 | 6762 | 2026-11-30 | 99.07 |
+| [HyperFrames](https://github.com/heygen-com/hyperframes) | Code-to-video and motion graphics | Commits within the last 90 days | 93027 | 4252 | 2026-11-30 | 99.74 |
+| [ComfyReel](https://github.com/jtydhr88/ComfyReel) | Video editors and production workbenches | Commits within the last 90 days | 125 | 76 | 2026-11-30 | 66.25 |
+| [Concat](https://github.com/jub0t/Concat) | Video editors and production workbenches | Commits within the last 90 days | 23495 | 1640 | 2026-11-30 | 94.96 |
+| [three.js](https://github.com/mrdoob/three.js) | Animation, 3D and coding building blocks | Commits within the last 90 days | 119841 | 889 | 2026-11-30 | 99.99 |
+| [Manim Community](https://github.com/ManimCommunity/manim) | Code-to-video and motion graphics | Commits within the last 90 days | 43147 | 81 | 2026-11-30 | 86.87 |
+| [Remocn](https://github.com/Remocn/remocn) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 2036 | 202 | 2026-11-30 | 81.36 |
+| [MuseTalk](https://github.com/TMElyralab/MuseTalk) | Digital humans, portrait animation and lip sync | Commits within the last 90 days | 7090 | 2 | 2026-11-30 | 61.97 |
+| [ChrisHKAI Video](https://github.com/ChrisHKAI/ChrisHKAI-Video) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 169 | 211 | 2026-11-30 | 72.98 |
+| [OpenDirector](https://github.com/ThinkFlowLab/OpenDirector) | Video editors and production workbenches | Commits within the last 90 days | 493 | 391 | 2026-11-30 | 80.14 |
+| [Babylon.js](https://github.com/BabylonJS/Babylon.js) | Animation, 3D and coding building blocks | Commits within the last 90 days | 26542 | 342 | 2026-11-30 | 93.23 |
+| [OpenMotion](https://github.com/nexu-io/openmotion) | Agent video production and automation | Commits within the last 90 days | 17746 | 865 | 2026-11-30 | 93.97 |
+| [Moyin Creator](https://github.com/MemeCalculate/moyin-creator) | Video editors and production workbenches | Commits within the last 90 days | 4896 | 1 | 2026-11-30 | 58.39 |
+| [OpenScene](https://github.com/Theorvane/OpenScene) | Video editors and production workbenches | Commits within the last 90 days | 10 | 113 | 2026-11-30 | 59.95 |
+| [LiveTalking](https://github.com/lipku/LiveTalking) | Digital humans, portrait animation and lip sync | Commits within the last 90 days | 11510 | 14 | 2026-11-30 | 72.68 |
+| [FFmpeg](https://github.com/FFmpeg/FFmpeg) | Download, capture, transcoding and media CLIs | Commits within the last 90 days | 68487 | 3022 | 2026-11-30 | 98.62 |
+| [FFmpeg Skill](https://github.com/kajisho5/ffmpeg-skill) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 12854 | 1090 | 2026-11-30 | 92.81 |
+| [Editroom](https://github.com/robbietilton/Editroom) | Video editors and production workbenches | Commits within the last 90 days | 1228 | 489 | 2026-11-30 | 84.5 |
+| [Video Agent Skills](https://github.com/Melvynx/video-agent-skills) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 236 | 29 | 2026-11-30 | 63.06 |
+| [raea](https://github.com/shinyobjectz/raea) | Code-to-video and motion graphics | Commits within the last 90 days | 5522 | 1631 | 2026-11-30 | 89.83 |
+| [Rea Video](https://github.com/JuneYaooo/rea-video) | Agent video production and automation | Commits within the last 90 days | 14898 | 236 | 2026-11-30 | 89.06 |
+| [OpenReel Video](https://github.com/Augani/openreel-video) | Video editors and production workbenches | Commits within the last 90 days | 6627 | 59 | 2026-11-30 | 78.5 |
+| [OpenFilm](https://github.com/openfilm/openfilm) | Agent video production and automation | Commits within the last 90 days | 9896 | 308 | 2026-11-30 | 89.12 |
+| [CutVoke](https://github.com/frankShan001/CutVoke) | Video editors and production workbenches | Commits within the last 90 days | 55 | 565 | 2026-11-30 | 73.86 |
+| [Agent Video Toolkit](https://github.com/digitalsamba/agent-video-toolkit) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 2854 | 543 | 2026-11-29 | 87.49 |
+| [CozyClay](https://github.com/HaD0Yun/CozyClay) | Video editors and production workbenches | Commits within the last 90 days | 1864 | 2154 | 2026-11-29 | 85.97 |
+| [Clypra](https://github.com/AIEraDev/Clypra) | Video editors and production workbenches | Commits within the last 90 days | 3394 | 1485 | 2026-11-29 | 87.94 |
+| [Video Shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 23712 | 55 | 2026-11-29 | 82.32 |
+| [VRGameDevGirl AI Video Builder](https://github.com/vrgamegirl19/comfyui-vrgamedevgirl) | ComfyUI and open-source video generation | Commits within the last 90 days | 913 | 659 | 2026-11-28 | 83.27 |
+| [Downvid](https://github.com/Downvid/downvid) | Download, capture, transcoding and media CLIs | Commits within the last 90 days | 1709 | 349 | 2026-11-28 | 83.27 |
+| [Awesome Motion Design Agent Skills](https://github.com/frankxai/awesome-motion-design-agent-skills) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 314 | 20 | 2026-11-28 | 61.54 |
+| [Jellyfish](https://github.com/Forget-C/Jellyfish) | Video editors and production workbenches | Commits within the last 90 days | 7470 | 1955 | 2026-11-28 | 90.39 |
+| [Streamlink](https://github.com/streamlink/streamlink) | Download, capture, transcoding and media CLIs | Commits within the last 90 days | 12016 | 146 | 2026-11-27 | 85.02 |
+| [AID Studio](https://github.com/shijue-aid/aid-studio) | Video editors and production workbenches | Commits within the last 90 days | 1875 | 114 | 2026-11-27 | 77.17 |
+| [ScriptCut](https://github.com/FernandoAbishai/ScriptCut) | Video editors and production workbenches | Commits within the last 90 days | 23 | 62 | 2026-11-27 | 58.49 |
+| [GiveMotion](https://github.com/givemotion/givemotion) | Code-to-video and motion graphics | Commits within the last 90 days | 113 | 255 | 2026-11-27 | 71.75 |
+| [Lanshu AI Presenter Video](https://github.com/cclank/lanshu-create-ai-presenter-video) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 3096 | 17 | 2026-11-26 | 68.25 |
+| [Godot](https://github.com/godotengine/godot) | Animation, 3D and coding building blocks | Commits within the last 90 days | 121206 | 1815 | 2026-11-26 | 99.04 |
+| [Clipmint](https://github.com/kleZ799/clipmint) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 76 | 570 | 2026-11-26 | 74.08 |
+| [Motion](https://github.com/motiondivision/motion) | Animation, 3D and coding building blocks | Commits within the last 90 days | 35856 | 1393 | 2026-11-26 | 95.39 |
+| [Manju Laoli Skill](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 3465 | 53 | 2026-11-26 | 74.7 |
+| [Lemo Opuscar](https://github.com/lemomo-ai/lemo-opuscar) | Code-to-video and motion graphics | Commits within the last 90 days | 23037 | 151 | 2026-11-26 | 87.07 |
+| [SenseNova Code2Video](https://github.com/OpenSenseNova/SenseNova-6.8-Code2Video) | Code-to-video and motion graphics | Commits within the last 90 days | 799 | 3 | 2026-11-26 | 54.89 |
+| [Video Director](https://github.com/win4r/video-director) | Agent video production and automation | Commits within the last 90 days | 562 | 20 | 2026-11-26 | 63.0 |
+| [Konva](https://github.com/konvajs/konva) | Animation, 3D and coding building blocks | Commits within the last 90 days | 15076 | 219 | 2026-11-25 | 87.45 |
+| [Kinocut](https://github.com/KyaniteLabs/kinocut) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 291 | 678 | 2026-11-25 | 78.31 |
+| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | Download, capture, transcoding and media CLIs | Commits within the last 90 days | 211780 | 73 | 2026-11-24 | 87.69 |
+| [Remotion Agent Skills](https://github.com/remotion-dev/skills) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 8447 | 28 | 2026-11-24 | 73.82 |
+| [Awesome AI Video for Creators](https://github.com/sasateguh/awesome-ai-video-for-creators) | Benchmarks, research and external indexes | Commits within the last 90 days | 27 | 15 | 2026-11-24 | 50.62 |
+| [NeonClipping](https://github.com/iamajmeena/neonclipping) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 3116 | 89 | 2026-11-24 | 76.69 |
+| [Huobao Drama](https://github.com/chatfire-AI/huobao-drama) | Video editors and production workbenches | Commits within the last 90 days | 18120 | 94 | 2026-11-21 | 82.27 |
+| [VidBee](https://github.com/nexmoe/VidBee) | Download, capture, transcoding and media CLIs | Commits within the last 90 days | 11235 | 49 | 2026-11-21 | 77.0 |
+| [Wallstreet Explainer](https://github.com/HeyChengC/wallstreet-explainer) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 1426 | 16 | 2026-11-20 | 63.56 |
+| [AI Video Production Editor](https://github.com/LudwigKienle/ai-video-production-editor) | Video editors and production workbenches | Commits within the last 90 days | 199 | 144 | 2026-11-20 | 68.78 |
+| [Two.js](https://github.com/jonobr1/two.js) | Animation, 3D and coding building blocks | Commits within the last 90 days | 8829 | 44 | 2026-11-17 | 74.58 |
+| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | Agent video production and automation | Commits within the last 90 days | 84432 | 262 | 2026-11-16 | 92.13 |
+| [MakeMyClip Editor](https://github.com/MakeMyClip/editor) | Video editors and production workbenches | Commits within the last 90 days | 60 | 153 | 2026-11-16 | 63.97 |
+| [Shifty](https://github.com/jeremyckahn/shifty) | Animation, 3D and coding building blocks | Commits within the last 90 days | 1662 | 14 | 2026-11-14 | 62.05 |
+| [Aurora / AgentEdit-Bench](https://github.com/yeates/Aurora) | Benchmarks, research and external indexes | Commits within the last 90 days | 470 | 4 | 2026-11-13 | 51.26 |
+| [Video Autopilot Kit](https://github.com/Hao0321/video-autopilot-kit) | Agent video production and automation | Commits within the last 90 days | 2382 | 33 | 2026-11-13 | 67.49 |
+| [OpenChatCut](https://github.com/0xsline/OpenChatCut) | Video editors and production workbenches | Commits within the last 90 days | 3421 | 334 | 2026-11-12 | 81.48 |
+| [pixelfx](https://github.com/patch-gg/pixelfx) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 10108 | 10 | 2026-11-12 | 65.97 |
+| [Video to Shorts Skill](https://github.com/social-media-skills/video-to-shorts-skill) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 4 | 3 | 2026-11-11 | 33.69 |
+| [Video Editing Skill](https://github.com/social-media-skills/video-editing-skill) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 17 | 3 | 2026-11-11 | 38.14 |
+| [ReelBench Skills](https://github.com/eternityspring/reelbench-skills) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 1268 | 21 | 2026-11-09 | 62.05 |
+| [AI Filmmaking Camera Control (Seedance 2.5)](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 444 | 5 | 2026-11-07 | 50.72 |
+| [OpenKatana](https://github.com/rk0neki/OpenKatana) | Video editors and production workbenches | Commits within the last 90 days | 93 | 126 | 2026-11-04 | 61.69 |
+| [LTX-Video](https://github.com/Lightricks/LTX-Video) | ComfyUI and open-source video generation | Commits within the last 90 days | 11542 | 2 | 2026-11-02 | 57.06 |
+| [Claude Animated Shorts](https://github.com/mromidev/claude-animated-shorts) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 5648 | 2 | 2026-11-01 | 54.26 |
+| [SeeCut](https://github.com/YeJe-cpu/SeeCut) | Video editors and production workbenches | Commits within the last 90 days | 501 | 11 | 2026-10-30 | 53.29 |
+| [WeVisCut](https://github.com/Tencent/WeVisCut) | Agent video production and automation | Commits within the last 90 days | 122 | 25 | 2026-10-30 | 52.7 |
+| [HyperFrames Motion Library](https://github.com/nutllwhy/hyperframes-motion-library) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 345 | 2 | 2026-10-28 | 43.86 |
+| [Vibe Knowledge](https://github.com/andyhuo520/vibe-knowledge) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 935 | 3 | 2026-10-28 | 48.93 |
+| [Ola](https://github.com/franciscop/ola) | Animation, 3D and coding building blocks | Commits within the last 90 days | 1948 | 3 | 2026-10-24 | 50.75 |
+| [Mochi](https://github.com/genmoai/mochi) | ComfyUI and open-source video generation | Commits within the last 90 days | 3769 | 2 | 2026-10-22 | 51.09 |
+| [Awesome Video Editing](https://github.com/devanasolver/awesome-video-editing) | Benchmarks, research and external indexes | Commits within the last 90 days | 6 | 2 | 2026-10-17 | 28.33 |
+| [Cutline](https://github.com/Aepzie/cutline) | Video editors and production workbenches | Commits within the last 90 days | 1 | 109 | 2026-10-16 | 44.03 |
+| [Video Use](https://github.com/browser-use/video-use) | Agent video production and automation | Commits within the last 90 days | 31752 | 2 | 2026-10-08 | 56.14 |
+| [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) | ComfyUI and open-source video generation | Commits within the last 90 days | 12849 | 3 | 2026-10-08 | 54.53 |
+| [Vox Director](https://github.com/alisa0808/vox-director) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 3303 | 1 | 2026-10-05 | 45.5 |
+| [Awesome AI Video](https://github.com/thoxakihiko/awesome-ai-video) | Benchmarks, research and external indexes | Commits within the last 90 days | 3 | 3 | 2026-09-27 | 24.93 |
+| [Waoowaoo](https://github.com/waooAI/waoowaoo) | Video editors and production workbenches | Commits within the last 90 days | 15016 | 5 | 2026-09-21 | 54.98 |
+| [Wan2.2](https://github.com/Wan-Video/Wan2.2) | ComfyUI and open-source video generation | Commits within the last 90 days | 19046 | 2 | 2026-09-21 | 51.88 |
+| [CutCraft Bench](https://github.com/AlibabaResearch/cut-craft-bench) | Benchmarks, research and external indexes | Commits within the last 90 days | 45 | 5 | 2026-09-14 | 33.99 |
+| [Manim](https://github.com/3b1b/manim) | Code-to-video and motion graphics | Commits within the last 90 days | 97113 | 1 | 2026-09-09 | 53.87 |
+| [Bernini](https://github.com/bytedance/Bernini) | ComfyUI and open-source video generation | No commits for 91–365 days | 1374 | 0 | 2026-08-13 | 32.55 |
+| [Anime.js](https://github.com/juliangarnier/anime) | Animation, 3D and coding building blocks | No commits for 91–365 days | 75276 | 0 | 2026-08-09 | 46.15 |
+| [OpenClip Agent Skills](https://github.com/OpenClip-App/agent-skills) | Agent Skills, MCP and editing tools | No commits for 91–365 days | 4 | 0 | 2026-08-07 | 12.55 |
 | [Atlas Explainer](https://github.com/AtlasCloudAI/atlas-explainer) | Knowledge shorts, clipping and explainers | No commits for 91–365 days | 3 | 0 | 2026-07-10 | 9.91 |
 | [Narrator AI CLI Skill](https://github.com/NarratorAI-Studio/narrator-ai-cli-skill) | Agent Skills, MCP and editing tools | No commits for 91–365 days | 3365 | 0 | 2026-07-05 | 33.05 |
-| [Motion Canvas](https://github.com/motion-canvas/motion-canvas) | Code-to-video and motion graphics | No commits for 91–365 days | 20589 | 0 | 2026-07-02 | 39.2 |
-| [Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video) | Knowledge shorts, clipping and explainers | No commits for 91–365 days | 30631 | 0 | 2026-06-14 | 39.72 |
+| [Motion Canvas](https://github.com/motion-canvas/motion-canvas) | Code-to-video and motion graphics | No commits for 91–365 days | 20591 | 0 | 2026-07-02 | 39.2 |
+| [Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video) | Knowledge shorts, clipping and explainers | No commits for 91–365 days | 30632 | 0 | 2026-06-14 | 39.71 |
 | [MCP Video Editing](https://github.com/mfortne/mcp-video-editing) | Agent Skills, MCP and editing tools | No commits for 91–365 days | 2 | 0 | 2026-06-04 | 7.25 |
 | [LivePortrait](https://github.com/KlingAIResearch/LivePortrait) | Digital humans, portrait animation and lip sync | No commits for 91–365 days | 19627 | 0 | 2026-06-01 | 37.66 |
 | [VEFX-Bench](https://github.com/Visko-Platform/VEFX-Bench) | Benchmarks, research and external indexes | No commits for 91–365 days | 177 | 0 | 2026-05-16 | 20.78 |
-| [GSAP Skills](https://github.com/greensock/gsap-skills) | Agent Skills, MCP and editing tools | No commits for 91–365 days | 19316 | 0 | 2026-04-21 | 36.4 |
-| [Open-Sora](https://github.com/hpcaitech/Open-Sora) | ComfyUI and open-source video generation | No commits for 91–365 days | 29966 | 0 | 2026-04-09 | 37.64 |
+| [GSAP Skills](https://github.com/greensock/gsap-skills) | Agent Skills, MCP and editing tools | No commits for 91–365 days | 19320 | 0 | 2026-04-21 | 36.4 |
+| [Open-Sora](https://github.com/hpcaitech/Open-Sora) | ComfyUI and open-source video generation | No commits for 91–365 days | 29967 | 0 | 2026-04-09 | 37.64 |
 | [HunyuanVideo-I2V](https://github.com/Tencent-Hunyuan/HunyuanVideo-I2V) | ComfyUI and open-source video generation | No commits for 91–365 days | 1857 | 0 | 2026-04-07 | 27.94 |
-| [cobalt](https://github.com/imputnet/cobalt) | Download, capture, transcoding and media CLIs | No commits for 91–365 days | 47647 | 0 | 2026-04-06 | 39.2 |
+| [cobalt](https://github.com/imputnet/cobalt) | Download, capture, transcoding and media CLIs | No commits for 91–365 days | 47651 | 0 | 2026-04-06 | 39.2 |
 | [Proton](https://github.com/drawcall/Proton) | Animation, 3D and coding building blocks | No commits for 91–365 days | 2588 | 0 | 2026-03-06 | 28.56 |
 | [Lux](https://github.com/iawia002/lux) | Download, capture, transcoding and media CLIs | No commits for 91–365 days | 31862 | 0 | 2025-12-29 | 36.62 |
 | [CogVideo / CogVideoX](https://github.com/zai-org/CogVideo) | ComfyUI and open-source video generation | No commits for over 365 days | 13237 | 0 | 2025-11-04 | 33.3 |
 | [LUME](https://github.com/lume/lume) | Animation, 3D and coding building blocks | No commits for over 365 days | 1628 | 0 | 2025-10-14 | 25.95 |
 | [EditVerse](https://github.com/adobe-research/EditVerse) | Benchmarks, research and external indexes | No commits for over 365 days | 140 | 0 | 2025-10-09 | 17.44 |
-| [Wav2Lip](https://github.com/Rudrabha/Wav2Lip) | Digital humans, portrait animation and lip sync | No commits for over 365 days | 13296 | 0 | 2025-06-22 | 33.06 |
+| [Wav2Lip](https://github.com/Rudrabha/Wav2Lip) | Digital humans, portrait animation and lip sync | No commits for over 365 days | 13297 | 0 | 2025-06-22 | 33.06 |
 | [Video-Bench](https://github.com/Video-Bench/Video-Bench) | Benchmarks, research and external indexes | No commits for over 365 days | 82 | 0 | 2025-06-09 | 15.42 |
 | [you-get](https://github.com/soimort/you-get) | Download, capture, transcoding and media CLIs | No commits for over 365 days | 56845 | 0 | 2025-04-27 | 38.08 |
 | [Lottie Web](https://github.com/airbnb/lottie-web) | Animation, 3D and coding building blocks | No commits for over 365 days | 32723 | 0 | 2024-11-19 | 36.13 |
 | [gifenc](https://github.com/mattdesl/gifenc) | Animation, 3D and coding building blocks | No commits for over 365 days | 431 | 0 | 2024-09-19 | 21.09 |
 | [SadTalker](https://github.com/OpenTalker/SadTalker) | Digital humans, portrait animation and lip sync | No commits for over 365 days | 14232 | 0 | 2023-10-10 | 33.23 |
 | [TweenJS](https://github.com/CreateJS/TweenJS) | Animation, 3D and coding building blocks | No commits for over 365 days | 3629 | 0 | 2021-03-27 | 28.48 |
-| [Palmier Pro](https://github.com/palmier-io/palmier-pro) | Historical and restricted versions | Archived / historical | 14825 | 9 | 2026-11-26 | 70.16 |
+| [Palmier Pro](https://github.com/palmier-io/palmier-pro) | Historical and restricted versions | Archived / historical | 14825 | 9 | 2026-11-26 | 70.14 |

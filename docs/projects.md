@@ -9,7 +9,7 @@ Local-first cross-platform multitrack editor with subtitles, TTS, background rem
 
 - Category: Video editors and production workbenches; Core candidate.
 - Scope boundary: Offline models need a first-run download; in-product AI is not the same scope as full generative workflows.
-- Maintenance: Commits within the last 90 days; 508 commits in 30 days, 1634 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 514 commits in 30 days, 1640 commits in 90 days.
 - License: [AGPL-3.0](https://api.github.com/repos/jub0t/Concat/license); Open license verified. Identified via GitHub licenseInfo; model weights, media assets, fonts, third-party dependencies and hosted-service licenses are separate
 - Feature verified: 2026-11-12; [Source 1](https://github.com/jub0t/Concat/blob/504a814ebe61d4f47bba4cd7949dc2580ecc405c/README.md#L6).
 
@@ -29,7 +29,7 @@ Rust/Tauri/React hardware-accelerated cross-platform video editor.
 
 - Category: Video editors and production workbenches; Core candidate.
 - Scope boundary: Primarily a general-purpose editor; AI feature scope and mobile maturity must be verified per release.
-- Maintenance: Commits within the last 90 days; 310 commits in 30 days, 1497 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 310 commits in 30 days, 1485 commits in 90 days.
 - License: [MIT](https://api.github.com/repos/AIEraDev/Clypra/license); Open license verified. Identified via GitHub licenseInfo; model weights, media assets, fonts, third-party dependencies and hosted-service licenses are separate
 - Feature verified: 2026-11-12; [Source 1](https://github.com/AIEraDev/Clypra/blob/aa6b9c619cf98f7a1dfab6446345ec5f5660b93c/README.md#L9).
 
@@ -39,7 +39,7 @@ In-browser scene blocking, character staging, shot cutting and AI video previs t
 
 - Category: Video editors and production workbenches; Core candidate.
 - Scope boundary: Output is mainly previs and shot references; final generation quality depends on external video models.
-- Maintenance: Commits within the last 90 days; 265 commits in 30 days, 2167 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 265 commits in 30 days, 2154 commits in 90 days.
 - License: [AGPL-3.0](https://api.github.com/repos/HaD0Yun/CozyClay/license); Open license verified. Identified via GitHub licenseInfo; model weights, media assets, fonts, third-party dependencies and hosted-service licenses are separate
 - Feature verified: 2026-11-12; [Source 1](https://github.com/HaD0Yun/CozyClay/blob/297dd2a8a077613b329962d68e2a9bb4355be091/README.md#L6).
 
@@ -79,7 +79,7 @@ Agent video creation workflow from conversation, canvas and asset organization t
 
 - Category: Video editors and production workbenches; Core candidate.
 - Scope boundary: First release; full production stability and model costs need hands-on testing.
-- Maintenance: Commits within the last 90 days; 325 commits in 30 days, 391 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 322 commits in 30 days, 391 commits in 90 days.
 - License: [Apache-2.0](https://api.github.com/repos/ThinkFlowLab/OpenDirector/license); Open license verified. Identified via GitHub licenseInfo; model weights, media assets, fonts, third-party dependencies and hosted-service licenses are separate
 - Feature verified: 2026-11-12; [Source 1](https://github.com/ThinkFlowLab/OpenDirector/blob/39288dfdf4f816798e5479c53363258fceeb6e11/README.md#L18).
 
@@ -129,7 +129,7 @@ An open-source infinite-canvas film and video workbench that runs inside your ow
 
 - Category: Video editors and production workbenches; Core candidate.
 - Scope boundary: Installed as a custom node, it needs your own ComfyUI plus the model weights each feature uses (Qwen Image 2.1, Z-Image Turbo, MiniMax H3, and Kokoro, CosyVoice 3, IndexTTS 2, VoxCPM2 or Hybrid Demucs for audio), and the font library and models download on first use, so data leaves the machine; the documented limits are 5 to 15 seconds per MiniMax H3 clip, video edit, subject replace and restyle capped at 15-second clips, boxed or brushed edits needing a locked-off camera, subtitle removal only for burned-in Chinese and English text, and speech pauses shorter than written; Smart Edit exports MP4, Premiere or CapCut; other ComfyUI machines on the network must run with --listen and results return to this canvas; ComfyReel Agent and MCP modify the live canvas and call generation, and voice cloning or real-person references need your own clearance; nothing was installed here, features and limits come from the pinned README and docs-site pages.
-- Maintenance: Commits within the last 90 days; 73 commits in 30 days, 73 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 76 commits in 30 days, 76 commits in 90 days.
 - License: [MIT](https://github.com/jtydhr88/ComfyReel/blob/4c854433cef3ec15f4b2f8ddc74a24756b6030a7/LICENSE); Open license verified. Repo root LICENSE is MIT; nodes/vendor/mossformer2/ is ported from ClearerVoice-Studio (Apache-2.0) and the Hybrid Demucs separation and phase vocoder in nodes/vendor/torchaudio_ports/ come from torchaudio (MIT and BSD-2-Clause), with their licences and notices kept in those folders; the Qwen, MiniMax, Kokoro, CosyVoice, IndexTTS and VoxCPM weights and any source media follow their own licences, so check them before publishing generated results.
 - Feature verified: 2026-11-30; [Source 1](https://github.com/jtydhr88/ComfyReel/blob/4c854433cef3ec15f4b2f8ddc74a24756b6030a7/README.md#L7) · [Source 2](https://github.com/jtydhr88/ComfyReel/blob/4c854433cef3ec15f4b2f8ddc74a24756b6030a7/README.md#L21) · [Source 3](https://github.com/jtydhr88/ComfyReel/blob/4c854433cef3ec15f4b2f8ddc74a24756b6030a7/README.md#L24) · [Source 4](https://github.com/jtydhr88/ComfyReel/blob/4c854433cef3ec15f4b2f8ddc74a24756b6030a7/README.md#L52) · [Source 5](https://github.com/jtydhr88/ComfyReel/blob/4c854433cef3ec15f4b2f8ddc74a24756b6030a7/docs-site/guides/comfyui-instances.mdx#L5).
 
@@ -189,7 +189,7 @@ AI image and video creation workbench that manages reference media, generates co
 
 - Category: Video editors and production workbenches; Restricted license.
 - Scope boundary: Currently a beta; image and video capabilities depend on the models; calls to external models such as OpenRouter may cost money.
-- Maintenance: Commits within the last 90 days; 0 commits in 30 days, 6 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 0 commits in 30 days, 5 commits in 90 days.
 - License: [Elastic License 2.0](https://github.com/waooAI/waoowaoo/blob/dfec20e32298ed675050329e4a41477024148399/LICENSE); Source-available, not OSI open source. ELv2 since v0.5.0-beta.1, forbidding hosted provision of the main functionality to third parties without permission; not an OSI open-source license, and older versions may differ.
 - Feature verified: 2026-11-20; [Source 1](https://github.com/waooAI/waoowaoo/blob/dfec20e32298ed675050329e4a41477024148399/README_zh.md#L24).
 
@@ -219,7 +219,7 @@ Lets coding agents clone reference videos into editable, repeatable full workflo
 
 - Category: Agent video production and automation; Restricted license.
 - Scope boundary: Cloning popular videos involves the source video, people, music, assets and brand permissions; generation models and APIs are optional external services whose costs and data paths follow each provider.
-- Maintenance: Commits within the last 90 days; 15 commits in 30 days, 616 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 18 commits in 30 days, 611 commits in 90 days.
 - License: [Hypit Open Source License (modified Apache-2.0)](https://github.com/hypit-ai/hypit/blob/6bacce093695ccc2bde5aa5d7de230e9682ffa79/LICENSE); Source-available, not OSI open source. Restricts multi-tenant hosting, commercial redistribution and removal of branding/copyright notices; those uses require a commercial license, so it is not standard Apache-2.0
 - Feature verified: 2026-11-13; [Source 1](https://github.com/hypit-ai/hypit/blob/6bacce093695ccc2bde5aa5d7de230e9682ffa79/README.md#L51) · [Source 2](https://github.com/hypit-ai/hypit/blob/6bacce093695ccc2bde5aa5d7de230e9682ffa79/README.md#L164) · [Source 3](https://github.com/hypit-ai/hypit/blob/6bacce093695ccc2bde5aa5d7de230e9682ffa79/README.md#L338).
 
@@ -319,7 +319,7 @@ Turns podcasts, interviews, tutorials and VODs into subtitled vertical Shorts/Re
 
 - Category: Knowledge shorts, clipping and explainers; Core candidate.
 - Scope boundary: Highlight detection, cropping and upload depend on local models and platform configuration.
-- Maintenance: Commits within the last 90 days; 180 commits in 30 days, 587 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 180 commits in 30 days, 570 commits in 90 days.
 - License: [MIT](https://api.github.com/repos/kleZ799/clipmint/license); Open license verified. Identified via GitHub licenseInfo; model weights, media assets, fonts, third-party dependencies and hosted-service licenses are separate
 - Feature verified: 2026-11-12; [Source 1](https://github.com/kleZ799/clipmint/blob/f2f7ed16871a390d0fd5274fb28b157f22ac57e3/README.md#L7).
 
@@ -329,7 +329,7 @@ Coding-agent Skill organizing a creator's public materials into 3D toy-style sho
 
 - Category: Knowledge shorts, clipping and explainers; Core candidate.
 - Scope boundary: Full-film quality on Codex is unverified; use of public materials and portrait consent are the user's responsibility.
-- Maintenance: Commits within the last 90 days; 127 commits in 30 days, 211 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 126 commits in 30 days, 211 commits in 90 days.
 - License: [MIT](https://api.github.com/repos/ChrisHKAI/ChrisHKAI-Video/license); Open license verified. Identified via GitHub licenseInfo; model weights, media assets, fonts, third-party dependencies and hosted-service licenses are separate
 - Feature verified: 2026-11-12; [Source 1](https://github.com/ChrisHKAI/ChrisHKAI-Video/blob/15b66ee613e621f82ba781d27547a67e76c55f50/README.md#L7).
 
@@ -429,7 +429,7 @@ Shot recipes, storyboards, Remotion animation, beat editing and frame-by-frame c
 
 - Category: Agent Skills, MCP and editing tools; Core candidate.
 - Scope boundary: The shot library is a creative method and code asset, not a replacement for a general timeline editor.
-- Maintenance: Commits within the last 90 days; 37 commits in 30 days, 56 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 37 commits in 30 days, 55 commits in 90 days.
 - License: [Apache-2.0](https://api.github.com/repos/Vincentwei1021/video-shotcraft/license); Open license verified. Identified via GitHub licenseInfo; model weights, media assets, fonts, third-party dependencies and hosted-service licenses are separate
 - Feature verified: 2026-11-12; [Source 1](https://github.com/Vincentwei1021/video-shotcraft/blob/6700db2ba80572ebc777b99d72049679fed9840c/README.md#L26).
 
@@ -449,7 +449,7 @@ Local video editing MCP/Python/CLI with guardrails, preflight checks, receipts a
 
 - Category: Agent Skills, MCP and editing tools; Core candidate.
 - Scope boundary: Wraps FFmpeg plus optional Whisper/HyperFrames; typed tools do not guarantee editing taste.
-- Maintenance: Commits within the last 90 days; 371 commits in 30 days, 680 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 371 commits in 30 days, 678 commits in 90 days.
 - License: [Apache-2.0](https://api.github.com/repos/KyaniteLabs/kinocut/license); Open license verified. Identified via GitHub licenseInfo; model weights, media assets, fonts, third-party dependencies and hosted-service licenses are separate
 - Feature verified: 2026-11-12; [Source 1](https://github.com/KyaniteLabs/kinocut/blob/4ad02dba114cf12163663e7cd39da92d4f735212/README.md#L13).
 
@@ -599,7 +599,7 @@ HTML/CSS/JS-based code video and agent skill ecosystem, migratable from Remotion
 
 - Category: Code-to-video and motion graphics; Core candidate.
 - Scope boundary: The project and HeyGen's hosted generation service are different tiers; specific templates and external assets carry separate licenses.
-- Maintenance: Commits within the last 90 days; 1814 commits in 30 days, 4249 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 1817 commits in 30 days, 4252 commits in 90 days.
 - License: [Apache-2.0](https://api.github.com/repos/heygen-com/hyperframes/license); Open license verified. Identified via GitHub licenseInfo; model weights, media assets, fonts, third-party dependencies and hosted-service licenses are separate
 - Feature verified: 2026-11-12; [Source 1](https://github.com/heygen-com/hyperframes/blob/234fb1aeef13f8d86b4f7f4cb1af624db3a81ec2/README.md#L5).
 
@@ -609,7 +609,7 @@ Base framework for creating and rendering video in code with React/TypeScript.
 
 - Category: Code-to-video and motion graphics; Restricted license.
 - Scope boundary: General code-video infrastructure without built-in agent planning or generation models.
-- Maintenance: Commits within the last 90 days; 2337 commits in 30 days, 6766 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 2345 commits in 30 days, 6762 commits in 90 days.
 - License: [Remotion License](https://github.com/remotion-dev/remotion/blob/51fd2b4a06a2b2ff0d4eb058dfe4db2b7275bac3/LICENSE.md); Source-available, not OSI open source. Free for individuals, non-profits and small organizations; for-profit organizations meeting the thresholds need a company license, so this is not regular OSI open source
 - Feature verified: 2026-11-12; [Source 1](https://github.com/remotion-dev/remotion/blob/51fd2b4a06a2b2ff0d4eb058dfe4db2b7275bac3/README.md#L2).
 
@@ -689,7 +689,7 @@ JavaScript 3D scene and rendering library that supplies 3D content for code moti
 
 - Category: Animation, 3D and coding building blocks; Adjacent infrastructure.
 - Scope boundary: General rendering library that does not output video by itself; assets and the WebGL/WebGPU environment are yours to handle.
-- Maintenance: Commits within the last 90 days; 292 commits in 30 days, 888 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 293 commits in 30 days, 889 commits in 90 days.
 - License: [MIT](https://github.com/mrdoob/three.js/blob/8b92052852735b67cfa8393f78e707b3f07a0eec/LICENSE); Open license verified. Project license file verified; third-party components, assets and hosted services are separate.
 - Feature verified: 2026-11-20; [Source 1](https://github.com/mrdoob/three.js/blob/8b92052852735b67cfa8393f78e707b3f07a0eec/README.md#L11).
 
@@ -709,7 +709,7 @@ UI and layout animation library for JavaScript, React and Vue.
 
 - Category: Animation, 3D and coding building blocks; Adjacent infrastructure.
 - Scope boundary: General motion component; pairs with video renderers and does not itself provide a video agent.
-- Maintenance: Commits within the last 90 days; 394 commits in 30 days, 1395 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 394 commits in 30 days, 1393 commits in 90 days.
 - License: [MIT](https://github.com/motiondivision/motion/blob/cd009de7a4314e065d4d9df683057124792d5b34/LICENSE.md); Open license verified. Project license file verified; third-party components, assets and hosted services are separate.
 - Feature verified: 2026-11-20; [Source 1](https://github.com/motiondivision/motion/blob/cd009de7a4314e065d4d9df683057124792d5b34/README.md#L3).
 
@@ -719,7 +719,7 @@ UI and layout animation library for JavaScript, React and Vue.
 
 - Category: Animation, 3D and coding building blocks; Adjacent infrastructure.
 - Scope boundary: The GitHub repo is the official mirror; third-party add-ons, models and assets follow their own licenses.
-- Maintenance: Commits within the last 90 days; 1037 commits in 30 days, 3327 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 1039 commits in 30 days, 3328 commits in 90 days.
 - License: [GPL-2.0-or-later](https://github.com/blender/blender/blob/611d97903ad34434934f4cb1e586155c03eddd66/COPYING); Open license verified. COPYING points to the GPL license text; third-party assets and components are separate.
 - Feature verified: 2026-11-20; [Source 1](https://github.com/blender/blender/blob/611d97903ad34434934f4cb1e586155c03eddd66/.github/README.md#L14).
 
@@ -979,7 +979,7 @@ Low-level toolchain for transcoding, filtering, muxing, compositing and stream p
 
 - Category: Download, capture, transcoding and media CLIs; Adjacent infrastructure.
 - Scope boundary: License may become LGPL/GPL depending on build options; many higher-level projects merely wrap it.
-- Maintenance: Commits within the last 90 days; 491 commits in 30 days, 3033 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 491 commits in 30 days, 3022 commits in 90 days.
 - License: [LGPL-2.1+; GPL-2.0+ once GPL components are enabled](https://github.com/FFmpeg/FFmpeg/blob/23c454005319dee4a5bcae5c370f75fdeb325230/LICENSE.md); Composite/conditional license. Final license depends on compile options and linked components
 - Feature verified: 2026-11-12; [Source 1](https://github.com/FFmpeg/FFmpeg/blob/23c454005319dee4a5bcae5c370f75fdeb325230/README.md#L1).
 
