@@ -1,479 +1,479 @@
 # रैंकिंग दृश्य
 
-स्नैपशॉट: `2026-12-01T19:43:09+00:00`। यह GitHub मेंटेनेंस मेटाडेटा का क्रम है, वीडियो गुणवत्ता की रैंकिंग नहीं। हर दृश्य में पहले मेंटेनेंस लेयर के अनुसार समूह बनाया जाता है।
+स्नैपशॉट: `2026-12-03T00:51:08+00:00`। यह GitHub मेंटेनेंस मेटाडेटा का क्रम है, वीडियो गुणवत्ता की रैंकिंग नहीं। हर दृश्य में पहले मेंटेनेंस लेयर के अनुसार समूह बनाया जाता है।
 
 ## समग्र मेंटेनेंस स्कोर
 
 | प्रोजेक्ट | श्रेणी | मेंटेनेंस लेयर | Stars | 90-दिन कमिट | नवीनतम कमिट UTC | मेंटेनेंस स्कोर |
 | --- | --- | --- | --- | --- | --- | --- |
-| [three.js](https://github.com/mrdoob/three.js) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 119994 | 897 | 2026-12-01 | 100.0 |
-| [Godot](https://github.com/godotengine/godot) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 121284 | 1787 | 2026-12-01 | 99.83 |
-| [HyperFrames](https://github.com/heygen-com/hyperframes) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 94023 | 4280 | 2026-12-01 | 99.78 |
-| [Remotion](https://github.com/remotion-dev/remotion) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 77037 | 6779 | 2026-12-01 | 99.08 |
-| [FFmpeg](https://github.com/FFmpeg/FFmpeg) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | पिछले 90 दिनों में कमिट | 68642 | 3035 | 2026-12-01 | 98.69 |
-| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 84881 | 262 | 2026-12-01 | 95.78 |
-| [Hypit](https://github.com/hypit-ai/hypit) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 32031 | 566 | 2026-11-30 | 95.68 |
-| [Motion](https://github.com/motiondivision/motion) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 35956 | 1385 | 2026-11-26 | 95.05 |
-| [Concat](https://github.com/jub0t/Concat) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 23886 | 1640 | 2026-12-01 | 94.91 |
-| [Blender](https://github.com/blender/blender) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 22879 | 3376 | 2026-12-01 | 94.87 |
-| [OpenMotion](https://github.com/nexu-io/openmotion) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 18124 | 876 | 2026-12-01 | 94.0 |
-| [Babylon.js](https://github.com/BabylonJS/Babylon.js) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 26561 | 354 | 2026-12-01 | 93.42 |
-| [FFmpeg Skill](https://github.com/kajisho5/ffmpeg-skill) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 13330 | 1100 | 2026-12-01 | 92.99 |
-| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | पिछले 90 दिनों में कमिट | 212131 | 94 | 2026-12-01 | 90.48 |
-| [Jellyfish](https://github.com/Forget-C/Jellyfish) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 7503 | 1955 | 2026-11-28 | 90.05 |
-| [raea](https://github.com/shinyobjectz/raea) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 5584 | 1647 | 2026-12-01 | 89.97 |
-| [OpenFilm](https://github.com/openfilm/openfilm) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 10055 | 309 | 2026-11-30 | 89.09 |
-| [Rea Video](https://github.com/JuneYaooo/rea-video) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 15354 | 236 | 2026-11-30 | 88.8 |
-| [Konva](https://github.com/konvajs/konva) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 15083 | 222 | 2026-11-30 | 88.55 |
-| [Clypra](https://github.com/AIEraDev/Clypra) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 3396 | 1351 | 2026-12-01 | 88.2 |
-| [Agent Video Toolkit](https://github.com/digitalsamba/agent-video-toolkit) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 2915 | 551 | 2026-11-30 | 87.41 |
-| [Lemo Opuscar](https://github.com/lemomo-ai/lemo-opuscar) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 23611 | 151 | 2026-11-26 | 86.81 |
-| [OpenChatCut](https://github.com/0xsline/OpenChatCut) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 3439 | 381 | 2026-12-01 | 86.68 |
-| [Manim Community](https://github.com/ManimCommunity/manim) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 43195 | 81 | 2026-11-30 | 86.51 |
-| [CozyClay](https://github.com/HaD0Yun/CozyClay) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 1878 | 2145 | 2026-11-30 | 85.92 |
-| [Streamlink](https://github.com/streamlink/streamlink) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | पिछले 90 दिनों में कमिट | 12017 | 147 | 2026-12-01 | 85.55 |
-| [Editroom](https://github.com/robbietilton/Editroom) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 1574 | 510 | 2026-12-01 | 85.55 |
-| [Huobao Drama](https://github.com/chatfire-AI/huobao-drama) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 18151 | 98 | 2026-12-01 | 84.82 |
-| [VRGameDevGirl AI Video Builder](https://github.com/vrgamegirl19/comfyui-vrgamedevgirl) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | पिछले 90 दिनों में कमिट | 934 | 657 | 2026-11-28 | 82.99 |
-| [Downvid](https://github.com/Downvid/downvid) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | पिछले 90 दिनों में कमिट | 1714 | 349 | 2026-11-28 | 82.93 |
-| [Video Shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 24035 | 54 | 2026-11-29 | 81.9 |
-| [Remocn](https://github.com/Remocn/remocn) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 2061 | 199 | 2026-11-30 | 80.96 |
-| [OpenDirector](https://github.com/ThinkFlowLab/OpenDirector) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 505 | 400 | 2026-12-01 | 80.29 |
-| [OpenReel Video](https://github.com/Augani/openreel-video) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 6645 | 59 | 2026-11-30 | 78.14 |
-| [Kinocut](https://github.com/KyaniteLabs/kinocut) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 292 | 676 | 2026-11-25 | 77.98 |
-| [AID Studio](https://github.com/shijue-aid/aid-studio) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 1888 | 114 | 2026-11-27 | 76.85 |
-| [VidBee](https://github.com/nexmoe/VidBee) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | पिछले 90 दिनों में कमिट | 11242 | 49 | 2026-11-21 | 76.67 |
-| [NeonClipping](https://github.com/iamajmeena/neonclipping) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 3188 | 89 | 2026-11-24 | 76.43 |
-| [Remotion Agent Skills](https://github.com/remotion-dev/skills) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 8553 | 29 | 2026-11-30 | 75.28 |
-| [Two.js](https://github.com/jonobr1/two.js) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 8833 | 44 | 2026-11-17 | 74.26 |
-| [CutVoke](https://github.com/frankShan001/CutVoke) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 59 | 571 | 2026-12-01 | 74.2 |
-| [Manju Laoli Skill](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 3527 | 50 | 2026-11-26 | 74.09 |
-| [Anime.js](https://github.com/juliangarnier/anime) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 75327 | 5 | 2026-12-01 | 74.08 |
-| [Clipmint](https://github.com/kleZ799/clipmint) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 76 | 557 | 2026-11-26 | 73.73 |
-| [ChrisHKAI Video](https://github.com/ChrisHKAI/ChrisHKAI-Video) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 174 | 212 | 2026-12-01 | 73.01 |
-| [LiveTalking](https://github.com/lipku/LiveTalking) | डिजिटल प्रस्तोता, पोर्ट्रेट एनिमेशन और लिप-सिंक | पिछले 90 दिनों में कमिट | 11555 | 14 | 2026-11-30 | 72.33 |
-| [GiveMotion](https://github.com/givemotion/givemotion) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 117 | 255 | 2026-11-27 | 71.52 |
-| [ComfyReel](https://github.com/jtydhr88/ComfyReel) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 180 | 100 | 2026-12-01 | 69.03 |
-| [MakeMyClip Editor](https://github.com/MakeMyClip/editor) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 67 | 180 | 2026-12-01 | 68.72 |
-| [AI Video Production Editor](https://github.com/LudwigKienle/ai-video-production-editor) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 199 | 144 | 2026-11-20 | 68.45 |
-| [Lanshu AI Presenter Video](https://github.com/cclank/lanshu-create-ai-presenter-video) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 3098 | 17 | 2026-11-26 | 67.9 |
-| [Video Autopilot Kit](https://github.com/Hao0321/video-autopilot-kit) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 2384 | 33 | 2026-11-13 | 67.19 |
-| [Shifty](https://github.com/jeremyckahn/shifty) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 1667 | 15 | 2026-12-01 | 66.2 |
-| [pixelfx](https://github.com/patch-gg/pixelfx) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 10363 | 10 | 2026-11-12 | 65.76 |
-| [Video Director](https://github.com/win4r/video-director) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 572 | 21 | 2026-12-01 | 64.35 |
-| [Wallstreet Explainer](https://github.com/HeyChengC/wallstreet-explainer) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 1442 | 16 | 2026-11-20 | 63.28 |
-| [Video Agent Skills](https://github.com/Melvynx/video-agent-skills) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 239 | 29 | 2026-11-30 | 62.74 |
-| [Awesome Motion Design Agent Skills](https://github.com/frankxai/awesome-motion-design-agent-skills) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 320 | 21 | 2026-11-30 | 62.11 |
-| [ReelBench Skills](https://github.com/eternityspring/reelbench-skills) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 1269 | 21 | 2026-11-09 | 61.77 |
-| [MuseTalk](https://github.com/TMElyralab/MuseTalk) | डिजिटल प्रस्तोता, पोर्ट्रेट एनिमेशन और लिप-सिंक | पिछले 90 दिनों में कमिट | 7098 | 2 | 2026-11-30 | 61.61 |
-| [OpenKatana](https://github.com/rk0neki/OpenKatana) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 95 | 126 | 2026-11-04 | 61.49 |
-| [OpenScene](https://github.com/Theorvane/OpenScene) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 10 | 113 | 2026-11-30 | 59.59 |
-| [ScriptCut](https://github.com/FernandoAbishai/ScriptCut) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 23 | 62 | 2026-11-27 | 58.13 |
-| [Moyin Creator](https://github.com/MemeCalculate/moyin-creator) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 4896 | 1 | 2026-11-30 | 58.02 |
-| [LTX-Video](https://github.com/Lightricks/LTX-Video) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | पिछले 90 दिनों में कमिट | 11568 | 2 | 2026-11-02 | 56.8 |
-| [Video Use](https://github.com/browser-use/video-use) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 31809 | 2 | 2026-10-08 | 55.94 |
-| [Waoowaoo](https://github.com/waooAI/waoowaoo) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 15024 | 5 | 2026-09-21 | 54.81 |
-| [SenseNova Code2Video](https://github.com/OpenSenseNova/SenseNova-6.8-Code2Video) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 807 | 3 | 2026-11-26 | 54.58 |
-| [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | पिछले 90 दिनों में कमिट | 12858 | 3 | 2026-10-08 | 54.33 |
-| [Claude Animated Shorts](https://github.com/mromidev/claude-animated-shorts) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 5839 | 2 | 2026-11-01 | 54.12 |
-| [Manim](https://github.com/3b1b/manim) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 97152 | 1 | 2026-09-09 | 53.73 |
-| [SeeCut](https://github.com/YeJe-cpu/SeeCut) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 525 | 11 | 2026-10-30 | 53.2 |
-| [WeVisCut](https://github.com/Tencent/WeVisCut) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 123 | 25 | 2026-10-30 | 52.47 |
-| [Awesome AI Video for Creators](https://github.com/sasateguh/awesome-ai-video-for-creators) | बेंचमार्क, शोध और बाहरी इंडेक्स | पिछले 90 दिनों में कमिट | 27 | 16 | 2026-11-30 | 52.17 |
-| [Wan2.2](https://github.com/Wan-Video/Wan2.2) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | पिछले 90 दिनों में कमिट | 19084 | 2 | 2026-09-21 | 51.72 |
-| [Aurora / AgentEdit-Bench](https://github.com/yeates/Aurora) | बेंचमार्क, शोध और बाहरी इंडेक्स | पिछले 90 दिनों में कमिट | 470 | 4 | 2026-11-13 | 50.95 |
-| [Mochi](https://github.com/genmoai/mochi) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | पिछले 90 दिनों में कमिट | 3771 | 2 | 2026-10-22 | 50.86 |
-| [Ola](https://github.com/franciscop/ola) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 1952 | 3 | 2026-10-24 | 50.51 |
-| [AI Filmmaking Camera Control (Seedance 2.5)](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 449 | 5 | 2026-11-07 | 50.48 |
-| [Vibe Knowledge](https://github.com/andyhuo520/vibe-knowledge) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 967 | 3 | 2026-10-28 | 48.79 |
-| [Vox Director](https://github.com/alisa0808/vox-director) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 3335 | 1 | 2026-10-05 | 45.34 |
-| [Cutline](https://github.com/Aepzie/cutline) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 1 | 109 | 2026-10-16 | 43.81 |
-| [HyperFrames Motion Library](https://github.com/nutllwhy/hyperframes-motion-library) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 346 | 2 | 2026-10-28 | 43.61 |
-| [Video Editing Skill](https://github.com/social-media-skills/video-editing-skill) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 18 | 3 | 2026-11-11 | 38.03 |
-| [CutCraft Bench](https://github.com/AlibabaResearch/cut-craft-bench) | बेंचमार्क, शोध और बाहरी इंडेक्स | पिछले 90 दिनों में कमिट | 45 | 5 | 2026-09-14 | 33.84 |
-| [Video to Shorts Skill](https://github.com/social-media-skills/video-to-shorts-skill) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 4 | 3 | 2026-11-11 | 33.39 |
-| [Awesome Video Editing](https://github.com/devanasolver/awesome-video-editing) | बेंचमार्क, शोध और बाहरी इंडेक्स | पिछले 90 दिनों में कमिट | 6 | 2 | 2026-10-17 | 28.1 |
-| [Awesome AI Video](https://github.com/thoxakihiko/awesome-ai-video) | बेंचमार्क, शोध और बाहरी इंडेक्स | पिछले 90 दिनों में कमिट | 3 | 3 | 2026-09-27 | 24.75 |
-| [Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | 91–365 दिन बिना कमिट | 30653 | 0 | 2026-06-14 | 39.66 |
-| [cobalt](https://github.com/imputnet/cobalt) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | 91–365 दिन बिना कमिट | 47693 | 0 | 2026-04-06 | 39.18 |
-| [Motion Canvas](https://github.com/motion-canvas/motion-canvas) | Code-to-video और मोशन | 91–365 दिन बिना कमिट | 20646 | 0 | 2026-07-02 | 39.14 |
-| [Open-Sora](https://github.com/hpcaitech/Open-Sora) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | 91–365 दिन बिना कमिट | 29973 | 0 | 2026-04-09 | 37.62 |
-| [LivePortrait](https://github.com/KlingAIResearch/LivePortrait) | डिजिटल प्रस्तोता, पोर्ट्रेट एनिमेशन और लिप-सिंक | 91–365 दिन बिना कमिट | 19647 | 0 | 2026-06-01 | 37.62 |
-| [Lux](https://github.com/iawia002/lux) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | 91–365 दिन बिना कमिट | 31866 | 0 | 2025-12-29 | 36.61 |
-| [GSAP Skills](https://github.com/greensock/gsap-skills) | Agent Skills, MCP और संपादन उपकरण | 91–365 दिन बिना कमिट | 19386 | 0 | 2026-04-21 | 36.38 |
-| [Narrator AI CLI Skill](https://github.com/NarratorAI-Studio/narrator-ai-cli-skill) | Agent Skills, MCP और संपादन उपकरण | 91–365 दिन बिना कमिट | 3370 | 0 | 2026-07-05 | 32.98 |
-| [Bernini](https://github.com/bytedance/Bernini) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | 91–365 दिन बिना कमिट | 1374 | 0 | 2026-08-13 | 32.45 |
-| [Proton](https://github.com/drawcall/Proton) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | 91–365 दिन बिना कमिट | 2596 | 0 | 2026-03-06 | 28.55 |
-| [HunyuanVideo-I2V](https://github.com/Tencent-Hunyuan/HunyuanVideo-I2V) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | 91–365 दिन बिना कमिट | 1856 | 0 | 2026-04-07 | 27.92 |
-| [VEFX-Bench](https://github.com/Visko-Platform/VEFX-Bench) | बेंचमार्क, शोध और बाहरी इंडेक्स | 91–365 दिन बिना कमिट | 177 | 0 | 2026-05-16 | 20.74 |
-| [OpenClip Agent Skills](https://github.com/OpenClip-App/agent-skills) | Agent Skills, MCP और संपादन उपकरण | 91–365 दिन बिना कमिट | 4 | 0 | 2026-08-07 | 12.45 |
-| [Atlas Explainer](https://github.com/AtlasCloudAI/atlas-explainer) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | 91–365 दिन बिना कमिट | 3 | 0 | 2026-07-10 | 9.83 |
-| [MCP Video Editing](https://github.com/mfortne/mcp-video-editing) | Agent Skills, MCP और संपादन उपकरण | 91–365 दिन बिना कमिट | 2 | 0 | 2026-06-04 | 7.2 |
-| [you-get](https://github.com/soimort/you-get) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | 365 से अधिक दिन बिना कमिट | 56844 | 0 | 2025-04-27 | 38.08 |
-| [Lottie Web](https://github.com/airbnb/lottie-web) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | 365 से अधिक दिन बिना कमिट | 32751 | 0 | 2024-11-19 | 36.13 |
-| [CogVideo / CogVideoX](https://github.com/zai-org/CogVideo) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | 365 से अधिक दिन बिना कमिट | 13240 | 0 | 2025-11-04 | 33.29 |
-| [SadTalker](https://github.com/OpenTalker/SadTalker) | डिजिटल प्रस्तोता, पोर्ट्रेट एनिमेशन और लिप-सिंक | 365 से अधिक दिन बिना कमिट | 14231 | 0 | 2023-10-10 | 33.23 |
-| [Wav2Lip](https://github.com/Rudrabha/Wav2Lip) | डिजिटल प्रस्तोता, पोर्ट्रेट एनिमेशन और लिप-सिंक | 365 से अधिक दिन बिना कमिट | 13300 | 0 | 2025-06-22 | 33.06 |
-| [TweenJS](https://github.com/CreateJS/TweenJS) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | 365 से अधिक दिन बिना कमिट | 3631 | 0 | 2021-03-27 | 28.48 |
-| [LUME](https://github.com/lume/lume) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | 365 से अधिक दिन बिना कमिट | 1632 | 0 | 2025-10-14 | 25.96 |
+| [three.js](https://github.com/mrdoob/three.js) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 120100 | 902 | 2026-12-03 | 100.0 |
+| [Godot](https://github.com/godotengine/godot) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 121352 | 1769 | 2026-12-02 | 99.94 |
+| [HyperFrames](https://github.com/heygen-com/hyperframes) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 94790 | 4361 | 2026-12-03 | 99.81 |
+| [Remotion](https://github.com/remotion-dev/remotion) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 77289 | 6826 | 2026-12-02 | 99.02 |
+| [FFmpeg](https://github.com/FFmpeg/FFmpeg) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | पिछले 90 दिनों में कमिट | 68747 | 3064 | 2026-12-02 | 98.66 |
+| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 85117 | 258 | 2026-12-01 | 95.37 |
+| [Hypit](https://github.com/hypit-ai/hypit) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 32173 | 504 | 2026-11-30 | 95.36 |
+| [Concat](https://github.com/jub0t/Concat) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 24176 | 1595 | 2026-12-02 | 94.91 |
+| [Blender](https://github.com/blender/blender) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 22950 | 3360 | 2026-12-02 | 94.86 |
+| [Motion](https://github.com/motiondivision/motion) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 36015 | 1385 | 2026-11-26 | 94.74 |
+| [OpenMotion](https://github.com/nexu-io/openmotion) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 18360 | 902 | 2026-12-02 | 94.01 |
+| [Babylon.js](https://github.com/BabylonJS/Babylon.js) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 26572 | 364 | 2026-12-02 | 93.6 |
+| [FFmpeg Skill](https://github.com/kajisho5/ffmpeg-skill) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 13717 | 1090 | 2026-12-01 | 92.75 |
+| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | पिछले 90 दिनों में कमिट | 212451 | 104 | 2026-12-02 | 91.18 |
+| [raea](https://github.com/shinyobjectz/raea) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 5635 | 1659 | 2026-12-02 | 89.83 |
+| [Jellyfish](https://github.com/Forget-C/Jellyfish) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 7523 | 1955 | 2026-11-28 | 89.73 |
+| [Rea Video](https://github.com/JuneYaooo/rea-video) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 15704 | 249 | 2026-12-02 | 89.57 |
+| [OpenFilm](https://github.com/openfilm/openfilm) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 10174 | 313 | 2026-12-03 | 89.43 |
+| [Konva](https://github.com/konvajs/konva) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 15086 | 220 | 2026-11-30 | 88.17 |
+| [Clypra](https://github.com/AIEraDev/Clypra) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 3405 | 1263 | 2026-12-01 | 87.87 |
+| [Agent Video Toolkit](https://github.com/digitalsamba/agent-video-toolkit) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 2938 | 551 | 2026-11-30 | 87.1 |
+| [OpenChatCut](https://github.com/0xsline/OpenChatCut) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 3458 | 377 | 2026-12-02 | 86.6 |
+| [Lemo Opuscar](https://github.com/lemomo-ai/lemo-opuscar) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 24264 | 151 | 2026-11-26 | 86.59 |
+| [CozyClay](https://github.com/HaD0Yun/CozyClay) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 1897 | 2136 | 2026-12-02 | 86.08 |
+| [Editroom](https://github.com/robbietilton/Editroom) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 1735 | 522 | 2026-12-03 | 85.91 |
+| [Manim Community](https://github.com/ManimCommunity/manim) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 43264 | 75 | 2026-11-30 | 85.76 |
+| [Streamlink](https://github.com/streamlink/streamlink) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | पिछले 90 दिनों में कमिट | 12021 | 143 | 2026-12-02 | 85.58 |
+| [Huobao Drama](https://github.com/chatfire-AI/huobao-drama) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 18179 | 103 | 2026-12-02 | 85.1 |
+| [VRGameDevGirl AI Video Builder](https://github.com/vrgamegirl19/comfyui-vrgamedevgirl) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | पिछले 90 दिनों में कमिट | 954 | 651 | 2026-11-28 | 82.74 |
+| [Video Shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 24296 | 56 | 2026-12-02 | 82.66 |
+| [Downvid](https://github.com/Downvid/downvid) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | पिछले 90 दिनों में कमिट | 1722 | 349 | 2026-11-28 | 82.62 |
+| [Remocn](https://github.com/Remocn/remocn) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 2073 | 198 | 2026-11-30 | 80.62 |
+| [OpenDirector](https://github.com/ThinkFlowLab/OpenDirector) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 522 | 403 | 2026-12-02 | 80.45 |
+| [OpenReel Video](https://github.com/Augani/openreel-video) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 6656 | 59 | 2026-11-30 | 77.82 |
+| [Kinocut](https://github.com/KyaniteLabs/kinocut) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 295 | 676 | 2026-11-25 | 77.71 |
+| [AID Studio](https://github.com/shijue-aid/aid-studio) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 1902 | 114 | 2026-11-27 | 76.55 |
+| [VidBee](https://github.com/nexmoe/VidBee) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | पिछले 90 दिनों में कमिट | 11248 | 49 | 2026-11-21 | 76.38 |
+| [NeonClipping](https://github.com/iamajmeena/neonclipping) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 3230 | 89 | 2026-11-24 | 76.16 |
+| [Clipmint](https://github.com/kleZ799/clipmint) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 78 | 587 | 2026-12-02 | 75.15 |
+| [Remotion Agent Skills](https://github.com/remotion-dev/skills) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 8630 | 29 | 2026-11-30 | 74.98 |
+| [CutVoke](https://github.com/frankShan001/CutVoke) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 59 | 582 | 2026-12-02 | 74.04 |
+| [Two.js](https://github.com/jonobr1/two.js) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 8835 | 44 | 2026-11-17 | 73.98 |
+| [Manju Laoli Skill](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 3567 | 50 | 2026-11-26 | 73.81 |
+| [Anime.js](https://github.com/juliangarnier/anime) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 75431 | 5 | 2026-12-01 | 73.75 |
+| [LiveTalking](https://github.com/lipku/LiveTalking) | डिजिटल प्रस्तोता, पोर्ट्रेट एनिमेशन और लिप-सिंक | पिछले 90 दिनों में कमिट | 11686 | 15 | 2026-12-02 | 72.99 |
+| [ChrisHKAI Video](https://github.com/ChrisHKAI/ChrisHKAI-Video) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 174 | 214 | 2026-12-02 | 72.95 |
+| [Video Autopilot Kit](https://github.com/Hao0321/video-autopilot-kit) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 2384 | 37 | 2026-12-02 | 72.29 |
+| [AI Video Production Editor](https://github.com/LudwigKienle/ai-video-production-editor) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 200 | 160 | 2026-12-02 | 71.96 |
+| [GiveMotion](https://github.com/givemotion/givemotion) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 120 | 255 | 2026-11-27 | 71.29 |
+| [ComfyReel](https://github.com/jtydhr88/ComfyReel) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 192 | 114 | 2026-12-02 | 69.97 |
+| [MakeMyClip Editor](https://github.com/MakeMyClip/editor) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 73 | 184 | 2026-12-02 | 69.29 |
+| [Lanshu AI Presenter Video](https://github.com/cclank/lanshu-create-ai-presenter-video) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 3101 | 17 | 2026-11-26 | 67.58 |
+| [Wallstreet Explainer](https://github.com/HeyChengC/wallstreet-explainer) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 1463 | 19 | 2026-12-02 | 67.09 |
+| [pixelfx](https://github.com/patch-gg/pixelfx) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 10605 | 10 | 2026-11-12 | 65.57 |
+| [Shifty](https://github.com/jeremyckahn/shifty) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 1668 | 12 | 2026-12-01 | 64.7 |
+| [Video Director](https://github.com/win4r/video-director) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 577 | 21 | 2026-12-01 | 64.04 |
+| [Video Agent Skills](https://github.com/Melvynx/video-agent-skills) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 247 | 29 | 2026-11-30 | 62.52 |
+| [Awesome Motion Design Agent Skills](https://github.com/frankxai/awesome-motion-design-agent-skills) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 326 | 21 | 2026-11-30 | 61.84 |
+| [ReelBench Skills](https://github.com/eternityspring/reelbench-skills) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 1270 | 21 | 2026-11-09 | 61.51 |
+| [MuseTalk](https://github.com/TMElyralab/MuseTalk) | डिजिटल प्रस्तोता, पोर्ट्रेट एनिमेशन और लिप-सिंक | पिछले 90 दिनों में कमिट | 7117 | 2 | 2026-11-30 | 61.29 |
+| [OpenKatana](https://github.com/rk0neki/OpenKatana) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 96 | 126 | 2026-11-04 | 61.28 |
+| [OpenScene](https://github.com/Theorvane/OpenScene) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 10 | 116 | 2026-12-03 | 60.14 |
+| [ScriptCut](https://github.com/FernandoAbishai/ScriptCut) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 23 | 62 | 2026-11-27 | 57.82 |
+| [Moyin Creator](https://github.com/MemeCalculate/moyin-creator) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 4899 | 1 | 2026-11-30 | 57.69 |
+| [LTX-Video](https://github.com/Lightricks/LTX-Video) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | पिछले 90 दिनों में कमिट | 11585 | 2 | 2026-11-02 | 56.57 |
+| [Video Use](https://github.com/browser-use/video-use) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 31866 | 2 | 2026-10-08 | 55.76 |
+| [Waoowaoo](https://github.com/waooAI/waoowaoo) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 15029 | 5 | 2026-09-21 | 54.66 |
+| [SenseNova Code2Video](https://github.com/OpenSenseNova/SenseNova-6.8-Code2Video) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 811 | 3 | 2026-11-26 | 54.28 |
+| [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | पिछले 90 दिनों में कमिट | 12867 | 3 | 2026-10-08 | 54.15 |
+| [Claude Animated Shorts](https://github.com/mromidev/claude-animated-shorts) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 5978 | 2 | 2026-11-01 | 53.96 |
+| [Manim](https://github.com/3b1b/manim) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 97202 | 1 | 2026-09-09 | 53.6 |
+| [SeeCut](https://github.com/YeJe-cpu/SeeCut) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 537 | 11 | 2026-10-30 | 53.04 |
+| [WeVisCut](https://github.com/Tencent/WeVisCut) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 124 | 25 | 2026-10-30 | 52.26 |
+| [Awesome AI Video for Creators](https://github.com/sasateguh/awesome-ai-video-for-creators) | बेंचमार्क, शोध और बाहरी इंडेक्स | पिछले 90 दिनों में कमिट | 27 | 16 | 2026-11-30 | 51.84 |
+| [Wan2.2](https://github.com/Wan-Video/Wan2.2) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | पिछले 90 दिनों में कमिट | 19128 | 2 | 2026-09-21 | 51.58 |
+| [Aurora / AgentEdit-Bench](https://github.com/yeates/Aurora) | बेंचमार्क, शोध और बाहरी इंडेक्स | पिछले 90 दिनों में कमिट | 470 | 4 | 2026-11-13 | 50.68 |
+| [Mochi](https://github.com/genmoai/mochi) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | पिछले 90 दिनों में कमिट | 3772 | 2 | 2026-10-22 | 50.64 |
+| [Ola](https://github.com/franciscop/ola) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 1953 | 3 | 2026-10-24 | 50.29 |
+| [AI Filmmaking Camera Control (Seedance 2.5)](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 455 | 5 | 2026-11-07 | 50.27 |
+| [Vibe Knowledge](https://github.com/andyhuo520/vibe-knowledge) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 989 | 3 | 2026-10-28 | 48.64 |
+| [Vox Director](https://github.com/alisa0808/vox-director) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 3366 | 1 | 2026-10-05 | 45.19 |
+| [Cutline](https://github.com/Aepzie/cutline) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 1 | 109 | 2026-10-16 | 43.61 |
+| [HyperFrames Motion Library](https://github.com/nutllwhy/hyperframes-motion-library) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 352 | 2 | 2026-10-28 | 43.44 |
+| [Video Editing Skill](https://github.com/social-media-skills/video-editing-skill) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 22 | 3 | 2026-11-11 | 38.43 |
+| [CutCraft Bench](https://github.com/AlibabaResearch/cut-craft-bench) | बेंचमार्क, शोध और बाहरी इंडेक्स | पिछले 90 दिनों में कमिट | 45 | 5 | 2026-09-14 | 33.7 |
+| [Video to Shorts Skill](https://github.com/social-media-skills/video-to-shorts-skill) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 4 | 3 | 2026-11-11 | 33.12 |
+| [Awesome Video Editing](https://github.com/devanasolver/awesome-video-editing) | बेंचमार्क, शोध और बाहरी इंडेक्स | पिछले 90 दिनों में कमिट | 6 | 2 | 2026-10-17 | 27.9 |
+| [Awesome AI Video](https://github.com/thoxakihiko/awesome-ai-video) | बेंचमार्क, शोध और बाहरी इंडेक्स | पिछले 90 दिनों में कमिट | 3 | 3 | 2026-09-27 | 24.59 |
+| [Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | 91–365 दिन बिना कमिट | 30676 | 0 | 2026-06-14 | 39.61 |
+| [cobalt](https://github.com/imputnet/cobalt) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | 91–365 दिन बिना कमिट | 47719 | 0 | 2026-04-06 | 39.16 |
+| [Motion Canvas](https://github.com/motion-canvas/motion-canvas) | Code-to-video और मोशन | 91–365 दिन बिना कमिट | 20703 | 0 | 2026-07-02 | 39.09 |
+| [Open-Sora](https://github.com/hpcaitech/Open-Sora) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | 91–365 दिन बिना कमिट | 29979 | 0 | 2026-04-09 | 37.59 |
+| [LivePortrait](https://github.com/KlingAIResearch/LivePortrait) | डिजिटल प्रस्तोता, पोर्ट्रेट एनिमेशन और लिप-सिंक | 91–365 दिन बिना कमिट | 19659 | 0 | 2026-06-01 | 37.57 |
+| [Lux](https://github.com/iawia002/lux) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | 91–365 दिन बिना कमिट | 31869 | 0 | 2025-12-29 | 36.61 |
+| [GSAP Skills](https://github.com/greensock/gsap-skills) | Agent Skills, MCP और संपादन उपकरण | 91–365 दिन बिना कमिट | 19450 | 0 | 2026-04-21 | 36.36 |
+| [Narrator AI CLI Skill](https://github.com/NarratorAI-Studio/narrator-ai-cli-skill) | Agent Skills, MCP और संपादन उपकरण | 91–365 दिन बिना कमिट | 3381 | 0 | 2026-07-05 | 32.93 |
+| [Bernini](https://github.com/bytedance/Bernini) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | 91–365 दिन बिना कमिट | 1376 | 0 | 2026-08-13 | 32.35 |
+| [Proton](https://github.com/drawcall/Proton) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | 91–365 दिन बिना कमिट | 2596 | 0 | 2026-03-06 | 28.54 |
+| [HunyuanVideo-I2V](https://github.com/Tencent-Hunyuan/HunyuanVideo-I2V) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | 91–365 दिन बिना कमिट | 1858 | 0 | 2026-04-07 | 27.9 |
+| [VEFX-Bench](https://github.com/Visko-Platform/VEFX-Bench) | बेंचमार्क, शोध और बाहरी इंडेक्स | 91–365 दिन बिना कमिट | 177 | 0 | 2026-05-16 | 20.7 |
+| [OpenClip Agent Skills](https://github.com/OpenClip-App/agent-skills) | Agent Skills, MCP और संपादन उपकरण | 91–365 दिन बिना कमिट | 4 | 0 | 2026-08-07 | 12.36 |
+| [Atlas Explainer](https://github.com/AtlasCloudAI/atlas-explainer) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | 91–365 दिन बिना कमिट | 3 | 0 | 2026-07-10 | 9.77 |
+| [MCP Video Editing](https://github.com/mfortne/mcp-video-editing) | Agent Skills, MCP और संपादन उपकरण | 91–365 दिन बिना कमिट | 2 | 0 | 2026-06-04 | 7.16 |
+| [you-get](https://github.com/soimort/you-get) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | 365 से अधिक दिन बिना कमिट | 56843 | 0 | 2025-04-27 | 38.08 |
+| [Lottie Web](https://github.com/airbnb/lottie-web) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | 365 से अधिक दिन बिना कमिट | 32778 | 0 | 2024-11-19 | 36.13 |
+| [CogVideo / CogVideoX](https://github.com/zai-org/CogVideo) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | 365 से अधिक दिन बिना कमिट | 13246 | 0 | 2025-11-04 | 33.29 |
+| [SadTalker](https://github.com/OpenTalker/SadTalker) | डिजिटल प्रस्तोता, पोर्ट्रेट एनिमेशन और लिप-सिंक | 365 से अधिक दिन बिना कमिट | 14235 | 0 | 2023-10-10 | 33.23 |
+| [Wav2Lip](https://github.com/Rudrabha/Wav2Lip) | डिजिटल प्रस्तोता, पोर्ट्रेट एनिमेशन और लिप-सिंक | 365 से अधिक दिन बिना कमिट | 13301 | 0 | 2025-06-22 | 33.06 |
+| [TweenJS](https://github.com/CreateJS/TweenJS) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | 365 से अधिक दिन बिना कमिट | 3632 | 0 | 2021-03-27 | 28.48 |
+| [LUME](https://github.com/lume/lume) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | 365 से अधिक दिन बिना कमिट | 1632 | 0 | 2025-10-14 | 25.95 |
 | [gifenc](https://github.com/mattdesl/gifenc) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | 365 से अधिक दिन बिना कमिट | 434 | 0 | 2024-09-19 | 21.11 |
 | [EditVerse](https://github.com/adobe-research/EditVerse) | बेंचमार्क, शोध और बाहरी इंडेक्स | 365 से अधिक दिन बिना कमिट | 140 | 0 | 2025-10-09 | 17.43 |
 | [Video-Bench](https://github.com/Video-Bench/Video-Bench) | बेंचमार्क, शोध और बाहरी इंडेक्स | 365 से अधिक दिन बिना कमिट | 82 | 0 | 2025-06-09 | 15.41 |
-| [Palmier Pro](https://github.com/palmier-io/palmier-pro) | ऐतिहासिक और प्रतिबंधित संस्करण | संग्रहित / ऐतिहासिक | 14826 | 11 | 2026-12-01 | 72.25 |
+| [Palmier Pro](https://github.com/palmier-io/palmier-pro) | ऐतिहासिक और प्रतिबंधित संस्करण | संग्रहित / ऐतिहासिक | 14836 | 11 | 2026-12-01 | 71.92 |
 
 ## Star प्राथमिकता
 
 | प्रोजेक्ट | श्रेणी | मेंटेनेंस लेयर | Stars | 90-दिन कमिट | नवीनतम कमिट UTC | मेंटेनेंस स्कोर |
 | --- | --- | --- | --- | --- | --- | --- |
-| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | पिछले 90 दिनों में कमिट | 212131 | 94 | 2026-12-01 | 90.48 |
-| [Godot](https://github.com/godotengine/godot) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 121284 | 1787 | 2026-12-01 | 99.83 |
-| [three.js](https://github.com/mrdoob/three.js) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 119994 | 897 | 2026-12-01 | 100.0 |
-| [Manim](https://github.com/3b1b/manim) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 97152 | 1 | 2026-09-09 | 53.73 |
-| [HyperFrames](https://github.com/heygen-com/hyperframes) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 94023 | 4280 | 2026-12-01 | 99.78 |
-| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 84881 | 262 | 2026-12-01 | 95.78 |
-| [Remotion](https://github.com/remotion-dev/remotion) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 77037 | 6779 | 2026-12-01 | 99.08 |
-| [Anime.js](https://github.com/juliangarnier/anime) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 75327 | 5 | 2026-12-01 | 74.08 |
-| [FFmpeg](https://github.com/FFmpeg/FFmpeg) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | पिछले 90 दिनों में कमिट | 68642 | 3035 | 2026-12-01 | 98.69 |
-| [Manim Community](https://github.com/ManimCommunity/manim) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 43195 | 81 | 2026-11-30 | 86.51 |
-| [Motion](https://github.com/motiondivision/motion) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 35956 | 1385 | 2026-11-26 | 95.05 |
-| [Hypit](https://github.com/hypit-ai/hypit) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 32031 | 566 | 2026-11-30 | 95.68 |
-| [Video Use](https://github.com/browser-use/video-use) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 31809 | 2 | 2026-10-08 | 55.94 |
-| [Babylon.js](https://github.com/BabylonJS/Babylon.js) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 26561 | 354 | 2026-12-01 | 93.42 |
-| [Video Shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 24035 | 54 | 2026-11-29 | 81.9 |
-| [Concat](https://github.com/jub0t/Concat) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 23886 | 1640 | 2026-12-01 | 94.91 |
-| [Lemo Opuscar](https://github.com/lemomo-ai/lemo-opuscar) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 23611 | 151 | 2026-11-26 | 86.81 |
-| [Blender](https://github.com/blender/blender) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 22879 | 3376 | 2026-12-01 | 94.87 |
-| [Wan2.2](https://github.com/Wan-Video/Wan2.2) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | पिछले 90 दिनों में कमिट | 19084 | 2 | 2026-09-21 | 51.72 |
-| [Huobao Drama](https://github.com/chatfire-AI/huobao-drama) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 18151 | 98 | 2026-12-01 | 84.82 |
-| [OpenMotion](https://github.com/nexu-io/openmotion) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 18124 | 876 | 2026-12-01 | 94.0 |
-| [Rea Video](https://github.com/JuneYaooo/rea-video) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 15354 | 236 | 2026-11-30 | 88.8 |
-| [Konva](https://github.com/konvajs/konva) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 15083 | 222 | 2026-11-30 | 88.55 |
-| [Waoowaoo](https://github.com/waooAI/waoowaoo) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 15024 | 5 | 2026-09-21 | 54.81 |
-| [FFmpeg Skill](https://github.com/kajisho5/ffmpeg-skill) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 13330 | 1100 | 2026-12-01 | 92.99 |
-| [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | पिछले 90 दिनों में कमिट | 12858 | 3 | 2026-10-08 | 54.33 |
-| [Streamlink](https://github.com/streamlink/streamlink) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | पिछले 90 दिनों में कमिट | 12017 | 147 | 2026-12-01 | 85.55 |
-| [LTX-Video](https://github.com/Lightricks/LTX-Video) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | पिछले 90 दिनों में कमिट | 11568 | 2 | 2026-11-02 | 56.8 |
-| [LiveTalking](https://github.com/lipku/LiveTalking) | डिजिटल प्रस्तोता, पोर्ट्रेट एनिमेशन और लिप-सिंक | पिछले 90 दिनों में कमिट | 11555 | 14 | 2026-11-30 | 72.33 |
-| [VidBee](https://github.com/nexmoe/VidBee) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | पिछले 90 दिनों में कमिट | 11242 | 49 | 2026-11-21 | 76.67 |
-| [pixelfx](https://github.com/patch-gg/pixelfx) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 10363 | 10 | 2026-11-12 | 65.76 |
-| [OpenFilm](https://github.com/openfilm/openfilm) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 10055 | 309 | 2026-11-30 | 89.09 |
-| [Two.js](https://github.com/jonobr1/two.js) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 8833 | 44 | 2026-11-17 | 74.26 |
-| [Remotion Agent Skills](https://github.com/remotion-dev/skills) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 8553 | 29 | 2026-11-30 | 75.28 |
-| [Jellyfish](https://github.com/Forget-C/Jellyfish) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 7503 | 1955 | 2026-11-28 | 90.05 |
-| [MuseTalk](https://github.com/TMElyralab/MuseTalk) | डिजिटल प्रस्तोता, पोर्ट्रेट एनिमेशन और लिप-सिंक | पिछले 90 दिनों में कमिट | 7098 | 2 | 2026-11-30 | 61.61 |
-| [OpenReel Video](https://github.com/Augani/openreel-video) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 6645 | 59 | 2026-11-30 | 78.14 |
-| [Claude Animated Shorts](https://github.com/mromidev/claude-animated-shorts) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 5839 | 2 | 2026-11-01 | 54.12 |
-| [raea](https://github.com/shinyobjectz/raea) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 5584 | 1647 | 2026-12-01 | 89.97 |
-| [Moyin Creator](https://github.com/MemeCalculate/moyin-creator) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 4896 | 1 | 2026-11-30 | 58.02 |
-| [Mochi](https://github.com/genmoai/mochi) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | पिछले 90 दिनों में कमिट | 3771 | 2 | 2026-10-22 | 50.86 |
-| [Manju Laoli Skill](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 3527 | 50 | 2026-11-26 | 74.09 |
-| [OpenChatCut](https://github.com/0xsline/OpenChatCut) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 3439 | 381 | 2026-12-01 | 86.68 |
-| [Clypra](https://github.com/AIEraDev/Clypra) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 3396 | 1351 | 2026-12-01 | 88.2 |
-| [Vox Director](https://github.com/alisa0808/vox-director) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 3335 | 1 | 2026-10-05 | 45.34 |
-| [NeonClipping](https://github.com/iamajmeena/neonclipping) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 3188 | 89 | 2026-11-24 | 76.43 |
-| [Lanshu AI Presenter Video](https://github.com/cclank/lanshu-create-ai-presenter-video) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 3098 | 17 | 2026-11-26 | 67.9 |
-| [Agent Video Toolkit](https://github.com/digitalsamba/agent-video-toolkit) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 2915 | 551 | 2026-11-30 | 87.41 |
-| [Video Autopilot Kit](https://github.com/Hao0321/video-autopilot-kit) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 2384 | 33 | 2026-11-13 | 67.19 |
-| [Remocn](https://github.com/Remocn/remocn) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 2061 | 199 | 2026-11-30 | 80.96 |
-| [Ola](https://github.com/franciscop/ola) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 1952 | 3 | 2026-10-24 | 50.51 |
-| [AID Studio](https://github.com/shijue-aid/aid-studio) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 1888 | 114 | 2026-11-27 | 76.85 |
-| [CozyClay](https://github.com/HaD0Yun/CozyClay) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 1878 | 2145 | 2026-11-30 | 85.92 |
-| [Downvid](https://github.com/Downvid/downvid) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | पिछले 90 दिनों में कमिट | 1714 | 349 | 2026-11-28 | 82.93 |
-| [Shifty](https://github.com/jeremyckahn/shifty) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 1667 | 15 | 2026-12-01 | 66.2 |
-| [Editroom](https://github.com/robbietilton/Editroom) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 1574 | 510 | 2026-12-01 | 85.55 |
-| [Wallstreet Explainer](https://github.com/HeyChengC/wallstreet-explainer) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 1442 | 16 | 2026-11-20 | 63.28 |
-| [ReelBench Skills](https://github.com/eternityspring/reelbench-skills) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 1269 | 21 | 2026-11-09 | 61.77 |
-| [Vibe Knowledge](https://github.com/andyhuo520/vibe-knowledge) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 967 | 3 | 2026-10-28 | 48.79 |
-| [VRGameDevGirl AI Video Builder](https://github.com/vrgamegirl19/comfyui-vrgamedevgirl) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | पिछले 90 दिनों में कमिट | 934 | 657 | 2026-11-28 | 82.99 |
-| [SenseNova Code2Video](https://github.com/OpenSenseNova/SenseNova-6.8-Code2Video) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 807 | 3 | 2026-11-26 | 54.58 |
-| [Video Director](https://github.com/win4r/video-director) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 572 | 21 | 2026-12-01 | 64.35 |
-| [SeeCut](https://github.com/YeJe-cpu/SeeCut) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 525 | 11 | 2026-10-30 | 53.2 |
-| [OpenDirector](https://github.com/ThinkFlowLab/OpenDirector) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 505 | 400 | 2026-12-01 | 80.29 |
-| [Aurora / AgentEdit-Bench](https://github.com/yeates/Aurora) | बेंचमार्क, शोध और बाहरी इंडेक्स | पिछले 90 दिनों में कमिट | 470 | 4 | 2026-11-13 | 50.95 |
-| [AI Filmmaking Camera Control (Seedance 2.5)](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 449 | 5 | 2026-11-07 | 50.48 |
-| [HyperFrames Motion Library](https://github.com/nutllwhy/hyperframes-motion-library) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 346 | 2 | 2026-10-28 | 43.61 |
-| [Awesome Motion Design Agent Skills](https://github.com/frankxai/awesome-motion-design-agent-skills) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 320 | 21 | 2026-11-30 | 62.11 |
-| [Kinocut](https://github.com/KyaniteLabs/kinocut) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 292 | 676 | 2026-11-25 | 77.98 |
-| [Video Agent Skills](https://github.com/Melvynx/video-agent-skills) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 239 | 29 | 2026-11-30 | 62.74 |
-| [AI Video Production Editor](https://github.com/LudwigKienle/ai-video-production-editor) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 199 | 144 | 2026-11-20 | 68.45 |
-| [ComfyReel](https://github.com/jtydhr88/ComfyReel) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 180 | 100 | 2026-12-01 | 69.03 |
-| [ChrisHKAI Video](https://github.com/ChrisHKAI/ChrisHKAI-Video) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 174 | 212 | 2026-12-01 | 73.01 |
-| [WeVisCut](https://github.com/Tencent/WeVisCut) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 123 | 25 | 2026-10-30 | 52.47 |
-| [GiveMotion](https://github.com/givemotion/givemotion) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 117 | 255 | 2026-11-27 | 71.52 |
-| [OpenKatana](https://github.com/rk0neki/OpenKatana) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 95 | 126 | 2026-11-04 | 61.49 |
-| [Clipmint](https://github.com/kleZ799/clipmint) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 76 | 557 | 2026-11-26 | 73.73 |
-| [MakeMyClip Editor](https://github.com/MakeMyClip/editor) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 67 | 180 | 2026-12-01 | 68.72 |
-| [CutVoke](https://github.com/frankShan001/CutVoke) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 59 | 571 | 2026-12-01 | 74.2 |
-| [CutCraft Bench](https://github.com/AlibabaResearch/cut-craft-bench) | बेंचमार्क, शोध और बाहरी इंडेक्स | पिछले 90 दिनों में कमिट | 45 | 5 | 2026-09-14 | 33.84 |
-| [Awesome AI Video for Creators](https://github.com/sasateguh/awesome-ai-video-for-creators) | बेंचमार्क, शोध और बाहरी इंडेक्स | पिछले 90 दिनों में कमिट | 27 | 16 | 2026-11-30 | 52.17 |
-| [ScriptCut](https://github.com/FernandoAbishai/ScriptCut) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 23 | 62 | 2026-11-27 | 58.13 |
-| [Video Editing Skill](https://github.com/social-media-skills/video-editing-skill) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 18 | 3 | 2026-11-11 | 38.03 |
-| [OpenScene](https://github.com/Theorvane/OpenScene) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 10 | 113 | 2026-11-30 | 59.59 |
-| [Awesome Video Editing](https://github.com/devanasolver/awesome-video-editing) | बेंचमार्क, शोध और बाहरी इंडेक्स | पिछले 90 दिनों में कमिट | 6 | 2 | 2026-10-17 | 28.1 |
-| [Video to Shorts Skill](https://github.com/social-media-skills/video-to-shorts-skill) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 4 | 3 | 2026-11-11 | 33.39 |
-| [Awesome AI Video](https://github.com/thoxakihiko/awesome-ai-video) | बेंचमार्क, शोध और बाहरी इंडेक्स | पिछले 90 दिनों में कमिट | 3 | 3 | 2026-09-27 | 24.75 |
-| [Cutline](https://github.com/Aepzie/cutline) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 1 | 109 | 2026-10-16 | 43.81 |
-| [cobalt](https://github.com/imputnet/cobalt) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | 91–365 दिन बिना कमिट | 47693 | 0 | 2026-04-06 | 39.18 |
-| [Lux](https://github.com/iawia002/lux) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | 91–365 दिन बिना कमिट | 31866 | 0 | 2025-12-29 | 36.61 |
-| [Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | 91–365 दिन बिना कमिट | 30653 | 0 | 2026-06-14 | 39.66 |
-| [Open-Sora](https://github.com/hpcaitech/Open-Sora) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | 91–365 दिन बिना कमिट | 29973 | 0 | 2026-04-09 | 37.62 |
-| [Motion Canvas](https://github.com/motion-canvas/motion-canvas) | Code-to-video और मोशन | 91–365 दिन बिना कमिट | 20646 | 0 | 2026-07-02 | 39.14 |
-| [LivePortrait](https://github.com/KlingAIResearch/LivePortrait) | डिजिटल प्रस्तोता, पोर्ट्रेट एनिमेशन और लिप-सिंक | 91–365 दिन बिना कमिट | 19647 | 0 | 2026-06-01 | 37.62 |
-| [GSAP Skills](https://github.com/greensock/gsap-skills) | Agent Skills, MCP और संपादन उपकरण | 91–365 दिन बिना कमिट | 19386 | 0 | 2026-04-21 | 36.38 |
-| [Narrator AI CLI Skill](https://github.com/NarratorAI-Studio/narrator-ai-cli-skill) | Agent Skills, MCP और संपादन उपकरण | 91–365 दिन बिना कमिट | 3370 | 0 | 2026-07-05 | 32.98 |
-| [Proton](https://github.com/drawcall/Proton) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | 91–365 दिन बिना कमिट | 2596 | 0 | 2026-03-06 | 28.55 |
-| [HunyuanVideo-I2V](https://github.com/Tencent-Hunyuan/HunyuanVideo-I2V) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | 91–365 दिन बिना कमिट | 1856 | 0 | 2026-04-07 | 27.92 |
-| [Bernini](https://github.com/bytedance/Bernini) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | 91–365 दिन बिना कमिट | 1374 | 0 | 2026-08-13 | 32.45 |
-| [VEFX-Bench](https://github.com/Visko-Platform/VEFX-Bench) | बेंचमार्क, शोध और बाहरी इंडेक्स | 91–365 दिन बिना कमिट | 177 | 0 | 2026-05-16 | 20.74 |
-| [OpenClip Agent Skills](https://github.com/OpenClip-App/agent-skills) | Agent Skills, MCP और संपादन उपकरण | 91–365 दिन बिना कमिट | 4 | 0 | 2026-08-07 | 12.45 |
-| [Atlas Explainer](https://github.com/AtlasCloudAI/atlas-explainer) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | 91–365 दिन बिना कमिट | 3 | 0 | 2026-07-10 | 9.83 |
-| [MCP Video Editing](https://github.com/mfortne/mcp-video-editing) | Agent Skills, MCP और संपादन उपकरण | 91–365 दिन बिना कमिट | 2 | 0 | 2026-06-04 | 7.2 |
-| [you-get](https://github.com/soimort/you-get) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | 365 से अधिक दिन बिना कमिट | 56844 | 0 | 2025-04-27 | 38.08 |
-| [Lottie Web](https://github.com/airbnb/lottie-web) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | 365 से अधिक दिन बिना कमिट | 32751 | 0 | 2024-11-19 | 36.13 |
-| [SadTalker](https://github.com/OpenTalker/SadTalker) | डिजिटल प्रस्तोता, पोर्ट्रेट एनिमेशन और लिप-सिंक | 365 से अधिक दिन बिना कमिट | 14231 | 0 | 2023-10-10 | 33.23 |
-| [Wav2Lip](https://github.com/Rudrabha/Wav2Lip) | डिजिटल प्रस्तोता, पोर्ट्रेट एनिमेशन और लिप-सिंक | 365 से अधिक दिन बिना कमिट | 13300 | 0 | 2025-06-22 | 33.06 |
-| [CogVideo / CogVideoX](https://github.com/zai-org/CogVideo) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | 365 से अधिक दिन बिना कमिट | 13240 | 0 | 2025-11-04 | 33.29 |
-| [TweenJS](https://github.com/CreateJS/TweenJS) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | 365 से अधिक दिन बिना कमिट | 3631 | 0 | 2021-03-27 | 28.48 |
-| [LUME](https://github.com/lume/lume) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | 365 से अधिक दिन बिना कमिट | 1632 | 0 | 2025-10-14 | 25.96 |
+| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | पिछले 90 दिनों में कमिट | 212451 | 104 | 2026-12-02 | 91.18 |
+| [Godot](https://github.com/godotengine/godot) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 121352 | 1769 | 2026-12-02 | 99.94 |
+| [three.js](https://github.com/mrdoob/three.js) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 120100 | 902 | 2026-12-03 | 100.0 |
+| [Manim](https://github.com/3b1b/manim) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 97202 | 1 | 2026-09-09 | 53.6 |
+| [HyperFrames](https://github.com/heygen-com/hyperframes) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 94790 | 4361 | 2026-12-03 | 99.81 |
+| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 85117 | 258 | 2026-12-01 | 95.37 |
+| [Remotion](https://github.com/remotion-dev/remotion) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 77289 | 6826 | 2026-12-02 | 99.02 |
+| [Anime.js](https://github.com/juliangarnier/anime) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 75431 | 5 | 2026-12-01 | 73.75 |
+| [FFmpeg](https://github.com/FFmpeg/FFmpeg) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | पिछले 90 दिनों में कमिट | 68747 | 3064 | 2026-12-02 | 98.66 |
+| [Manim Community](https://github.com/ManimCommunity/manim) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 43264 | 75 | 2026-11-30 | 85.76 |
+| [Motion](https://github.com/motiondivision/motion) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 36015 | 1385 | 2026-11-26 | 94.74 |
+| [Hypit](https://github.com/hypit-ai/hypit) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 32173 | 504 | 2026-11-30 | 95.36 |
+| [Video Use](https://github.com/browser-use/video-use) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 31866 | 2 | 2026-10-08 | 55.76 |
+| [Babylon.js](https://github.com/BabylonJS/Babylon.js) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 26572 | 364 | 2026-12-02 | 93.6 |
+| [Video Shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 24296 | 56 | 2026-12-02 | 82.66 |
+| [Lemo Opuscar](https://github.com/lemomo-ai/lemo-opuscar) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 24264 | 151 | 2026-11-26 | 86.59 |
+| [Concat](https://github.com/jub0t/Concat) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 24176 | 1595 | 2026-12-02 | 94.91 |
+| [Blender](https://github.com/blender/blender) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 22950 | 3360 | 2026-12-02 | 94.86 |
+| [Wan2.2](https://github.com/Wan-Video/Wan2.2) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | पिछले 90 दिनों में कमिट | 19128 | 2 | 2026-09-21 | 51.58 |
+| [OpenMotion](https://github.com/nexu-io/openmotion) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 18360 | 902 | 2026-12-02 | 94.01 |
+| [Huobao Drama](https://github.com/chatfire-AI/huobao-drama) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 18179 | 103 | 2026-12-02 | 85.1 |
+| [Rea Video](https://github.com/JuneYaooo/rea-video) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 15704 | 249 | 2026-12-02 | 89.57 |
+| [Konva](https://github.com/konvajs/konva) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 15086 | 220 | 2026-11-30 | 88.17 |
+| [Waoowaoo](https://github.com/waooAI/waoowaoo) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 15029 | 5 | 2026-09-21 | 54.66 |
+| [FFmpeg Skill](https://github.com/kajisho5/ffmpeg-skill) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 13717 | 1090 | 2026-12-01 | 92.75 |
+| [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | पिछले 90 दिनों में कमिट | 12867 | 3 | 2026-10-08 | 54.15 |
+| [Streamlink](https://github.com/streamlink/streamlink) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | पिछले 90 दिनों में कमिट | 12021 | 143 | 2026-12-02 | 85.58 |
+| [LiveTalking](https://github.com/lipku/LiveTalking) | डिजिटल प्रस्तोता, पोर्ट्रेट एनिमेशन और लिप-सिंक | पिछले 90 दिनों में कमिट | 11686 | 15 | 2026-12-02 | 72.99 |
+| [LTX-Video](https://github.com/Lightricks/LTX-Video) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | पिछले 90 दिनों में कमिट | 11585 | 2 | 2026-11-02 | 56.57 |
+| [VidBee](https://github.com/nexmoe/VidBee) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | पिछले 90 दिनों में कमिट | 11248 | 49 | 2026-11-21 | 76.38 |
+| [pixelfx](https://github.com/patch-gg/pixelfx) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 10605 | 10 | 2026-11-12 | 65.57 |
+| [OpenFilm](https://github.com/openfilm/openfilm) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 10174 | 313 | 2026-12-03 | 89.43 |
+| [Two.js](https://github.com/jonobr1/two.js) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 8835 | 44 | 2026-11-17 | 73.98 |
+| [Remotion Agent Skills](https://github.com/remotion-dev/skills) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 8630 | 29 | 2026-11-30 | 74.98 |
+| [Jellyfish](https://github.com/Forget-C/Jellyfish) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 7523 | 1955 | 2026-11-28 | 89.73 |
+| [MuseTalk](https://github.com/TMElyralab/MuseTalk) | डिजिटल प्रस्तोता, पोर्ट्रेट एनिमेशन और लिप-सिंक | पिछले 90 दिनों में कमिट | 7117 | 2 | 2026-11-30 | 61.29 |
+| [OpenReel Video](https://github.com/Augani/openreel-video) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 6656 | 59 | 2026-11-30 | 77.82 |
+| [Claude Animated Shorts](https://github.com/mromidev/claude-animated-shorts) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 5978 | 2 | 2026-11-01 | 53.96 |
+| [raea](https://github.com/shinyobjectz/raea) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 5635 | 1659 | 2026-12-02 | 89.83 |
+| [Moyin Creator](https://github.com/MemeCalculate/moyin-creator) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 4899 | 1 | 2026-11-30 | 57.69 |
+| [Mochi](https://github.com/genmoai/mochi) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | पिछले 90 दिनों में कमिट | 3772 | 2 | 2026-10-22 | 50.64 |
+| [Manju Laoli Skill](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 3567 | 50 | 2026-11-26 | 73.81 |
+| [OpenChatCut](https://github.com/0xsline/OpenChatCut) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 3458 | 377 | 2026-12-02 | 86.6 |
+| [Clypra](https://github.com/AIEraDev/Clypra) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 3405 | 1263 | 2026-12-01 | 87.87 |
+| [Vox Director](https://github.com/alisa0808/vox-director) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 3366 | 1 | 2026-10-05 | 45.19 |
+| [NeonClipping](https://github.com/iamajmeena/neonclipping) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 3230 | 89 | 2026-11-24 | 76.16 |
+| [Lanshu AI Presenter Video](https://github.com/cclank/lanshu-create-ai-presenter-video) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 3101 | 17 | 2026-11-26 | 67.58 |
+| [Agent Video Toolkit](https://github.com/digitalsamba/agent-video-toolkit) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 2938 | 551 | 2026-11-30 | 87.1 |
+| [Video Autopilot Kit](https://github.com/Hao0321/video-autopilot-kit) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 2384 | 37 | 2026-12-02 | 72.29 |
+| [Remocn](https://github.com/Remocn/remocn) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 2073 | 198 | 2026-11-30 | 80.62 |
+| [Ola](https://github.com/franciscop/ola) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 1953 | 3 | 2026-10-24 | 50.29 |
+| [AID Studio](https://github.com/shijue-aid/aid-studio) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 1902 | 114 | 2026-11-27 | 76.55 |
+| [CozyClay](https://github.com/HaD0Yun/CozyClay) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 1897 | 2136 | 2026-12-02 | 86.08 |
+| [Editroom](https://github.com/robbietilton/Editroom) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 1735 | 522 | 2026-12-03 | 85.91 |
+| [Downvid](https://github.com/Downvid/downvid) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | पिछले 90 दिनों में कमिट | 1722 | 349 | 2026-11-28 | 82.62 |
+| [Shifty](https://github.com/jeremyckahn/shifty) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 1668 | 12 | 2026-12-01 | 64.7 |
+| [Wallstreet Explainer](https://github.com/HeyChengC/wallstreet-explainer) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 1463 | 19 | 2026-12-02 | 67.09 |
+| [ReelBench Skills](https://github.com/eternityspring/reelbench-skills) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 1270 | 21 | 2026-11-09 | 61.51 |
+| [Vibe Knowledge](https://github.com/andyhuo520/vibe-knowledge) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 989 | 3 | 2026-10-28 | 48.64 |
+| [VRGameDevGirl AI Video Builder](https://github.com/vrgamegirl19/comfyui-vrgamedevgirl) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | पिछले 90 दिनों में कमिट | 954 | 651 | 2026-11-28 | 82.74 |
+| [SenseNova Code2Video](https://github.com/OpenSenseNova/SenseNova-6.8-Code2Video) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 811 | 3 | 2026-11-26 | 54.28 |
+| [Video Director](https://github.com/win4r/video-director) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 577 | 21 | 2026-12-01 | 64.04 |
+| [SeeCut](https://github.com/YeJe-cpu/SeeCut) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 537 | 11 | 2026-10-30 | 53.04 |
+| [OpenDirector](https://github.com/ThinkFlowLab/OpenDirector) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 522 | 403 | 2026-12-02 | 80.45 |
+| [Aurora / AgentEdit-Bench](https://github.com/yeates/Aurora) | बेंचमार्क, शोध और बाहरी इंडेक्स | पिछले 90 दिनों में कमिट | 470 | 4 | 2026-11-13 | 50.68 |
+| [AI Filmmaking Camera Control (Seedance 2.5)](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 455 | 5 | 2026-11-07 | 50.27 |
+| [HyperFrames Motion Library](https://github.com/nutllwhy/hyperframes-motion-library) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 352 | 2 | 2026-10-28 | 43.44 |
+| [Awesome Motion Design Agent Skills](https://github.com/frankxai/awesome-motion-design-agent-skills) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 326 | 21 | 2026-11-30 | 61.84 |
+| [Kinocut](https://github.com/KyaniteLabs/kinocut) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 295 | 676 | 2026-11-25 | 77.71 |
+| [Video Agent Skills](https://github.com/Melvynx/video-agent-skills) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 247 | 29 | 2026-11-30 | 62.52 |
+| [AI Video Production Editor](https://github.com/LudwigKienle/ai-video-production-editor) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 200 | 160 | 2026-12-02 | 71.96 |
+| [ComfyReel](https://github.com/jtydhr88/ComfyReel) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 192 | 114 | 2026-12-02 | 69.97 |
+| [ChrisHKAI Video](https://github.com/ChrisHKAI/ChrisHKAI-Video) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 174 | 214 | 2026-12-02 | 72.95 |
+| [WeVisCut](https://github.com/Tencent/WeVisCut) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 124 | 25 | 2026-10-30 | 52.26 |
+| [GiveMotion](https://github.com/givemotion/givemotion) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 120 | 255 | 2026-11-27 | 71.29 |
+| [OpenKatana](https://github.com/rk0neki/OpenKatana) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 96 | 126 | 2026-11-04 | 61.28 |
+| [Clipmint](https://github.com/kleZ799/clipmint) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 78 | 587 | 2026-12-02 | 75.15 |
+| [MakeMyClip Editor](https://github.com/MakeMyClip/editor) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 73 | 184 | 2026-12-02 | 69.29 |
+| [CutVoke](https://github.com/frankShan001/CutVoke) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 59 | 582 | 2026-12-02 | 74.04 |
+| [CutCraft Bench](https://github.com/AlibabaResearch/cut-craft-bench) | बेंचमार्क, शोध और बाहरी इंडेक्स | पिछले 90 दिनों में कमिट | 45 | 5 | 2026-09-14 | 33.7 |
+| [Awesome AI Video for Creators](https://github.com/sasateguh/awesome-ai-video-for-creators) | बेंचमार्क, शोध और बाहरी इंडेक्स | पिछले 90 दिनों में कमिट | 27 | 16 | 2026-11-30 | 51.84 |
+| [ScriptCut](https://github.com/FernandoAbishai/ScriptCut) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 23 | 62 | 2026-11-27 | 57.82 |
+| [Video Editing Skill](https://github.com/social-media-skills/video-editing-skill) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 22 | 3 | 2026-11-11 | 38.43 |
+| [OpenScene](https://github.com/Theorvane/OpenScene) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 10 | 116 | 2026-12-03 | 60.14 |
+| [Awesome Video Editing](https://github.com/devanasolver/awesome-video-editing) | बेंचमार्क, शोध और बाहरी इंडेक्स | पिछले 90 दिनों में कमिट | 6 | 2 | 2026-10-17 | 27.9 |
+| [Video to Shorts Skill](https://github.com/social-media-skills/video-to-shorts-skill) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 4 | 3 | 2026-11-11 | 33.12 |
+| [Awesome AI Video](https://github.com/thoxakihiko/awesome-ai-video) | बेंचमार्क, शोध और बाहरी इंडेक्स | पिछले 90 दिनों में कमिट | 3 | 3 | 2026-09-27 | 24.59 |
+| [Cutline](https://github.com/Aepzie/cutline) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 1 | 109 | 2026-10-16 | 43.61 |
+| [cobalt](https://github.com/imputnet/cobalt) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | 91–365 दिन बिना कमिट | 47719 | 0 | 2026-04-06 | 39.16 |
+| [Lux](https://github.com/iawia002/lux) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | 91–365 दिन बिना कमिट | 31869 | 0 | 2025-12-29 | 36.61 |
+| [Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | 91–365 दिन बिना कमिट | 30676 | 0 | 2026-06-14 | 39.61 |
+| [Open-Sora](https://github.com/hpcaitech/Open-Sora) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | 91–365 दिन बिना कमिट | 29979 | 0 | 2026-04-09 | 37.59 |
+| [Motion Canvas](https://github.com/motion-canvas/motion-canvas) | Code-to-video और मोशन | 91–365 दिन बिना कमिट | 20703 | 0 | 2026-07-02 | 39.09 |
+| [LivePortrait](https://github.com/KlingAIResearch/LivePortrait) | डिजिटल प्रस्तोता, पोर्ट्रेट एनिमेशन और लिप-सिंक | 91–365 दिन बिना कमिट | 19659 | 0 | 2026-06-01 | 37.57 |
+| [GSAP Skills](https://github.com/greensock/gsap-skills) | Agent Skills, MCP और संपादन उपकरण | 91–365 दिन बिना कमिट | 19450 | 0 | 2026-04-21 | 36.36 |
+| [Narrator AI CLI Skill](https://github.com/NarratorAI-Studio/narrator-ai-cli-skill) | Agent Skills, MCP और संपादन उपकरण | 91–365 दिन बिना कमिट | 3381 | 0 | 2026-07-05 | 32.93 |
+| [Proton](https://github.com/drawcall/Proton) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | 91–365 दिन बिना कमिट | 2596 | 0 | 2026-03-06 | 28.54 |
+| [HunyuanVideo-I2V](https://github.com/Tencent-Hunyuan/HunyuanVideo-I2V) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | 91–365 दिन बिना कमिट | 1858 | 0 | 2026-04-07 | 27.9 |
+| [Bernini](https://github.com/bytedance/Bernini) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | 91–365 दिन बिना कमिट | 1376 | 0 | 2026-08-13 | 32.35 |
+| [VEFX-Bench](https://github.com/Visko-Platform/VEFX-Bench) | बेंचमार्क, शोध और बाहरी इंडेक्स | 91–365 दिन बिना कमिट | 177 | 0 | 2026-05-16 | 20.7 |
+| [OpenClip Agent Skills](https://github.com/OpenClip-App/agent-skills) | Agent Skills, MCP और संपादन उपकरण | 91–365 दिन बिना कमिट | 4 | 0 | 2026-08-07 | 12.36 |
+| [Atlas Explainer](https://github.com/AtlasCloudAI/atlas-explainer) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | 91–365 दिन बिना कमिट | 3 | 0 | 2026-07-10 | 9.77 |
+| [MCP Video Editing](https://github.com/mfortne/mcp-video-editing) | Agent Skills, MCP और संपादन उपकरण | 91–365 दिन बिना कमिट | 2 | 0 | 2026-06-04 | 7.16 |
+| [you-get](https://github.com/soimort/you-get) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | 365 से अधिक दिन बिना कमिट | 56843 | 0 | 2025-04-27 | 38.08 |
+| [Lottie Web](https://github.com/airbnb/lottie-web) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | 365 से अधिक दिन बिना कमिट | 32778 | 0 | 2024-11-19 | 36.13 |
+| [SadTalker](https://github.com/OpenTalker/SadTalker) | डिजिटल प्रस्तोता, पोर्ट्रेट एनिमेशन और लिप-सिंक | 365 से अधिक दिन बिना कमिट | 14235 | 0 | 2023-10-10 | 33.23 |
+| [Wav2Lip](https://github.com/Rudrabha/Wav2Lip) | डिजिटल प्रस्तोता, पोर्ट्रेट एनिमेशन और लिप-सिंक | 365 से अधिक दिन बिना कमिट | 13301 | 0 | 2025-06-22 | 33.06 |
+| [CogVideo / CogVideoX](https://github.com/zai-org/CogVideo) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | 365 से अधिक दिन बिना कमिट | 13246 | 0 | 2025-11-04 | 33.29 |
+| [TweenJS](https://github.com/CreateJS/TweenJS) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | 365 से अधिक दिन बिना कमिट | 3632 | 0 | 2021-03-27 | 28.48 |
+| [LUME](https://github.com/lume/lume) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | 365 से अधिक दिन बिना कमिट | 1632 | 0 | 2025-10-14 | 25.95 |
 | [gifenc](https://github.com/mattdesl/gifenc) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | 365 से अधिक दिन बिना कमिट | 434 | 0 | 2024-09-19 | 21.11 |
 | [EditVerse](https://github.com/adobe-research/EditVerse) | बेंचमार्क, शोध और बाहरी इंडेक्स | 365 से अधिक दिन बिना कमिट | 140 | 0 | 2025-10-09 | 17.43 |
 | [Video-Bench](https://github.com/Video-Bench/Video-Bench) | बेंचमार्क, शोध और बाहरी इंडेक्स | 365 से अधिक दिन बिना कमिट | 82 | 0 | 2025-06-09 | 15.41 |
-| [Palmier Pro](https://github.com/palmier-io/palmier-pro) | ऐतिहासिक और प्रतिबंधित संस्करण | संग्रहित / ऐतिहासिक | 14826 | 11 | 2026-12-01 | 72.25 |
+| [Palmier Pro](https://github.com/palmier-io/palmier-pro) | ऐतिहासिक और प्रतिबंधित संस्करण | संग्रहित / ऐतिहासिक | 14836 | 11 | 2026-12-01 | 71.92 |
 
 ## 90-दिन कमिट प्राथमिकता
 
 | प्रोजेक्ट | श्रेणी | मेंटेनेंस लेयर | Stars | 90-दिन कमिट | नवीनतम कमिट UTC | मेंटेनेंस स्कोर |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Remotion](https://github.com/remotion-dev/remotion) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 77037 | 6779 | 2026-12-01 | 99.08 |
-| [HyperFrames](https://github.com/heygen-com/hyperframes) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 94023 | 4280 | 2026-12-01 | 99.78 |
-| [Blender](https://github.com/blender/blender) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 22879 | 3376 | 2026-12-01 | 94.87 |
-| [FFmpeg](https://github.com/FFmpeg/FFmpeg) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | पिछले 90 दिनों में कमिट | 68642 | 3035 | 2026-12-01 | 98.69 |
-| [CozyClay](https://github.com/HaD0Yun/CozyClay) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 1878 | 2145 | 2026-11-30 | 85.92 |
-| [Jellyfish](https://github.com/Forget-C/Jellyfish) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 7503 | 1955 | 2026-11-28 | 90.05 |
-| [Godot](https://github.com/godotengine/godot) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 121284 | 1787 | 2026-12-01 | 99.83 |
-| [raea](https://github.com/shinyobjectz/raea) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 5584 | 1647 | 2026-12-01 | 89.97 |
-| [Concat](https://github.com/jub0t/Concat) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 23886 | 1640 | 2026-12-01 | 94.91 |
-| [Motion](https://github.com/motiondivision/motion) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 35956 | 1385 | 2026-11-26 | 95.05 |
-| [Clypra](https://github.com/AIEraDev/Clypra) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 3396 | 1351 | 2026-12-01 | 88.2 |
-| [FFmpeg Skill](https://github.com/kajisho5/ffmpeg-skill) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 13330 | 1100 | 2026-12-01 | 92.99 |
-| [three.js](https://github.com/mrdoob/three.js) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 119994 | 897 | 2026-12-01 | 100.0 |
-| [OpenMotion](https://github.com/nexu-io/openmotion) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 18124 | 876 | 2026-12-01 | 94.0 |
-| [Kinocut](https://github.com/KyaniteLabs/kinocut) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 292 | 676 | 2026-11-25 | 77.98 |
-| [VRGameDevGirl AI Video Builder](https://github.com/vrgamegirl19/comfyui-vrgamedevgirl) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | पिछले 90 दिनों में कमिट | 934 | 657 | 2026-11-28 | 82.99 |
-| [CutVoke](https://github.com/frankShan001/CutVoke) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 59 | 571 | 2026-12-01 | 74.2 |
-| [Hypit](https://github.com/hypit-ai/hypit) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 32031 | 566 | 2026-11-30 | 95.68 |
-| [Clipmint](https://github.com/kleZ799/clipmint) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 76 | 557 | 2026-11-26 | 73.73 |
-| [Agent Video Toolkit](https://github.com/digitalsamba/agent-video-toolkit) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 2915 | 551 | 2026-11-30 | 87.41 |
-| [Editroom](https://github.com/robbietilton/Editroom) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 1574 | 510 | 2026-12-01 | 85.55 |
-| [OpenDirector](https://github.com/ThinkFlowLab/OpenDirector) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 505 | 400 | 2026-12-01 | 80.29 |
-| [OpenChatCut](https://github.com/0xsline/OpenChatCut) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 3439 | 381 | 2026-12-01 | 86.68 |
-| [Babylon.js](https://github.com/BabylonJS/Babylon.js) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 26561 | 354 | 2026-12-01 | 93.42 |
-| [Downvid](https://github.com/Downvid/downvid) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | पिछले 90 दिनों में कमिट | 1714 | 349 | 2026-11-28 | 82.93 |
-| [OpenFilm](https://github.com/openfilm/openfilm) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 10055 | 309 | 2026-11-30 | 89.09 |
-| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 84881 | 262 | 2026-12-01 | 95.78 |
-| [GiveMotion](https://github.com/givemotion/givemotion) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 117 | 255 | 2026-11-27 | 71.52 |
-| [Rea Video](https://github.com/JuneYaooo/rea-video) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 15354 | 236 | 2026-11-30 | 88.8 |
-| [Konva](https://github.com/konvajs/konva) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 15083 | 222 | 2026-11-30 | 88.55 |
-| [ChrisHKAI Video](https://github.com/ChrisHKAI/ChrisHKAI-Video) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 174 | 212 | 2026-12-01 | 73.01 |
-| [Remocn](https://github.com/Remocn/remocn) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 2061 | 199 | 2026-11-30 | 80.96 |
-| [MakeMyClip Editor](https://github.com/MakeMyClip/editor) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 67 | 180 | 2026-12-01 | 68.72 |
-| [Lemo Opuscar](https://github.com/lemomo-ai/lemo-opuscar) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 23611 | 151 | 2026-11-26 | 86.81 |
-| [Streamlink](https://github.com/streamlink/streamlink) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | पिछले 90 दिनों में कमिट | 12017 | 147 | 2026-12-01 | 85.55 |
-| [AI Video Production Editor](https://github.com/LudwigKienle/ai-video-production-editor) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 199 | 144 | 2026-11-20 | 68.45 |
-| [OpenKatana](https://github.com/rk0neki/OpenKatana) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 95 | 126 | 2026-11-04 | 61.49 |
-| [AID Studio](https://github.com/shijue-aid/aid-studio) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 1888 | 114 | 2026-11-27 | 76.85 |
-| [OpenScene](https://github.com/Theorvane/OpenScene) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 10 | 113 | 2026-11-30 | 59.59 |
-| [Cutline](https://github.com/Aepzie/cutline) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 1 | 109 | 2026-10-16 | 43.81 |
-| [ComfyReel](https://github.com/jtydhr88/ComfyReel) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 180 | 100 | 2026-12-01 | 69.03 |
-| [Huobao Drama](https://github.com/chatfire-AI/huobao-drama) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 18151 | 98 | 2026-12-01 | 84.82 |
-| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | पिछले 90 दिनों में कमिट | 212131 | 94 | 2026-12-01 | 90.48 |
-| [NeonClipping](https://github.com/iamajmeena/neonclipping) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 3188 | 89 | 2026-11-24 | 76.43 |
-| [Manim Community](https://github.com/ManimCommunity/manim) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 43195 | 81 | 2026-11-30 | 86.51 |
-| [ScriptCut](https://github.com/FernandoAbishai/ScriptCut) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 23 | 62 | 2026-11-27 | 58.13 |
-| [OpenReel Video](https://github.com/Augani/openreel-video) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 6645 | 59 | 2026-11-30 | 78.14 |
-| [Video Shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 24035 | 54 | 2026-11-29 | 81.9 |
-| [Manju Laoli Skill](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 3527 | 50 | 2026-11-26 | 74.09 |
-| [VidBee](https://github.com/nexmoe/VidBee) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | पिछले 90 दिनों में कमिट | 11242 | 49 | 2026-11-21 | 76.67 |
-| [Two.js](https://github.com/jonobr1/two.js) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 8833 | 44 | 2026-11-17 | 74.26 |
-| [Video Autopilot Kit](https://github.com/Hao0321/video-autopilot-kit) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 2384 | 33 | 2026-11-13 | 67.19 |
-| [Remotion Agent Skills](https://github.com/remotion-dev/skills) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 8553 | 29 | 2026-11-30 | 75.28 |
-| [Video Agent Skills](https://github.com/Melvynx/video-agent-skills) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 239 | 29 | 2026-11-30 | 62.74 |
-| [WeVisCut](https://github.com/Tencent/WeVisCut) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 123 | 25 | 2026-10-30 | 52.47 |
-| [ReelBench Skills](https://github.com/eternityspring/reelbench-skills) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 1269 | 21 | 2026-11-09 | 61.77 |
-| [Video Director](https://github.com/win4r/video-director) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 572 | 21 | 2026-12-01 | 64.35 |
-| [Awesome Motion Design Agent Skills](https://github.com/frankxai/awesome-motion-design-agent-skills) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 320 | 21 | 2026-11-30 | 62.11 |
-| [Lanshu AI Presenter Video](https://github.com/cclank/lanshu-create-ai-presenter-video) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 3098 | 17 | 2026-11-26 | 67.9 |
-| [Wallstreet Explainer](https://github.com/HeyChengC/wallstreet-explainer) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 1442 | 16 | 2026-11-20 | 63.28 |
-| [Awesome AI Video for Creators](https://github.com/sasateguh/awesome-ai-video-for-creators) | बेंचमार्क, शोध और बाहरी इंडेक्स | पिछले 90 दिनों में कमिट | 27 | 16 | 2026-11-30 | 52.17 |
-| [Shifty](https://github.com/jeremyckahn/shifty) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 1667 | 15 | 2026-12-01 | 66.2 |
-| [LiveTalking](https://github.com/lipku/LiveTalking) | डिजिटल प्रस्तोता, पोर्ट्रेट एनिमेशन और लिप-सिंक | पिछले 90 दिनों में कमिट | 11555 | 14 | 2026-11-30 | 72.33 |
-| [SeeCut](https://github.com/YeJe-cpu/SeeCut) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 525 | 11 | 2026-10-30 | 53.2 |
-| [pixelfx](https://github.com/patch-gg/pixelfx) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 10363 | 10 | 2026-11-12 | 65.76 |
-| [Anime.js](https://github.com/juliangarnier/anime) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 75327 | 5 | 2026-12-01 | 74.08 |
-| [Waoowaoo](https://github.com/waooAI/waoowaoo) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 15024 | 5 | 2026-09-21 | 54.81 |
-| [AI Filmmaking Camera Control (Seedance 2.5)](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 449 | 5 | 2026-11-07 | 50.48 |
-| [CutCraft Bench](https://github.com/AlibabaResearch/cut-craft-bench) | बेंचमार्क, शोध और बाहरी इंडेक्स | पिछले 90 दिनों में कमिट | 45 | 5 | 2026-09-14 | 33.84 |
-| [Aurora / AgentEdit-Bench](https://github.com/yeates/Aurora) | बेंचमार्क, शोध और बाहरी इंडेक्स | पिछले 90 दिनों में कमिट | 470 | 4 | 2026-11-13 | 50.95 |
-| [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | पिछले 90 दिनों में कमिट | 12858 | 3 | 2026-10-08 | 54.33 |
-| [Ola](https://github.com/franciscop/ola) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 1952 | 3 | 2026-10-24 | 50.51 |
-| [Vibe Knowledge](https://github.com/andyhuo520/vibe-knowledge) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 967 | 3 | 2026-10-28 | 48.79 |
-| [SenseNova Code2Video](https://github.com/OpenSenseNova/SenseNova-6.8-Code2Video) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 807 | 3 | 2026-11-26 | 54.58 |
-| [Video Editing Skill](https://github.com/social-media-skills/video-editing-skill) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 18 | 3 | 2026-11-11 | 38.03 |
-| [Video to Shorts Skill](https://github.com/social-media-skills/video-to-shorts-skill) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 4 | 3 | 2026-11-11 | 33.39 |
-| [Awesome AI Video](https://github.com/thoxakihiko/awesome-ai-video) | बेंचमार्क, शोध और बाहरी इंडेक्स | पिछले 90 दिनों में कमिट | 3 | 3 | 2026-09-27 | 24.75 |
-| [Video Use](https://github.com/browser-use/video-use) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 31809 | 2 | 2026-10-08 | 55.94 |
-| [Wan2.2](https://github.com/Wan-Video/Wan2.2) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | पिछले 90 दिनों में कमिट | 19084 | 2 | 2026-09-21 | 51.72 |
-| [LTX-Video](https://github.com/Lightricks/LTX-Video) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | पिछले 90 दिनों में कमिट | 11568 | 2 | 2026-11-02 | 56.8 |
-| [MuseTalk](https://github.com/TMElyralab/MuseTalk) | डिजिटल प्रस्तोता, पोर्ट्रेट एनिमेशन और लिप-सिंक | पिछले 90 दिनों में कमिट | 7098 | 2 | 2026-11-30 | 61.61 |
-| [Claude Animated Shorts](https://github.com/mromidev/claude-animated-shorts) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 5839 | 2 | 2026-11-01 | 54.12 |
-| [Mochi](https://github.com/genmoai/mochi) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | पिछले 90 दिनों में कमिट | 3771 | 2 | 2026-10-22 | 50.86 |
-| [HyperFrames Motion Library](https://github.com/nutllwhy/hyperframes-motion-library) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 346 | 2 | 2026-10-28 | 43.61 |
-| [Awesome Video Editing](https://github.com/devanasolver/awesome-video-editing) | बेंचमार्क, शोध और बाहरी इंडेक्स | पिछले 90 दिनों में कमिट | 6 | 2 | 2026-10-17 | 28.1 |
-| [Manim](https://github.com/3b1b/manim) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 97152 | 1 | 2026-09-09 | 53.73 |
-| [Moyin Creator](https://github.com/MemeCalculate/moyin-creator) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 4896 | 1 | 2026-11-30 | 58.02 |
-| [Vox Director](https://github.com/alisa0808/vox-director) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 3335 | 1 | 2026-10-05 | 45.34 |
-| [cobalt](https://github.com/imputnet/cobalt) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | 91–365 दिन बिना कमिट | 47693 | 0 | 2026-04-06 | 39.18 |
-| [Lux](https://github.com/iawia002/lux) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | 91–365 दिन बिना कमिट | 31866 | 0 | 2025-12-29 | 36.61 |
-| [Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | 91–365 दिन बिना कमिट | 30653 | 0 | 2026-06-14 | 39.66 |
-| [Open-Sora](https://github.com/hpcaitech/Open-Sora) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | 91–365 दिन बिना कमिट | 29973 | 0 | 2026-04-09 | 37.62 |
-| [Motion Canvas](https://github.com/motion-canvas/motion-canvas) | Code-to-video और मोशन | 91–365 दिन बिना कमिट | 20646 | 0 | 2026-07-02 | 39.14 |
-| [LivePortrait](https://github.com/KlingAIResearch/LivePortrait) | डिजिटल प्रस्तोता, पोर्ट्रेट एनिमेशन और लिप-सिंक | 91–365 दिन बिना कमिट | 19647 | 0 | 2026-06-01 | 37.62 |
-| [GSAP Skills](https://github.com/greensock/gsap-skills) | Agent Skills, MCP और संपादन उपकरण | 91–365 दिन बिना कमिट | 19386 | 0 | 2026-04-21 | 36.38 |
-| [Narrator AI CLI Skill](https://github.com/NarratorAI-Studio/narrator-ai-cli-skill) | Agent Skills, MCP और संपादन उपकरण | 91–365 दिन बिना कमिट | 3370 | 0 | 2026-07-05 | 32.98 |
-| [Proton](https://github.com/drawcall/Proton) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | 91–365 दिन बिना कमिट | 2596 | 0 | 2026-03-06 | 28.55 |
-| [HunyuanVideo-I2V](https://github.com/Tencent-Hunyuan/HunyuanVideo-I2V) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | 91–365 दिन बिना कमिट | 1856 | 0 | 2026-04-07 | 27.92 |
-| [Bernini](https://github.com/bytedance/Bernini) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | 91–365 दिन बिना कमिट | 1374 | 0 | 2026-08-13 | 32.45 |
-| [VEFX-Bench](https://github.com/Visko-Platform/VEFX-Bench) | बेंचमार्क, शोध और बाहरी इंडेक्स | 91–365 दिन बिना कमिट | 177 | 0 | 2026-05-16 | 20.74 |
-| [OpenClip Agent Skills](https://github.com/OpenClip-App/agent-skills) | Agent Skills, MCP और संपादन उपकरण | 91–365 दिन बिना कमिट | 4 | 0 | 2026-08-07 | 12.45 |
-| [Atlas Explainer](https://github.com/AtlasCloudAI/atlas-explainer) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | 91–365 दिन बिना कमिट | 3 | 0 | 2026-07-10 | 9.83 |
-| [MCP Video Editing](https://github.com/mfortne/mcp-video-editing) | Agent Skills, MCP और संपादन उपकरण | 91–365 दिन बिना कमिट | 2 | 0 | 2026-06-04 | 7.2 |
-| [you-get](https://github.com/soimort/you-get) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | 365 से अधिक दिन बिना कमिट | 56844 | 0 | 2025-04-27 | 38.08 |
-| [Lottie Web](https://github.com/airbnb/lottie-web) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | 365 से अधिक दिन बिना कमिट | 32751 | 0 | 2024-11-19 | 36.13 |
-| [SadTalker](https://github.com/OpenTalker/SadTalker) | डिजिटल प्रस्तोता, पोर्ट्रेट एनिमेशन और लिप-सिंक | 365 से अधिक दिन बिना कमिट | 14231 | 0 | 2023-10-10 | 33.23 |
-| [Wav2Lip](https://github.com/Rudrabha/Wav2Lip) | डिजिटल प्रस्तोता, पोर्ट्रेट एनिमेशन और लिप-सिंक | 365 से अधिक दिन बिना कमिट | 13300 | 0 | 2025-06-22 | 33.06 |
-| [CogVideo / CogVideoX](https://github.com/zai-org/CogVideo) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | 365 से अधिक दिन बिना कमिट | 13240 | 0 | 2025-11-04 | 33.29 |
-| [TweenJS](https://github.com/CreateJS/TweenJS) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | 365 से अधिक दिन बिना कमिट | 3631 | 0 | 2021-03-27 | 28.48 |
-| [LUME](https://github.com/lume/lume) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | 365 से अधिक दिन बिना कमिट | 1632 | 0 | 2025-10-14 | 25.96 |
+| [Remotion](https://github.com/remotion-dev/remotion) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 77289 | 6826 | 2026-12-02 | 99.02 |
+| [HyperFrames](https://github.com/heygen-com/hyperframes) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 94790 | 4361 | 2026-12-03 | 99.81 |
+| [Blender](https://github.com/blender/blender) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 22950 | 3360 | 2026-12-02 | 94.86 |
+| [FFmpeg](https://github.com/FFmpeg/FFmpeg) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | पिछले 90 दिनों में कमिट | 68747 | 3064 | 2026-12-02 | 98.66 |
+| [CozyClay](https://github.com/HaD0Yun/CozyClay) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 1897 | 2136 | 2026-12-02 | 86.08 |
+| [Jellyfish](https://github.com/Forget-C/Jellyfish) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 7523 | 1955 | 2026-11-28 | 89.73 |
+| [Godot](https://github.com/godotengine/godot) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 121352 | 1769 | 2026-12-02 | 99.94 |
+| [raea](https://github.com/shinyobjectz/raea) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 5635 | 1659 | 2026-12-02 | 89.83 |
+| [Concat](https://github.com/jub0t/Concat) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 24176 | 1595 | 2026-12-02 | 94.91 |
+| [Motion](https://github.com/motiondivision/motion) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 36015 | 1385 | 2026-11-26 | 94.74 |
+| [Clypra](https://github.com/AIEraDev/Clypra) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 3405 | 1263 | 2026-12-01 | 87.87 |
+| [FFmpeg Skill](https://github.com/kajisho5/ffmpeg-skill) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 13717 | 1090 | 2026-12-01 | 92.75 |
+| [three.js](https://github.com/mrdoob/three.js) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 120100 | 902 | 2026-12-03 | 100.0 |
+| [OpenMotion](https://github.com/nexu-io/openmotion) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 18360 | 902 | 2026-12-02 | 94.01 |
+| [Kinocut](https://github.com/KyaniteLabs/kinocut) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 295 | 676 | 2026-11-25 | 77.71 |
+| [VRGameDevGirl AI Video Builder](https://github.com/vrgamegirl19/comfyui-vrgamedevgirl) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | पिछले 90 दिनों में कमिट | 954 | 651 | 2026-11-28 | 82.74 |
+| [Clipmint](https://github.com/kleZ799/clipmint) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 78 | 587 | 2026-12-02 | 75.15 |
+| [CutVoke](https://github.com/frankShan001/CutVoke) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 59 | 582 | 2026-12-02 | 74.04 |
+| [Agent Video Toolkit](https://github.com/digitalsamba/agent-video-toolkit) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 2938 | 551 | 2026-11-30 | 87.1 |
+| [Editroom](https://github.com/robbietilton/Editroom) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 1735 | 522 | 2026-12-03 | 85.91 |
+| [Hypit](https://github.com/hypit-ai/hypit) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 32173 | 504 | 2026-11-30 | 95.36 |
+| [OpenDirector](https://github.com/ThinkFlowLab/OpenDirector) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 522 | 403 | 2026-12-02 | 80.45 |
+| [OpenChatCut](https://github.com/0xsline/OpenChatCut) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 3458 | 377 | 2026-12-02 | 86.6 |
+| [Babylon.js](https://github.com/BabylonJS/Babylon.js) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 26572 | 364 | 2026-12-02 | 93.6 |
+| [Downvid](https://github.com/Downvid/downvid) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | पिछले 90 दिनों में कमिट | 1722 | 349 | 2026-11-28 | 82.62 |
+| [OpenFilm](https://github.com/openfilm/openfilm) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 10174 | 313 | 2026-12-03 | 89.43 |
+| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 85117 | 258 | 2026-12-01 | 95.37 |
+| [GiveMotion](https://github.com/givemotion/givemotion) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 120 | 255 | 2026-11-27 | 71.29 |
+| [Rea Video](https://github.com/JuneYaooo/rea-video) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 15704 | 249 | 2026-12-02 | 89.57 |
+| [Konva](https://github.com/konvajs/konva) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 15086 | 220 | 2026-11-30 | 88.17 |
+| [ChrisHKAI Video](https://github.com/ChrisHKAI/ChrisHKAI-Video) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 174 | 214 | 2026-12-02 | 72.95 |
+| [Remocn](https://github.com/Remocn/remocn) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 2073 | 198 | 2026-11-30 | 80.62 |
+| [MakeMyClip Editor](https://github.com/MakeMyClip/editor) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 73 | 184 | 2026-12-02 | 69.29 |
+| [AI Video Production Editor](https://github.com/LudwigKienle/ai-video-production-editor) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 200 | 160 | 2026-12-02 | 71.96 |
+| [Lemo Opuscar](https://github.com/lemomo-ai/lemo-opuscar) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 24264 | 151 | 2026-11-26 | 86.59 |
+| [Streamlink](https://github.com/streamlink/streamlink) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | पिछले 90 दिनों में कमिट | 12021 | 143 | 2026-12-02 | 85.58 |
+| [OpenKatana](https://github.com/rk0neki/OpenKatana) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 96 | 126 | 2026-11-04 | 61.28 |
+| [OpenScene](https://github.com/Theorvane/OpenScene) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 10 | 116 | 2026-12-03 | 60.14 |
+| [AID Studio](https://github.com/shijue-aid/aid-studio) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 1902 | 114 | 2026-11-27 | 76.55 |
+| [ComfyReel](https://github.com/jtydhr88/ComfyReel) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 192 | 114 | 2026-12-02 | 69.97 |
+| [Cutline](https://github.com/Aepzie/cutline) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 1 | 109 | 2026-10-16 | 43.61 |
+| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | पिछले 90 दिनों में कमिट | 212451 | 104 | 2026-12-02 | 91.18 |
+| [Huobao Drama](https://github.com/chatfire-AI/huobao-drama) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 18179 | 103 | 2026-12-02 | 85.1 |
+| [NeonClipping](https://github.com/iamajmeena/neonclipping) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 3230 | 89 | 2026-11-24 | 76.16 |
+| [Manim Community](https://github.com/ManimCommunity/manim) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 43264 | 75 | 2026-11-30 | 85.76 |
+| [ScriptCut](https://github.com/FernandoAbishai/ScriptCut) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 23 | 62 | 2026-11-27 | 57.82 |
+| [OpenReel Video](https://github.com/Augani/openreel-video) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 6656 | 59 | 2026-11-30 | 77.82 |
+| [Video Shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 24296 | 56 | 2026-12-02 | 82.66 |
+| [Manju Laoli Skill](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 3567 | 50 | 2026-11-26 | 73.81 |
+| [VidBee](https://github.com/nexmoe/VidBee) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | पिछले 90 दिनों में कमिट | 11248 | 49 | 2026-11-21 | 76.38 |
+| [Two.js](https://github.com/jonobr1/two.js) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 8835 | 44 | 2026-11-17 | 73.98 |
+| [Video Autopilot Kit](https://github.com/Hao0321/video-autopilot-kit) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 2384 | 37 | 2026-12-02 | 72.29 |
+| [Remotion Agent Skills](https://github.com/remotion-dev/skills) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 8630 | 29 | 2026-11-30 | 74.98 |
+| [Video Agent Skills](https://github.com/Melvynx/video-agent-skills) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 247 | 29 | 2026-11-30 | 62.52 |
+| [WeVisCut](https://github.com/Tencent/WeVisCut) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 124 | 25 | 2026-10-30 | 52.26 |
+| [ReelBench Skills](https://github.com/eternityspring/reelbench-skills) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 1270 | 21 | 2026-11-09 | 61.51 |
+| [Video Director](https://github.com/win4r/video-director) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 577 | 21 | 2026-12-01 | 64.04 |
+| [Awesome Motion Design Agent Skills](https://github.com/frankxai/awesome-motion-design-agent-skills) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 326 | 21 | 2026-11-30 | 61.84 |
+| [Wallstreet Explainer](https://github.com/HeyChengC/wallstreet-explainer) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 1463 | 19 | 2026-12-02 | 67.09 |
+| [Lanshu AI Presenter Video](https://github.com/cclank/lanshu-create-ai-presenter-video) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 3101 | 17 | 2026-11-26 | 67.58 |
+| [Awesome AI Video for Creators](https://github.com/sasateguh/awesome-ai-video-for-creators) | बेंचमार्क, शोध और बाहरी इंडेक्स | पिछले 90 दिनों में कमिट | 27 | 16 | 2026-11-30 | 51.84 |
+| [LiveTalking](https://github.com/lipku/LiveTalking) | डिजिटल प्रस्तोता, पोर्ट्रेट एनिमेशन और लिप-सिंक | पिछले 90 दिनों में कमिट | 11686 | 15 | 2026-12-02 | 72.99 |
+| [Shifty](https://github.com/jeremyckahn/shifty) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 1668 | 12 | 2026-12-01 | 64.7 |
+| [SeeCut](https://github.com/YeJe-cpu/SeeCut) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 537 | 11 | 2026-10-30 | 53.04 |
+| [pixelfx](https://github.com/patch-gg/pixelfx) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 10605 | 10 | 2026-11-12 | 65.57 |
+| [Anime.js](https://github.com/juliangarnier/anime) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 75431 | 5 | 2026-12-01 | 73.75 |
+| [Waoowaoo](https://github.com/waooAI/waoowaoo) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 15029 | 5 | 2026-09-21 | 54.66 |
+| [AI Filmmaking Camera Control (Seedance 2.5)](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 455 | 5 | 2026-11-07 | 50.27 |
+| [CutCraft Bench](https://github.com/AlibabaResearch/cut-craft-bench) | बेंचमार्क, शोध और बाहरी इंडेक्स | पिछले 90 दिनों में कमिट | 45 | 5 | 2026-09-14 | 33.7 |
+| [Aurora / AgentEdit-Bench](https://github.com/yeates/Aurora) | बेंचमार्क, शोध और बाहरी इंडेक्स | पिछले 90 दिनों में कमिट | 470 | 4 | 2026-11-13 | 50.68 |
+| [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | पिछले 90 दिनों में कमिट | 12867 | 3 | 2026-10-08 | 54.15 |
+| [Ola](https://github.com/franciscop/ola) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 1953 | 3 | 2026-10-24 | 50.29 |
+| [Vibe Knowledge](https://github.com/andyhuo520/vibe-knowledge) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 989 | 3 | 2026-10-28 | 48.64 |
+| [SenseNova Code2Video](https://github.com/OpenSenseNova/SenseNova-6.8-Code2Video) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 811 | 3 | 2026-11-26 | 54.28 |
+| [Video Editing Skill](https://github.com/social-media-skills/video-editing-skill) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 22 | 3 | 2026-11-11 | 38.43 |
+| [Video to Shorts Skill](https://github.com/social-media-skills/video-to-shorts-skill) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 4 | 3 | 2026-11-11 | 33.12 |
+| [Awesome AI Video](https://github.com/thoxakihiko/awesome-ai-video) | बेंचमार्क, शोध और बाहरी इंडेक्स | पिछले 90 दिनों में कमिट | 3 | 3 | 2026-09-27 | 24.59 |
+| [Video Use](https://github.com/browser-use/video-use) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 31866 | 2 | 2026-10-08 | 55.76 |
+| [Wan2.2](https://github.com/Wan-Video/Wan2.2) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | पिछले 90 दिनों में कमिट | 19128 | 2 | 2026-09-21 | 51.58 |
+| [LTX-Video](https://github.com/Lightricks/LTX-Video) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | पिछले 90 दिनों में कमिट | 11585 | 2 | 2026-11-02 | 56.57 |
+| [MuseTalk](https://github.com/TMElyralab/MuseTalk) | डिजिटल प्रस्तोता, पोर्ट्रेट एनिमेशन और लिप-सिंक | पिछले 90 दिनों में कमिट | 7117 | 2 | 2026-11-30 | 61.29 |
+| [Claude Animated Shorts](https://github.com/mromidev/claude-animated-shorts) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 5978 | 2 | 2026-11-01 | 53.96 |
+| [Mochi](https://github.com/genmoai/mochi) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | पिछले 90 दिनों में कमिट | 3772 | 2 | 2026-10-22 | 50.64 |
+| [HyperFrames Motion Library](https://github.com/nutllwhy/hyperframes-motion-library) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 352 | 2 | 2026-10-28 | 43.44 |
+| [Awesome Video Editing](https://github.com/devanasolver/awesome-video-editing) | बेंचमार्क, शोध और बाहरी इंडेक्स | पिछले 90 दिनों में कमिट | 6 | 2 | 2026-10-17 | 27.9 |
+| [Manim](https://github.com/3b1b/manim) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 97202 | 1 | 2026-09-09 | 53.6 |
+| [Moyin Creator](https://github.com/MemeCalculate/moyin-creator) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 4899 | 1 | 2026-11-30 | 57.69 |
+| [Vox Director](https://github.com/alisa0808/vox-director) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 3366 | 1 | 2026-10-05 | 45.19 |
+| [cobalt](https://github.com/imputnet/cobalt) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | 91–365 दिन बिना कमिट | 47719 | 0 | 2026-04-06 | 39.16 |
+| [Lux](https://github.com/iawia002/lux) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | 91–365 दिन बिना कमिट | 31869 | 0 | 2025-12-29 | 36.61 |
+| [Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | 91–365 दिन बिना कमिट | 30676 | 0 | 2026-06-14 | 39.61 |
+| [Open-Sora](https://github.com/hpcaitech/Open-Sora) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | 91–365 दिन बिना कमिट | 29979 | 0 | 2026-04-09 | 37.59 |
+| [Motion Canvas](https://github.com/motion-canvas/motion-canvas) | Code-to-video और मोशन | 91–365 दिन बिना कमिट | 20703 | 0 | 2026-07-02 | 39.09 |
+| [LivePortrait](https://github.com/KlingAIResearch/LivePortrait) | डिजिटल प्रस्तोता, पोर्ट्रेट एनिमेशन और लिप-सिंक | 91–365 दिन बिना कमिट | 19659 | 0 | 2026-06-01 | 37.57 |
+| [GSAP Skills](https://github.com/greensock/gsap-skills) | Agent Skills, MCP और संपादन उपकरण | 91–365 दिन बिना कमिट | 19450 | 0 | 2026-04-21 | 36.36 |
+| [Narrator AI CLI Skill](https://github.com/NarratorAI-Studio/narrator-ai-cli-skill) | Agent Skills, MCP और संपादन उपकरण | 91–365 दिन बिना कमिट | 3381 | 0 | 2026-07-05 | 32.93 |
+| [Proton](https://github.com/drawcall/Proton) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | 91–365 दिन बिना कमिट | 2596 | 0 | 2026-03-06 | 28.54 |
+| [HunyuanVideo-I2V](https://github.com/Tencent-Hunyuan/HunyuanVideo-I2V) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | 91–365 दिन बिना कमिट | 1858 | 0 | 2026-04-07 | 27.9 |
+| [Bernini](https://github.com/bytedance/Bernini) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | 91–365 दिन बिना कमिट | 1376 | 0 | 2026-08-13 | 32.35 |
+| [VEFX-Bench](https://github.com/Visko-Platform/VEFX-Bench) | बेंचमार्क, शोध और बाहरी इंडेक्स | 91–365 दिन बिना कमिट | 177 | 0 | 2026-05-16 | 20.7 |
+| [OpenClip Agent Skills](https://github.com/OpenClip-App/agent-skills) | Agent Skills, MCP और संपादन उपकरण | 91–365 दिन बिना कमिट | 4 | 0 | 2026-08-07 | 12.36 |
+| [Atlas Explainer](https://github.com/AtlasCloudAI/atlas-explainer) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | 91–365 दिन बिना कमिट | 3 | 0 | 2026-07-10 | 9.77 |
+| [MCP Video Editing](https://github.com/mfortne/mcp-video-editing) | Agent Skills, MCP और संपादन उपकरण | 91–365 दिन बिना कमिट | 2 | 0 | 2026-06-04 | 7.16 |
+| [you-get](https://github.com/soimort/you-get) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | 365 से अधिक दिन बिना कमिट | 56843 | 0 | 2025-04-27 | 38.08 |
+| [Lottie Web](https://github.com/airbnb/lottie-web) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | 365 से अधिक दिन बिना कमिट | 32778 | 0 | 2024-11-19 | 36.13 |
+| [SadTalker](https://github.com/OpenTalker/SadTalker) | डिजिटल प्रस्तोता, पोर्ट्रेट एनिमेशन और लिप-सिंक | 365 से अधिक दिन बिना कमिट | 14235 | 0 | 2023-10-10 | 33.23 |
+| [Wav2Lip](https://github.com/Rudrabha/Wav2Lip) | डिजिटल प्रस्तोता, पोर्ट्रेट एनिमेशन और लिप-सिंक | 365 से अधिक दिन बिना कमिट | 13301 | 0 | 2025-06-22 | 33.06 |
+| [CogVideo / CogVideoX](https://github.com/zai-org/CogVideo) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | 365 से अधिक दिन बिना कमिट | 13246 | 0 | 2025-11-04 | 33.29 |
+| [TweenJS](https://github.com/CreateJS/TweenJS) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | 365 से अधिक दिन बिना कमिट | 3632 | 0 | 2021-03-27 | 28.48 |
+| [LUME](https://github.com/lume/lume) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | 365 से अधिक दिन बिना कमिट | 1632 | 0 | 2025-10-14 | 25.95 |
 | [gifenc](https://github.com/mattdesl/gifenc) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | 365 से अधिक दिन बिना कमिट | 434 | 0 | 2024-09-19 | 21.11 |
 | [EditVerse](https://github.com/adobe-research/EditVerse) | बेंचमार्क, शोध और बाहरी इंडेक्स | 365 से अधिक दिन बिना कमिट | 140 | 0 | 2025-10-09 | 17.43 |
 | [Video-Bench](https://github.com/Video-Bench/Video-Bench) | बेंचमार्क, शोध और बाहरी इंडेक्स | 365 से अधिक दिन बिना कमिट | 82 | 0 | 2025-06-09 | 15.41 |
-| [Palmier Pro](https://github.com/palmier-io/palmier-pro) | ऐतिहासिक और प्रतिबंधित संस्करण | संग्रहित / ऐतिहासिक | 14826 | 11 | 2026-12-01 | 72.25 |
+| [Palmier Pro](https://github.com/palmier-io/palmier-pro) | ऐतिहासिक और प्रतिबंधित संस्करण | संग्रहित / ऐतिहासिक | 14836 | 11 | 2026-12-01 | 71.92 |
 
 ## नवीनतम डिफ़ॉल्ट-ब्रांच कमिट प्राथमिकता
 
 | प्रोजेक्ट | श्रेणी | मेंटेनेंस लेयर | Stars | 90-दिन कमिट | नवीनतम कमिट UTC | मेंटेनेंस स्कोर |
 | --- | --- | --- | --- | --- | --- | --- |
-| [FFmpeg](https://github.com/FFmpeg/FFmpeg) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | पिछले 90 दिनों में कमिट | 68642 | 3035 | 2026-12-01 | 98.69 |
-| [three.js](https://github.com/mrdoob/three.js) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 119994 | 897 | 2026-12-01 | 100.0 |
-| [HyperFrames](https://github.com/heygen-com/hyperframes) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 94023 | 4280 | 2026-12-01 | 99.78 |
-| [Blender](https://github.com/blender/blender) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 22879 | 3376 | 2026-12-01 | 94.87 |
-| [raea](https://github.com/shinyobjectz/raea) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 5584 | 1647 | 2026-12-01 | 89.97 |
-| [FFmpeg Skill](https://github.com/kajisho5/ffmpeg-skill) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 13330 | 1100 | 2026-12-01 | 92.99 |
-| [ComfyReel](https://github.com/jtydhr88/ComfyReel) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 180 | 100 | 2026-12-01 | 69.03 |
-| [Remotion](https://github.com/remotion-dev/remotion) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 77037 | 6779 | 2026-12-01 | 99.08 |
-| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 84881 | 262 | 2026-12-01 | 95.78 |
-| [CutVoke](https://github.com/frankShan001/CutVoke) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 59 | 571 | 2026-12-01 | 74.2 |
-| [Anime.js](https://github.com/juliangarnier/anime) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 75327 | 5 | 2026-12-01 | 74.08 |
-| [Editroom](https://github.com/robbietilton/Editroom) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 1574 | 510 | 2026-12-01 | 85.55 |
-| [Babylon.js](https://github.com/BabylonJS/Babylon.js) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 26561 | 354 | 2026-12-01 | 93.42 |
-| [Clypra](https://github.com/AIEraDev/Clypra) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 3396 | 1351 | 2026-12-01 | 88.2 |
-| [OpenMotion](https://github.com/nexu-io/openmotion) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 18124 | 876 | 2026-12-01 | 94.0 |
-| [OpenChatCut](https://github.com/0xsline/OpenChatCut) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 3439 | 381 | 2026-12-01 | 86.68 |
-| [OpenDirector](https://github.com/ThinkFlowLab/OpenDirector) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 505 | 400 | 2026-12-01 | 80.29 |
-| [ChrisHKAI Video](https://github.com/ChrisHKAI/ChrisHKAI-Video) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 174 | 212 | 2026-12-01 | 73.01 |
-| [Concat](https://github.com/jub0t/Concat) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 23886 | 1640 | 2026-12-01 | 94.91 |
-| [Video Director](https://github.com/win4r/video-director) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 572 | 21 | 2026-12-01 | 64.35 |
-| [Huobao Drama](https://github.com/chatfire-AI/huobao-drama) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 18151 | 98 | 2026-12-01 | 84.82 |
-| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | पिछले 90 दिनों में कमिट | 212131 | 94 | 2026-12-01 | 90.48 |
-| [Godot](https://github.com/godotengine/godot) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 121284 | 1787 | 2026-12-01 | 99.83 |
-| [Shifty](https://github.com/jeremyckahn/shifty) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 1667 | 15 | 2026-12-01 | 66.2 |
-| [MakeMyClip Editor](https://github.com/MakeMyClip/editor) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 67 | 180 | 2026-12-01 | 68.72 |
-| [Streamlink](https://github.com/streamlink/streamlink) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | पिछले 90 दिनों में कमिट | 12017 | 147 | 2026-12-01 | 85.55 |
-| [OpenFilm](https://github.com/openfilm/openfilm) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 10055 | 309 | 2026-11-30 | 89.09 |
-| [CozyClay](https://github.com/HaD0Yun/CozyClay) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 1878 | 2145 | 2026-11-30 | 85.92 |
-| [Agent Video Toolkit](https://github.com/digitalsamba/agent-video-toolkit) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 2915 | 551 | 2026-11-30 | 87.41 |
-| [Konva](https://github.com/konvajs/konva) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 15083 | 222 | 2026-11-30 | 88.55 |
-| [Remotion Agent Skills](https://github.com/remotion-dev/skills) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 8553 | 29 | 2026-11-30 | 75.28 |
-| [Awesome Motion Design Agent Skills](https://github.com/frankxai/awesome-motion-design-agent-skills) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 320 | 21 | 2026-11-30 | 62.11 |
-| [Awesome AI Video for Creators](https://github.com/sasateguh/awesome-ai-video-for-creators) | बेंचमार्क, शोध और बाहरी इंडेक्स | पिछले 90 दिनों में कमिट | 27 | 16 | 2026-11-30 | 52.17 |
-| [Hypit](https://github.com/hypit-ai/hypit) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 32031 | 566 | 2026-11-30 | 95.68 |
-| [Manim Community](https://github.com/ManimCommunity/manim) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 43195 | 81 | 2026-11-30 | 86.51 |
-| [Remocn](https://github.com/Remocn/remocn) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 2061 | 199 | 2026-11-30 | 80.96 |
-| [MuseTalk](https://github.com/TMElyralab/MuseTalk) | डिजिटल प्रस्तोता, पोर्ट्रेट एनिमेशन और लिप-सिंक | पिछले 90 दिनों में कमिट | 7098 | 2 | 2026-11-30 | 61.61 |
-| [Moyin Creator](https://github.com/MemeCalculate/moyin-creator) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 4896 | 1 | 2026-11-30 | 58.02 |
-| [OpenScene](https://github.com/Theorvane/OpenScene) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 10 | 113 | 2026-11-30 | 59.59 |
-| [LiveTalking](https://github.com/lipku/LiveTalking) | डिजिटल प्रस्तोता, पोर्ट्रेट एनिमेशन और लिप-सिंक | पिछले 90 दिनों में कमिट | 11555 | 14 | 2026-11-30 | 72.33 |
-| [Video Agent Skills](https://github.com/Melvynx/video-agent-skills) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 239 | 29 | 2026-11-30 | 62.74 |
-| [Rea Video](https://github.com/JuneYaooo/rea-video) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 15354 | 236 | 2026-11-30 | 88.8 |
-| [OpenReel Video](https://github.com/Augani/openreel-video) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 6645 | 59 | 2026-11-30 | 78.14 |
-| [Video Shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 24035 | 54 | 2026-11-29 | 81.9 |
-| [VRGameDevGirl AI Video Builder](https://github.com/vrgamegirl19/comfyui-vrgamedevgirl) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | पिछले 90 दिनों में कमिट | 934 | 657 | 2026-11-28 | 82.99 |
-| [Downvid](https://github.com/Downvid/downvid) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | पिछले 90 दिनों में कमिट | 1714 | 349 | 2026-11-28 | 82.93 |
-| [Jellyfish](https://github.com/Forget-C/Jellyfish) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 7503 | 1955 | 2026-11-28 | 90.05 |
-| [AID Studio](https://github.com/shijue-aid/aid-studio) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 1888 | 114 | 2026-11-27 | 76.85 |
-| [ScriptCut](https://github.com/FernandoAbishai/ScriptCut) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 23 | 62 | 2026-11-27 | 58.13 |
-| [GiveMotion](https://github.com/givemotion/givemotion) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 117 | 255 | 2026-11-27 | 71.52 |
-| [Lanshu AI Presenter Video](https://github.com/cclank/lanshu-create-ai-presenter-video) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 3098 | 17 | 2026-11-26 | 67.9 |
-| [Clipmint](https://github.com/kleZ799/clipmint) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 76 | 557 | 2026-11-26 | 73.73 |
-| [Motion](https://github.com/motiondivision/motion) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 35956 | 1385 | 2026-11-26 | 95.05 |
-| [Manju Laoli Skill](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 3527 | 50 | 2026-11-26 | 74.09 |
-| [Lemo Opuscar](https://github.com/lemomo-ai/lemo-opuscar) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 23611 | 151 | 2026-11-26 | 86.81 |
-| [SenseNova Code2Video](https://github.com/OpenSenseNova/SenseNova-6.8-Code2Video) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 807 | 3 | 2026-11-26 | 54.58 |
-| [Kinocut](https://github.com/KyaniteLabs/kinocut) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 292 | 676 | 2026-11-25 | 77.98 |
-| [NeonClipping](https://github.com/iamajmeena/neonclipping) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 3188 | 89 | 2026-11-24 | 76.43 |
-| [VidBee](https://github.com/nexmoe/VidBee) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | पिछले 90 दिनों में कमिट | 11242 | 49 | 2026-11-21 | 76.67 |
-| [Wallstreet Explainer](https://github.com/HeyChengC/wallstreet-explainer) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 1442 | 16 | 2026-11-20 | 63.28 |
-| [AI Video Production Editor](https://github.com/LudwigKienle/ai-video-production-editor) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 199 | 144 | 2026-11-20 | 68.45 |
-| [Two.js](https://github.com/jonobr1/two.js) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 8833 | 44 | 2026-11-17 | 74.26 |
-| [Aurora / AgentEdit-Bench](https://github.com/yeates/Aurora) | बेंचमार्क, शोध और बाहरी इंडेक्स | पिछले 90 दिनों में कमिट | 470 | 4 | 2026-11-13 | 50.95 |
-| [Video Autopilot Kit](https://github.com/Hao0321/video-autopilot-kit) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 2384 | 33 | 2026-11-13 | 67.19 |
-| [pixelfx](https://github.com/patch-gg/pixelfx) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 10363 | 10 | 2026-11-12 | 65.76 |
-| [Video to Shorts Skill](https://github.com/social-media-skills/video-to-shorts-skill) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 4 | 3 | 2026-11-11 | 33.39 |
-| [Video Editing Skill](https://github.com/social-media-skills/video-editing-skill) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 18 | 3 | 2026-11-11 | 38.03 |
-| [ReelBench Skills](https://github.com/eternityspring/reelbench-skills) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 1269 | 21 | 2026-11-09 | 61.77 |
-| [AI Filmmaking Camera Control (Seedance 2.5)](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 449 | 5 | 2026-11-07 | 50.48 |
-| [OpenKatana](https://github.com/rk0neki/OpenKatana) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 95 | 126 | 2026-11-04 | 61.49 |
-| [LTX-Video](https://github.com/Lightricks/LTX-Video) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | पिछले 90 दिनों में कमिट | 11568 | 2 | 2026-11-02 | 56.8 |
-| [Claude Animated Shorts](https://github.com/mromidev/claude-animated-shorts) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 5839 | 2 | 2026-11-01 | 54.12 |
-| [SeeCut](https://github.com/YeJe-cpu/SeeCut) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 525 | 11 | 2026-10-30 | 53.2 |
-| [WeVisCut](https://github.com/Tencent/WeVisCut) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 123 | 25 | 2026-10-30 | 52.47 |
-| [HyperFrames Motion Library](https://github.com/nutllwhy/hyperframes-motion-library) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 346 | 2 | 2026-10-28 | 43.61 |
-| [Vibe Knowledge](https://github.com/andyhuo520/vibe-knowledge) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 967 | 3 | 2026-10-28 | 48.79 |
-| [Ola](https://github.com/franciscop/ola) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 1952 | 3 | 2026-10-24 | 50.51 |
-| [Mochi](https://github.com/genmoai/mochi) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | पिछले 90 दिनों में कमिट | 3771 | 2 | 2026-10-22 | 50.86 |
-| [Awesome Video Editing](https://github.com/devanasolver/awesome-video-editing) | बेंचमार्क, शोध और बाहरी इंडेक्स | पिछले 90 दिनों में कमिट | 6 | 2 | 2026-10-17 | 28.1 |
-| [Cutline](https://github.com/Aepzie/cutline) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 1 | 109 | 2026-10-16 | 43.81 |
-| [Video Use](https://github.com/browser-use/video-use) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 31809 | 2 | 2026-10-08 | 55.94 |
-| [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | पिछले 90 दिनों में कमिट | 12858 | 3 | 2026-10-08 | 54.33 |
-| [Vox Director](https://github.com/alisa0808/vox-director) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 3335 | 1 | 2026-10-05 | 45.34 |
-| [Awesome AI Video](https://github.com/thoxakihiko/awesome-ai-video) | बेंचमार्क, शोध और बाहरी इंडेक्स | पिछले 90 दिनों में कमिट | 3 | 3 | 2026-09-27 | 24.75 |
-| [Waoowaoo](https://github.com/waooAI/waoowaoo) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 15024 | 5 | 2026-09-21 | 54.81 |
-| [Wan2.2](https://github.com/Wan-Video/Wan2.2) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | पिछले 90 दिनों में कमिट | 19084 | 2 | 2026-09-21 | 51.72 |
-| [CutCraft Bench](https://github.com/AlibabaResearch/cut-craft-bench) | बेंचमार्क, शोध और बाहरी इंडेक्स | पिछले 90 दिनों में कमिट | 45 | 5 | 2026-09-14 | 33.84 |
-| [Manim](https://github.com/3b1b/manim) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 97152 | 1 | 2026-09-09 | 53.73 |
-| [Bernini](https://github.com/bytedance/Bernini) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | 91–365 दिन बिना कमिट | 1374 | 0 | 2026-08-13 | 32.45 |
-| [OpenClip Agent Skills](https://github.com/OpenClip-App/agent-skills) | Agent Skills, MCP और संपादन उपकरण | 91–365 दिन बिना कमिट | 4 | 0 | 2026-08-07 | 12.45 |
-| [Atlas Explainer](https://github.com/AtlasCloudAI/atlas-explainer) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | 91–365 दिन बिना कमिट | 3 | 0 | 2026-07-10 | 9.83 |
-| [Narrator AI CLI Skill](https://github.com/NarratorAI-Studio/narrator-ai-cli-skill) | Agent Skills, MCP और संपादन उपकरण | 91–365 दिन बिना कमिट | 3370 | 0 | 2026-07-05 | 32.98 |
-| [Motion Canvas](https://github.com/motion-canvas/motion-canvas) | Code-to-video और मोशन | 91–365 दिन बिना कमिट | 20646 | 0 | 2026-07-02 | 39.14 |
-| [Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | 91–365 दिन बिना कमिट | 30653 | 0 | 2026-06-14 | 39.66 |
-| [MCP Video Editing](https://github.com/mfortne/mcp-video-editing) | Agent Skills, MCP और संपादन उपकरण | 91–365 दिन बिना कमिट | 2 | 0 | 2026-06-04 | 7.2 |
-| [LivePortrait](https://github.com/KlingAIResearch/LivePortrait) | डिजिटल प्रस्तोता, पोर्ट्रेट एनिमेशन और लिप-सिंक | 91–365 दिन बिना कमिट | 19647 | 0 | 2026-06-01 | 37.62 |
-| [VEFX-Bench](https://github.com/Visko-Platform/VEFX-Bench) | बेंचमार्क, शोध और बाहरी इंडेक्स | 91–365 दिन बिना कमिट | 177 | 0 | 2026-05-16 | 20.74 |
-| [GSAP Skills](https://github.com/greensock/gsap-skills) | Agent Skills, MCP और संपादन उपकरण | 91–365 दिन बिना कमिट | 19386 | 0 | 2026-04-21 | 36.38 |
-| [Open-Sora](https://github.com/hpcaitech/Open-Sora) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | 91–365 दिन बिना कमिट | 29973 | 0 | 2026-04-09 | 37.62 |
-| [HunyuanVideo-I2V](https://github.com/Tencent-Hunyuan/HunyuanVideo-I2V) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | 91–365 दिन बिना कमिट | 1856 | 0 | 2026-04-07 | 27.92 |
-| [cobalt](https://github.com/imputnet/cobalt) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | 91–365 दिन बिना कमिट | 47693 | 0 | 2026-04-06 | 39.18 |
-| [Proton](https://github.com/drawcall/Proton) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | 91–365 दिन बिना कमिट | 2596 | 0 | 2026-03-06 | 28.55 |
-| [Lux](https://github.com/iawia002/lux) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | 91–365 दिन बिना कमिट | 31866 | 0 | 2025-12-29 | 36.61 |
-| [CogVideo / CogVideoX](https://github.com/zai-org/CogVideo) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | 365 से अधिक दिन बिना कमिट | 13240 | 0 | 2025-11-04 | 33.29 |
-| [LUME](https://github.com/lume/lume) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | 365 से अधिक दिन बिना कमिट | 1632 | 0 | 2025-10-14 | 25.96 |
+| [OpenFilm](https://github.com/openfilm/openfilm) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 10174 | 313 | 2026-12-03 | 89.43 |
+| [three.js](https://github.com/mrdoob/three.js) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 120100 | 902 | 2026-12-03 | 100.0 |
+| [HyperFrames](https://github.com/heygen-com/hyperframes) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 94790 | 4361 | 2026-12-03 | 99.81 |
+| [OpenScene](https://github.com/Theorvane/OpenScene) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 10 | 116 | 2026-12-03 | 60.14 |
+| [Editroom](https://github.com/robbietilton/Editroom) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 1735 | 522 | 2026-12-03 | 85.91 |
+| [Babylon.js](https://github.com/BabylonJS/Babylon.js) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 26572 | 364 | 2026-12-02 | 93.6 |
+| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | पिछले 90 दिनों में कमिट | 212451 | 104 | 2026-12-02 | 91.18 |
+| [ComfyReel](https://github.com/jtydhr88/ComfyReel) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 192 | 114 | 2026-12-02 | 69.97 |
+| [Blender](https://github.com/blender/blender) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 22950 | 3360 | 2026-12-02 | 94.86 |
+| [Clipmint](https://github.com/kleZ799/clipmint) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 78 | 587 | 2026-12-02 | 75.15 |
+| [FFmpeg](https://github.com/FFmpeg/FFmpeg) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | पिछले 90 दिनों में कमिट | 68747 | 3064 | 2026-12-02 | 98.66 |
+| [Streamlink](https://github.com/streamlink/streamlink) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | पिछले 90 दिनों में कमिट | 12021 | 143 | 2026-12-02 | 85.58 |
+| [MakeMyClip Editor](https://github.com/MakeMyClip/editor) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 73 | 184 | 2026-12-02 | 69.29 |
+| [Godot](https://github.com/godotengine/godot) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 121352 | 1769 | 2026-12-02 | 99.94 |
+| [AI Video Production Editor](https://github.com/LudwigKienle/ai-video-production-editor) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 200 | 160 | 2026-12-02 | 71.96 |
+| [Remotion](https://github.com/remotion-dev/remotion) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 77289 | 6826 | 2026-12-02 | 99.02 |
+| [OpenDirector](https://github.com/ThinkFlowLab/OpenDirector) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 522 | 403 | 2026-12-02 | 80.45 |
+| [Rea Video](https://github.com/JuneYaooo/rea-video) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 15704 | 249 | 2026-12-02 | 89.57 |
+| [Wallstreet Explainer](https://github.com/HeyChengC/wallstreet-explainer) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 1463 | 19 | 2026-12-02 | 67.09 |
+| [OpenMotion](https://github.com/nexu-io/openmotion) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 18360 | 902 | 2026-12-02 | 94.01 |
+| [Huobao Drama](https://github.com/chatfire-AI/huobao-drama) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 18179 | 103 | 2026-12-02 | 85.1 |
+| [OpenChatCut](https://github.com/0xsline/OpenChatCut) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 3458 | 377 | 2026-12-02 | 86.6 |
+| [CozyClay](https://github.com/HaD0Yun/CozyClay) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 1897 | 2136 | 2026-12-02 | 86.08 |
+| [Concat](https://github.com/jub0t/Concat) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 24176 | 1595 | 2026-12-02 | 94.91 |
+| [LiveTalking](https://github.com/lipku/LiveTalking) | डिजिटल प्रस्तोता, पोर्ट्रेट एनिमेशन और लिप-सिंक | पिछले 90 दिनों में कमिट | 11686 | 15 | 2026-12-02 | 72.99 |
+| [raea](https://github.com/shinyobjectz/raea) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 5635 | 1659 | 2026-12-02 | 89.83 |
+| [CutVoke](https://github.com/frankShan001/CutVoke) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 59 | 582 | 2026-12-02 | 74.04 |
+| [Video Shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 24296 | 56 | 2026-12-02 | 82.66 |
+| [Video Autopilot Kit](https://github.com/Hao0321/video-autopilot-kit) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 2384 | 37 | 2026-12-02 | 72.29 |
+| [ChrisHKAI Video](https://github.com/ChrisHKAI/ChrisHKAI-Video) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 174 | 214 | 2026-12-02 | 72.95 |
+| [FFmpeg Skill](https://github.com/kajisho5/ffmpeg-skill) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 13717 | 1090 | 2026-12-01 | 92.75 |
+| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 85117 | 258 | 2026-12-01 | 95.37 |
+| [Anime.js](https://github.com/juliangarnier/anime) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 75431 | 5 | 2026-12-01 | 73.75 |
+| [Clypra](https://github.com/AIEraDev/Clypra) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 3405 | 1263 | 2026-12-01 | 87.87 |
+| [Video Director](https://github.com/win4r/video-director) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 577 | 21 | 2026-12-01 | 64.04 |
+| [Shifty](https://github.com/jeremyckahn/shifty) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 1668 | 12 | 2026-12-01 | 64.7 |
+| [Agent Video Toolkit](https://github.com/digitalsamba/agent-video-toolkit) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 2938 | 551 | 2026-11-30 | 87.1 |
+| [Konva](https://github.com/konvajs/konva) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 15086 | 220 | 2026-11-30 | 88.17 |
+| [Remotion Agent Skills](https://github.com/remotion-dev/skills) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 8630 | 29 | 2026-11-30 | 74.98 |
+| [Awesome Motion Design Agent Skills](https://github.com/frankxai/awesome-motion-design-agent-skills) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 326 | 21 | 2026-11-30 | 61.84 |
+| [Awesome AI Video for Creators](https://github.com/sasateguh/awesome-ai-video-for-creators) | बेंचमार्क, शोध और बाहरी इंडेक्स | पिछले 90 दिनों में कमिट | 27 | 16 | 2026-11-30 | 51.84 |
+| [Hypit](https://github.com/hypit-ai/hypit) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 32173 | 504 | 2026-11-30 | 95.36 |
+| [Manim Community](https://github.com/ManimCommunity/manim) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 43264 | 75 | 2026-11-30 | 85.76 |
+| [Remocn](https://github.com/Remocn/remocn) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 2073 | 198 | 2026-11-30 | 80.62 |
+| [MuseTalk](https://github.com/TMElyralab/MuseTalk) | डिजिटल प्रस्तोता, पोर्ट्रेट एनिमेशन और लिप-सिंक | पिछले 90 दिनों में कमिट | 7117 | 2 | 2026-11-30 | 61.29 |
+| [Moyin Creator](https://github.com/MemeCalculate/moyin-creator) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 4899 | 1 | 2026-11-30 | 57.69 |
+| [Video Agent Skills](https://github.com/Melvynx/video-agent-skills) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 247 | 29 | 2026-11-30 | 62.52 |
+| [OpenReel Video](https://github.com/Augani/openreel-video) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 6656 | 59 | 2026-11-30 | 77.82 |
+| [VRGameDevGirl AI Video Builder](https://github.com/vrgamegirl19/comfyui-vrgamedevgirl) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | पिछले 90 दिनों में कमिट | 954 | 651 | 2026-11-28 | 82.74 |
+| [Downvid](https://github.com/Downvid/downvid) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | पिछले 90 दिनों में कमिट | 1722 | 349 | 2026-11-28 | 82.62 |
+| [Jellyfish](https://github.com/Forget-C/Jellyfish) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 7523 | 1955 | 2026-11-28 | 89.73 |
+| [AID Studio](https://github.com/shijue-aid/aid-studio) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 1902 | 114 | 2026-11-27 | 76.55 |
+| [ScriptCut](https://github.com/FernandoAbishai/ScriptCut) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 23 | 62 | 2026-11-27 | 57.82 |
+| [GiveMotion](https://github.com/givemotion/givemotion) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 120 | 255 | 2026-11-27 | 71.29 |
+| [Lanshu AI Presenter Video](https://github.com/cclank/lanshu-create-ai-presenter-video) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 3101 | 17 | 2026-11-26 | 67.58 |
+| [Motion](https://github.com/motiondivision/motion) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 36015 | 1385 | 2026-11-26 | 94.74 |
+| [Manju Laoli Skill](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 3567 | 50 | 2026-11-26 | 73.81 |
+| [Lemo Opuscar](https://github.com/lemomo-ai/lemo-opuscar) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 24264 | 151 | 2026-11-26 | 86.59 |
+| [SenseNova Code2Video](https://github.com/OpenSenseNova/SenseNova-6.8-Code2Video) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 811 | 3 | 2026-11-26 | 54.28 |
+| [Kinocut](https://github.com/KyaniteLabs/kinocut) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 295 | 676 | 2026-11-25 | 77.71 |
+| [NeonClipping](https://github.com/iamajmeena/neonclipping) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 3230 | 89 | 2026-11-24 | 76.16 |
+| [VidBee](https://github.com/nexmoe/VidBee) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | पिछले 90 दिनों में कमिट | 11248 | 49 | 2026-11-21 | 76.38 |
+| [Two.js](https://github.com/jonobr1/two.js) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 8835 | 44 | 2026-11-17 | 73.98 |
+| [Aurora / AgentEdit-Bench](https://github.com/yeates/Aurora) | बेंचमार्क, शोध और बाहरी इंडेक्स | पिछले 90 दिनों में कमिट | 470 | 4 | 2026-11-13 | 50.68 |
+| [pixelfx](https://github.com/patch-gg/pixelfx) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 10605 | 10 | 2026-11-12 | 65.57 |
+| [Video to Shorts Skill](https://github.com/social-media-skills/video-to-shorts-skill) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 4 | 3 | 2026-11-11 | 33.12 |
+| [Video Editing Skill](https://github.com/social-media-skills/video-editing-skill) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 22 | 3 | 2026-11-11 | 38.43 |
+| [ReelBench Skills](https://github.com/eternityspring/reelbench-skills) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 1270 | 21 | 2026-11-09 | 61.51 |
+| [AI Filmmaking Camera Control (Seedance 2.5)](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 455 | 5 | 2026-11-07 | 50.27 |
+| [OpenKatana](https://github.com/rk0neki/OpenKatana) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 96 | 126 | 2026-11-04 | 61.28 |
+| [LTX-Video](https://github.com/Lightricks/LTX-Video) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | पिछले 90 दिनों में कमिट | 11585 | 2 | 2026-11-02 | 56.57 |
+| [Claude Animated Shorts](https://github.com/mromidev/claude-animated-shorts) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 5978 | 2 | 2026-11-01 | 53.96 |
+| [SeeCut](https://github.com/YeJe-cpu/SeeCut) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 537 | 11 | 2026-10-30 | 53.04 |
+| [WeVisCut](https://github.com/Tencent/WeVisCut) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 124 | 25 | 2026-10-30 | 52.26 |
+| [HyperFrames Motion Library](https://github.com/nutllwhy/hyperframes-motion-library) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 352 | 2 | 2026-10-28 | 43.44 |
+| [Vibe Knowledge](https://github.com/andyhuo520/vibe-knowledge) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 989 | 3 | 2026-10-28 | 48.64 |
+| [Ola](https://github.com/franciscop/ola) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 1953 | 3 | 2026-10-24 | 50.29 |
+| [Mochi](https://github.com/genmoai/mochi) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | पिछले 90 दिनों में कमिट | 3772 | 2 | 2026-10-22 | 50.64 |
+| [Awesome Video Editing](https://github.com/devanasolver/awesome-video-editing) | बेंचमार्क, शोध और बाहरी इंडेक्स | पिछले 90 दिनों में कमिट | 6 | 2 | 2026-10-17 | 27.9 |
+| [Cutline](https://github.com/Aepzie/cutline) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 1 | 109 | 2026-10-16 | 43.61 |
+| [Video Use](https://github.com/browser-use/video-use) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 31866 | 2 | 2026-10-08 | 55.76 |
+| [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | पिछले 90 दिनों में कमिट | 12867 | 3 | 2026-10-08 | 54.15 |
+| [Vox Director](https://github.com/alisa0808/vox-director) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 3366 | 1 | 2026-10-05 | 45.19 |
+| [Awesome AI Video](https://github.com/thoxakihiko/awesome-ai-video) | बेंचमार्क, शोध और बाहरी इंडेक्स | पिछले 90 दिनों में कमिट | 3 | 3 | 2026-09-27 | 24.59 |
+| [Waoowaoo](https://github.com/waooAI/waoowaoo) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 15029 | 5 | 2026-09-21 | 54.66 |
+| [Wan2.2](https://github.com/Wan-Video/Wan2.2) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | पिछले 90 दिनों में कमिट | 19128 | 2 | 2026-09-21 | 51.58 |
+| [CutCraft Bench](https://github.com/AlibabaResearch/cut-craft-bench) | बेंचमार्क, शोध और बाहरी इंडेक्स | पिछले 90 दिनों में कमिट | 45 | 5 | 2026-09-14 | 33.7 |
+| [Manim](https://github.com/3b1b/manim) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 97202 | 1 | 2026-09-09 | 53.6 |
+| [Bernini](https://github.com/bytedance/Bernini) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | 91–365 दिन बिना कमिट | 1376 | 0 | 2026-08-13 | 32.35 |
+| [OpenClip Agent Skills](https://github.com/OpenClip-App/agent-skills) | Agent Skills, MCP और संपादन उपकरण | 91–365 दिन बिना कमिट | 4 | 0 | 2026-08-07 | 12.36 |
+| [Atlas Explainer](https://github.com/AtlasCloudAI/atlas-explainer) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | 91–365 दिन बिना कमिट | 3 | 0 | 2026-07-10 | 9.77 |
+| [Narrator AI CLI Skill](https://github.com/NarratorAI-Studio/narrator-ai-cli-skill) | Agent Skills, MCP और संपादन उपकरण | 91–365 दिन बिना कमिट | 3381 | 0 | 2026-07-05 | 32.93 |
+| [Motion Canvas](https://github.com/motion-canvas/motion-canvas) | Code-to-video और मोशन | 91–365 दिन बिना कमिट | 20703 | 0 | 2026-07-02 | 39.09 |
+| [Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | 91–365 दिन बिना कमिट | 30676 | 0 | 2026-06-14 | 39.61 |
+| [MCP Video Editing](https://github.com/mfortne/mcp-video-editing) | Agent Skills, MCP और संपादन उपकरण | 91–365 दिन बिना कमिट | 2 | 0 | 2026-06-04 | 7.16 |
+| [LivePortrait](https://github.com/KlingAIResearch/LivePortrait) | डिजिटल प्रस्तोता, पोर्ट्रेट एनिमेशन और लिप-सिंक | 91–365 दिन बिना कमिट | 19659 | 0 | 2026-06-01 | 37.57 |
+| [VEFX-Bench](https://github.com/Visko-Platform/VEFX-Bench) | बेंचमार्क, शोध और बाहरी इंडेक्स | 91–365 दिन बिना कमिट | 177 | 0 | 2026-05-16 | 20.7 |
+| [GSAP Skills](https://github.com/greensock/gsap-skills) | Agent Skills, MCP और संपादन उपकरण | 91–365 दिन बिना कमिट | 19450 | 0 | 2026-04-21 | 36.36 |
+| [Open-Sora](https://github.com/hpcaitech/Open-Sora) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | 91–365 दिन बिना कमिट | 29979 | 0 | 2026-04-09 | 37.59 |
+| [HunyuanVideo-I2V](https://github.com/Tencent-Hunyuan/HunyuanVideo-I2V) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | 91–365 दिन बिना कमिट | 1858 | 0 | 2026-04-07 | 27.9 |
+| [cobalt](https://github.com/imputnet/cobalt) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | 91–365 दिन बिना कमिट | 47719 | 0 | 2026-04-06 | 39.16 |
+| [Proton](https://github.com/drawcall/Proton) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | 91–365 दिन बिना कमिट | 2596 | 0 | 2026-03-06 | 28.54 |
+| [Lux](https://github.com/iawia002/lux) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | 91–365 दिन बिना कमिट | 31869 | 0 | 2025-12-29 | 36.61 |
+| [CogVideo / CogVideoX](https://github.com/zai-org/CogVideo) | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | 365 से अधिक दिन बिना कमिट | 13246 | 0 | 2025-11-04 | 33.29 |
+| [LUME](https://github.com/lume/lume) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | 365 से अधिक दिन बिना कमिट | 1632 | 0 | 2025-10-14 | 25.95 |
 | [EditVerse](https://github.com/adobe-research/EditVerse) | बेंचमार्क, शोध और बाहरी इंडेक्स | 365 से अधिक दिन बिना कमिट | 140 | 0 | 2025-10-09 | 17.43 |
-| [Wav2Lip](https://github.com/Rudrabha/Wav2Lip) | डिजिटल प्रस्तोता, पोर्ट्रेट एनिमेशन और लिप-सिंक | 365 से अधिक दिन बिना कमिट | 13300 | 0 | 2025-06-22 | 33.06 |
+| [Wav2Lip](https://github.com/Rudrabha/Wav2Lip) | डिजिटल प्रस्तोता, पोर्ट्रेट एनिमेशन और लिप-सिंक | 365 से अधिक दिन बिना कमिट | 13301 | 0 | 2025-06-22 | 33.06 |
 | [Video-Bench](https://github.com/Video-Bench/Video-Bench) | बेंचमार्क, शोध और बाहरी इंडेक्स | 365 से अधिक दिन बिना कमिट | 82 | 0 | 2025-06-09 | 15.41 |
-| [you-get](https://github.com/soimort/you-get) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | 365 से अधिक दिन बिना कमिट | 56844 | 0 | 2025-04-27 | 38.08 |
-| [Lottie Web](https://github.com/airbnb/lottie-web) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | 365 से अधिक दिन बिना कमिट | 32751 | 0 | 2024-11-19 | 36.13 |
+| [you-get](https://github.com/soimort/you-get) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | 365 से अधिक दिन बिना कमिट | 56843 | 0 | 2025-04-27 | 38.08 |
+| [Lottie Web](https://github.com/airbnb/lottie-web) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | 365 से अधिक दिन बिना कमिट | 32778 | 0 | 2024-11-19 | 36.13 |
 | [gifenc](https://github.com/mattdesl/gifenc) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | 365 से अधिक दिन बिना कमिट | 434 | 0 | 2024-09-19 | 21.11 |
-| [SadTalker](https://github.com/OpenTalker/SadTalker) | डिजिटल प्रस्तोता, पोर्ट्रेट एनिमेशन और लिप-सिंक | 365 से अधिक दिन बिना कमिट | 14231 | 0 | 2023-10-10 | 33.23 |
-| [TweenJS](https://github.com/CreateJS/TweenJS) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | 365 से अधिक दिन बिना कमिट | 3631 | 0 | 2021-03-27 | 28.48 |
-| [Palmier Pro](https://github.com/palmier-io/palmier-pro) | ऐतिहासिक और प्रतिबंधित संस्करण | संग्रहित / ऐतिहासिक | 14826 | 11 | 2026-12-01 | 72.25 |
+| [SadTalker](https://github.com/OpenTalker/SadTalker) | डिजिटल प्रस्तोता, पोर्ट्रेट एनिमेशन और लिप-सिंक | 365 से अधिक दिन बिना कमिट | 14235 | 0 | 2023-10-10 | 33.23 |
+| [TweenJS](https://github.com/CreateJS/TweenJS) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | 365 से अधिक दिन बिना कमिट | 3632 | 0 | 2021-03-27 | 28.48 |
+| [Palmier Pro](https://github.com/palmier-io/palmier-pro) | ऐतिहासिक और प्रतिबंधित संस्करण | संग्रहित / ऐतिहासिक | 14836 | 11 | 2026-12-01 | 71.92 |
