@@ -13,6 +13,16 @@
 - 许可：[AGPL-3.0](https://api.github.com/repos/jub0t/Concat/license)；开放许可证已核验。GitHub licenseInfo 识别；模型权重、素材、字体、第三方依赖和托管服务许可另计
 - 功能核验：2026-11-12；[来源1](https://github.com/jub0t/Concat/blob/504a814ebe61d4f47bba4cd7949dc2580ecc405c/README.md#L6)。
 
+## [EffectCraft](https://github.com/storytold/effectcraft)
+
+纯 Rust 写的开源动效与合成工作室：关键帧、308 种效果、图层样式、表达式、3D 摄像机与灯光、渲染队列，原生跑在 macOS、Windows、Linux 与浏览器。
+
+- 分类：视频编辑器与制作工作台；核心候选。
+- 适用边界：作者自述项目「年轻、迭代快、已可用」，功能与稳定性需按版本自行验证；对外以 ArtCraft 品牌与 getartcraft.com 发布，GitHub 仓库名仍是 effectcraft；许可为 MIT 或 Apache-2.0 双许可并附 NOTICE，第三方组件各自授权。
+- 维护状态：近90天有提交；30 天提交 1477 次，90 天提交 5680 次。
+- 许可：[MIT OR Apache-2.0](https://github.com/storytold/effectcraft/blob/9dcb887121559bee7039f2fb4d050d7e6c103e47/LICENSE-APACHE)；开放许可证已核验。仓库同时提供 LICENSE-MIT 与 LICENSE-APACHE，按双许可任选其一，另有 NOTICE 保留第三方归属；GitHub 的 SPDX 识别只显示 Apache-2.0。
+- 功能核验：2026-12-03；[来源1](https://github.com/storytold/effectcraft/blob/9dcb887121559bee7039f2fb4d050d7e6c103e47/README.md#L18) · [来源2](https://github.com/storytold/effectcraft/blob/9dcb887121559bee7039f2fb4d050d7e6c103e47/README.md#L23) · [来源3](https://github.com/storytold/effectcraft/blob/9dcb887121559bee7039f2fb4d050d7e6c103e47/README.md#L24)。
+
 ## [Jellyfish](https://github.com/Forget-C/Jellyfish)
 
 AI 短剧生产工作台，覆盖剧本拆解、分镜、角色与场景资产管理、镜头生成和导出。
@@ -29,7 +39,7 @@ Rust/Tauri/React 构建的硬件加速跨平台视频编辑器。
 
 - 分类：视频编辑器与制作工作台；核心候选。
 - 适用边界：通用编辑器为主；AI 功能范围和移动端成熟度需按版本验证。
-- 维护状态：近90天有提交；30 天提交 307 次，90 天提交 1263 次。
+- 维护状态：近90天有提交；30 天提交 307 次，90 天提交 1262 次。
 - 许可：[MIT](https://api.github.com/repos/AIEraDev/Clypra/license)；开放许可证已核验。GitHub licenseInfo 识别；模型权重、素材、字体、第三方依赖和托管服务许可另计
 - 功能核验：2026-11-12；[来源1](https://github.com/AIEraDev/Clypra/blob/aa6b9c619cf98f7a1dfab6446345ec5f5660b93c/README.md#L9)。
 
@@ -39,7 +49,7 @@ Rust/Tauri/React 构建的硬件加速跨平台视频编辑器。
 
 - 分类：视频编辑器与制作工作台；核心候选。
 - 适用边界：内置 Agent、桌面版和外部 coding agent 的能力边界需分开验证。
-- 维护状态：近90天有提交；30 天提交 76 次，90 天提交 377 次。
+- 维护状态：近90天有提交；30 天提交 76 次，90 天提交 376 次。
 - 许可：[AGPL-3.0](https://api.github.com/repos/0xsline/OpenChatCut/license)；开放许可证已核验。GitHub licenseInfo 识别；模型权重、素材、字体、第三方依赖和托管服务许可另计
 - 功能核验：2026-11-12；[来源1](https://github.com/0xsline/OpenChatCut/blob/9242a95aea248ff3a8dab495514384e858320d47/README.md#L12)。
 
@@ -473,6 +483,16 @@ AI 图片与视频创作工作台，通过画布和 Assistant 管理参考素材
 - 许可：[MIT](https://github.com/lixiaoxiao9888-create/manju-laoli-skill/blob/a01e647ac10134918a5de1b18bfe9317e5541a44/LICENSE)；开放许可证已核验。仓库根与 short-drama-director 均为 MIT；作者标注为测试版并整合开源内容，未提供逐项第三方 NOTICE，规则库文本与示例的再分发需自行核验
 - 功能核验：2026-11-23；[来源1](https://github.com/lixiaoxiao9888-create/manju-laoli-skill/blob/a01e647ac10134918a5de1b18bfe9317e5541a44/README.md#L60) · [来源2](https://github.com/lixiaoxiao9888-create/manju-laoli-skill/blob/a01e647ac10134918a5de1b18bfe9317e5541a44/README.md#L72) · [来源3](https://github.com/lixiaoxiao9888-create/manju-laoli-skill/blob/a01e647ac10134918a5de1b18bfe9317e5541a44/README.md#L137)。
 
+## [Blender Agent Skills](https://github.com/EL4CTEO/blender-skills)
+
+28 个经测试的 Blender 技能，把建模、UV、贴图、烘焙、绑定、动画、布料、毛发、环境、卡通与优化等三维全流程交给 coding agent 执行。
+
+- 分类：Agent Skills、MCP 与剪辑工具；核心候选。
+- 适用边界：需 Blender 5.2 LTS 及以上（作者在 5.3 验证）；Blender MCP 为可选，装了才能直接操作你打开的 Blender，否则走脚本路径；技能提供流程与参数而非渲染器，成品质量取决于场景、硬件与操作者验收。
+- 维护状态：近90天有提交；30 天提交 18 次，90 天提交 26 次。
+- 许可：[MIT](https://github.com/EL4CTEO/blender-skills/blob/e21818b3bc3a27aba73f516722ddc95d82f18854/LICENSE)；开放许可证已核验。仓库根 LICENSE 为 MIT；Blender 本体为 GPL，第三方插件、素材与模型资产按各自许可核验。
+- 功能核验：2026-12-03；[来源1](https://github.com/EL4CTEO/blender-skills/blob/e21818b3bc3a27aba73f516722ddc95d82f18854/README.md#L3) · [来源2](https://github.com/EL4CTEO/blender-skills/blob/e21818b3bc3a27aba73f516722ddc95d82f18854/README.md#L14) · [来源3](https://github.com/EL4CTEO/blender-skills/blob/e21818b3bc3a27aba73f516722ddc95d82f18854/README.md#L16)。
+
 ## [Wallstreet Explainer](https://github.com/HeyChengC/wallstreet-explainer)
 
 华尔街式财经/科技解读短片的 coding agent Skill，含风格语言、图形组件模板与找片、截图、配音、抠像、渲染、混音脚本。
@@ -532,6 +552,16 @@ AI 图片与视频创作工作台，通过画布和 Assistant 管理参考素材
 - 维护状态：近90天有提交；30 天提交 5 次，90 天提交 5 次。
 - 许可：[MIT（代码/提示词/笔记/pill 片段）+ Remotion 自有许可、Quaternius CC0、第三方素材除外](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/blob/602aa2348b0ae67589ce533fff571adced724811/NOTICE.md)；复合/条件许可。仓库根 LICENSE 为 MIT，但只覆盖代码、提示词、笔记与自制的 pill 片段；NOTICE.md 另列 Quaternius 动画 rig（CC0，附原文与校验和）、Remotion 4.0.522（个人、≤3 人营利组织与非营利免费，更大营利团队需公司许可）、three.js/React/three-gpu-pathtracer（MIT）与 Rapier（Apache-2.0）；示例中的真人面孔与声音、带品牌标记的产品照、以及蒸馏自受版权电影的 33 条相机曲线均不在 MIT 授权范围，商用前需自行核验数据集与服务条款
 - 功能核验：2026-11-27；[来源1](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/blob/602aa2348b0ae67589ce533fff571adced724811/README.md#L3) · [来源2](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/blob/602aa2348b0ae67589ce533fff571adced724811/README.md#L8) · [来源3](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/blob/602aa2348b0ae67589ce533fff571adced724811/README.md#L84) · [来源4](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/blob/602aa2348b0ae67589ce533fff571adced724811/NOTICE.md#L9) · [来源5](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/blob/602aa2348b0ae67589ce533fff571adced724811/NOTICE.md#L14)。
+
+## [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing)
+
+把「AI 味」动画打磨成动效设计师水准的 agent 技能：12 条实测缓动、G0–G5 闸门与 lint 脚本，用数字判定构图、节奏与转场而不是主观描述。
+
+- 分类：Agent Skills、MCP 与剪辑工具；核心候选。
+- 适用边界：渲染需 Node 22+、Chrome 与 ffmpeg；示例只用排版与矢量，不含真人照片；「实测缓动」与 mid/maxxed 前后对比是作者自测样本，不是第三方评测；闸门通过不等于成片好看，仍需人工验收。
+- 维护状态：近90天有提交；30 天提交 0 次，90 天提交 2 次。
+- 许可：[Apache-2.0](https://github.com/Tejashmakwana/motionmaxxing/blob/8c8ec0f2a6f6c9a0da15cd24f7b1298ab298368c/LICENSE)；开放许可证已核验。仓库根 LICENSE 为 Apache-2.0；实测缓动引用的参考影片与第三方素材不随仓库授权。
+- 功能核验：2026-12-03；[来源1](https://github.com/Tejashmakwana/motionmaxxing/blob/8c8ec0f2a6f6c9a0da15cd24f7b1298ab298368c/README.md#L13) · [来源2](https://github.com/Tejashmakwana/motionmaxxing/blob/8c8ec0f2a6f6c9a0da15cd24f7b1298ab298368c/README.md#L19) · [来源3](https://github.com/Tejashmakwana/motionmaxxing/blob/8c8ec0f2a6f6c9a0da15cd24f7b1298ab298368c/README.md#L20) · [来源4](https://github.com/Tejashmakwana/motionmaxxing/blob/8c8ec0f2a6f6c9a0da15cd24f7b1298ab298368c/README.md#L22)。
 
 ## [HyperFrames Motion Library](https://github.com/nutllwhy/hyperframes-motion-library)
 
@@ -599,7 +629,7 @@ AI 图片与视频创作工作台，通过画布和 Assistant 管理参考素材
 
 - 分类：Code-to-video 与动效；核心候选。
 - 适用边界：项目与 HeyGen 托管生成服务是不同层级；具体模板和外部素材许可另计。
-- 维护状态：近90天有提交；30 天提交 1816 次，90 天提交 4364 次。
+- 维护状态：近90天有提交；30 天提交 1814 次，90 天提交 4364 次。
 - 许可：[Apache-2.0](https://api.github.com/repos/heygen-com/hyperframes/license)；开放许可证已核验。GitHub licenseInfo 识别；模型权重、素材、字体、第三方依赖和托管服务许可另计
 - 功能核验：2026-11-12；[来源1](https://github.com/heygen-com/hyperframes/blob/234fb1aeef13f8d86b4f7f4cb1af624db3a81ec2/README.md#L5)。
 
@@ -642,6 +672,46 @@ AI 图片与视频创作工作台，通过画布和 Assistant 管理参考素材
 - 维护状态：近90天有提交；30 天提交 30 次，90 天提交 75 次。
 - 许可：[MIT](https://github.com/ManimCommunity/manim/blob/ab7f9527fa2b37893aacc367e21b723845f44ef0/LICENSE)；开放许可证已核验。已核验项目许可文件；第三方组件、素材与托管服务另计。
 - 功能核验：2026-11-20；[来源1](https://github.com/ManimCommunity/manim/blob/ab7f9527fa2b37893aacc367e21b723845f44ef0/README.md#L20)。
+
+## [cinetic](https://github.com/Leonxlnx/cinetic)
+
+让 coding agent 当导演拍短片的技能：Remotion 组件套件、动力学文字、真实品牌图标与按瞬态对齐的授权音效，产出发布片、更新视频与动效段落。
+
+- 分类：Code-to-video 与动效；核心候选。
+- 适用边界：需 Node 22+ 与 ffmpeg 6+（含 ffprobe），不需要 Python 或额外音频工具；图标取自 Simple Icons，音效与音乐来自 Mixkit 等目录，各自许可与署名要求需自行核对；与同作者的 taste-skill 属不同产品线，不要混用安装名。
+- 维护状态：近90天有提交；30 天提交 243 次，90 天提交 1182 次。
+- 许可：[MIT](https://github.com/Leonxlnx/cinetic/blob/95252313ff821e8c450455e13bdf013acb557369/LICENSE)；开放许可证已核验。仓库根 LICENSE 为 MIT；Remotion 渲染器另有其许可（较大营利团队需公司授权），Simple Icons 图标与 Mixkit 音效音乐按各自条款与署名要求核验。
+- 功能核验：2026-12-03；[来源1](https://github.com/Leonxlnx/cinetic/blob/95252313ff821e8c450455e13bdf013acb557369/README.md#L8) · [来源2](https://github.com/Leonxlnx/cinetic/blob/95252313ff821e8c450455e13bdf013acb557369/README.md#L30) · [来源3](https://github.com/Leonxlnx/cinetic/blob/95252313ff821e8c450455e13bdf013acb557369/README.md#L95) · [来源4](https://github.com/Leonxlnx/cinetic/blob/95252313ff821e8c450455e13bdf013acb557369/README.md#L130)。
+
+## [anidoodle](https://github.com/alexgreensh/anidoodle)
+
+用代码画手绘插画与动画：32 种笔触风格，覆盖插画、绘制延时、讲解片、互动网页艺术与配乐成片，同一份源码在任何机器、任何尺寸重绘同一画面。
+
+- 分类：Code-to-video 与动效；核心候选。
+- 适用边界：声音素材包需单独下载（约 373 MB，按哈希校验，agent 会先征求同意）；配乐由代码谱写并用 check 脚本校验调性、响度与掩蔽；77 秒发布片是作者自制示例，不代表任意输入的效果；自带图像参考需使用者自行取得授权。
+- 维护状态：近90天有提交；30 天提交 4 次，90 天提交 316 次。
+- 许可：[Apache-2.0](https://github.com/alexgreensh/anidoodle/blob/4ae27d2c281fcfd01bce87ab13dc5ad4df81a795/LICENSE)；开放许可证已核验。仓库根 LICENSE 为 Apache-2.0；单独下载的声音素材包与用户自带图像按各自许可核验。
+- 功能核验：2026-12-03；[来源1](https://github.com/alexgreensh/anidoodle/blob/4ae27d2c281fcfd01bce87ab13dc5ad4df81a795/README.md#L11) · [来源2](https://github.com/alexgreensh/anidoodle/blob/4ae27d2c281fcfd01bce87ab13dc5ad4df81a795/README.md#L14) · [来源3](https://github.com/alexgreensh/anidoodle/blob/4ae27d2c281fcfd01bce87ab13dc5ad4df81a795/README.md#L104)。
+
+## [huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion)
+
+艺术动画技能：36 张风格配方卡、9 种解说语法、8 种参数化片段与口播整片参考代码，让 coding agent 先设计一帧再让它动起来。
+
+- 分类：Code-to-video 与动效；核心候选。
+- 适用边界：README 正文写 36 种风格，而样片总览与图注仍写 35 种（帖子也称 35），口径不一致，以正文与配方卡为准；35 格总览刻意复用同一构图（风格变、场景不变），不代表各风格的通用构图；完整样片需另行下载，效果取决于宿主 agent 与渲染环境。
+- 维护状态：近90天有提交；30 天提交 7 次，90 天提交 29 次。
+- 许可：[MIT](https://github.com/alchaincyf/huashu-art-motion/blob/9febcecee7e146cc2785beead188a5ae0e21eb65/LICENSE)；开放许可证已核验。仓库根 LICENSE 为 MIT；风格配方引用的艺术家作品、字体与音效素材按各自条款与著作权期限核验。
+- 功能核验：2026-12-03；[来源1](https://github.com/alchaincyf/huashu-art-motion/blob/9febcecee7e146cc2785beead188a5ae0e21eb65/README.md#L9) · [来源2](https://github.com/alchaincyf/huashu-art-motion/blob/9febcecee7e146cc2785beead188a5ae0e21eb65/README.md#L11) · [来源3](https://github.com/alchaincyf/huashu-art-motion/blob/9febcecee7e146cc2785beead188a5ae0e21eb65/README.md#L76)。
+
+## [15 Motion Design Styles](https://github.com/Vincentwei1021/mg-styles-15)
+
+15 种 MG 动态设计风格各一支 10 秒成片，全部由 Claude Opus 5.5 写代码做出，每支公开风格说明、完整提示词与全部源码。
+
+- 分类：Code-to-video 与动效；核心候选。
+- 适用边界：成片不是模型直出视频：每支片是一张按 window.renderAt(t) 绘帧的网页，再由无头浏览器逐帧抓取合成；风格与提示词是作者一次性实验的产物，换宿主 agent 或渲染环境未必复现同样效果；仓库带作者打赏入口。
+- 维护状态：近90天有提交；30 天提交 27 次，90 天提交 35 次。
+- 许可：[MIT](https://github.com/Vincentwei1021/mg-styles-15/blob/96dbd78980df351f416f2940513c3cb32dfff504/LICENSE)；开放许可证已核验。仓库根 LICENSE 为 MIT；样片中的字体、音效与第三方素材按各自条款核验。
+- 功能核验：2026-12-03；[来源1](https://github.com/Vincentwei1021/mg-styles-15/blob/96dbd78980df351f416f2940513c3cb32dfff504/README.md#L5) · [来源2](https://github.com/Vincentwei1021/mg-styles-15/blob/96dbd78980df351f416f2940513c3cb32dfff504/README.md#L32) · [来源3](https://github.com/Vincentwei1021/mg-styles-15/blob/96dbd78980df351f416f2940513c3cb32dfff504/README.md#L38)。
 
 ## [GiveMotion](https://github.com/givemotion/givemotion)
 
@@ -743,6 +813,16 @@ JavaScript 3D 场景、游戏与渲染引擎，可作为代码动效基础。
 - 许可：[MIT](https://github.com/konvajs/konva/blob/bf1927c1cfec7f47eb608a470aff6ca99dd09aa9/LICENSE)；开放许可证已核验。已核验项目许可文件；第三方组件、素材与托管服务另计。
 - 功能核验：2026-11-20；[来源1](https://github.com/konvajs/konva/blob/bf1927c1cfec7f47eb608a470aff6ca99dd09aa9/README.md#L16)。
 
+## [librosa](https://github.com/librosa/librosa)
+
+Python 音频与音乐信号处理库，提供节拍、起音、频谱等基础算法，可把声音里的时间点转成卡点与切镜依据。
+
+- 分类：动画、3D 与编码基础组件；相邻基础设施。
+- 适用边界：是分析库不是剪辑、转码或语音识别工具；学术使用需按 README 引用对应版本 DOI 与原始方法论文；示例音频与依赖（如 numba、soundfile）各自授权。
+- 维护状态：近90天有提交；30 天提交 113 次，90 天提交 147 次。
+- 许可：[ISC](https://github.com/librosa/librosa/blob/c64b5a2fb02a611850226828b4655882861f4f75/LICENSE.md)；开放许可证已核验。仓库 LICENSE.md 为 ISC；示例音频、测试数据与依赖库按各自许可核验。
+- 功能核验：2026-12-03；[来源1](https://github.com/librosa/librosa/blob/c64b5a2fb02a611850226828b4655882861f4f75/README.md#L5) · [来源2](https://github.com/librosa/librosa/blob/c64b5a2fb02a611850226828b4655882861f4f75/README.md#L62)。
+
 ## [Two.js](https://github.com/jonobr1/two.js)
 
 通过 WebGL、Canvas 或 SVG 创建二维图形和动画场景。
@@ -763,6 +843,16 @@ JavaScript 3D 场景、游戏与渲染引擎，可作为代码动效基础。
 - 许可：[MIT](https://github.com/juliangarnier/anime/blob/01b81be1df6843ccfe0a71c0699a746bf740dd77/LICENSE.md)；开放许可证已核验。已核验项目许可文件；第三方组件、素材与托管服务另计。
 - 功能核验：2026-11-20；[来源1](https://github.com/juliangarnier/anime/blob/01b81be1df6843ccfe0a71c0699a746bf740dd77/README.md#L13)。
 
+## [WhisperX](https://github.com/m-bain/whisperX)
+
+带词级时间戳与说话人分离的自动语音识别：faster-whisper 批处理推理宣称 70× 实时，wav2vec2 强制对齐给出准确词时间，适合口播字幕、关键词高亮与音画同步。
+
+- 分类：动画、3D 与编码基础组件；相邻基础设施。
+- 适用边界：large-v2 在 beam_size=5 时需 <8 GB 显存，GPU 加速要先装 CUDA 12.8；说话人分离需提供 Hugging Face 读令牌并接受 pyannote 模型条款；对齐模型按语言选择，默认只覆盖 en/fr/de/es/it，其他语言需自行指定；70× 实时是作者自测数字；识别结果用于字幕前仍需人工校对。
+- 维护状态：近90天有提交；30 天提交 3 次，90 天提交 14 次。
+- 许可：[BSD-2-Clause](https://github.com/m-bain/whisperX/blob/8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365/LICENSE)；开放许可证已核验。仓库根 LICENSE 为 BSD-2-Clause；Whisper、faster-whisper、wav2vec2 与 pyannote 模型权重各有许可与使用条款，说话人分离需先在 Hugging Face 接受模型条件。
+- 功能核验：2026-12-03；[来源1](https://github.com/m-bain/whisperX/blob/8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365/README.md#L36) · [来源2](https://github.com/m-bain/whisperX/blob/8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365/README.md#L39) · [来源3](https://github.com/m-bain/whisperX/blob/8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365/README.md#L125) · [来源4](https://github.com/m-bain/whisperX/blob/8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365/README.md#L165)。
+
 ## [Shifty](https://github.com/jeremyckahn/shifty)
 
 TypeScript 补间动画引擎，提供缓动与播放控制。
@@ -773,6 +863,26 @@ TypeScript 补间动画引擎，提供缓动与播放控制。
 - 许可：[MIT](https://github.com/jeremyckahn/shifty/blob/ee4c8ed53503d5a6bf658ccdbba5af58674e3245/LICENSE-MIT)；开放许可证已核验。已核验项目许可文件；第三方组件、素材与托管服务另计。
 - 功能核验：2026-11-20；[来源1](https://github.com/jeremyckahn/shifty/blob/ee4c8ed53503d5a6bf658ccdbba5af58674e3245/README.md#L7)。
 
+## [react-postprocessing](https://github.com/pmndrs/react-postprocessing)
+
+把 postprocessing 封装成 react-three-fiber 组件，用很少的代码串起景深、辉光、噪点、暗角等后期效果链。
+
+- 分类：动画、3D 与编码基础组件；相邻基础设施。
+- 适用边界：README 明说尚不适合复杂效果编排，只解决直白的效果链；依赖 @react-three/fiber 与 postprocessing 的版本匹配；是渲染库不是剪辑或合成工具。
+- 维护状态：近90天有提交；30 天提交 0 次，90 天提交 45 次。
+- 许可：[MIT](https://github.com/pmndrs/react-postprocessing/blob/e07ef9a890c8a202a3b20eac0249032cff4e7805/LICENSE)；开放许可证已核验。仓库根 LICENSE 为 MIT；postprocessing、three.js 与 react-three-fiber 各自许可另计。
+- 功能核验：2026-12-03；[来源1](https://github.com/pmndrs/react-postprocessing/blob/e07ef9a890c8a202a3b20eac0249032cff4e7805/README.md#L9) · [来源2](https://github.com/pmndrs/react-postprocessing/blob/e07ef9a890c8a202a3b20eac0249032cff4e7805/README.md#L12)。
+
+## [three.quarks](https://github.com/Alchemist0823/three.quarks)
+
+three.js 的高性能粒子与视觉特效库（TypeScript），用发射器、速度、生命周期等参数做实时 VFX，并提供可视化编辑器。
+
+- 分类：动画、3D 与编码基础组件；相邻基础设施。
+- 适用边界：是渲染库不是成片工具，面向游戏、交互体验与 web 实时效果；要输出视频需自行接录制或离屏渲染管线；与 three.js 的版本兼容性按 release 说明核验。
+- 维护状态：近90天有提交；30 天提交 8 次，90 天提交 8 次。
+- 许可：[MIT](https://github.com/Alchemist0823/three.quarks/blob/9d0445c5949c7da570f412ad7007efecd0357886/LICENSE)；开放许可证已核验。仓库根 LICENSE 为 MIT；three.js 与示例纹理、模型素材按各自许可核验。
+- 功能核验：2026-12-03；[来源1](https://github.com/Alchemist0823/three.quarks/blob/9d0445c5949c7da570f412ad7007efecd0357886/README.md#L9) · [来源2](https://github.com/Alchemist0823/three.quarks/blob/9d0445c5949c7da570f412ad7007efecd0357886/README.md#L11)。
+
 ## [Ola](https://github.com/franciscop/ola)
 
 用于实时数值平滑插值的轻量动画库。
@@ -782,6 +892,16 @@ TypeScript 补间动画引擎，提供缓动与播放控制。
 - 维护状态：近90天有提交；30 天提交 0 次，90 天提交 3 次。
 - 许可：[MIT](https://github.com/franciscop/ola/blob/b269059c570405421acfcc55c84b3347cbeb0674/LICENSE)；开放许可证已核验。已核验项目许可文件；第三方组件、素材与托管服务另计。
 - 功能核验：2026-11-20；[来源1](https://github.com/franciscop/ola/blob/b269059c570405421acfcc55c84b3347cbeb0674/readme.md#L3)。
+
+## [Tweakpane](https://github.com/cocopon/tweakpane)
+
+紧凑的参数面板库：把代码里的数值、颜色与位置变成可操作控件并实时监视变化，零依赖、可扩展，灵感来自 dat.GUI。
+
+- 分类：动画、3D 与编码基础组件；相邻基础设施。
+- 适用边界：是调参与调试 GUI，不含动效算法也不产出视频；在创意编码里用于边看预览边调数值；插件与主题由各自仓库维护，版本兼容性需自行核验。
+- 维护状态：91–365天未提交；30 天提交 0 次，90 天提交 0 次。
+- 许可：[MIT](https://github.com/cocopon/tweakpane/blob/50a18c3dba67cb78431d7248dbe4d5a76336885a/LICENSE)；开放许可证已核验。仓库根 LICENSE 为 MIT；官方插件与第三方主题按各自仓库许可核验。
+- 功能核验：2026-12-03；[来源1](https://github.com/cocopon/tweakpane/blob/50a18c3dba67cb78431d7248dbe4d5a76336885a/README.md#L8) · [来源2](https://github.com/cocopon/tweakpane/blob/50a18c3dba67cb78431d7248dbe4d5a76336885a/README.md#L12)。
 
 ## [Proton](https://github.com/drawcall/Proton)
 
@@ -1012,6 +1132,16 @@ Genmo 的开源视频生成模型与推理代码。
 - 维护状态：近90天有提交；30 天提交 40 次，90 天提交 349 次。
 - 许可：[MIT](https://api.github.com/repos/Downvid/downvid/license)；开放许可证已核验。GitHub licenseInfo 识别；模型权重、素材、字体、第三方依赖和托管服务许可另计
 - 功能核验：2026-11-12；[来源1](https://github.com/Downvid/downvid/blob/770bd3e3bf6157f1a2dd0ccb67ea6ce2a4b31807/README.md#L7)。
+
+## [Openverse](https://github.com/WordPress/openverse)
+
+开放许可素材搜索引擎的开源 monorepo：Airflow 驱动的采集编目、Django REST API 与前端，可检索 GPL 兼容的图片与音频等素材。
+
+- 分类：下载、采集、转码与素材 CLI；相邻基础设施。
+- 适用边界：帖子给的是 API 端点（api.openverse.org/v1/）而非仓库地址；本项目是搜索引擎与 API，不是下载 CLI；素材的许可与署名需逐条核对，聚合来源的许可标注可能有误；自建要跑 catalog、API 与前端整套，公开 API 另有速率与注册要求。
+- 维护状态：近90天有提交；30 天提交 216 次，90 天提交 242 次。
+- 许可：[MIT](https://github.com/WordPress/openverse/blob/4088559a0a0f0b1e98c22133dcda785922f9e609/LICENSE)；开放许可证已核验。仓库根 LICENSE 为 MIT，覆盖搜索引擎代码；检索到的图片、音频等素材各自适用 CC 或公共领域条款，需按条目标注核对许可与署名。
+- 功能核验：2026-12-03；[来源1](https://github.com/WordPress/openverse/blob/4088559a0a0f0b1e98c22133dcda785922f9e609/README.md#L16) · [来源2](https://github.com/WordPress/openverse/blob/4088559a0a0f0b1e98c22133dcda785922f9e609/README.md#L24) · [来源3](https://github.com/WordPress/openverse/blob/4088559a0a0f0b1e98c22133dcda785922f9e609/README.md#L28) · [来源4](https://github.com/WordPress/openverse/blob/4088559a0a0f0b1e98c22133dcda785922f9e609/README.md#L63)。
 
 ## [VidBee](https://github.com/nexmoe/VidBee)
 

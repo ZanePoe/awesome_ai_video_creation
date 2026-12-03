@@ -686,4 +686,83 @@
     "license_label": "MIT",
     "license_note": "Repo root LICENSE is MIT; nodes/vendor/mossformer2/ is ported from ClearerVoice-Studio (Apache-2.0) and the Hybrid Demucs separation and phase vocoder in nodes/vendor/torchaudio_ports/ come from torchaudio (MIT and BSD-2-Clause), with their licences and notices kept in those folders; the Qwen, MiniMax, Kokoro, CosyVoice, IndexTTS and VoxCPM weights and any source media follow their own licences, so check them before publishing generated results."
   }
+,
+  "Vincentwei1021/mg-styles-15": {
+    "description": "Fifteen motion-design styles, each presented as a 10-second finished piece, all coded by Claude Opus 5.5, with a public style brief, full prompt and complete source for each.",
+    "boundary": "The finished pieces are not direct model-generated video: each is a web page that draws frames via window.renderAt(t), then a headless browser captures frames for assembly; the styles and prompts are one-off author experiments and may not reproduce the same results with a different host agent or rendering environment; the repo includes a tip link.",
+    "license_label": "MIT",
+    "license_note": "Repo root LICENSE is MIT; fonts, sound effects and third-party material in the sample videos must be checked under their own terms."
+  },
+  "Tejashmakwana/motionmaxxing": {
+    "description": "An agent skill for polishing 'AI slop' animation to motion-designer quality, with 12 tested easing curves, G0–G5 gates and a lint script that judge composition, rhythm and transitions numerically rather than subjectively.",
+    "boundary": "Rendering requires Node 22+, Chrome and ffmpeg; examples use only typography and vectors, not real-person photos; the 'tested easing' and mid/maxxed before-and-after comparisons are author self-test samples, not third-party evaluations; passing the gates does not guarantee a good-looking result, which still needs human review.",
+    "license_label": "Apache-2.0",
+    "license_note": "Repo root LICENSE is Apache-2.0; reference videos cited for the tested easing and third-party material are not licensed by the repository."
+  },
+  "alchaincyf/huashu-art-motion": {
+    "description": "An art-animation skill with 36 style recipe cards, 9 narration grammars, 8 parametric snippets and complete reference code for a narrated piece, helping a coding agent design a frame before animating it.",
+    "boundary": "The README body says 36 styles, while the sample overview and captions still say 35 (as does the post); use the body and recipe cards as the source of truth; the 35-cell overview deliberately reuses one composition (style changes, scene does not), so it does not represent a general composition for each style; full samples must be downloaded separately, and results depend on the host agent and rendering environment.",
+    "license_label": "MIT",
+    "license_note": "Repo root LICENSE is MIT; artworks referenced by the style recipes, fonts and sound materials must be checked under their own terms and copyright periods."
+  },
+  "alexgreensh/anidoodle": {
+    "description": "Draws hand-drawn illustrations and animation with code across 32 brush styles, including illustration, drawing time-lapses, explainers, interactive web art and scored finished pieces; the same source redraws the same image on any machine and at any size.",
+    "boundary": "The sound pack must be downloaded separately (about 373 MB, hash-verified, with the agent asking for consent first); music is composed in code and checked by a script for key, loudness and masking; the 77-second release video is an author-made example, not a result guarantee for arbitrary input; users must obtain rights for their own image references.",
+    "license_label": "Apache-2.0",
+    "license_note": "Repo root LICENSE is Apache-2.0; the separately downloaded sound pack and user-supplied images must be checked under their own licenses."
+  },
+  "EL4CTEO/blender-skills": {
+    "description": "28 tested Blender skills let a coding agent handle the full 3D workflow, including modeling, UVs, texturing, baking, rigging, animation, cloth, hair, environments, toon shading and optimization.",
+    "boundary": "Requires Blender 5.2 LTS or later (the author verified it on 5.3); Blender MCP is optional and enables direct control of an already-open Blender instance, otherwise the script workflow is used; the skills provide workflows and parameters, not a renderer, and finished quality depends on the scene, hardware and operator review.",
+    "license_label": "MIT",
+    "license_note": "Repo root LICENSE is MIT; Blender itself is GPL, while third-party add-ons, materials and model assets must be checked under their own licenses."
+  },
+  "Leonxlnx/cinetic": {
+    "description": "A skill that lets a coding agent direct short films, with a Remotion component kit, kinetic typography, real brand icons and sound effects aligned to transients for release videos, update videos and motion-design segments.",
+    "boundary": "Requires Node 22+ and ffmpeg 6+ (including ffprobe), with no Python or extra audio tools needed; icons come from Simple Icons and sound effects and music from libraries such as Mixkit, each with terms and attribution requirements to check; this is a different product line from the same author's taste-skill, so do not mix up their install names.",
+    "license_label": "MIT",
+    "license_note": "Repo root LICENSE is MIT; the Remotion renderer has a separate license (larger for-profit teams need a company license), and Simple Icons plus Mixkit sound and music are subject to their own terms and attribution requirements."
+  },
+  "storytold/effectcraft": {
+    "description": "An open-source motion-design and compositing studio written entirely in Rust, with keyframes, 308 effects, layer styles, expressions, 3D cameras and lighting, and a render queue; it runs natively on macOS, Windows and Linux, as well as in a browser.",
+    "boundary": "The author describes the project as 'young, fast-moving and usable', so verify features and stability for the version in use; it is presented under the ArtCraft brand at getartcraft.com, while the GitHub repository remains effectcraft; the license is dual-licensed MIT or Apache-2.0 and includes NOTICE, while third-party components have their own licenses.",
+    "license_label": "MIT OR Apache-2.0",
+    "license_note": "The repository provides LICENSE-MIT and LICENSE-APACHE, allowing either license, plus NOTICE to preserve third-party attributions; GitHub's SPDX detection shows only Apache-2.0."
+  },
+  "Alchemist0823/three.quarks": {
+    "description": "A high-performance TypeScript particle and visual-effects library for three.js, using emitter, velocity and lifetime parameters for real-time VFX and providing a visual editor.",
+    "boundary": "This is a rendering library, not a finished-video tool, and is aimed at games, interactive experiences and real-time web effects; video output requires a recording or offscreen-rendering pipeline of your own; check release notes for three.js version compatibility.",
+    "license_label": "MIT",
+    "license_note": "Repo root LICENSE is MIT; three.js and example textures and model assets must be checked under their own licenses."
+  },
+  "pmndrs/react-postprocessing": {
+    "description": "Wraps postprocessing as react-three-fiber components, linking depth of field, bloom, noise, vignetting and other post-processing effects into a chain with little code.",
+    "boundary": "The README says it is not yet suited to complex effect orchestration and only handles straightforward effect chains; versions must match those of @react-three/fiber and postprocessing; this is a rendering library, not an editing or compositing tool.",
+    "license_label": "MIT",
+    "license_note": "Repo root LICENSE is MIT; postprocessing, three.js and react-three-fiber have separate licenses."
+  },
+  "cocopon/tweakpane": {
+    "description": "A compact parameter-panel library that turns values, colors and positions in code into interactive controls and monitors changes in real time; it has no dependencies, is extensible and was inspired by dat.GUI.",
+    "boundary": "This is a tuning and debugging GUI, not an animation algorithm or video-output tool; in creative coding it is used to adjust values while viewing a preview; plugins and themes are maintained in separate repositories, so check version compatibility.",
+    "license_label": "MIT",
+    "license_note": "Repo root LICENSE is MIT; official plugins and third-party themes must be checked under their respective repository licenses."
+  },
+  "librosa/librosa": {
+    "description": "A Python audio and music signal-processing library with basic algorithms for beats, onsets and spectra, which can turn timestamps in audio into beat cuts and editing cues.",
+    "boundary": "This is an analysis library, not an editing, transcoding or speech-recognition tool; academic use should cite the DOI for the relevant README version and the original method papers; sample audio and dependencies such as numba and soundfile have their own licenses.",
+    "license_label": "ISC",
+    "license_note": "Repo LICENSE.md is ISC; sample audio, test data and dependency libraries must be checked under their own licenses."
+  },
+  "m-bain/whisperX": {
+    "description": "Automatic speech recognition with word-level timestamps and speaker diarization: batched faster-whisper inference is claimed to run at 70× real time, while wav2vec2 forced alignment supplies precise word times for spoken-word subtitles, keyword highlighting and audio-video synchronization.",
+    "boundary": "large-v2 requires <8 GB VRAM at beam_size=5, and GPU acceleration requires CUDA 12.8; speaker diarization requires a Hugging Face read token and acceptance of the pyannote model terms; alignment models are selected by language and the defaults cover only en/fr/de/es/it, with other languages requiring a custom choice; 70× real time is an author self-test figure; recognition output still needs human correction before use as subtitles.",
+    "license_label": "BSD-2-Clause",
+    "license_note": "Repo root LICENSE is BSD-2-Clause; Whisper, faster-whisper, wav2vec2 and pyannote model weights have their own licenses and terms, and speaker diarization requires accepting the model conditions on Hugging Face."
+  },
+  "WordPress/openverse": {
+    "description": "An open-licensed media search-engine monorepo with Airflow-driven harvesting and cataloging, a Django REST API and a frontend for finding GPL-compatible images, audio and other media.",
+    "boundary": "The post linked the API endpoint (api.openverse.org/v1/), not the repository; this project is a search engine and API, not a download CLI; check each asset's license and attribution, since license metadata from aggregated sources may be wrong; self-hosting requires the catalog, API and frontend together, while the public API has rate and registration requirements.",
+    "license_label": "MIT",
+    "license_note": "Repo root LICENSE is MIT and covers the search-engine code; retrieved images, audio and other media have their own CC or public-domain terms, which must be checked per item for license and attribution."
+  }
 }

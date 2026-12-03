@@ -686,4 +686,83 @@
     "license_label": "MIT",
     "license_note": "जड़ LICENSE MIT है; nodes/vendor/mossformer2/ ClearerVoice-Studio (Apache-2.0) से पोर्ट है और nodes/vendor/torchaudio_ports/ का Hybrid Demucs पृथक्करण व phase vocoder torchaudio (MIT तथा BSD-2-Clause) से आता है, लाइसेंस व नोटिस उन फ़ोल्डरों में रखे हैं; Qwen, MiniMax, Kokoro, CosyVoice, IndexTTS, VoxCPM weights और स्रोत सामग्री अपने-अपने लाइसेंस पर हैं, अतः generated परिणाम प्रकाशित करने से पहले उन्हें जाँचें।"
   }
+,
+  "Vincentwei1021/mg-styles-15": {
+    "description": "15 motion-design स्टाइल, हर एक 10-सेकंड की तैयार रचना के रूप में, सभी Claude Opus 5.5 से कोड की गईं; हर स्टाइल का विवरण, पूरा prompt और संपूर्ण source भी प्रकाशित है।",
+    "boundary": "तैयार रचनाएँ मॉडल से सीधे जनरेट किया गया वीडियो नहीं हैं: हर रचना एक वेबपेज है जो window.renderAt(t) के जरिए फ्रेम बनाता है, फिर headless browser फ्रेम कैप्चर करके उन्हें जोड़ता है; स्टाइल और prompts लेखक के एकबारगी प्रयोग हैं और किसी दूसरे host agent या rendering environment में वही नतीजा दोहरना जरूरी नहीं; repo में tip देने का लिंक है।",
+    "license_label": "MIT",
+    "license_note": "Repo root LICENSE MIT है; नमूना वीडियो के फ़ॉन्ट, ध्वनि प्रभाव और थर्ड-पार्टी सामग्री की शर्तें अलग से जाँचें।"
+  },
+  "Tejashmakwana/motionmaxxing": {
+    "description": "'AI slop' animation को motion designer के स्तर तक निखारने वाली agent skill, जिसमें 12 परीक्षित easing curves, G0–G5 gates और lint script हैं जो composition, rhythm और transitions को व्यक्तिपरक वर्णन के बजाय संख्यात्मक रूप से परखते हैं।",
+    "boundary": "रेंडरिंग के लिए Node 22+, Chrome और ffmpeg चाहिए; उदाहरणों में केवल typography और vectors हैं, असली लोगों की photos नहीं; 'परीक्षित easing' और mid/maxxed पहले-बाद की तुलना लेखक के स्वयं के परीक्षण नमूने हैं, थर्ड-पार्टी मूल्यांकन नहीं; gates पास होने से अच्छा दिखने वाला परिणाम सुनिश्चित नहीं होता और मानव समीक्षा फिर भी जरूरी है।",
+    "license_label": "Apache-2.0",
+    "license_note": "Repo root LICENSE Apache-2.0 है; परीक्षित easing के लिए उद्धृत reference videos और थर्ड-पार्टी सामग्री repo द्वारा लाइसेंस नहीं की जाती।"
+  },
+  "alchaincyf/huashu-art-motion": {
+    "description": "कला-एनीमेशन skill में 36 style recipe cards, 9 narration grammars, 8 parametric snippets और narrated video के लिए पूरा reference code है, जिससे coding agent पहले एक फ्रेम डिज़ाइन करता है और फिर उसे animate करता है।",
+    "boundary": "README का मुख्य पाठ 36 styles कहता है, जबकि sample overview और captions अब भी 35 कहते हैं (पोस्ट भी 35 कहता है); मुख्य पाठ और recipe cards को आधार मानें; 35-cell overview जानबूझकर एक ही composition दोहराता है (style बदलता है, scene नहीं), इसलिए यह हर style की सामान्य composition नहीं दिखाता; पूरे samples अलग से डाउनलोड करने होंगे और नतीजे host agent तथा rendering environment पर निर्भर हैं।",
+    "license_label": "MIT",
+    "license_note": "Repo root LICENSE MIT है; style recipes में संदर्भित artwork, फ़ॉन्ट और ध्वनि सामग्री की शर्तें तथा copyright अवधि अलग से जाँचें।"
+  },
+  "alexgreensh/anidoodle": {
+    "description": "32 brush styles में कोड से हाथ से बनी illustrations और animation बनाता है—illustration, drawing time-lapse, explainers, interactive web art और संगीत वाली तैयार रचनाएँ; वही source code किसी भी मशीन और आकार पर वही चित्र फिर बनाता है।",
+    "boundary": "Sound pack अलग से डाउनलोड करना होगा (लगभग 373 MB, hash-verified, और agent पहले सहमति माँगता है); संगीत कोड से रचा जाता है और script key, loudness तथा masking जाँचती है; 77-सेकंड का प्रकाशित वीडियो लेखक का बनाया नमूना है, हर input के लिए नतीजे की गारंटी नहीं; अपनी image references के अधिकार उपयोगकर्ता को स्वयं लेने होंगे।",
+    "license_label": "Apache-2.0",
+    "license_note": "Repo root LICENSE Apache-2.0 है; अलग से डाउनलोड किए गए sound pack और उपयोगकर्ता द्वारा दी गई images की अपनी licenses जाँचें।"
+  },
+  "EL4CTEO/blender-skills": {
+    "description": "28 परीक्षित Blender skills coding agent से पूरा 3D workflow कराते हैं, जिसमें modeling, UV, texturing, baking, rigging, animation, cloth, hair, environments, toon और optimization शामिल हैं।",
+    "boundary": "Blender 5.2 LTS या नया संस्करण चाहिए (लेखक ने 5.3 पर सत्यापित किया); Blender MCP वैकल्पिक है और पहले से खुले Blender को सीधे नियंत्रित करने देता है, अन्यथा script वाला तरीका अपनाया जाता है; skills workflow और parameters देते हैं, renderer नहीं, और तैयार काम की गुणवत्ता scene, hardware तथा operator review पर निर्भर है।",
+    "license_label": "MIT",
+    "license_note": "Repo root LICENSE MIT है; Blender स्वयं GPL है, जबकि थर्ड-पार्टी add-ons, सामग्री और model assets की अपनी licenses जाँचें।"
+  },
+  "Leonxlnx/cinetic": {
+    "description": "Coding agent को लघु फ़िल्मों का निर्देशक बनाने वाली skill: Remotion component kit, kinetic typography, असली brand icons और transients के साथ aligned sound effects से launch videos, update videos और motion-design segments बनते हैं।",
+    "boundary": "Node 22+ और ffmpeg 6+ (ffprobe सहित) चाहिए; Python या अतिरिक्त audio tools की जरूरत नहीं; icons Simple Icons से और sound effects व music Mixkit जैसी libraries से आते हैं, जिनकी शर्तें और attribution अलग से जाँचनी होंगी; यह उसी लेखक की taste-skill से अलग product line है, उनके install names न मिलाएँ।",
+    "license_label": "MIT",
+    "license_note": "Repo root LICENSE MIT है; Remotion renderer का अलग license है (बड़ी लाभकारी टीमों को company license चाहिए), और Simple Icons तथा Mixkit sound व music की अपनी शर्तें और attribution आवश्यकताएँ हैं।"
+  },
+  "storytold/effectcraft": {
+    "description": "पूरी तरह Rust में लिखा open-source motion-design और compositing studio: keyframes, 308 effects, layer styles, expressions, 3D cameras और lighting, तथा render queue; macOS, Windows, Linux और browser पर native रूप से चलता है।",
+    "boundary": "लेखक इस project को 'युवा, तेज़ी से बदलता और उपयोग के लिए तैयार' बताता है, इसलिए इस्तेमाल किए जा रहे version के features और stability स्वयं जाँचें; इसे ArtCraft brand और getartcraft.com के तहत पेश किया जाता है, जबकि GitHub repository का नाम effectcraft है; MIT या Apache-2.0 में से किसी एक के तहत dual-licensed है और NOTICE शामिल है; थर्ड-पार्टी components के अपने licenses हैं।",
+    "license_label": "MIT OR Apache-2.0",
+    "license_note": "Repository में LICENSE-MIT और LICENSE-APACHE दोनों हैं, जिनमें से कोई एक चुना जा सकता है, साथ ही थर्ड-पार्टी attribution के लिए NOTICE है; GitHub की SPDX पहचान केवल Apache-2.0 दिखाती है।"
+  },
+  "Alchemist0823/three.quarks": {
+    "description": "three.js के लिए high-performance TypeScript particle और visual-effects library, जिसमें emitter, velocity और lifetime parameters से real-time VFX बनते हैं और visual editor भी मिलता है।",
+    "boundary": "यह rendering library है, तैयार वीडियो बनाने का tool नहीं; इसका उपयोग games, interactive experiences और real-time web effects के लिए है; वीडियो output के लिए अपनी recording या offscreen-rendering pipeline जोड़नी होगी; three.js version compatibility के लिए release notes जाँचें।",
+    "license_label": "MIT",
+    "license_note": "Repo root LICENSE MIT है; three.js और उदाहरणों की textures तथा model assets की अपनी licenses जाँचें।"
+  },
+  "pmndrs/react-postprocessing": {
+    "description": "postprocessing को react-three-fiber components के रूप में उपलब्ध कराता है और कम code में depth of field, bloom, noise, vignette जैसे post-processing effects की chain जोड़ता है।",
+    "boundary": "README कहता है कि यह अभी जटिल effect orchestration के लिए उपयुक्त नहीं और केवल सीधे effect chains हल करता है; @react-three/fiber तथा postprocessing के versions मेल खाने चाहिए; यह rendering library है, editing या compositing tool नहीं।",
+    "license_label": "MIT",
+    "license_note": "Repo root LICENSE MIT है; postprocessing, three.js और react-three-fiber के licenses अलग हैं।"
+  },
+  "cocopon/tweakpane": {
+    "description": "Compact parameter-panel library, जो code के values, colors और positions को interactive controls में बदलती और बदलावों को real time में monitor करती है; इसमें dependencies नहीं हैं, यह extensible है और dat.GUI से प्रेरित है।",
+    "boundary": "यह tuning और debugging GUI है, animation algorithm या video-output tool नहीं; creative coding में preview देखते हुए values समायोजित करने के लिए उपयोग होता है; plugins और themes अलग repositories में रखे जाते हैं, इसलिए version compatibility जाँचें।",
+    "license_label": "MIT",
+    "license_note": "Repo root LICENSE MIT है; official plugins और थर्ड-पार्टी themes की संबंधित repository licenses जाँचें।"
+  },
+  "librosa/librosa": {
+    "description": "Python audio और music signal-processing library, जो beat, onset और spectrum के बुनियादी algorithms देती है और sound के timestamps को beat cuts तथा editing cues में बदल सकती है।",
+    "boundary": "यह analysis library है, editing, transcoding या speech-recognition tool नहीं; academic use में README के संबंधित version का DOI और मूल method papers उद्धृत करें; sample audio और numba तथा soundfile जैसी dependencies के अपने licenses हैं।",
+    "license_label": "ISC",
+    "license_note": "Repo का LICENSE.md ISC है; sample audio, test data और dependency libraries की अपनी licenses जाँचें।"
+  },
+  "m-bain/whisperX": {
+    "description": "Word-level timestamps और speaker diarization वाला automatic speech recognition: batched faster-whisper inference के लिए 70× real time का दावा है, जबकि wav2vec2 forced alignment सटीक word times देता है, जो spoken-word subtitles, keyword highlighting और audio-video sync के काम आते हैं।",
+    "boundary": "large-v2 को beam_size=5 पर <8 GB VRAM चाहिए, और GPU acceleration के लिए CUDA 12.8 चाहिए; speaker diarization हेतु Hugging Face read token और pyannote model की शर्तें स्वीकार करनी होंगी; alignment models भाषा के अनुसार चुने जाते हैं और defaults केवल en/fr/de/es/it को कवर करते हैं, अन्य भाषाओं के लिए खुद model चुनें; 70× real time लेखक का स्वयं-परीक्षण आँकड़ा है; subtitles में उपयोग से पहले recognition नतीजों की मानव समीक्षा जरूरी है।",
+    "license_label": "BSD-2-Clause",
+    "license_note": "Repo root LICENSE BSD-2-Clause है; Whisper, faster-whisper, wav2vec2 और pyannote model weights के अपने licenses और शर्तें हैं, और speaker diarization के लिए Hugging Face पर model की शर्तें स्वीकार करनी होंगी।"
+  },
+  "WordPress/openverse": {
+    "description": "खुली licenses वाले media search engine का monorepo, जिसमें Airflow-आधारित संग्रह और cataloging, Django REST API और GPL-compatible images, audio तथा अन्य media खोजने के लिए frontend है।",
+    "boundary": "पोस्ट में repository नहीं, API endpoint (api.openverse.org/v1/) का लिंक था; यह project search engine और API है, download CLI नहीं; हर asset की license और attribution जाँचें, क्योंकि aggregated sources के license metadata गलत हो सकते हैं; self-hosting के लिए catalog, API और frontend तीनों चलाने होंगे, जबकि public API पर rate limits और registration आवश्यकताएँ हैं।",
+    "license_label": "MIT",
+    "license_note": "Repo root LICENSE MIT है और search-engine code को कवर करता है; प्राप्त images, audio तथा अन्य media पर उनकी अपनी CC या public-domain शर्तें लागू होती हैं, जिन्हें हर item के लिए license और attribution के लिहाज़ से जाँचना चाहिए।"
+  }
 }

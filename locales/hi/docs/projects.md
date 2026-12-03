@@ -13,6 +13,16 @@
 - लाइसेंस: [AGPL-3.0](https://api.github.com/repos/jub0t/Concat/license); खुला लाइसेंस सत्यापित। GitHub licenseInfo ने पहचाना; मॉडल वेट, सामग्री, फ़ॉन्ट, थर्ड-पार्टी निर्भरताएँ और होस्टेड सेवाओं के लाइसेंस अलग से जाँचें
 - फ़ंक्शन सत्यापन: 2026-11-12; [स्रोत1](https://github.com/jub0t/Concat/blob/504a814ebe61d4f47bba4cd7949dc2580ecc405c/README.md#L6)।
 
+## [EffectCraft](https://github.com/storytold/effectcraft)
+
+पूरी तरह Rust में लिखा open-source motion-design और compositing studio: keyframes, 308 effects, layer styles, expressions, 3D cameras और lighting, तथा render queue; macOS, Windows, Linux और browser पर native रूप से चलता है।
+
+- श्रेणी: वीडियो संपादक और प्रोडक्शन वर्कबेंच; मुख्य उम्मीदवार।
+- लागू सीमा: लेखक इस project को 'युवा, तेज़ी से बदलता और उपयोग के लिए तैयार' बताता है, इसलिए इस्तेमाल किए जा रहे version के features और stability स्वयं जाँचें; इसे ArtCraft brand और getartcraft.com के तहत पेश किया जाता है, जबकि GitHub repository का नाम effectcraft है; MIT या Apache-2.0 में से किसी एक के तहत dual-licensed है और NOTICE शामिल है; थर्ड-पार्टी components के अपने licenses हैं।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 1477 कमिट, 90 दिन में 5680 कमिट।
+- लाइसेंस: [MIT OR Apache-2.0](https://github.com/storytold/effectcraft/blob/9dcb887121559bee7039f2fb4d050d7e6c103e47/LICENSE-APACHE); खुला लाइसेंस सत्यापित। Repository में LICENSE-MIT और LICENSE-APACHE दोनों हैं, जिनमें से कोई एक चुना जा सकता है, साथ ही थर्ड-पार्टी attribution के लिए NOTICE है; GitHub की SPDX पहचान केवल Apache-2.0 दिखाती है।
+- फ़ंक्शन सत्यापन: 2026-12-03; [स्रोत1](https://github.com/storytold/effectcraft/blob/9dcb887121559bee7039f2fb4d050d7e6c103e47/README.md#L18) · [स्रोत2](https://github.com/storytold/effectcraft/blob/9dcb887121559bee7039f2fb4d050d7e6c103e47/README.md#L23) · [स्रोत3](https://github.com/storytold/effectcraft/blob/9dcb887121559bee7039f2fb4d050d7e6c103e47/README.md#L24)।
+
 ## [Jellyfish](https://github.com/Forget-C/Jellyfish)
 
 AI शॉर्ट ड्रामा प्रोडक्शन वर्कबेंच: स्क्रिप्ट ब्रेकडाउन, शॉट-वाइज़, कैरेक्टर व सीन एसेट मैनेजमेंट, शॉट जनरेशन और एक्सपोर्ट।
@@ -29,7 +39,7 @@ Rust/Tauri/React से बना हार्डवेयर-एक्सेल
 
 - श्रेणी: वीडियो संपादक और प्रोडक्शन वर्कबेंच; मुख्य उम्मीदवार।
 - लागू सीमा: मुख्यतः सामान्य संपादक; AI फ़ंक्शन का दायरा और मोबाइल संस्करण की परिपक्वता version के हिसाब से जाँचनी होगी।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 307 कमिट, 90 दिन में 1263 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 307 कमिट, 90 दिन में 1262 कमिट।
 - लाइसेंस: [MIT](https://api.github.com/repos/AIEraDev/Clypra/license); खुला लाइसेंस सत्यापित। GitHub licenseInfo ने पहचाना; मॉडल वेट, सामग्री, फ़ॉन्ट, थर्ड-पार्टी निर्भरताएँ और होस्टेड सेवाओं के लाइसेंस अलग से जाँचें
 - फ़ंक्शन सत्यापन: 2026-11-12; [स्रोत1](https://github.com/AIEraDev/Clypra/blob/aa6b9c619cf98f7a1dfab6446345ec5f5660b93c/README.md#L9)।
 
@@ -39,7 +49,7 @@ Rust/Tauri/React से बना हार्डवेयर-एक्सेल
 
 - श्रेणी: वीडियो संपादक और प्रोडक्शन वर्कबेंच; मुख्य उम्मीदवार।
 - लागू सीमा: अंदर built-in Agent, डेस्कटॉप संस्करण और बाहरी coding agent की क्षमता-सीमाएँ अलग-अलग जाँचनी होंगी।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 76 कमिट, 90 दिन में 377 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 76 कमिट, 90 दिन में 376 कमिट।
 - लाइसेंस: [AGPL-3.0](https://api.github.com/repos/0xsline/OpenChatCut/license); खुला लाइसेंस सत्यापित। GitHub licenseInfo ने पहचाना; मॉडल वेट, सामग्री, फ़ॉन्ट, थर्ड-पार्टी निर्भरताएँ और होस्टेड सेवाओं के लाइसेंस अलग से जाँचें
 - फ़ंक्शन सत्यापन: 2026-11-12; [स्रोत1](https://github.com/0xsline/OpenChatCut/blob/9242a95aea248ff3a8dab495514384e858320d47/README.md#L12)।
 
@@ -473,6 +483,16 @@ AI कॉमिक-ड्रामा और शॉर्ट ड्रामा 
 - लाइसेंस: [MIT](https://github.com/lixiaoxiao9888-create/manju-laoli-skill/blob/a01e647ac10134918a5de1b18bfe9317e5541a44/LICENSE); खुला लाइसेंस सत्यापित। रूट और short-drama-director दोनों MIT हैं; लेखक ने इसे टेस्ट-संस्करण बताया है और इसमें ओपन-सोर्स सामग्री जोड़ी गई है, आइटम-दर-आइटम थर्ड-पार्टी NOTICE नहीं दिया, रूल-लाइब्रेरी का पाठ और उदाहरण दोबारा वितरित करने का अधिकार खुद जाँचें
 - फ़ंक्शन सत्यापन: 2026-11-23; [स्रोत1](https://github.com/lixiaoxiao9888-create/manju-laoli-skill/blob/a01e647ac10134918a5de1b18bfe9317e5541a44/README.md#L60) · [स्रोत2](https://github.com/lixiaoxiao9888-create/manju-laoli-skill/blob/a01e647ac10134918a5de1b18bfe9317e5541a44/README.md#L72) · [स्रोत3](https://github.com/lixiaoxiao9888-create/manju-laoli-skill/blob/a01e647ac10134918a5de1b18bfe9317e5541a44/README.md#L137)।
 
+## [Blender Agent Skills](https://github.com/EL4CTEO/blender-skills)
+
+28 परीक्षित Blender skills coding agent से पूरा 3D workflow कराते हैं, जिसमें modeling, UV, texturing, baking, rigging, animation, cloth, hair, environments, toon और optimization शामिल हैं।
+
+- श्रेणी: Agent Skills, MCP और संपादन उपकरण; मुख्य उम्मीदवार।
+- लागू सीमा: Blender 5.2 LTS या नया संस्करण चाहिए (लेखक ने 5.3 पर सत्यापित किया); Blender MCP वैकल्पिक है और पहले से खुले Blender को सीधे नियंत्रित करने देता है, अन्यथा script वाला तरीका अपनाया जाता है; skills workflow और parameters देते हैं, renderer नहीं, और तैयार काम की गुणवत्ता scene, hardware तथा operator review पर निर्भर है।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 18 कमिट, 90 दिन में 26 कमिट।
+- लाइसेंस: [MIT](https://github.com/EL4CTEO/blender-skills/blob/e21818b3bc3a27aba73f516722ddc95d82f18854/LICENSE); खुला लाइसेंस सत्यापित। Repo root LICENSE MIT है; Blender स्वयं GPL है, जबकि थर्ड-पार्टी add-ons, सामग्री और model assets की अपनी licenses जाँचें।
+- फ़ंक्शन सत्यापन: 2026-12-03; [स्रोत1](https://github.com/EL4CTEO/blender-skills/blob/e21818b3bc3a27aba73f516722ddc95d82f18854/README.md#L3) · [स्रोत2](https://github.com/EL4CTEO/blender-skills/blob/e21818b3bc3a27aba73f516722ddc95d82f18854/README.md#L14) · [स्रोत3](https://github.com/EL4CTEO/blender-skills/blob/e21818b3bc3a27aba73f516722ddc95d82f18854/README.md#L16)।
+
 ## [Wallstreet Explainer](https://github.com/HeyChengC/wallstreet-explainer)
 
 Wall Street-शैली के वित्त/टेक व्याख्या शॉर्ट्स का coding agent Skill: स्टाइल लैंग्वेज, ग्राफ़िक्स घटक टेम्पलेट, साथ में फ़ुटेज खोज, स्क्रीनशॉट, वॉइसओवर, रोटोस्कोपिंग, रेंडरिंग और मिक्सिंग स्क्रिप्ट।
@@ -532,6 +552,16 @@ Claude Code/Codex के लिए वीडियो विश्लेषण, 
 - मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 5 कमिट, 90 दिन में 5 कमिट।
 - लाइसेंस: [MIT (कोड, prompts, नोट्स, pill क्लिप) + Remotion का अपना लाइसेंस, Quaternius CC0, थर्ड-पार्टी सामग्री बाहर](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/blob/602aa2348b0ae67589ce533fff571adced724811/NOTICE.md); मिलित/शर्तयुक्त लाइसेंस। जड़ LICENSE MIT है पर केवल कोड, prompts, नोट्स और इस रिपॉज़िटरी के लिए बनी pill क्लिप को कवर करता है; NOTICE.md में Quaternius एनिमेशन rig (CC0, लाइसेंस पाठ व checksums सहित), Remotion 4.0.522 (व्यक्तियों, ≤3 कर्मियों वाली लाभकारी संस्थाओं और गैर-लाभकारी के लिए निःशुल्क, उसके ऊपर company licence), three.js/React/three-gpu-pathtracer (MIT) और Rapier (Apache-2.0) सूचीबद्ध हैं; उदाहरणों के चेहरे-आवाज़, ब्रांडेड product photos और कॉपीराइट फ़िल्मों से निचोड़ी 33 कैमरा curves MIT के दायरे से बाहर हैं, अतः व्यावसायिक उपयोग से पहले dataset और सेवा की शर्तें जाँचें।
 - फ़ंक्शन सत्यापन: 2026-11-27; [स्रोत1](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/blob/602aa2348b0ae67589ce533fff571adced724811/README.md#L3) · [स्रोत2](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/blob/602aa2348b0ae67589ce533fff571adced724811/README.md#L8) · [स्रोत3](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/blob/602aa2348b0ae67589ce533fff571adced724811/README.md#L84) · [स्रोत4](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/blob/602aa2348b0ae67589ce533fff571adced724811/NOTICE.md#L9) · [स्रोत5](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/blob/602aa2348b0ae67589ce533fff571adced724811/NOTICE.md#L14)।
+
+## [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing)
+
+'AI slop' animation को motion designer के स्तर तक निखारने वाली agent skill, जिसमें 12 परीक्षित easing curves, G0–G5 gates और lint script हैं जो composition, rhythm और transitions को व्यक्तिपरक वर्णन के बजाय संख्यात्मक रूप से परखते हैं।
+
+- श्रेणी: Agent Skills, MCP और संपादन उपकरण; मुख्य उम्मीदवार।
+- लागू सीमा: रेंडरिंग के लिए Node 22+, Chrome और ffmpeg चाहिए; उदाहरणों में केवल typography और vectors हैं, असली लोगों की photos नहीं; 'परीक्षित easing' और mid/maxxed पहले-बाद की तुलना लेखक के स्वयं के परीक्षण नमूने हैं, थर्ड-पार्टी मूल्यांकन नहीं; gates पास होने से अच्छा दिखने वाला परिणाम सुनिश्चित नहीं होता और मानव समीक्षा फिर भी जरूरी है।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 0 कमिट, 90 दिन में 2 कमिट।
+- लाइसेंस: [Apache-2.0](https://github.com/Tejashmakwana/motionmaxxing/blob/8c8ec0f2a6f6c9a0da15cd24f7b1298ab298368c/LICENSE); खुला लाइसेंस सत्यापित। Repo root LICENSE Apache-2.0 है; परीक्षित easing के लिए उद्धृत reference videos और थर्ड-पार्टी सामग्री repo द्वारा लाइसेंस नहीं की जाती।
+- फ़ंक्शन सत्यापन: 2026-12-03; [स्रोत1](https://github.com/Tejashmakwana/motionmaxxing/blob/8c8ec0f2a6f6c9a0da15cd24f7b1298ab298368c/README.md#L13) · [स्रोत2](https://github.com/Tejashmakwana/motionmaxxing/blob/8c8ec0f2a6f6c9a0da15cd24f7b1298ab298368c/README.md#L19) · [स्रोत3](https://github.com/Tejashmakwana/motionmaxxing/blob/8c8ec0f2a6f6c9a0da15cd24f7b1298ab298368c/README.md#L20) · [स्रोत4](https://github.com/Tejashmakwana/motionmaxxing/blob/8c8ec0f2a6f6c9a0da15cd24f7b1298ab298368c/README.md#L22)।
 
 ## [HyperFrames Motion Library](https://github.com/nutllwhy/hyperframes-motion-library)
 
@@ -599,7 +629,7 @@ HTML/CSS/JS आधारित कोड-वीडियो और Agent Skill �
 
 - श्रेणी: Code-to-video और मोशन; मुख्य उम्मीदवार।
 - लागू सीमा: प्रोजेक्ट और HeyGen की होस्टेड जनरेशन सेवा अलग-अलग लेयर हैं; विशेष टेम्पलेट और बाहरी सामग्री के लाइसेंस अलग से देखें।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 1816 कमिट, 90 दिन में 4364 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 1814 कमिट, 90 दिन में 4364 कमिट।
 - लाइसेंस: [Apache-2.0](https://api.github.com/repos/heygen-com/hyperframes/license); खुला लाइसेंस सत्यापित। GitHub licenseInfo ने पहचाना; मॉडल वेट, सामग्री, फ़ॉन्ट, थर्ड-पार्टी निर्भरताएँ और होस्टेड सेवाओं के लाइसेंस अलग से जाँचें
 - फ़ंक्शन सत्यापन: 2026-11-12; [स्रोत1](https://github.com/heygen-com/hyperframes/blob/234fb1aeef13f8d86b4f7f4cb1af624db3a81ec2/README.md#L5)।
 
@@ -642,6 +672,46 @@ Python कोड से गणित और ज्ञान-व्याख्�
 - मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 30 कमिट, 90 दिन में 75 कमिट।
 - लाइसेंस: [MIT](https://github.com/ManimCommunity/manim/blob/ab7f9527fa2b37893aacc367e21b723845f44ef0/LICENSE); खुला लाइसेंस सत्यापित। प्रोजेक्ट की लाइसेंस फ़ाइल जाँची गई; थर्ड-पार्टी घटक, सामग्री और होस्टेड सेवाएँ अलग से देखें।
 - फ़ंक्शन सत्यापन: 2026-11-20; [स्रोत1](https://github.com/ManimCommunity/manim/blob/ab7f9527fa2b37893aacc367e21b723845f44ef0/README.md#L20)।
+
+## [cinetic](https://github.com/Leonxlnx/cinetic)
+
+Coding agent को लघु फ़िल्मों का निर्देशक बनाने वाली skill: Remotion component kit, kinetic typography, असली brand icons और transients के साथ aligned sound effects से launch videos, update videos और motion-design segments बनते हैं।
+
+- श्रेणी: Code-to-video और मोशन; मुख्य उम्मीदवार।
+- लागू सीमा: Node 22+ और ffmpeg 6+ (ffprobe सहित) चाहिए; Python या अतिरिक्त audio tools की जरूरत नहीं; icons Simple Icons से और sound effects व music Mixkit जैसी libraries से आते हैं, जिनकी शर्तें और attribution अलग से जाँचनी होंगी; यह उसी लेखक की taste-skill से अलग product line है, उनके install names न मिलाएँ।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 243 कमिट, 90 दिन में 1182 कमिट।
+- लाइसेंस: [MIT](https://github.com/Leonxlnx/cinetic/blob/95252313ff821e8c450455e13bdf013acb557369/LICENSE); खुला लाइसेंस सत्यापित। Repo root LICENSE MIT है; Remotion renderer का अलग license है (बड़ी लाभकारी टीमों को company license चाहिए), और Simple Icons तथा Mixkit sound व music की अपनी शर्तें और attribution आवश्यकताएँ हैं।
+- फ़ंक्शन सत्यापन: 2026-12-03; [स्रोत1](https://github.com/Leonxlnx/cinetic/blob/95252313ff821e8c450455e13bdf013acb557369/README.md#L8) · [स्रोत2](https://github.com/Leonxlnx/cinetic/blob/95252313ff821e8c450455e13bdf013acb557369/README.md#L30) · [स्रोत3](https://github.com/Leonxlnx/cinetic/blob/95252313ff821e8c450455e13bdf013acb557369/README.md#L95) · [स्रोत4](https://github.com/Leonxlnx/cinetic/blob/95252313ff821e8c450455e13bdf013acb557369/README.md#L130)।
+
+## [anidoodle](https://github.com/alexgreensh/anidoodle)
+
+32 brush styles में कोड से हाथ से बनी illustrations और animation बनाता है—illustration, drawing time-lapse, explainers, interactive web art और संगीत वाली तैयार रचनाएँ; वही source code किसी भी मशीन और आकार पर वही चित्र फिर बनाता है।
+
+- श्रेणी: Code-to-video और मोशन; मुख्य उम्मीदवार।
+- लागू सीमा: Sound pack अलग से डाउनलोड करना होगा (लगभग 373 MB, hash-verified, और agent पहले सहमति माँगता है); संगीत कोड से रचा जाता है और script key, loudness तथा masking जाँचती है; 77-सेकंड का प्रकाशित वीडियो लेखक का बनाया नमूना है, हर input के लिए नतीजे की गारंटी नहीं; अपनी image references के अधिकार उपयोगकर्ता को स्वयं लेने होंगे।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 4 कमिट, 90 दिन में 316 कमिट।
+- लाइसेंस: [Apache-2.0](https://github.com/alexgreensh/anidoodle/blob/4ae27d2c281fcfd01bce87ab13dc5ad4df81a795/LICENSE); खुला लाइसेंस सत्यापित। Repo root LICENSE Apache-2.0 है; अलग से डाउनलोड किए गए sound pack और उपयोगकर्ता द्वारा दी गई images की अपनी licenses जाँचें।
+- फ़ंक्शन सत्यापन: 2026-12-03; [स्रोत1](https://github.com/alexgreensh/anidoodle/blob/4ae27d2c281fcfd01bce87ab13dc5ad4df81a795/README.md#L11) · [स्रोत2](https://github.com/alexgreensh/anidoodle/blob/4ae27d2c281fcfd01bce87ab13dc5ad4df81a795/README.md#L14) · [स्रोत3](https://github.com/alexgreensh/anidoodle/blob/4ae27d2c281fcfd01bce87ab13dc5ad4df81a795/README.md#L104)।
+
+## [huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion)
+
+कला-एनीमेशन skill में 36 style recipe cards, 9 narration grammars, 8 parametric snippets और narrated video के लिए पूरा reference code है, जिससे coding agent पहले एक फ्रेम डिज़ाइन करता है और फिर उसे animate करता है।
+
+- श्रेणी: Code-to-video और मोशन; मुख्य उम्मीदवार।
+- लागू सीमा: README का मुख्य पाठ 36 styles कहता है, जबकि sample overview और captions अब भी 35 कहते हैं (पोस्ट भी 35 कहता है); मुख्य पाठ और recipe cards को आधार मानें; 35-cell overview जानबूझकर एक ही composition दोहराता है (style बदलता है, scene नहीं), इसलिए यह हर style की सामान्य composition नहीं दिखाता; पूरे samples अलग से डाउनलोड करने होंगे और नतीजे host agent तथा rendering environment पर निर्भर हैं।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 7 कमिट, 90 दिन में 29 कमिट।
+- लाइसेंस: [MIT](https://github.com/alchaincyf/huashu-art-motion/blob/9febcecee7e146cc2785beead188a5ae0e21eb65/LICENSE); खुला लाइसेंस सत्यापित। Repo root LICENSE MIT है; style recipes में संदर्भित artwork, फ़ॉन्ट और ध्वनि सामग्री की शर्तें तथा copyright अवधि अलग से जाँचें।
+- फ़ंक्शन सत्यापन: 2026-12-03; [स्रोत1](https://github.com/alchaincyf/huashu-art-motion/blob/9febcecee7e146cc2785beead188a5ae0e21eb65/README.md#L9) · [स्रोत2](https://github.com/alchaincyf/huashu-art-motion/blob/9febcecee7e146cc2785beead188a5ae0e21eb65/README.md#L11) · [स्रोत3](https://github.com/alchaincyf/huashu-art-motion/blob/9febcecee7e146cc2785beead188a5ae0e21eb65/README.md#L76)।
+
+## [15 Motion Design Styles](https://github.com/Vincentwei1021/mg-styles-15)
+
+15 motion-design स्टाइल, हर एक 10-सेकंड की तैयार रचना के रूप में, सभी Claude Opus 5.5 से कोड की गईं; हर स्टाइल का विवरण, पूरा prompt और संपूर्ण source भी प्रकाशित है।
+
+- श्रेणी: Code-to-video और मोशन; मुख्य उम्मीदवार।
+- लागू सीमा: तैयार रचनाएँ मॉडल से सीधे जनरेट किया गया वीडियो नहीं हैं: हर रचना एक वेबपेज है जो window.renderAt(t) के जरिए फ्रेम बनाता है, फिर headless browser फ्रेम कैप्चर करके उन्हें जोड़ता है; स्टाइल और prompts लेखक के एकबारगी प्रयोग हैं और किसी दूसरे host agent या rendering environment में वही नतीजा दोहरना जरूरी नहीं; repo में tip देने का लिंक है।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 27 कमिट, 90 दिन में 35 कमिट।
+- लाइसेंस: [MIT](https://github.com/Vincentwei1021/mg-styles-15/blob/96dbd78980df351f416f2940513c3cb32dfff504/LICENSE); खुला लाइसेंस सत्यापित। Repo root LICENSE MIT है; नमूना वीडियो के फ़ॉन्ट, ध्वनि प्रभाव और थर्ड-पार्टी सामग्री की शर्तें अलग से जाँचें।
+- फ़ंक्शन सत्यापन: 2026-12-03; [स्रोत1](https://github.com/Vincentwei1021/mg-styles-15/blob/96dbd78980df351f416f2940513c3cb32dfff504/README.md#L5) · [स्रोत2](https://github.com/Vincentwei1021/mg-styles-15/blob/96dbd78980df351f416f2940513c3cb32dfff504/README.md#L32) · [स्रोत3](https://github.com/Vincentwei1021/mg-styles-15/blob/96dbd78980df351f416f2940513c3cb32dfff504/README.md#L38)।
 
 ## [GiveMotion](https://github.com/givemotion/givemotion)
 
@@ -743,6 +813,16 @@ JavaScript 3D सीन, गेम और रेंडरिंग इंजन,
 - लाइसेंस: [MIT](https://github.com/konvajs/konva/blob/bf1927c1cfec7f47eb608a470aff6ca99dd09aa9/LICENSE); खुला लाइसेंस सत्यापित। प्रोजेक्ट की लाइसेंस फ़ाइल जाँची गई; थर्ड-पार्टी घटक, सामग्री और होस्टेड सेवाएँ अलग से देखें।
 - फ़ंक्शन सत्यापन: 2026-11-20; [स्रोत1](https://github.com/konvajs/konva/blob/bf1927c1cfec7f47eb608a470aff6ca99dd09aa9/README.md#L16)।
 
+## [librosa](https://github.com/librosa/librosa)
+
+Python audio और music signal-processing library, जो beat, onset और spectrum के बुनियादी algorithms देती है और sound के timestamps को beat cuts तथा editing cues में बदल सकती है।
+
+- श्रेणी: एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक; संलग्न इन्फ़्रासंरचना।
+- लागू सीमा: यह analysis library है, editing, transcoding या speech-recognition tool नहीं; academic use में README के संबंधित version का DOI और मूल method papers उद्धृत करें; sample audio और numba तथा soundfile जैसी dependencies के अपने licenses हैं।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 113 कमिट, 90 दिन में 147 कमिट।
+- लाइसेंस: [ISC](https://github.com/librosa/librosa/blob/c64b5a2fb02a611850226828b4655882861f4f75/LICENSE.md); खुला लाइसेंस सत्यापित। Repo का LICENSE.md ISC है; sample audio, test data और dependency libraries की अपनी licenses जाँचें।
+- फ़ंक्शन सत्यापन: 2026-12-03; [स्रोत1](https://github.com/librosa/librosa/blob/c64b5a2fb02a611850226828b4655882861f4f75/README.md#L5) · [स्रोत2](https://github.com/librosa/librosa/blob/c64b5a2fb02a611850226828b4655882861f4f75/README.md#L62)।
+
 ## [Two.js](https://github.com/jonobr1/two.js)
 
 WebGL, Canvas या SVG से 2D आकृतियाँ और एनिमेटेड सीन बनाना।
@@ -763,6 +843,16 @@ CSS, SVG, DOM और JavaScript प्रॉपर्टी पर टाइम�
 - लाइसेंस: [MIT](https://github.com/juliangarnier/anime/blob/01b81be1df6843ccfe0a71c0699a746bf740dd77/LICENSE.md); खुला लाइसेंस सत्यापित। प्रोजेक्ट की लाइसेंस फ़ाइल जाँची गई; थर्ड-पार्टी घटक, सामग्री और होस्टेड सेवाएँ अलग से देखें।
 - फ़ंक्शन सत्यापन: 2026-11-20; [स्रोत1](https://github.com/juliangarnier/anime/blob/01b81be1df6843ccfe0a71c0699a746bf740dd77/README.md#L13)।
 
+## [WhisperX](https://github.com/m-bain/whisperX)
+
+Word-level timestamps और speaker diarization वाला automatic speech recognition: batched faster-whisper inference के लिए 70× real time का दावा है, जबकि wav2vec2 forced alignment सटीक word times देता है, जो spoken-word subtitles, keyword highlighting और audio-video sync के काम आते हैं।
+
+- श्रेणी: एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक; संलग्न इन्फ़्रासंरचना।
+- लागू सीमा: large-v2 को beam_size=5 पर <8 GB VRAM चाहिए, और GPU acceleration के लिए CUDA 12.8 चाहिए; speaker diarization हेतु Hugging Face read token और pyannote model की शर्तें स्वीकार करनी होंगी; alignment models भाषा के अनुसार चुने जाते हैं और defaults केवल en/fr/de/es/it को कवर करते हैं, अन्य भाषाओं के लिए खुद model चुनें; 70× real time लेखक का स्वयं-परीक्षण आँकड़ा है; subtitles में उपयोग से पहले recognition नतीजों की मानव समीक्षा जरूरी है।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 3 कमिट, 90 दिन में 14 कमिट।
+- लाइसेंस: [BSD-2-Clause](https://github.com/m-bain/whisperX/blob/8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365/LICENSE); खुला लाइसेंस सत्यापित। Repo root LICENSE BSD-2-Clause है; Whisper, faster-whisper, wav2vec2 और pyannote model weights के अपने licenses और शर्तें हैं, और speaker diarization के लिए Hugging Face पर model की शर्तें स्वीकार करनी होंगी।
+- फ़ंक्शन सत्यापन: 2026-12-03; [स्रोत1](https://github.com/m-bain/whisperX/blob/8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365/README.md#L36) · [स्रोत2](https://github.com/m-bain/whisperX/blob/8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365/README.md#L39) · [स्रोत3](https://github.com/m-bain/whisperX/blob/8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365/README.md#L125) · [स्रोत4](https://github.com/m-bain/whisperX/blob/8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365/README.md#L165)।
+
 ## [Shifty](https://github.com/jeremyckahn/shifty)
 
 TypeScript ट्वीन एनिमेशन इंजन, easing और प्लेबैक कंट्रोल के साथ।
@@ -773,6 +863,26 @@ TypeScript ट्वीन एनिमेशन इंजन, easing और प
 - लाइसेंस: [MIT](https://github.com/jeremyckahn/shifty/blob/ee4c8ed53503d5a6bf658ccdbba5af58674e3245/LICENSE-MIT); खुला लाइसेंस सत्यापित। प्रोजेक्ट की लाइसेंस फ़ाइल जाँची गई; थर्ड-पार्टी घटक, सामग्री और होस्टेड सेवाएँ अलग से देखें।
 - फ़ंक्शन सत्यापन: 2026-11-20; [स्रोत1](https://github.com/jeremyckahn/shifty/blob/ee4c8ed53503d5a6bf658ccdbba5af58674e3245/README.md#L7)।
 
+## [react-postprocessing](https://github.com/pmndrs/react-postprocessing)
+
+postprocessing को react-three-fiber components के रूप में उपलब्ध कराता है और कम code में depth of field, bloom, noise, vignette जैसे post-processing effects की chain जोड़ता है।
+
+- श्रेणी: एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक; संलग्न इन्फ़्रासंरचना।
+- लागू सीमा: README कहता है कि यह अभी जटिल effect orchestration के लिए उपयुक्त नहीं और केवल सीधे effect chains हल करता है; @react-three/fiber तथा postprocessing के versions मेल खाने चाहिए; यह rendering library है, editing या compositing tool नहीं।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 0 कमिट, 90 दिन में 45 कमिट।
+- लाइसेंस: [MIT](https://github.com/pmndrs/react-postprocessing/blob/e07ef9a890c8a202a3b20eac0249032cff4e7805/LICENSE); खुला लाइसेंस सत्यापित। Repo root LICENSE MIT है; postprocessing, three.js और react-three-fiber के licenses अलग हैं।
+- फ़ंक्शन सत्यापन: 2026-12-03; [स्रोत1](https://github.com/pmndrs/react-postprocessing/blob/e07ef9a890c8a202a3b20eac0249032cff4e7805/README.md#L9) · [स्रोत2](https://github.com/pmndrs/react-postprocessing/blob/e07ef9a890c8a202a3b20eac0249032cff4e7805/README.md#L12)।
+
+## [three.quarks](https://github.com/Alchemist0823/three.quarks)
+
+three.js के लिए high-performance TypeScript particle और visual-effects library, जिसमें emitter, velocity और lifetime parameters से real-time VFX बनते हैं और visual editor भी मिलता है।
+
+- श्रेणी: एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक; संलग्न इन्फ़्रासंरचना।
+- लागू सीमा: यह rendering library है, तैयार वीडियो बनाने का tool नहीं; इसका उपयोग games, interactive experiences और real-time web effects के लिए है; वीडियो output के लिए अपनी recording या offscreen-rendering pipeline जोड़नी होगी; three.js version compatibility के लिए release notes जाँचें।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 8 कमिट, 90 दिन में 8 कमिट।
+- लाइसेंस: [MIT](https://github.com/Alchemist0823/three.quarks/blob/9d0445c5949c7da570f412ad7007efecd0357886/LICENSE); खुला लाइसेंस सत्यापित। Repo root LICENSE MIT है; three.js और उदाहरणों की textures तथा model assets की अपनी licenses जाँचें।
+- फ़ंक्शन सत्यापन: 2026-12-03; [स्रोत1](https://github.com/Alchemist0823/three.quarks/blob/9d0445c5949c7da570f412ad7007efecd0357886/README.md#L9) · [स्रोत2](https://github.com/Alchemist0823/three.quarks/blob/9d0445c5949c7da570f412ad7007efecd0357886/README.md#L11)।
+
 ## [Ola](https://github.com/franciscop/ola)
 
 रियल-टाइम संख्यात्मक स्मूथ इंटरपोलेशन की हल्की एनिमेशन लाइब्रेरी।
@@ -782,6 +892,16 @@ TypeScript ट्वीन एनिमेशन इंजन, easing और प
 - मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 0 कमिट, 90 दिन में 3 कमिट।
 - लाइसेंस: [MIT](https://github.com/franciscop/ola/blob/b269059c570405421acfcc55c84b3347cbeb0674/LICENSE); खुला लाइसेंस सत्यापित। प्रोजेक्ट की लाइसेंस फ़ाइल जाँची गई; थर्ड-पार्टी घटक, सामग्री और होस्टेड सेवाएँ अलग से देखें।
 - फ़ंक्शन सत्यापन: 2026-11-20; [स्रोत1](https://github.com/franciscop/ola/blob/b269059c570405421acfcc55c84b3347cbeb0674/readme.md#L3)।
+
+## [Tweakpane](https://github.com/cocopon/tweakpane)
+
+Compact parameter-panel library, जो code के values, colors और positions को interactive controls में बदलती और बदलावों को real time में monitor करती है; इसमें dependencies नहीं हैं, यह extensible है और dat.GUI से प्रेरित है।
+
+- श्रेणी: एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक; संलग्न इन्फ़्रासंरचना।
+- लागू सीमा: यह tuning और debugging GUI है, animation algorithm या video-output tool नहीं; creative coding में preview देखते हुए values समायोजित करने के लिए उपयोग होता है; plugins और themes अलग repositories में रखे जाते हैं, इसलिए version compatibility जाँचें।
+- मेंटेनेंस स्थिति: 91–365 दिन बिना कमिट; 30 दिन में 0 कमिट, 90 दिन में 0 कमिट।
+- लाइसेंस: [MIT](https://github.com/cocopon/tweakpane/blob/50a18c3dba67cb78431d7248dbe4d5a76336885a/LICENSE); खुला लाइसेंस सत्यापित। Repo root LICENSE MIT है; official plugins और थर्ड-पार्टी themes की संबंधित repository licenses जाँचें।
+- फ़ंक्शन सत्यापन: 2026-12-03; [स्रोत1](https://github.com/cocopon/tweakpane/blob/50a18c3dba67cb78431d7248dbe4d5a76336885a/README.md#L8) · [स्रोत2](https://github.com/cocopon/tweakpane/blob/50a18c3dba67cb78431d7248dbe4d5a76336885a/README.md#L12)।
 
 ## [Proton](https://github.com/drawcall/Proton)
 
@@ -1012,6 +1132,16 @@ yt-dlp और FFmpeg पर बना क्रॉस-प्लेटफ़ॉ�
 - मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 40 कमिट, 90 दिन में 349 कमिट।
 - लाइसेंस: [MIT](https://api.github.com/repos/Downvid/downvid/license); खुला लाइसेंस सत्यापित। GitHub licenseInfo ने पहचाना; मॉडल वेट, सामग्री, फ़ॉन्ट, थर्ड-पार्टी निर्भरताएँ और होस्टेड सेवाओं के लाइसेंस अलग से जाँचें
 - फ़ंक्शन सत्यापन: 2026-11-12; [स्रोत1](https://github.com/Downvid/downvid/blob/770bd3e3bf6157f1a2dd0ccb67ea6ce2a4b31807/README.md#L7)।
+
+## [Openverse](https://github.com/WordPress/openverse)
+
+खुली licenses वाले media search engine का monorepo, जिसमें Airflow-आधारित संग्रह और cataloging, Django REST API और GPL-compatible images, audio तथा अन्य media खोजने के लिए frontend है।
+
+- श्रेणी: डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI; संलग्न इन्फ़्रासंरचना।
+- लागू सीमा: पोस्ट में repository नहीं, API endpoint (api.openverse.org/v1/) का लिंक था; यह project search engine और API है, download CLI नहीं; हर asset की license और attribution जाँचें, क्योंकि aggregated sources के license metadata गलत हो सकते हैं; self-hosting के लिए catalog, API और frontend तीनों चलाने होंगे, जबकि public API पर rate limits और registration आवश्यकताएँ हैं।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 216 कमिट, 90 दिन में 242 कमिट।
+- लाइसेंस: [MIT](https://github.com/WordPress/openverse/blob/4088559a0a0f0b1e98c22133dcda785922f9e609/LICENSE); खुला लाइसेंस सत्यापित। Repo root LICENSE MIT है और search-engine code को कवर करता है; प्राप्त images, audio तथा अन्य media पर उनकी अपनी CC या public-domain शर्तें लागू होती हैं, जिन्हें हर item के लिए license और attribution के लिहाज़ से जाँचना चाहिए।
+- फ़ंक्शन सत्यापन: 2026-12-03; [स्रोत1](https://github.com/WordPress/openverse/blob/4088559a0a0f0b1e98c22133dcda785922f9e609/README.md#L16) · [स्रोत2](https://github.com/WordPress/openverse/blob/4088559a0a0f0b1e98c22133dcda785922f9e609/README.md#L24) · [स्रोत3](https://github.com/WordPress/openverse/blob/4088559a0a0f0b1e98c22133dcda785922f9e609/README.md#L28) · [स्रोत4](https://github.com/WordPress/openverse/blob/4088559a0a0f0b1e98c22133dcda785922f9e609/README.md#L63)।
 
 ## [VidBee](https://github.com/nexmoe/VidBee)
 

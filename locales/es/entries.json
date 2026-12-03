@@ -686,4 +686,83 @@
     "license_label": "MIT",
     "license_note": "La LICENSE raíz es MIT; nodes/vendor/mossformer2/ es un puerto de ClearerVoice-Studio (Apache-2.0) y la separación Hybrid Demucs y el vocoder de fase en nodes/vendor/torchaudio_ports/ provienen de torchaudio (MIT y BSD-2-Clause), con sus licencias y avisos conservados en esas carpetas; los pesos de Qwen, MiniMax, Kokoro, CosyVoice, IndexTTS y VoxCPM y los materiales de origen siguen sus propias licencias, así que hay que verificarlos antes de publicar resultados generados."
   }
+,
+  "Vincentwei1021/mg-styles-15": {
+    "description": "Quince estilos de motion design, cada uno presentado como una pieza final de 10 segundos, todos creados con código por Claude Opus 5.5, con una descripción del estilo, el prompt completo y todo el código fuente publicados para cada uno.",
+    "boundary": "Las piezas no son vídeos generados directamente por un modelo: cada una es una página web que dibuja fotogramas mediante window.renderAt(t), capturados después por un navegador sin interfaz para montarlos; los estilos y prompts son experimentos puntuales del autor y quizá no reproduzcan el mismo resultado con otro agente anfitrión o entorno de renderizado; el repositorio incluye un enlace para dar propinas.",
+    "license_label": "MIT",
+    "license_note": "La LICENSE raíz del repositorio es MIT; las fuentes, los efectos de sonido y el material de terceros de los vídeos de muestra deben comprobarse según sus propias condiciones."
+  },
+  "Tejashmakwana/motionmaxxing": {
+    "description": "Una skill de agente para pulir animaciones con 'AI slop' hasta un nivel de diseñador de motion, con 12 curvas de easing probadas, puertas G0–G5 y un script de lint que evalúan numéricamente la composición, el ritmo y las transiciones en vez de describirlas subjetivamente.",
+    "boundary": "El renderizado requiere Node 22+, Chrome y ffmpeg; los ejemplos solo usan tipografía y vectores, no fotos de personas reales; las curvas de easing 'probadas' y las comparaciones de antes y después mid/maxxed son muestras de autoevaluación del autor, no evaluaciones de terceros; superar las puertas no garantiza una pieza atractiva, que aún requiere revisión humana.",
+    "license_label": "Apache-2.0",
+    "license_note": "La LICENSE raíz del repositorio es Apache-2.0; los vídeos de referencia citados para las curvas de easing probadas y el material de terceros no quedan licenciados por el repositorio."
+  },
+  "alchaincyf/huashu-art-motion": {
+    "description": "Una skill de animación artística con 36 fichas de recetas de estilo, 9 gramáticas de narración, 8 fragmentos paramétricos y código de referencia completo para una pieza narrada, que ayuda a un agente de código a diseñar un fotograma antes de animarlo.",
+    "boundary": "El texto principal del README dice 36 estilos, mientras que el resumen de muestras y los pies de foto aún dicen 35 (igual que el post); toma como referencia el texto principal y las fichas de recetas; la cuadrícula de 35 celdas reutiliza deliberadamente una misma composición (cambia el estilo, no la escena), por lo que no representa una composición general para cada estilo; las muestras completas se descargan por separado y los resultados dependen del agente anfitrión y del entorno de renderizado.",
+    "license_label": "MIT",
+    "license_note": "La LICENSE raíz del repositorio es MIT; las obras de arte citadas en las recetas de estilo, las fuentes y los materiales de sonido deben comprobarse según sus propias condiciones y plazos de derechos de autor."
+  },
+  "alexgreensh/anidoodle": {
+    "description": "Dibuja ilustraciones y animaciones a mano con código en 32 estilos de trazo, desde ilustraciones, time-lapses de dibujo y explicaciones hasta arte web interactivo y piezas con música; el mismo código fuente vuelve a dibujar la misma imagen en cualquier máquina y tamaño.",
+    "boundary": "El paquete de sonidos debe descargarse aparte (unos 373 MB, verificado por hash y con solicitud de consentimiento previa del agente); la música se compone con código y un script comprueba la tonalidad, el loudness y el enmascaramiento; el vídeo publicado de 77 segundos es un ejemplo creado por el autor, no un resultado garantizado para cualquier entrada; cada usuario debe obtener los derechos de sus propias imágenes de referencia.",
+    "license_label": "Apache-2.0",
+    "license_note": "La LICENSE raíz del repositorio es Apache-2.0; el paquete de sonidos descargado por separado y las imágenes aportadas por los usuarios deben comprobarse según sus propias licencias."
+  },
+  "EL4CTEO/blender-skills": {
+    "description": "28 skills de Blender probadas permiten que un agente de código gestione todo el flujo 3D, incluidos modelado, UV, texturas, baking, rigging, animación, tela, pelo, entornos, estilo toon y optimización.",
+    "boundary": "Requiere Blender 5.2 LTS o posterior (el autor lo verificó en 5.3); Blender MCP es opcional y permite controlar directamente una instancia de Blender ya abierta; en caso contrario se usa el flujo con scripts; las skills aportan procesos y parámetros, no un renderizador, y la calidad final depende de la escena, el hardware y la revisión del operador.",
+    "license_label": "MIT",
+    "license_note": "La LICENSE raíz del repositorio es MIT; Blender está bajo GPL, mientras que los complementos de terceros, materiales y recursos de modelos deben comprobarse según sus propias licencias."
+  },
+  "Leonxlnx/cinetic": {
+    "description": "Una skill que convierte a un agente de código en director de cortos, con un conjunto de componentes Remotion, tipografía cinética, iconos de marcas reales y efectos de sonido alineados con transitorios para vídeos de lanzamiento, actualizaciones y segmentos de motion design.",
+    "boundary": "Requiere Node 22+ y ffmpeg 6+ (incluido ffprobe), sin necesitar Python ni herramientas de audio adicionales; los iconos proceden de Simple Icons y los efectos y la música de bibliotecas como Mixkit, cada uno con condiciones y requisitos de atribución que hay que comprobar; es una línea de producto distinta de taste-skill, del mismo autor, así que no mezcles sus nombres de instalación.",
+    "license_label": "MIT",
+    "license_note": "La LICENSE raíz del repositorio es MIT; el renderizador Remotion tiene una licencia aparte (los equipos comerciales más grandes necesitan una licencia de empresa), y Simple Icons y los efectos y la música de Mixkit se rigen por sus propias condiciones y requisitos de atribución."
+  },
+  "storytold/effectcraft": {
+    "description": "Un estudio de motion design y composición de código abierto escrito íntegramente en Rust, con fotogramas clave, 308 efectos, estilos de capa, expresiones, cámaras e iluminación 3D y cola de renderizado; funciona de forma nativa en macOS, Windows y Linux, además de en el navegador.",
+    "boundary": "El autor describe el proyecto como 'joven, de iteración rápida y ya utilizable', así que conviene verificar las funciones y la estabilidad de la versión usada; se presenta con la marca ArtCraft y getartcraft.com, mientras que el nombre del repositorio de GitHub sigue siendo effectcraft; la licencia ofrece MIT o Apache-2.0 y se incluye NOTICE, mientras que los componentes de terceros tienen sus propias licencias.",
+    "license_label": "MIT OR Apache-2.0",
+    "license_note": "El repositorio incluye LICENSE-MIT y LICENSE-APACHE, para elegir cualquiera de las dos licencias, además de NOTICE para conservar las atribuciones de terceros; la detección SPDX de GitHub solo muestra Apache-2.0."
+  },
+  "Alchemist0823/three.quarks": {
+    "description": "Una biblioteca TypeScript de partículas y efectos visuales de alto rendimiento para three.js, que usa parámetros de emisor, velocidad y duración para VFX en tiempo real e incluye un editor visual.",
+    "boundary": "Es una biblioteca de renderizado, no una herramienta para crear vídeos terminados, y está dirigida a juegos, experiencias interactivas y efectos web en tiempo real; para generar vídeo hay que añadir una canalización propia de grabación o renderizado fuera de pantalla; comprueba las notas de las versiones para la compatibilidad con three.js.",
+    "license_label": "MIT",
+    "license_note": "La LICENSE raíz del repositorio es MIT; three.js y las texturas y recursos de modelos de ejemplo deben comprobarse según sus propias licencias."
+  },
+  "pmndrs/react-postprocessing": {
+    "description": "Envuelve postprocessing como componentes de react-three-fiber y encadena con poco código efectos de posprocesado como profundidad de campo, bloom, ruido y viñeta.",
+    "boundary": "El README indica que todavía no es adecuado para orquestar efectos complejos y que solo resuelve cadenas de efectos directas; las versiones deben ser compatibles con las de @react-three/fiber y postprocessing; es una biblioteca de renderizado, no una herramienta de edición o composición.",
+    "license_label": "MIT",
+    "license_note": "La LICENSE raíz del repositorio es MIT; postprocessing, three.js y react-three-fiber tienen licencias propias."
+  },
+  "cocopon/tweakpane": {
+    "description": "Una biblioteca compacta de paneles de parámetros que convierte valores, colores y posiciones del código en controles interactivos y supervisa los cambios en tiempo real; no tiene dependencias, es extensible y se inspira en dat.GUI.",
+    "boundary": "Es una GUI para ajustar y depurar, no un algoritmo de animación ni una herramienta para generar vídeo; en creative coding se usa para ajustar valores mientras se ve una vista previa; los plugins y temas se mantienen en repositorios separados, así que hay que comprobar la compatibilidad de versiones.",
+    "license_label": "MIT",
+    "license_note": "La LICENSE raíz del repositorio es MIT; los plugins oficiales y los temas de terceros deben comprobarse según las licencias de sus respectivos repositorios."
+  },
+  "librosa/librosa": {
+    "description": "Una biblioteca Python de procesamiento de audio y señales musicales con algoritmos básicos de ritmo, ataques y espectros, que permite convertir marcas temporales del sonido en cortes rítmicos y referencias de edición.",
+    "boundary": "Es una biblioteca de análisis, no una herramienta de edición, transcodificación ni reconocimiento de voz; para uso académico hay que citar el DOI de la versión correspondiente del README y los artículos originales de los métodos; el audio de ejemplo y dependencias como numba y soundfile tienen sus propias licencias.",
+    "license_label": "ISC",
+    "license_note": "El LICENSE.md del repositorio es ISC; el audio de ejemplo, los datos de prueba y las bibliotecas dependientes deben comprobarse según sus propias licencias."
+  },
+  "m-bain/whisperX": {
+    "description": "Reconocimiento automático del habla con marcas de tiempo a nivel de palabra y diarización de hablantes: se afirma que la inferencia por lotes de faster-whisper alcanza 70× el tiempo real, mientras que la alineación forzada de wav2vec2 proporciona tiempos precisos para subtítulos hablados, resaltar palabras clave y sincronizar audio y vídeo.",
+    "boundary": "large-v2 requiere <8 GB de VRAM con beam_size=5, y la aceleración GPU requiere CUDA 12.8; la diarización de hablantes requiere un token de lectura de Hugging Face y aceptar las condiciones del modelo pyannote; los modelos de alineación se eligen según el idioma y los predeterminados solo cubren en/fr/de/es/it, por lo que otros idiomas requieren elegir uno manualmente; 70× tiempo real es una cifra de autoevaluación del autor; hay que corregir manualmente el reconocimiento antes de usarlo en subtítulos.",
+    "license_label": "BSD-2-Clause",
+    "license_note": "La LICENSE raíz del repositorio es BSD-2-Clause; Whisper, faster-whisper, wav2vec2 y los pesos de modelos pyannote tienen sus propias licencias y condiciones, y la diarización requiere aceptar las condiciones del modelo en Hugging Face."
+  },
+  "WordPress/openverse": {
+    "description": "Un monorepo de motor de búsqueda de medios con licencias abiertas: recolección y catalogación mediante Airflow, API Django REST y frontend para buscar imágenes, audio y otros medios compatibles con GPL.",
+    "boundary": "El post enlazaba el endpoint de la API (api.openverse.org/v1/), no el repositorio; este proyecto es un motor de búsqueda y una API, no una CLI de descarga; comprueba la licencia y atribución de cada recurso, ya que los metadatos de licencia de las fuentes agregadas pueden ser erróneos; para alojarlo por cuenta propia hacen falta el catálogo, la API y el frontend, mientras que la API pública tiene límites de uso y requisitos de registro.",
+    "license_label": "MIT",
+    "license_note": "La LICENSE raíz del repositorio es MIT y cubre el código del motor de búsqueda; las imágenes, el audio y otros medios obtenidos tienen sus propias condiciones CC o de dominio público, que deben comprobarse por elemento en cuanto a licencia y atribución."
+  }
 }
