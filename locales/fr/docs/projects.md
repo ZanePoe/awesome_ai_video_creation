@@ -9,7 +9,7 @@ Chaque positionnement provient du README officiel lu à un commit figé ; tous l
 
 - Catégorie : Éditeurs vidéo et ateliers de production ; Candidat principal.
 - Périmètre d'application : Les modèles locaux doivent être téléchargés au premier usage ; l'IA intégrée et un workflow génératif complet ne relèvent pas du même périmètre.
-- État de maintenance : Commits sur les 90 derniers jours ; 517 commits sur 30 jours, 1595 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 517 commits sur 30 jours, 1592 commits sur 90 jours.
 - Licence : [AGPL-3.0](https://api.github.com/repos/jub0t/Concat/license) ; Licence ouverte vérifiée. Identifiée via GitHub licenseInfo ; les poids de modèles, médias, polices, dépendances tierces et services managés relèvent de leurs propres licences
 - Vérification fonctionnelle : 2026-11-12 ; [Source1](https://github.com/jub0t/Concat/blob/504a814ebe61d4f47bba4cd7949dc2580ecc405c/README.md#L6).
 
@@ -19,7 +19,7 @@ Atelier de production de dramas courts IA couvrant découpage du script, plans, 
 
 - Catégorie : Éditeurs vidéo et ateliers de production ; Candidat principal.
 - Périmètre d'application : La réutilisation des assets aide à la cohérence sans garantir la qualité de génération ; les services de modèles, les coûts et les contraintes de déploiement restent à valider selon la configuration.
-- État de maintenance : Commits sur les 90 derniers jours ; 1179 commits sur 30 jours, 1955 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 1177 commits sur 30 jours, 1955 commits sur 90 jours.
 - Licence : [Apache-2.0](https://github.com/Forget-C/Jellyfish/blob/a9678194ddf2d9be3ccbe78d4287d87d5089e123/LICENSE) ; Licence ouverte vérifiée. LICENSE racine sous Apache-2.0 ; les modèles, les médias et les conditions des services tiers sont à part.
 - Vérification fonctionnelle : 2026-11-20 ; [Source1](https://github.com/Forget-C/Jellyfish/blob/a9678194ddf2d9be3ccbe78d4287d87d5089e123/README.md#L30).
 
@@ -49,7 +49,7 @@ Outil navigateur de construction de décors, placement des personnages, découpa
 
 - Catégorie : Éditeurs vidéo et ateliers de production ; Candidat principal.
 - Périmètre d'application : La sortie est surtout de la prévisualisation et des références de plans ; la qualité de la génération finale dépend du modèle vidéo externe.
-- État de maintenance : Commits sur les 90 derniers jours ; 266 commits sur 30 jours, 2136 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 265 commits sur 30 jours, 2136 commits sur 90 jours.
 - Licence : [AGPL-3.0](https://api.github.com/repos/HaD0Yun/CozyClay/license) ; Licence ouverte vérifiée. Identifiée via GitHub licenseInfo ; les poids de modèles, médias, polices, dépendances tierces et services managés relèvent de leurs propres licences
 - Vérification fonctionnelle : 2026-11-12 ; [Source1](https://github.com/HaD0Yun/CozyClay/blob/297dd2a8a077613b329962d68e2a9bb4355be091/README.md#L6).
 
@@ -59,7 +59,7 @@ Monteur vidéo natif en Swift pour macOS : 4K temps réel sans proxy, étalonnag
 
 - Catégorie : Éditeurs vidéo et ateliers de production ; Candidat principal.
 - Périmètre d'application : Exige macOS 14 ou plus sur Apple silicon ; l'option Local de Magic demande en plus Apple Intelligence sous macOS 26, et les options Claude et ChatGPT supposent ces applications connectées à votre forfait. Les 7,5 Mo et le 4K « sans proxy ni buffer » sont les affirmations du README, sans installation ni mesure ici ; le chiffre de 23 Mo du post ne correspond ni au README ni au DMG de v1.0.11, qui pèse 12 238 527 octets. Claude et ChatGPT modifient le projet ouvert via MCP et les montages Magic sont annulables, mais le périmètre d'envoi de chaque mode reste à vérifier selon vos médias et vos exigences de confidentialité.
-- État de maintenance : Commits sur les 90 derniers jours ; 522 commits sur 30 jours, 522 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 525 commits sur 30 jours, 525 commits sur 90 jours.
 - Licence : [MIT (application) + FFmpeg inclus LGPL-2.1+, Sparkle MIT](https://github.com/robbietilton/Editroom/blob/6390ae7f3847d924126b2d4f7a964b9fee4e71a2/LICENSE) ; Licence composite/conditionnelle. La LICENSE racine est MIT ; l'application embarque FFmpeg 9.1 sous LGPL-2.1+ (aucune partie GPL ou non libre, construit depuis les sources de ffmpeg.org par scripts/build-ffmpeg.sh et exécuté comme programme séparé uniquement pour re-empaqueter les formats que macOS ne lit pas), et Sparkle est MIT ; redistribuer oblige à fournir les sources de FFmpeg et ses options de configure, documentées dans Vendor/ffmpeg/README.md.
 - Vérification fonctionnelle : 2026-11-27 ; [Source1](https://github.com/robbietilton/Editroom/blob/6390ae7f3847d924126b2d4f7a964b9fee4e71a2/README.md#L5) · [Source2](https://github.com/robbietilton/Editroom/blob/6390ae7f3847d924126b2d4f7a964b9fee4e71a2/README.md#L7) · [Source3](https://github.com/robbietilton/Editroom/blob/6390ae7f3847d924126b2d4f7a964b9fee4e71a2/README.md#L50) · [Source4](https://github.com/robbietilton/Editroom/blob/6390ae7f3847d924126b2d4f7a964b9fee4e71a2/README.md#L59) · [Source5](https://github.com/robbietilton/Editroom/blob/6390ae7f3847d924126b2d4f7a964b9fee4e71a2/README.md#L87).
 
@@ -79,9 +79,19 @@ Workflow de création vidéo agentique, de la conversation et du canvas à l'org
 
 - Catégorie : Éditeurs vidéo et ateliers de production ; Candidat principal.
 - Périmètre d'application : Première version du projet ; stabilité de production complète et coûts de modèles restent à éprouver.
-- État de maintenance : Commits sur les 90 derniers jours ; 283 commits sur 30 jours, 403 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 280 commits sur 30 jours, 404 commits sur 90 jours.
 - Licence : [Apache-2.0](https://api.github.com/repos/ThinkFlowLab/OpenDirector/license) ; Licence ouverte vérifiée. Identifiée via GitHub licenseInfo ; les poids de modèles, médias, polices, dépendances tierces et services managés relèvent de leurs propres licences
 - Vérification fonctionnelle : 2026-11-12 ; [Source1](https://github.com/ThinkFlowLab/OpenDirector/blob/39288dfdf4f816798e5479c53363258fceeb6e11/README.md#L18).
+
+## [AID Studio](https://github.com/shijue-aid/aid-studio)
+
+Atelier auto-hébergeable de création de BD animées, dramas courts et productions audiovisuelles IA : chaîne du script au montage, canvas infini, table de réalisation et scène de prévisualisation 3D, plus une console d'administration pour les modèles, la facturation, les Agents/Skills et les nœuds de calcul.
+
+- Catégorie : Éditeurs vidéo et ateliers de production ; Candidat principal.
+- Périmètre d'application : Les appels de modèles, le stockage et le calcul peuvent être facturés à part, fournisseurs et facturation se liant dans la console d'administration. Le déploiement en production exige Linux 64 bits, avec un plancher de 2 cœurs CPU, 4 Go de RAM et 40 Go de disque quand le middleware tourne sur la même machine sans RocketMQ ; l'installateur unifié se télécharge depuis l'API AtomGit, et le développement local demande en plus JDK 17, Maven, Docker, MySQL et Redis. Les packs officiels d'assets d'exemple (images, audio, vidéos) sont livrés séparément par version et s'importent en stockage local ou OSS/COS. Les œuvres soumises à la galerie sont relues avant publication, et le dépôt est hébergé à la fois sur GitHub et AtomGit. Les droits du contenu généré, des scripts, personnages et médias restent à vérifier.
+- État de maintenance : Commits sur les 90 derniers jours ; 46 commits sur 30 jours, 116 commits sur 90 jours.
+- Licence : [MIT](https://github.com/shijue-aid/aid-studio/blob/af612b82666a3ca4c1cac0257e1bde6a44991217/LICENSE) ; Licence ouverte vérifiée. La LICENSE racine est MIT, copyright détenu par Guangzi Xunxi (Hangzhou) Technology Co., Ltd., et NOTICE conserve les paternités tierces comme RuoYi-Vue ; les packs d'assets d'exemple officiels sont distribués séparément et les conditions des fournisseurs de modèles, du stockage et du calcul sont à part
+- Vérification fonctionnelle : 2026-12-03 ; [Source1](https://github.com/shijue-aid/aid-studio/blob/af612b82666a3ca4c1cac0257e1bde6a44991217/README.md#L13) · [Source2](https://github.com/shijue-aid/aid-studio/blob/af612b82666a3ca4c1cac0257e1bde6a44991217/README.md#L47) · [Source3](https://github.com/shijue-aid/aid-studio/blob/af612b82666a3ca4c1cac0257e1bde6a44991217/README.md#L131) · [Source4](https://github.com/shijue-aid/aid-studio/blob/af612b82666a3ca4c1cac0257e1bde6a44991217/README.md#L170) · [Source5](https://github.com/shijue-aid/aid-studio/blob/af612b82666a3ca4c1cac0257e1bde6a44991217/README.md#L192).
 
 ## [OpenReel Video](https://github.com/Augani/openreel-video)
 
@@ -93,23 +103,13 @@ Workflow de création vidéo agentique, de la conversation et du canvas à l'org
 - Licence : [MIT](https://api.github.com/repos/Augani/openreel-video/license) ; Licence ouverte vérifiée. Identifiée via GitHub licenseInfo ; les poids de modèles, médias, polices, dépendances tierces et services managés relèvent de leurs propres licences
 - Vérification fonctionnelle : 2026-11-12 ; [Source1](https://github.com/Augani/openreel-video/blob/367d7e90b61b5181f9861b852bb8b9d7a7d2954a/README.md#L7).
 
-## [AID Studio](https://github.com/shijue-aid/aid-studio)
-
-Atelier auto-hébergeable de création de BD animées, dramas courts et productions audiovisuelles IA : script, personnages et décors, storyboard, génération d'images et de vidéos, doublage, canvas infini et prévisualisation 3D.
-
-- Catégorie : Éditeurs vidéo et ateliers de production ; Candidat principal.
-- Périmètre d'application : Les appels de modèles, le stockage et le calcul peuvent être facturés séparément ; les packs officiels d'assets (images, audio, vidéos) sont distribués séparément selon les versions ; le déploiement exige MySQL, Redis, Docker et d'autres dépendances ; les droits du contenu généré sur le script, les personnages et les médias restent à vérifier.
-- État de maintenance : Commits sur les 90 derniers jours ; 44 commits sur 30 jours, 114 commits sur 90 jours.
-- Licence : [MIT](https://github.com/shijue-aid/aid-studio/blob/9b78452d047b577d31d301c8998287139c93a312/LICENSE) ; Licence ouverte vérifiée. LICENSE racine du dépôt sous MIT ; NOTICE conserve les paternités tierces comme RuoYi-Vue ; le pack d'assets d'exemple officiel est distribué séparément ; les conditions des fournisseurs de modèles, du stockage et des ressources de calcul sont à part
-- Vérification fonctionnelle : 2026-11-23 ; [Source1](https://github.com/shijue-aid/aid-studio/blob/9b78452d047b577d31d301c8998287139c93a312/README.md#L13) · [Source2](https://github.com/shijue-aid/aid-studio/blob/9b78452d047b577d31d301c8998287139c93a312/README.md#L43) · [Source3](https://github.com/shijue-aid/aid-studio/blob/9b78452d047b577d31d301c8998287139c93a312/README.md#L46).
-
 ## [CutVoke](https://github.com/frankShan001/CutVoke)
 
 Éditeur vidéo open source local-first multiplateforme avec serveur MCP intégré, permettant à des agents comme Claude Code, Codex ou Cursor de monter aux côtés des humains sur la même timeline multi-piste non destructive.
 
 - Catégorie : Éditeurs vidéo et ateliers de production ; Candidat principal.
 - Périmètre d'application : Le package desktop embarque des composants tiers dont FFmpeg (GPLv3) ; les sous-titres peuvent utiliser faster-whisper en local, le modèle devant être téléchargé au premier usage ; les agents connectés sont majoritairement des services cloud — compte, coûts et politiques de données à part ; v0.3.6 est un aperçu gelé, désynchronisé de main, dont le README liste des problèmes connus (réutilisation de la fenêtre d'export, expiration de la préécoute, rognage des sous-titres verticaux longs) ; le package macOS est signé ad-hoc sans notarisation ; le projet a été créé en 2026-09 et reste peu mature.
-- État de maintenance : Commits sur les 90 derniers jours ; 431 commits sur 30 jours, 582 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 431 commits sur 30 jours, 583 commits sur 90 jours.
 - Licence : [MIT](https://github.com/frankShan001/CutVoke/blob/a4920ad493c6317774141a9bccbd55eafe439b7c/LICENSE) ; Licence ouverte vérifiée. LICENSE racine du dépôt sous MIT ; le package desktop embarque des composants tiers sous leurs propres licences dont FFmpeg (GPLv3) ; les recettes d'effets communautaires, le modèle faster-whisper et les conditions des services IA connectés sont à part
 - Vérification fonctionnelle : 2026-11-25 ; [Source1](https://github.com/frankShan001/CutVoke/blob/a4920ad493c6317774141a9bccbd55eafe439b7c/README.md#L28) · [Source2](https://github.com/frankShan001/CutVoke/blob/a4920ad493c6317774141a9bccbd55eafe439b7c/README.md#L121) · [Source3](https://github.com/frankShan001/CutVoke/blob/a4920ad493c6317774141a9bccbd55eafe439b7c/README.md#L159).
 
@@ -129,7 +129,7 @@ Un atelier de film et vidéo en canvas infini, open source, qui tourne dans votr
 
 - Catégorie : Éditeurs vidéo et ateliers de production ; Candidat principal.
 - Périmètre d'application : Installé en custom node, il exige votre propre ComfyUI et les poids de modèles de chaque fonction (Qwen Image 2.1, Z-Image Turbo, MiniMax H3, puis Kokoro, CosyVoice 3, IndexTTS 2, VoxCPM2 ou Hybrid Demucs pour l'audio) ; la bibliothèque de polices et les modèles se téléchargent à la première utilisation, des données sortent donc de la machine ; les limites documentées sont 5 à 15 secondes par clip MiniMax H3, l'édition vidéo, le remplacement de sujet et le restyle plafonnés à des clips de 15 secondes ou moins, les éditions par zone ou au pinceau qui demandent une caméra fixe, l'effacement de sous-titres restreint aux sous-titres incrustés en chinois et anglais, et les pauses de voix plus courtes que le texte ; Smart Edit exporte en MP4, Premiere ou CapCut ; les autres machines ComfyUI du réseau doivent tourner avec --listen et les résultats reviennent sur ce canvas ; l'Agent et le MCP modifient le canvas actif et lancent des générations, et le clonage vocal ou des références de personnes réelles demandent vos propres autorisations ; rien n'a été installé ici, les fonctions et limites viennent du README et des pages docs-site du commit épinglé.
-- État de maintenance : Commits sur les 90 derniers jours ; 114 commits sur 30 jours, 114 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 115 commits sur 30 jours, 115 commits sur 90 jours.
 - Licence : [MIT](https://github.com/jtydhr88/ComfyReel/blob/4c854433cef3ec15f4b2f8ddc74a24756b6030a7/LICENSE) ; Licence ouverte vérifiée. La LICENSE racine est MIT ; nodes/vendor/mossformer2/ est un portage de ClearerVoice-Studio (Apache-2.0) et la séparation Hybrid Demucs ainsi que le vocoder de phase dans nodes/vendor/torchaudio_ports/ viennent de torchaudio (MIT et BSD-2-Clause), licences et mentions conservées dans ces dossiers ; les poids Qwen, MiniMax, Kokoro, CosyVoice, IndexTTS et VoxCPM et les médias sources gardent leurs propres licences, il faut donc les vérifier avant de publier des résultats générés.
 - Vérification fonctionnelle : 2026-11-30 ; [Source1](https://github.com/jtydhr88/ComfyReel/blob/4c854433cef3ec15f4b2f8ddc74a24756b6030a7/README.md#L7) · [Source2](https://github.com/jtydhr88/ComfyReel/blob/4c854433cef3ec15f4b2f8ddc74a24756b6030a7/README.md#L21) · [Source3](https://github.com/jtydhr88/ComfyReel/blob/4c854433cef3ec15f4b2f8ddc74a24756b6030a7/README.md#L24) · [Source4](https://github.com/jtydhr88/ComfyReel/blob/4c854433cef3ec15f4b2f8ddc74a24756b6030a7/README.md#L52) · [Source5](https://github.com/jtydhr88/ComfyReel/blob/4c854433cef3ec15f4b2f8ddc74a24756b6030a7/docs-site/guides/comfyui-instances.mdx#L5).
 
@@ -149,7 +149,7 @@ Moteur de montage vidéo piloté par agent : Studio, CLI, MCP et ComfyUI.
 
 - Catégorie : Éditeurs vidéo et ateliers de production ; Candidat principal.
 - Périmètre d'application : Plutôt un moteur d'édition par code ; les modèles de génération effectifs et les applications ComfyUI restent à configurer.
-- État de maintenance : Commits sur les 90 derniers jours ; 61 commits sur 30 jours, 126 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 60 commits sur 30 jours, 126 commits sur 90 jours.
 - Licence : [Apache-2.0](https://api.github.com/repos/rk0neki/OpenKatana/license) ; Licence ouverte vérifiée. Identifiée via GitHub licenseInfo ; les poids de modèles, médias, polices, dépendances tierces et services managés relèvent de leurs propres licences
 - Vérification fonctionnelle : 2026-11-12 ; [Source1](https://github.com/rk0neki/OpenKatana/blob/b9282bf0740a7df5b5a8862b5e289ef4cd642641/README.md#L7).
 
@@ -159,7 +159,7 @@ Moteur de montage vidéo piloté par agent : Studio, CLI, MCP et ComfyUI.
 
 - Catégorie : Éditeurs vidéo et ateliers de production ; Candidat principal.
 - Périmètre d'application : La branche par défaut est une branche de développement ; le mobile et les capacités de génération sont à valider contre l'implémentation courante.
-- État de maintenance : Commits sur les 90 derniers jours ; 52 commits sur 30 jours, 116 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 53 commits sur 30 jours, 117 commits sur 90 jours.
 - Licence : [MIT](https://api.github.com/repos/Theorvane/OpenScene/license) ; Licence ouverte vérifiée. Identifiée via GitHub licenseInfo ; les poids de modèles, médias, polices, dépendances tierces et services managés relèvent de leurs propres licences
 - Vérification fonctionnelle : 2026-11-12 ; [Source1](https://github.com/Theorvane/OpenScene/blob/4bd3d3c4c15fb27dd0b521065643b3a2d516be08/README.md#L8).
 
@@ -259,7 +259,7 @@ Permet aux coding agents de créer, inspecter, éditer et rendre des vidéos par
 
 - Catégorie : Production vidéo agentique et automatisation ; Candidat principal.
 - Périmètre d'application : Les plans par code diffèrent d'une timeline de médias réels ; les licences des banques de médias et de sons sont à vérifier asset par asset.
-- État de maintenance : Commits sur les 90 derniers jours ; 97 commits sur 30 jours, 313 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 99 commits sur 30 jours, 315 commits sur 90 jours.
 - Licence : [MIT](https://api.github.com/repos/openfilm/openfilm/license) ; Licence ouverte vérifiée. Identifiée via GitHub licenseInfo ; les poids de modèles, médias, polices, dépendances tierces et services managés relèvent de leurs propres licences
 - Vérification fonctionnelle : 2026-11-12 ; [Source1](https://github.com/openfilm/openfilm/blob/f59cd4e0973feaf6917dcf3229b178b6baf9ad3f/README.md#L7).
 
@@ -409,7 +409,7 @@ CLI et MCP offrant aux coding agents montage FFmpeg local, sous-titres, export d
 
 - Catégorie : Agent Skills, MCP et outils de montage ; Candidat principal.
 - Périmètre d'application : Nécessite FFmpeg et Python sur la machine ; le skill, le build FFmpeg et les médias suivent leurs propres licences, et les résultats effectifs n'ont pas été testés.
-- État de maintenance : Commits sur les 90 derniers jours ; 629 commits sur 30 jours, 1090 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 629 commits sur 30 jours, 1087 commits sur 90 jours.
 - Licence : [MIT](https://github.com/kajisho5/ffmpeg-skill/blob/45df6b9ab0740cecc15d0169165e8cfbcefdfb0b/LICENSE) ; Licence ouverte vérifiée. LICENSE racine du dépôt de skill sous MIT ; les licences de FFmpeg et des encodeurs sont à vérifier selon le build précis.
 - Vérification fonctionnelle : 2026-11-21 ; [Source1](https://github.com/kajisho5/ffmpeg-skill/blob/45df6b9ab0740cecc15d0169165e8cfbcefdfb0b/README.md#L67).
 
@@ -449,7 +449,7 @@ MCP/Python/CLI de montage vidéo local avec garde-fous, pré-vols, reçus et por
 
 - Catégorie : Agent Skills, MCP et outils de montage ; Candidat principal.
 - Périmètre d'application : Encapsule FFmpeg ainsi que Whisper/HyperFrames en option ; des outils typés ne garantissent pas le sens du montage.
-- État de maintenance : Commits sur les 90 derniers jours ; 367 commits sur 30 jours, 676 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 366 commits sur 30 jours, 676 commits sur 90 jours.
 - Licence : [Apache-2.0](https://api.github.com/repos/KyaniteLabs/kinocut/license) ; Licence ouverte vérifiée. Identifiée via GitHub licenseInfo ; les poids de modèles, médias, polices, dépendances tierces et services managés relèvent de leurs propres licences
 - Vérification fonctionnelle : 2026-11-12 ; [Source1](https://github.com/KyaniteLabs/kinocut/blob/4ad02dba114cf12163663e7cd39da92d4f735212/README.md#L13).
 
@@ -599,7 +599,7 @@ Encapsulation MCP, bibliothèque Python et CLI de FFmpeg, HyperFrames et flux r�
 
 - Catégorie : Code-to-video et motion design ; Candidat principal.
 - Périmètre d'application : Le projet et le service de génération managé HeyGen relèvent de niveaux différents ; les templates précis et les médias externes sont à licencier à part.
-- État de maintenance : Commits sur les 90 derniers jours ; 1820 commits sur 30 jours, 4361 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 1816 commits sur 30 jours, 4364 commits sur 90 jours.
 - Licence : [Apache-2.0](https://api.github.com/repos/heygen-com/hyperframes/license) ; Licence ouverte vérifiée. Identifiée via GitHub licenseInfo ; les poids de modèles, médias, polices, dépendances tierces et services managés relèvent de leurs propres licences
 - Vérification fonctionnelle : 2026-11-12 ; [Source1](https://github.com/heygen-com/hyperframes/blob/234fb1aeef13f8d86b4f7f4cb1af624db3a81ec2/README.md#L5).
 
@@ -609,7 +609,7 @@ Framework de base pour créer et rendre des vidéos par code en React/TypeScript
 
 - Catégorie : Code-to-video et motion design ; Licence restreinte.
 - Périmètre d'application : Infrastructure de code-video généraliste, sans planification agentique ni modèles de génération embarqués.
-- État de maintenance : Commits sur les 90 derniers jours ; 2339 commits sur 30 jours, 6826 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 2323 commits sur 30 jours, 6826 commits sur 90 jours.
 - Licence : [Remotion License](https://github.com/remotion-dev/remotion/blob/51fd2b4a06a2b2ff0d4eb058dfe4db2b7275bac3/LICENSE.md) ; Code source visible mais non open source OSI. Gratuit pour particuliers, organisations à but non lucratif et petites structures ; les organisations commerciales au-delà des seuils supposent une licence d'entreprise — ce n'est pas de l'open source OSI courant
 - Vérification fonctionnelle : 2026-11-12 ; [Source1](https://github.com/remotion-dev/remotion/blob/51fd2b4a06a2b2ff0d4eb058dfe4db2b7275bac3/README.md#L2).
 
@@ -699,7 +699,7 @@ Moteur de jeu open source pour construire des scènes 2D et 3D, des interactions
 
 - Catégorie : Animation, 3D et briques de base du codage ; Infrastructure adjacente.
 - Périmètre d'application : Un moteur de jeu n'est pas un système de génération vidéo automatique ; l'enregistrement ou l'export d'un montage supposent un flux dédié.
-- État de maintenance : Commits sur les 90 derniers jours ; 471 commits sur 30 jours, 1769 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 471 commits sur 30 jours, 1768 commits sur 90 jours.
 - Licence : [MIT](https://github.com/godotengine/godot/blob/73ca6be2cebd5192d8b279979d04f29ea45c266e/LICENSE.txt) ; Licence ouverte vérifiée. Fichier de licence du projet vérifié ; composants tiers, médias et services managés à part.
 - Vérification fonctionnelle : 2026-11-20 ; [Source1](https://github.com/godotengine/godot/blob/73ca6be2cebd5192d8b279979d04f29ea45c266e/README.md#L11).
 
@@ -709,7 +709,7 @@ Suite de création 3D couvrant modélisation, rigging, animation, rendu, composi
 
 - Catégorie : Animation, 3D et briques de base du codage ; Infrastructure adjacente.
 - Périmètre d'application : Le dépôt GitHub est un miroir officiel ; les add-ons tiers, les modèles et les médias suivent leurs propres licences.
-- État de maintenance : Commits sur les 90 derniers jours ; 1047 commits sur 30 jours, 3360 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 1050 commits sur 30 jours, 3364 commits sur 90 jours.
 - Licence : [GPL-2.0-or-later](https://github.com/blender/blender/blob/611d97903ad34434934f4cb1e586155c03eddd66/COPYING) ; Licence ouverte vérifiée. COPYING renvoie au texte de licence GPL ; les assets et composants tiers sont à part.
 - Vérification fonctionnelle : 2026-11-20 ; [Source1](https://github.com/blender/blender/blob/611d97903ad34434934f4cb1e586155c03eddd66/.github/README.md#L14).
 
@@ -749,7 +749,7 @@ Crée des figures 2D et des scènes animées via WebGL, Canvas ou SVG.
 
 - Catégorie : Animation, 3D et briques de base du codage ; Infrastructure adjacente.
 - Périmètre d'application : Bibliothèque fondamentale de dessin 2D ; produire des fichiers audio/vidéo suppose d'y raccorder rendu et encodage.
-- État de maintenance : Commits sur les 90 derniers jours ; 5 commits sur 30 jours, 44 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 4 commits sur 30 jours, 44 commits sur 90 jours.
 - Licence : [MIT](https://github.com/jonobr1/two.js/blob/bd48e27ff8f3333ef442fb3d032cb6b5391f26dc/LICENSE) ; Licence ouverte vérifiée. Fichier de licence du projet vérifié ; composants tiers, médias et services managés à part.
 - Vérification fonctionnelle : 2026-11-20 ; [Source1](https://github.com/jonobr1/two.js/blob/bd48e27ff8f3333ef442fb3d032cb6b5391f26dc/README.md#L8).
 
@@ -839,7 +839,7 @@ Gère dans ComfyUI, scène par scène, la planification, les prompts, la génér
 
 - Catégorie : ComfyUI et génération vidéo open source ; Licence restreinte.
 - Périmètre d'application : Certains nœuds personnalisés ont été extraits en paquets séparés ; les modèles, la VRAM et la compatibilité d'installation sont à valider workflow par workflow.
-- État de maintenance : Commits sur les 90 derniers jours ; 86 commits sur 30 jours, 651 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 84 commits sur 30 jours, 651 commits sur 90 jours.
 - Licence : [VRGameDevGirl Community and Commercial License](https://github.com/vrgamegirl19/comfyui-vrgamedevgirl/blob/b419bb5c2468432704e0339035844620f1b3ec18/LICENSE) ; Code source visible mais non open source OSI. Les contenus générés sont commercialisables ; la vente, l'hébergement ou l'intégration commerciale du logiciel lui-même supposent une licence commerciale écrite
 - Vérification fonctionnelle : 2026-11-12 ; [Source1](https://github.com/vrgamegirl19/comfyui-vrgamedevgirl/blob/b419bb5c2468432704e0339035844620f1b3ec18/README.md#L1).
 

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-03T00:51:08+00:00",
+  "as_of": "2026-12-03T04:05:00+00:00",
   "window_days": [
     30,
     90
@@ -9,8 +9,8 @@
     "AIEraDev/Clypra": {
       "canonical_repo": "AIEraDev/Clypra",
       "url": "https://github.com/AIEraDev/Clypra",
-      "stars": 3405,
-      "forks": 348,
+      "stars": 3408,
+      "forks": 351,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
@@ -21,20 +21,20 @@
       "commits_30d": 307,
       "commits_90d": 1263,
       "pushed_at": "2026-12-01T15:24:15Z",
-      "updated_at": "2026-12-02T23:25:25Z",
+      "updated_at": "2026-12-03T03:10:16Z",
       "latest_release": {
         "tagName": "v1.7.6",
         "publishedAt": "2026-11-29T08:26:05Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "jub0t/Concat": {
       "canonical_repo": "jub0t/Concat",
       "url": "https://github.com/jub0t/Concat",
-      "stars": 24176,
-      "forks": 2972,
+      "stars": 24229,
+      "forks": 2986,
       "archived": false,
       "disabled": false,
       "license_spdx": "AGPL-3.0",
@@ -43,15 +43,15 @@
       "head_sha": "9316f6aafa4447379a74adfa592e261f61305578",
       "last_commit_at": "2026-12-02T11:29:33Z",
       "commits_30d": 517,
-      "commits_90d": 1595,
+      "commits_90d": 1592,
       "pushed_at": "2026-12-02T11:29:35Z",
-      "updated_at": "2026-12-03T00:50:20Z",
+      "updated_at": "2026-12-03T04:00:34Z",
       "latest_release": {
         "tagName": "v0.2.13",
         "publishedAt": "2026-11-27T09:10:30Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "LudwigKienle/ai-video-production-editor": {
@@ -75,14 +75,14 @@
         "publishedAt": "2026-10-28T10:27:00Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "0xsline/OpenChatCut": {
       "canonical_repo": "0xsline/OpenChatCut",
       "url": "https://github.com/0xsline/OpenChatCut",
-      "stars": 3458,
-      "forks": 530,
+      "stars": 3461,
+      "forks": 532,
       "archived": false,
       "disabled": false,
       "license_spdx": "AGPL-3.0",
@@ -93,13 +93,13 @@
       "commits_30d": 76,
       "commits_90d": 377,
       "pushed_at": "2026-12-02T13:36:25Z",
-      "updated_at": "2026-12-02T14:35:48Z",
+      "updated_at": "2026-12-03T03:42:57Z",
       "latest_release": {
         "tagName": "v0.2.17",
         "publishedAt": "2026-10-15T10:44:23Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "frankShan001/CutVoke": {
@@ -112,18 +112,18 @@
       "license_spdx": "MIT",
       "license_name": "MIT License",
       "default_branch": "main",
-      "head_sha": "724389be7d9b4f353d21668d6344af7f5e5a3be7",
-      "last_commit_at": "2026-12-02T08:53:22Z",
+      "head_sha": "037cea4966bfcf2824dc4e4b6ebdf784c3215fe5",
+      "last_commit_at": "2026-12-03T03:56:07Z",
       "commits_30d": 431,
-      "commits_90d": 582,
-      "pushed_at": "2026-12-02T17:39:24Z",
+      "commits_90d": 583,
+      "pushed_at": "2026-12-03T03:56:07Z",
       "updated_at": "2026-12-01T18:21:28Z",
       "latest_release": {
         "tagName": "v0.3.6",
         "publishedAt": "2026-11-16T10:23:49Z",
         "isPrerelease": true
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "MemeCalculate/moyin-creator": {
@@ -141,20 +141,20 @@
       "commits_30d": 1,
       "commits_90d": 1,
       "pushed_at": "2026-12-02T09:33:43Z",
-      "updated_at": "2026-12-02T19:30:44Z",
+      "updated_at": "2026-12-03T03:53:34Z",
       "latest_release": {
         "tagName": "定制版MemeFast",
         "publishedAt": "2026-11-20T15:53:24Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "chatfire-AI/huobao-drama": {
       "canonical_repo": "chatfire-AI/huobao-drama",
       "url": "https://github.com/chatfire-AI/huobao-drama",
-      "stars": 18179,
-      "forks": 3389,
+      "stars": 18183,
+      "forks": 3390,
       "archived": false,
       "disabled": false,
       "license_spdx": "NOASSERTION",
@@ -165,19 +165,19 @@
       "commits_30d": 25,
       "commits_90d": 103,
       "pushed_at": "2026-12-02T13:50:49Z",
-      "updated_at": "2026-12-02T23:11:51Z",
+      "updated_at": "2026-12-03T04:04:23Z",
       "latest_release": {
         "tagName": "v5.0.4",
         "publishedAt": "2026-12-02T13:57:38Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "HaD0Yun/CozyClay": {
       "canonical_repo": "HaD0Yun/CozyClay",
       "url": "https://github.com/HaD0Yun/CozyClay",
-      "stars": 1897,
+      "stars": 1900,
       "forks": 224,
       "archived": false,
       "disabled": false,
@@ -186,22 +186,22 @@
       "default_branch": "main",
       "head_sha": "99f6ee04ec8a8cae0f4ecc56bf1fdb755a0458e4",
       "last_commit_at": "2026-12-02T12:19:49Z",
-      "commits_30d": 266,
+      "commits_30d": 265,
       "commits_90d": 2136,
       "pushed_at": "2026-12-03T00:00:57Z",
-      "updated_at": "2026-12-02T19:31:40Z",
+      "updated_at": "2026-12-03T03:04:27Z",
       "latest_release": {
         "tagName": "v3.3.6",
         "publishedAt": "2026-11-29T19:12:59Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "Augani/openreel-video": {
       "canonical_repo": "Augani/openreel-video",
       "url": "https://github.com/Augani/openreel-video",
-      "stars": 6656,
+      "stars": 6661,
       "forks": 1015,
       "archived": false,
       "disabled": false,
@@ -213,13 +213,13 @@
       "commits_30d": 53,
       "commits_90d": 59,
       "pushed_at": "2026-11-30T02:28:55Z",
-      "updated_at": "2026-12-03T00:45:33Z",
+      "updated_at": "2026-12-03T03:58:25Z",
       "latest_release": {
         "tagName": "v1.2.5",
         "publishedAt": "2026-11-30T02:31:41Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "rk0neki/OpenKatana": {
@@ -234,7 +234,7 @@
       "default_branch": "main",
       "head_sha": "b9282bf0740a7df5b5a8862b5e289ef4cd642641",
       "last_commit_at": "2026-11-04T01:13:09Z",
-      "commits_30d": 61,
+      "commits_30d": 60,
       "commits_90d": 126,
       "pushed_at": "2026-11-04T01:16:39Z",
       "updated_at": "2026-12-02T09:38:08Z",
@@ -243,38 +243,38 @@
         "publishedAt": "2026-11-03T16:44:30Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "ThinkFlowLab/OpenDirector": {
       "canonical_repo": "ThinkFlowLab/OpenDirector",
       "url": "https://github.com/ThinkFlowLab/OpenDirector",
-      "stars": 522,
+      "stars": 524,
       "forks": 64,
       "archived": false,
       "disabled": false,
       "license_spdx": "Apache-2.0",
       "license_name": "Apache License 2.0",
       "default_branch": "main",
-      "head_sha": "6a68d74953bd20bff82395f1d3cadae5790d957b",
-      "last_commit_at": "2026-12-02T17:38:36Z",
-      "commits_30d": 283,
-      "commits_90d": 403,
-      "pushed_at": "2026-12-02T17:38:36Z",
-      "updated_at": "2026-12-03T00:29:37Z",
+      "head_sha": "147b18324c7317e56456861d8b78c1cbf936ce6e",
+      "last_commit_at": "2026-12-03T01:26:03Z",
+      "commits_30d": 280,
+      "commits_90d": 404,
+      "pushed_at": "2026-12-03T01:26:03Z",
+      "updated_at": "2026-12-03T03:52:06Z",
       "latest_release": {
         "tagName": "v0.1.6",
         "publishedAt": "2026-11-26T15:24:07Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "MakeMyClip/editor": {
       "canonical_repo": "MakeMyClip/editor",
       "url": "https://github.com/MakeMyClip/editor",
-      "stars": 73,
-      "forks": 23,
+      "stars": 74,
+      "forks": 24,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
@@ -285,13 +285,13 @@
       "commits_30d": 163,
       "commits_90d": 184,
       "pushed_at": "2026-12-02T20:14:30Z",
-      "updated_at": "2026-12-03T00:32:01Z",
+      "updated_at": "2026-12-03T02:54:53Z",
       "latest_release": {
         "tagName": "v0.6.2",
         "publishedAt": "2026-12-02T20:14:42Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "Theorvane/OpenScene": {
@@ -304,18 +304,18 @@
       "license_spdx": "MIT",
       "license_name": "MIT License",
       "default_branch": "dev",
-      "head_sha": "3b41984b26d3687340361f40c6ab65fa014dac6f",
-      "last_commit_at": "2026-12-03T00:26:13Z",
-      "commits_30d": 52,
-      "commits_90d": 116,
-      "pushed_at": "2026-12-03T00:32:18Z",
+      "head_sha": "9fb8c635c087a4dff9b846c9a67c7bfdbb5b9506",
+      "last_commit_at": "2026-12-03T01:06:36Z",
+      "commits_30d": 53,
+      "commits_90d": 117,
+      "pushed_at": "2026-12-03T02:22:26Z",
       "updated_at": "2026-11-28T11:45:06Z",
       "latest_release": {
         "tagName": "v0.10.0",
         "publishedAt": "2026-10-20T16:24:10Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "Aepzie/cutline": {
@@ -339,7 +339,7 @@
         "publishedAt": "2026-10-14T11:32:16Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "FernandoAbishai/ScriptCut": {
@@ -363,13 +363,13 @@
         "publishedAt": "2026-11-27T06:40:36Z",
         "isPrerelease": true
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "YeJe-cpu/SeeCut": {
       "canonical_repo": "YeJe-cpu/SeeCut",
       "url": "https://github.com/YeJe-cpu/SeeCut",
-      "stars": 537,
+      "stars": 541,
       "forks": 94,
       "archived": false,
       "disabled": false,
@@ -381,44 +381,44 @@
       "commits_30d": 0,
       "commits_90d": 11,
       "pushed_at": "2026-10-30T09:46:36Z",
-      "updated_at": "2026-12-03T00:30:14Z",
+      "updated_at": "2026-12-03T04:04:42Z",
       "latest_release": {
         "tagName": "demo-v1",
         "publishedAt": "2026-09-25T11:50:38Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "openfilm/openfilm": {
       "canonical_repo": "openfilm/openfilm",
       "url": "https://github.com/openfilm/openfilm",
-      "stars": 10174,
-      "forks": 1014,
+      "stars": 10194,
+      "forks": 1016,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
       "license_name": "MIT License",
       "default_branch": "main",
-      "head_sha": "d424cb4e74f37d33a920176e2c376ea8d041f8f3",
-      "last_commit_at": "2026-12-03T00:48:37Z",
-      "commits_30d": 97,
-      "commits_90d": 313,
-      "pushed_at": "2026-12-03T00:48:38Z",
-      "updated_at": "2026-12-03T00:48:37Z",
+      "head_sha": "a097e440f3c1b34f89f63887a2bdb095526eca80",
+      "last_commit_at": "2026-12-03T01:26:50Z",
+      "commits_30d": 99,
+      "commits_90d": 315,
+      "pushed_at": "2026-12-03T01:26:52Z",
+      "updated_at": "2026-12-03T03:58:20Z",
       "latest_release": {
-        "tagName": "v0.5.2",
-        "publishedAt": "2026-12-01T00:39:46Z",
+        "tagName": "v0.5.3",
+        "publishedAt": "2026-12-03T02:20:37Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "OpenMontageInc/OpenMontage": {
       "canonical_repo": "OpenMontageInc/OpenMontage",
       "url": "https://github.com/OpenMontageInc/OpenMontage",
-      "stars": 85117,
-      "forks": 11630,
+      "stars": 85145,
+      "forks": 11636,
       "archived": false,
       "disabled": false,
       "license_spdx": "AGPL-3.0",
@@ -429,16 +429,16 @@
       "commits_30d": 134,
       "commits_90d": 258,
       "pushed_at": "2026-12-01T18:05:51Z",
-      "updated_at": "2026-12-03T00:51:08Z",
+      "updated_at": "2026-12-03T04:00:52Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "hypit-ai/hypit": {
       "canonical_repo": "hypit-ai/hypit",
       "url": "https://github.com/hypit-ai/hypit",
-      "stars": 32173,
-      "forks": 3818,
+      "stars": 32202,
+      "forks": 3821,
       "archived": false,
       "disabled": false,
       "license_spdx": "NOASSERTION",
@@ -449,20 +449,20 @@
       "commits_30d": 18,
       "commits_90d": 504,
       "pushed_at": "2026-12-02T07:40:17Z",
-      "updated_at": "2026-12-03T00:40:22Z",
+      "updated_at": "2026-12-03T04:01:08Z",
       "latest_release": {
         "tagName": "v0.3.6",
         "publishedAt": "2026-11-30T11:24:17Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "nexu-io/openmotion": {
       "canonical_repo": "nexu-io/openmotion",
       "url": "https://github.com/nexu-io/openmotion",
-      "stars": 18360,
-      "forks": 1826,
+      "stars": 18403,
+      "forks": 1831,
       "archived": false,
       "disabled": false,
       "license_spdx": "Apache-2.0",
@@ -472,20 +472,20 @@
       "last_commit_at": "2026-12-02T15:57:50Z",
       "commits_30d": 897,
       "commits_90d": 902,
-      "pushed_at": "2026-12-02T15:57:51Z",
-      "updated_at": "2026-12-03T00:49:19Z",
+      "pushed_at": "2026-12-03T00:52:50Z",
+      "updated_at": "2026-12-03T04:04:23Z",
       "latest_release": {
         "tagName": "v0.2.1",
         "publishedAt": "2026-11-21T10:30:45Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "shinyobjectz/raea": {
       "canonical_repo": "shinyobjectz/raea",
       "url": "https://github.com/shinyobjectz/raea",
-      "stars": 5635,
+      "stars": 5641,
       "forks": 447,
       "archived": false,
       "disabled": false,
@@ -496,21 +496,21 @@
       "last_commit_at": "2026-12-02T09:10:21Z",
       "commits_30d": 1655,
       "commits_90d": 1659,
-      "pushed_at": "2026-12-02T22:52:16Z",
-      "updated_at": "2026-12-03T00:16:50Z",
+      "pushed_at": "2026-12-03T01:34:10Z",
+      "updated_at": "2026-12-03T04:01:43Z",
       "latest_release": {
         "tagName": "v0.1.16",
         "publishedAt": "2026-12-02T21:06:38Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "ATH-MaaS/Pixelle-Video": {
       "canonical_repo": "ATH-MaaS/Pixelle-Video",
       "url": "https://github.com/ATH-MaaS/Pixelle-Video",
       "stars": 30676,
-      "forks": 4445,
+      "forks": 4444,
       "archived": false,
       "disabled": false,
       "license_spdx": "Apache-2.0",
@@ -527,13 +527,13 @@
         "publishedAt": "2026-01-27T13:51:55Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "Forget-C/Jellyfish": {
       "canonical_repo": "Forget-C/Jellyfish",
       "url": "https://github.com/Forget-C/Jellyfish",
-      "stars": 7523,
+      "stars": 7525,
       "forks": 1291,
       "archived": false,
       "disabled": false,
@@ -542,46 +542,46 @@
       "default_branch": "main",
       "head_sha": "f85abf5bae79ab5bc17f2a2ea0d13b5e647e51ff",
       "last_commit_at": "2026-11-28T07:23:59Z",
-      "commits_30d": 1179,
+      "commits_30d": 1177,
       "commits_90d": 1955,
       "pushed_at": "2026-11-28T07:24:03Z",
-      "updated_at": "2026-12-02T22:48:03Z",
+      "updated_at": "2026-12-03T03:34:30Z",
       "latest_release": {
         "tagName": "v1.1.0",
         "publishedAt": "2026-11-28T05:33:23Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "shijue-aid/aid-studio": {
       "canonical_repo": "shijue-aid/aid-studio",
       "url": "https://github.com/shijue-aid/aid-studio",
-      "stars": 1902,
-      "forks": 416,
+      "stars": 1907,
+      "forks": 417,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
       "license_name": "MIT License",
       "default_branch": "main",
-      "head_sha": "5db105530420f33f115cc83f70386517b126d41b",
-      "last_commit_at": "2026-11-27T20:24:41Z",
-      "commits_30d": 44,
-      "commits_90d": 114,
-      "pushed_at": "2026-11-27T20:24:44Z",
-      "updated_at": "2026-12-03T00:32:17Z",
+      "head_sha": "af612b82666a3ca4c1cac0257e1bde6a44991217",
+      "last_commit_at": "2026-12-03T01:31:27Z",
+      "commits_30d": 46,
+      "commits_90d": 116,
+      "pushed_at": "2026-12-03T01:31:32Z",
+      "updated_at": "2026-12-03T03:56:26Z",
       "latest_release": {
-        "tagName": "v3.0.2",
-        "publishedAt": "2026-11-27T20:23:26Z",
+        "tagName": "v3.0.3",
+        "publishedAt": "2026-12-03T01:04:15Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "waooAI/waoowaoo": {
       "canonical_repo": "waooAI/waoowaoo",
       "url": "https://github.com/waooAI/waoowaoo",
-      "stars": 15029,
+      "stars": 15030,
       "forks": 3249,
       "archived": false,
       "disabled": false,
@@ -593,20 +593,20 @@
       "commits_30d": 0,
       "commits_90d": 5,
       "pushed_at": "2026-09-21T10:39:25Z",
-      "updated_at": "2026-12-03T00:16:23Z",
+      "updated_at": "2026-12-03T02:50:08Z",
       "latest_release": {
         "tagName": "v0.5.0-beta.1",
         "publishedAt": "2026-09-05T15:59:22Z",
         "isPrerelease": true
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "remotion-dev/skills": {
       "canonical_repo": "remotion-dev/skills",
       "url": "https://github.com/remotion-dev/skills",
-      "stars": 8630,
-      "forks": 964,
+      "stars": 8639,
+      "forks": 965,
       "archived": false,
       "disabled": false,
       "license_spdx": null,
@@ -617,16 +617,16 @@
       "commits_30d": 9,
       "commits_90d": 29,
       "pushed_at": "2026-12-02T13:16:39Z",
-      "updated_at": "2026-12-02T23:41:34Z",
+      "updated_at": "2026-12-03T04:03:40Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "ManimCommunity/manim": {
       "canonical_repo": "ManimCommunity/manim",
       "url": "https://github.com/ManimCommunity/manim",
-      "stars": 43264,
-      "forks": 3468,
+      "stars": 43273,
+      "forks": 3469,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
@@ -637,19 +637,19 @@
       "commits_30d": 30,
       "commits_90d": 75,
       "pushed_at": "2026-11-30T10:10:34Z",
-      "updated_at": "2026-12-03T00:33:22Z",
+      "updated_at": "2026-12-03T03:59:05Z",
       "latest_release": {
         "tagName": "v0.30.0a1",
         "publishedAt": "2026-11-22T14:46:03Z",
         "isPrerelease": true
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "motiondivision/motion": {
       "canonical_repo": "motiondivision/motion",
       "url": "https://github.com/motiondivision/motion",
-      "stars": 36015,
+      "stars": 36023,
       "forks": 1666,
       "archived": false,
       "disabled": false,
@@ -661,9 +661,9 @@
       "commits_30d": 389,
       "commits_90d": 1385,
       "pushed_at": "2026-12-02T20:11:26Z",
-      "updated_at": "2026-12-03T00:48:52Z",
+      "updated_at": "2026-12-03T04:00:12Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "franciscop/ola": {
@@ -683,14 +683,14 @@
       "pushed_at": "2026-10-24T18:23:41Z",
       "updated_at": "2026-12-02T01:47:56Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "juliangarnier/anime": {
       "canonical_repo": "juliangarnier/anime",
       "url": "https://github.com/juliangarnier/anime",
-      "stars": 75431,
-      "forks": 5143,
+      "stars": 75444,
+      "forks": 5144,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
@@ -701,13 +701,13 @@
       "commits_30d": 4,
       "commits_90d": 5,
       "pushed_at": "2026-12-01T17:48:12Z",
-      "updated_at": "2026-12-03T00:33:04Z",
+      "updated_at": "2026-12-03T04:05:07Z",
       "latest_release": {
         "tagName": "v5.0.0",
         "publishedAt": "2026-12-01T16:29:16Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "jeremyckahn/shifty": {
@@ -731,13 +731,13 @@
         "publishedAt": "2026-11-14T17:10:52Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "jonobr1/two.js": {
       "canonical_repo": "jonobr1/two.js",
       "url": "https://github.com/jonobr1/two.js",
-      "stars": 8835,
+      "stars": 8836,
       "forks": 492,
       "archived": false,
       "disabled": false,
@@ -746,22 +746,22 @@
       "default_branch": "dev",
       "head_sha": "bd48e27ff8f3333ef442fb3d032cb6b5391f26dc",
       "last_commit_at": "2026-11-17T05:54:40Z",
-      "commits_30d": 5,
+      "commits_30d": 4,
       "commits_90d": 44,
       "pushed_at": "2026-12-02T21:29:02Z",
-      "updated_at": "2026-12-02T18:40:22Z",
+      "updated_at": "2026-12-03T03:46:39Z",
       "latest_release": {
         "tagName": "v0.8.24",
         "publishedAt": "2026-08-29T05:23:32Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "airbnb/lottie-web": {
       "canonical_repo": "airbnb/lottie-web",
       "url": "https://github.com/airbnb/lottie-web",
-      "stars": 32778,
+      "stars": 32779,
       "forks": 3008,
       "archived": false,
       "disabled": false,
@@ -773,9 +773,9 @@
       "commits_30d": 0,
       "commits_90d": 0,
       "pushed_at": "2025-09-01T09:01:31Z",
-      "updated_at": "2026-12-03T00:34:29Z",
+      "updated_at": "2026-12-03T03:38:51Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "CreateJS/TweenJS": {
@@ -799,7 +799,7 @@
         "publishedAt": "2017-09-27T17:31:26Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "lume/lume": {
@@ -823,7 +823,7 @@
         "publishedAt": "2024-10-05T20:57:45Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "mattdesl/gifenc": {
@@ -843,13 +843,13 @@
       "pushed_at": "2024-09-19T16:55:38Z",
       "updated_at": "2026-12-01T16:34:25Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "konvajs/konva": {
       "canonical_repo": "konvajs/konva",
       "url": "https://github.com/konvajs/konva",
-      "stars": 15086,
+      "stars": 15087,
       "forks": 1099,
       "archived": false,
       "disabled": false,
@@ -861,40 +861,40 @@
       "commits_30d": 31,
       "commits_90d": 220,
       "pushed_at": "2026-11-30T15:42:50Z",
-      "updated_at": "2026-12-02T17:05:26Z",
+      "updated_at": "2026-12-03T03:32:53Z",
       "latest_release": {
         "tagName": "10.12.0",
         "publishedAt": "2026-11-30T15:43:40Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "blender/blender": {
       "canonical_repo": "blender/blender",
       "url": "https://github.com/blender/blender",
-      "stars": 22950,
+      "stars": 22956,
       "forks": 3763,
       "archived": false,
       "disabled": false,
       "license_spdx": "NOASSERTION",
       "license_name": "Other",
       "default_branch": "main",
-      "head_sha": "36209f91533e1cfb62d3ef95936381730c2b2896",
-      "last_commit_at": "2026-12-02T22:19:00Z",
-      "commits_30d": 1047,
-      "commits_90d": 3360,
-      "pushed_at": "2026-12-02T22:27:54Z",
-      "updated_at": "2026-12-03T00:44:28Z",
+      "head_sha": "ebe6be7f01e8001f4b9fb91b2de3cef5056f98d5",
+      "last_commit_at": "2026-12-03T03:40:58Z",
+      "commits_30d": 1050,
+      "commits_90d": 3364,
+      "pushed_at": "2026-12-03T03:47:54Z",
+      "updated_at": "2026-12-03T03:53:11Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "mrdoob/three.js": {
       "canonical_repo": "mrdoob/three.js",
       "url": "https://github.com/mrdoob/three.js",
-      "stars": 120100,
-      "forks": 37127,
+      "stars": 120114,
+      "forks": 37130,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
@@ -905,20 +905,20 @@
       "commits_30d": 309,
       "commits_90d": 902,
       "pushed_at": "2026-12-03T00:34:34Z",
-      "updated_at": "2026-12-03T00:42:20Z",
+      "updated_at": "2026-12-03T04:03:08Z",
       "latest_release": {
         "tagName": "r187",
         "publishedAt": "2026-10-30T08:03:18Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "godotengine/godot": {
       "canonical_repo": "godotengine/godot",
       "url": "https://github.com/godotengine/godot",
-      "stars": 121352,
-      "forks": 27762,
+      "stars": 121368,
+      "forks": 27763,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
@@ -927,22 +927,22 @@
       "head_sha": "a98fd89c1d46bc47857fbf81b1c8a4a4ccd03e28",
       "last_commit_at": "2026-12-02T19:58:54Z",
       "commits_30d": 471,
-      "commits_90d": 1769,
+      "commits_90d": 1768,
       "pushed_at": "2026-12-02T19:59:35Z",
-      "updated_at": "2026-12-03T00:48:11Z",
+      "updated_at": "2026-12-03T03:50:58Z",
       "latest_release": {
         "tagName": "3.6.3-stable",
         "publishedAt": "2026-08-22T14:05:19Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "BabylonJS/Babylon.js": {
       "canonical_repo": "BabylonJS/Babylon.js",
       "url": "https://github.com/BabylonJS/Babylon.js",
-      "stars": 26572,
-      "forks": 3760,
+      "stars": 26574,
+      "forks": 3759,
       "archived": false,
       "disabled": false,
       "license_spdx": "Apache-2.0",
@@ -953,13 +953,13 @@
       "commits_30d": 162,
       "commits_90d": 364,
       "pushed_at": "2026-12-02T23:46:05Z",
-      "updated_at": "2026-12-02T21:56:07Z",
+      "updated_at": "2026-12-03T02:55:08Z",
       "latest_release": {
         "tagName": "9.38.1",
         "publishedAt": "2026-12-01T23:08:50Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "drawcall/Proton": {
@@ -983,14 +983,14 @@
         "publishedAt": "2022-04-28T04:31:37Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "browser-use/video-use": {
       "canonical_repo": "browser-use/video-use",
       "url": "https://github.com/browser-use/video-use",
-      "stars": 31866,
-      "forks": 3698,
+      "stars": 31871,
+      "forks": 3700,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
@@ -1001,15 +1001,15 @@
       "commits_30d": 0,
       "commits_90d": 2,
       "pushed_at": "2026-10-08T22:17:01Z",
-      "updated_at": "2026-12-03T00:42:02Z",
+      "updated_at": "2026-12-03T03:47:46Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "greensock/gsap-skills": {
       "canonical_repo": "greensock/gsap-skills",
       "url": "https://github.com/greensock/gsap-skills",
-      "stars": 19450,
+      "stars": 19455,
       "forks": 1256,
       "archived": false,
       "disabled": false,
@@ -1021,16 +1021,16 @@
       "commits_30d": 0,
       "commits_90d": 0,
       "pushed_at": "2026-07-29T17:36:08Z",
-      "updated_at": "2026-12-03T00:32:44Z",
+      "updated_at": "2026-12-03T03:59:42Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "lemomo-ai/lemo-opuscar": {
       "canonical_repo": "lemomo-ai/lemo-opuscar",
       "url": "https://github.com/lemomo-ai/lemo-opuscar",
-      "stars": 24264,
-      "forks": 3207,
+      "stars": 24364,
+      "forks": 3224,
       "archived": false,
       "disabled": false,
       "license_spdx": "NOASSERTION",
@@ -1041,20 +1041,20 @@
       "commits_30d": 63,
       "commits_90d": 151,
       "pushed_at": "2026-11-26T09:48:06Z",
-      "updated_at": "2026-12-03T00:50:46Z",
+      "updated_at": "2026-12-03T04:04:53Z",
       "latest_release": {
         "tagName": "v2.0.0",
         "publishedAt": "2026-11-12T08:07:11Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "kajisho5/ffmpeg-skill": {
       "canonical_repo": "kajisho5/ffmpeg-skill",
       "url": "https://github.com/kajisho5/ffmpeg-skill",
-      "stars": 13717,
-      "forks": 1087,
+      "stars": 13759,
+      "forks": 1083,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
@@ -1063,15 +1063,15 @@
       "head_sha": "e710a9a822c13cba25374fc2529f2322eeab501b",
       "last_commit_at": "2026-12-01T18:56:01Z",
       "commits_30d": 629,
-      "commits_90d": 1090,
+      "commits_90d": 1087,
       "pushed_at": "2026-12-02T23:38:30Z",
-      "updated_at": "2026-12-03T00:42:11Z",
+      "updated_at": "2026-12-03T03:59:08Z",
       "latest_release": {
         "tagName": "v4.39.0",
         "publishedAt": "2026-12-01T18:56:15Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "Tencent/WeVisCut": {
@@ -1091,7 +1091,7 @@
       "pushed_at": "2026-10-30T06:10:49Z",
       "updated_at": "2026-12-02T03:41:38Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "Hao0321/video-autopilot-kit": {
@@ -1115,13 +1115,13 @@
         "publishedAt": "2026-12-02T06:52:14Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "win4r/video-director": {
       "canonical_repo": "win4r/video-director",
       "url": "https://github.com/win4r/video-director",
-      "stars": 577,
+      "stars": 578,
       "forks": 56,
       "archived": false,
       "disabled": false,
@@ -1133,16 +1133,16 @@
       "commits_30d": 13,
       "commits_90d": 21,
       "pushed_at": "2026-12-01T09:14:53Z",
-      "updated_at": "2026-12-02T17:05:56Z",
+      "updated_at": "2026-12-03T02:03:15Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "JuneYaooo/rea-video": {
       "canonical_repo": "JuneYaooo/rea-video",
       "url": "https://github.com/JuneYaooo/rea-video",
-      "stars": 15704,
-      "forks": 2271,
+      "stars": 15753,
+      "forks": 2275,
       "archived": false,
       "disabled": false,
       "license_spdx": "Apache-2.0",
@@ -1153,19 +1153,19 @@
       "commits_30d": 234,
       "commits_90d": 249,
       "pushed_at": "2026-12-02T17:07:29Z",
-      "updated_at": "2026-12-03T00:46:20Z",
+      "updated_at": "2026-12-03T03:58:32Z",
       "latest_release": {
         "tagName": "v0.1.0",
         "publishedAt": "2026-11-11T17:48:35Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "palmier-io/palmier-pro": {
       "canonical_repo": "palmier-io/palmier-pro",
       "url": "https://github.com/palmier-io/palmier-pro",
-      "stars": 14836,
+      "stars": 14837,
       "forks": 1166,
       "archived": false,
       "disabled": false,
@@ -1177,13 +1177,13 @@
       "commits_30d": 5,
       "commits_90d": 11,
       "pushed_at": "2026-12-01T10:17:17Z",
-      "updated_at": "2026-12-02T22:51:52Z",
+      "updated_at": "2026-12-03T02:28:10Z",
       "latest_release": {
         "tagName": "v1.0.0-beta.7",
         "publishedAt": "2026-12-01T10:17:12Z",
         "isPrerelease": true
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "cclank/lanshu-create-ai-presenter-video": {
@@ -1207,13 +1207,13 @@
         "publishedAt": "2026-10-11T23:54:49Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "andyhuo520/vibe-knowledge": {
       "canonical_repo": "andyhuo520/vibe-knowledge",
       "url": "https://github.com/andyhuo520/vibe-knowledge",
-      "stars": 989,
+      "stars": 996,
       "forks": 146,
       "archived": false,
       "disabled": false,
@@ -1225,13 +1225,13 @@
       "commits_30d": 0,
       "commits_90d": 3,
       "pushed_at": "2026-10-28T15:30:54Z",
-      "updated_at": "2026-12-02T22:31:56Z",
+      "updated_at": "2026-12-03T03:41:47Z",
       "latest_release": {
         "tagName": "v1.0.0",
         "publishedAt": "2026-10-28T09:47:18Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "ChrisHKAI/ChrisHKAI-Video": {
@@ -1255,14 +1255,14 @@
         "publishedAt": "2026-10-28T06:39:57Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "mromidev/claude-animated-shorts": {
       "canonical_repo": "mromidev/claude-animated-shorts",
       "url": "https://github.com/mromidev/claude-animated-shorts",
-      "stars": 5978,
-      "forks": 1188,
+      "stars": 5991,
+      "forks": 1190,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
@@ -1273,9 +1273,9 @@
       "commits_30d": 0,
       "commits_90d": 2,
       "pushed_at": "2026-11-01T05:57:14Z",
-      "updated_at": "2026-12-03T00:28:20Z",
+      "updated_at": "2026-12-03T03:53:07Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "kleZ799/clipmint": {
@@ -1299,13 +1299,13 @@
         "publishedAt": "2026-12-02T21:55:35Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "iamajmeena/neonclipping": {
       "canonical_repo": "iamajmeena/neonclipping",
       "url": "https://github.com/iamajmeena/neonclipping",
-      "stars": 3230,
+      "stars": 3232,
       "forks": 227,
       "archived": false,
       "disabled": false,
@@ -1317,13 +1317,13 @@
       "commits_30d": 89,
       "commits_90d": 89,
       "pushed_at": "2026-11-24T13:27:46Z",
-      "updated_at": "2026-12-03T00:35:00Z",
+      "updated_at": "2026-12-03T02:29:14Z",
       "latest_release": {
         "tagName": "v1.1.0",
         "publishedAt": "2026-11-21T22:39:28Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "social-media-skills/video-to-shorts-skill": {
@@ -1347,7 +1347,7 @@
         "publishedAt": "2026-10-29T13:53:48Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "AtlasCloudAI/atlas-explainer": {
@@ -1367,14 +1367,14 @@
       "pushed_at": "2026-07-10T06:51:59Z",
       "updated_at": "2026-10-06T08:57:17Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "alisa0808/vox-director": {
       "canonical_repo": "Alisa0808/vox-director",
       "url": "https://github.com/Alisa0808/vox-director",
-      "stars": 3366,
-      "forks": 437,
+      "stars": 3368,
+      "forks": 436,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
@@ -1385,9 +1385,9 @@
       "commits_30d": 0,
       "commits_90d": 1,
       "pushed_at": "2026-10-05T16:15:11Z",
-      "updated_at": "2026-12-02T23:06:02Z",
+      "updated_at": "2026-12-03T03:56:41Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "eternityspring/reelbench-skills": {
@@ -1407,7 +1407,7 @@
       "pushed_at": "2026-11-09T14:58:50Z",
       "updated_at": "2026-12-02T14:48:27Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "NarratorAI-Studio/narrator-ai-cli-skill": {
@@ -1431,14 +1431,14 @@
         "publishedAt": "2026-04-02T02:33:13Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "Vincentwei1021/video-shotcraft": {
       "canonical_repo": "Vincentwei1021/video-shotcraft",
       "url": "https://github.com/Vincentwei1021/video-shotcraft",
-      "stars": 24296,
-      "forks": 2188,
+      "stars": 24347,
+      "forks": 2191,
       "archived": false,
       "disabled": false,
       "license_spdx": "Apache-2.0",
@@ -1449,13 +1449,13 @@
       "commits_30d": 39,
       "commits_90d": 56,
       "pushed_at": "2026-12-02T08:39:53Z",
-      "updated_at": "2026-12-03T00:46:08Z",
+      "updated_at": "2026-12-03T04:02:51Z",
       "latest_release": {
         "tagName": "showcase-media",
         "publishedAt": "2026-09-01T16:47:16Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "KyaniteLabs/kinocut": {
@@ -1470,7 +1470,7 @@
       "default_branch": "master",
       "head_sha": "c890db7f5f39430acfcf14ae8cf1f9e51da56351",
       "last_commit_at": "2026-11-25T06:44:10Z",
-      "commits_30d": 367,
+      "commits_30d": 366,
       "commits_90d": 676,
       "pushed_at": "2026-12-03T00:49:09Z",
       "updated_at": "2026-12-02T17:22:26Z",
@@ -1479,7 +1479,7 @@
         "publishedAt": "2026-11-25T05:54:28Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "OpenClip-App/agent-skills": {
@@ -1499,13 +1499,13 @@
       "pushed_at": "2026-08-07T10:44:23Z",
       "updated_at": "2026-11-30T09:43:43Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "lixiaoxiao9888-create/manju-laoli-skill": {
       "canonical_repo": "lixiaoxiao9888-create/manju-laoli-skill",
       "url": "https://github.com/lixiaoxiao9888-create/manju-laoli-skill",
-      "stars": 3567,
+      "stars": 3576,
       "forks": 449,
       "archived": false,
       "disabled": false,
@@ -1517,19 +1517,19 @@
       "commits_30d": 10,
       "commits_90d": 50,
       "pushed_at": "2026-11-26T12:41:43Z",
-      "updated_at": "2026-12-03T00:27:21Z",
+      "updated_at": "2026-12-03T04:02:42Z",
       "latest_release": {
         "tagName": "v6.9.8",
         "publishedAt": "2026-09-20T08:36:52Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "HeyChengC/wallstreet-explainer": {
       "canonical_repo": "HeyChengC/wallstreet-explainer",
       "url": "https://github.com/HeyChengC/wallstreet-explainer",
-      "stars": 1463,
+      "stars": 1466,
       "forks": 239,
       "archived": false,
       "disabled": false,
@@ -1541,9 +1541,9 @@
       "commits_30d": 11,
       "commits_90d": 19,
       "pushed_at": "2026-12-02T16:09:10Z",
-      "updated_at": "2026-12-02T21:33:08Z",
+      "updated_at": "2026-12-03T03:07:54Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "Melvynx/video-agent-skills": {
@@ -1563,13 +1563,13 @@
       "pushed_at": "2026-11-30T04:10:00Z",
       "updated_at": "2026-12-02T23:15:22Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "social-media-skills/video-editing-skill": {
       "canonical_repo": "social-media-skills/video-editing-skill",
       "url": "https://github.com/social-media-skills/video-editing-skill",
-      "stars": 22,
+      "stars": 23,
       "forks": 12,
       "archived": false,
       "disabled": false,
@@ -1581,13 +1581,13 @@
       "commits_30d": 2,
       "commits_90d": 3,
       "pushed_at": "2026-11-11T17:15:46Z",
-      "updated_at": "2026-12-02T18:10:18Z",
+      "updated_at": "2026-12-03T02:15:58Z",
       "latest_release": {
         "tagName": "v1.0.0",
         "publishedAt": "2026-10-30T10:30:35Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "mfortne/mcp-video-editing": {
@@ -1607,7 +1607,7 @@
       "pushed_at": "2026-06-08T09:24:58Z",
       "updated_at": "2026-08-21T16:13:10Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "nutllwhy/hyperframes-motion-library": {
@@ -1627,14 +1627,14 @@
       "pushed_at": "2026-10-28T16:10:33Z",
       "updated_at": "2026-12-02T21:27:50Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "patch-gg/pixelfx": {
       "canonical_repo": "patch-gg/pixelfx",
       "url": "https://github.com/patch-gg/pixelfx",
-      "stars": 10605,
-      "forks": 1328,
+      "stars": 10664,
+      "forks": 1336,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
@@ -1645,9 +1645,9 @@
       "commits_30d": 2,
       "commits_90d": 10,
       "pushed_at": "2026-11-13T08:43:39Z",
-      "updated_at": "2026-12-03T00:48:18Z",
+      "updated_at": "2026-12-03T04:05:03Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "digitalsamba/agent-video-toolkit": {
@@ -1671,14 +1671,14 @@
         "publishedAt": "2026-11-29T22:21:49Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "OpenSenseNova/SenseNova-6.8-Code2Video": {
       "canonical_repo": "OpenSenseNova/SenseNova-6.8-Code2Video",
       "url": "https://github.com/OpenSenseNova/SenseNova-6.8-Code2Video",
       "stars": 811,
-      "forks": 85,
+      "forks": 86,
       "archived": false,
       "disabled": false,
       "license_spdx": null,
@@ -1691,13 +1691,13 @@
       "pushed_at": "2026-11-26T07:32:33Z",
       "updated_at": "2026-12-02T13:28:52Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "givemotion/givemotion": {
       "canonical_repo": "givemotion/givemotion",
       "url": "https://github.com/givemotion/givemotion",
-      "stars": 120,
+      "stars": 121,
       "forks": 14,
       "archived": false,
       "disabled": false,
@@ -1709,40 +1709,40 @@
       "commits_30d": 35,
       "commits_90d": 255,
       "pushed_at": "2026-11-27T11:32:42Z",
-      "updated_at": "2026-12-02T13:21:10Z",
+      "updated_at": "2026-12-03T02:02:41Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "heygen-com/hyperframes": {
       "canonical_repo": "heygen-com/hyperframes",
       "url": "https://github.com/heygen-com/hyperframes",
-      "stars": 94790,
-      "forks": 8910,
+      "stars": 94871,
+      "forks": 8926,
       "archived": false,
       "disabled": false,
       "license_spdx": "Apache-2.0",
       "license_name": "Apache License 2.0",
       "default_branch": "main",
-      "head_sha": "5f03aa8057281fc0554c806424b8e19ab160d515",
-      "last_commit_at": "2026-12-03T00:27:32Z",
-      "commits_30d": 1820,
-      "commits_90d": 4361,
-      "pushed_at": "2026-12-03T00:50:56Z",
-      "updated_at": "2026-12-03T00:42:43Z",
+      "head_sha": "989605d037e9e35351c0d95db73929a66b53d95d",
+      "last_commit_at": "2026-12-03T03:32:14Z",
+      "commits_30d": 1816,
+      "commits_90d": 4364,
+      "pushed_at": "2026-12-03T04:04:30Z",
+      "updated_at": "2026-12-03T04:02:02Z",
       "latest_release": {
         "tagName": "v0.10.11-alpha.0",
         "publishedAt": "2026-12-02T22:25:02Z",
         "isPrerelease": true
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "remotion-dev/remotion": {
       "canonical_repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": 77289,
-      "forks": 6689,
+      "stars": 77317,
+      "forks": 6690,
       "archived": false,
       "disabled": false,
       "license_spdx": "NOASSERTION",
@@ -1750,23 +1750,23 @@
       "default_branch": "main",
       "head_sha": "8e7b9e9fc36394e91ce6a9f434045a2b46c4d3cc",
       "last_commit_at": "2026-12-02T17:42:56Z",
-      "commits_30d": 2339,
+      "commits_30d": 2323,
       "commits_90d": 6826,
       "pushed_at": "2026-12-02T18:44:22Z",
-      "updated_at": "2026-12-03T00:32:39Z",
+      "updated_at": "2026-12-03T03:48:35Z",
       "latest_release": {
         "tagName": "v4.0.548",
         "publishedAt": "2026-11-30T15:05:40Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "motion-canvas/motion-canvas": {
       "canonical_repo": "motion-canvas/motion-canvas",
       "url": "https://github.com/motion-canvas/motion-canvas",
-      "stars": 20703,
-      "forks": 998,
+      "stars": 20704,
+      "forks": 999,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
@@ -1777,20 +1777,20 @@
       "commits_30d": 0,
       "commits_90d": 0,
       "pushed_at": "2026-07-02T20:01:32Z",
-      "updated_at": "2026-12-03T00:32:59Z",
+      "updated_at": "2026-12-03T03:10:33Z",
       "latest_release": {
         "tagName": "v3.18.0-alpha.0",
         "publishedAt": "2025-02-16T09:12:40Z",
         "isPrerelease": true
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "3b1b/manim": {
       "canonical_repo": "3b1b/manim",
       "url": "https://github.com/3b1b/manim",
-      "stars": 97202,
-      "forks": 7959,
+      "stars": 97212,
+      "forks": 7960,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
@@ -1801,13 +1801,13 @@
       "commits_30d": 0,
       "commits_90d": 1,
       "pushed_at": "2026-09-09T16:23:48Z",
-      "updated_at": "2026-12-03T00:27:56Z",
+      "updated_at": "2026-12-03T03:59:20Z",
       "latest_release": {
         "tagName": "v1.7.2",
         "publishedAt": "2024-12-13T02:58:56Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "vrgamegirl19/comfyui-vrgamedevgirl": {
@@ -1822,12 +1822,12 @@
       "default_branch": "main",
       "head_sha": "930ec28f1cd0198f90be7bfaffd29c2b5ef525ca",
       "last_commit_at": "2026-11-28T23:40:14Z",
-      "commits_30d": 86,
+      "commits_30d": 84,
       "commits_90d": 651,
       "pushed_at": "2026-11-28T23:40:14Z",
       "updated_at": "2026-12-02T19:44:53Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "zai-org/CogVideo": {
@@ -1851,7 +1851,7 @@
         "publishedAt": "2024-11-08T05:32:23Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "Tencent-Hunyuan/HunyuanVideo": {
@@ -1869,9 +1869,9 @@
       "commits_30d": 0,
       "commits_90d": 3,
       "pushed_at": "2026-10-08T08:57:37Z",
-      "updated_at": "2026-12-02T19:51:29Z",
+      "updated_at": "2026-12-03T03:35:23Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "Tencent-Hunyuan/HunyuanVideo-I2V": {
@@ -1891,13 +1891,13 @@
       "pushed_at": "2026-04-07T06:13:09Z",
       "updated_at": "2026-12-02T19:54:00Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "Lightricks/LTX-Video": {
       "canonical_repo": "Lightricks/LTX-Video",
       "url": "https://github.com/Lightricks/LTX-Video",
-      "stars": 11585,
+      "stars": 11587,
       "forks": 1275,
       "archived": false,
       "disabled": false,
@@ -1909,9 +1909,9 @@
       "commits_30d": 0,
       "commits_90d": 2,
       "pushed_at": "2026-11-02T19:25:43Z",
-      "updated_at": "2026-12-03T00:37:42Z",
+      "updated_at": "2026-12-03T03:43:16Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "hpcaitech/Open-Sora": {
@@ -1935,7 +1935,7 @@
         "publishedAt": "2025-02-21T02:30:05Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "genmoai/mochi": {
@@ -1955,14 +1955,14 @@
       "pushed_at": "2026-10-22T23:35:03Z",
       "updated_at": "2026-12-02T06:19:08Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "Wan-Video/Wan2.2": {
       "canonical_repo": "Wan-Video/Wan2.2",
       "url": "https://github.com/Wan-Video/Wan2.2",
-      "stars": 19128,
-      "forks": 2601,
+      "stars": 19130,
+      "forks": 2600,
       "archived": false,
       "disabled": false,
       "license_spdx": "Apache-2.0",
@@ -1973,9 +1973,9 @@
       "commits_30d": 0,
       "commits_90d": 2,
       "pushed_at": "2026-09-21T06:16:22Z",
-      "updated_at": "2026-12-02T23:44:30Z",
+      "updated_at": "2026-12-03T03:47:57Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "bytedance/Bernini": {
@@ -1995,13 +1995,13 @@
       "pushed_at": "2026-08-13T12:11:19Z",
       "updated_at": "2026-12-02T10:02:46Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "TMElyralab/MuseTalk": {
       "canonical_repo": "TMElyralab/MuseTalk",
       "url": "https://github.com/TMElyralab/MuseTalk",
-      "stars": 7117,
+      "stars": 7118,
       "forks": 1042,
       "archived": false,
       "disabled": false,
@@ -2013,15 +2013,15 @@
       "commits_30d": 2,
       "commits_90d": 2,
       "pushed_at": "2026-11-30T09:55:12Z",
-      "updated_at": "2026-12-03T00:47:26Z",
+      "updated_at": "2026-12-03T03:19:34Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "KlingAIResearch/LivePortrait": {
       "canonical_repo": "KlingAIResearch/LivePortrait",
       "url": "https://github.com/KlingAIResearch/LivePortrait",
-      "stars": 19659,
+      "stars": 19661,
       "forks": 2061,
       "archived": false,
       "disabled": false,
@@ -2033,15 +2033,15 @@
       "commits_30d": 0,
       "commits_90d": 0,
       "pushed_at": "2026-06-01T17:25:09Z",
-      "updated_at": "2026-12-02T19:32:02Z",
+      "updated_at": "2026-12-03T03:35:51Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "Rudrabha/Wav2Lip": {
       "canonical_repo": "Rudrabha/Wav2Lip",
       "url": "https://github.com/Rudrabha/Wav2Lip",
-      "stars": 13301,
+      "stars": 13302,
       "forks": 2842,
       "archived": false,
       "disabled": false,
@@ -2053,9 +2053,9 @@
       "commits_30d": 0,
       "commits_90d": 0,
       "pushed_at": "2025-06-22T02:41:21Z",
-      "updated_at": "2026-12-02T23:04:24Z",
+      "updated_at": "2026-12-03T04:00:37Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "OpenTalker/SadTalker": {
@@ -2079,14 +2079,14 @@
         "publishedAt": "2023-06-05T14:44:03Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "lipku/LiveTalking": {
       "canonical_repo": "lipku/LiveTalking",
       "url": "https://github.com/lipku/LiveTalking",
-      "stars": 11686,
-      "forks": 1902,
+      "stars": 11706,
+      "forks": 1908,
       "archived": false,
       "disabled": false,
       "license_spdx": "Apache-2.0",
@@ -2097,19 +2097,19 @@
       "commits_30d": 9,
       "commits_90d": 15,
       "pushed_at": "2026-12-02T11:17:01Z",
-      "updated_at": "2026-12-03T00:48:25Z",
+      "updated_at": "2026-12-03T03:57:47Z",
       "latest_release": {
         "tagName": "v2.0.5",
         "publishedAt": "2026-11-26T11:37:05Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "Downvid/downvid": {
       "canonical_repo": "Downvid/downvid",
       "url": "https://github.com/Downvid/downvid",
-      "stars": 1722,
+      "stars": 1723,
       "forks": 206,
       "archived": false,
       "disabled": false,
@@ -2121,19 +2121,19 @@
       "commits_30d": 40,
       "commits_90d": 349,
       "pushed_at": "2026-11-30T10:37:12Z",
-      "updated_at": "2026-12-02T15:30:04Z",
+      "updated_at": "2026-12-03T01:37:41Z",
       "latest_release": {
         "tagName": "v1.13.0",
         "publishedAt": "2026-11-27T15:44:42Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "nexmoe/VidBee": {
       "canonical_repo": "nexmoe/VidBee",
       "url": "https://github.com/nexmoe/VidBee",
-      "stars": 11248,
+      "stars": 11249,
       "forks": 876,
       "archived": false,
       "disabled": false,
@@ -2145,20 +2145,20 @@
       "commits_30d": 9,
       "commits_90d": 49,
       "pushed_at": "2026-11-26T20:40:29Z",
-      "updated_at": "2026-12-02T23:04:32Z",
+      "updated_at": "2026-12-03T03:23:20Z",
       "latest_release": {
         "tagName": "v2.5.0",
         "publishedAt": "2026-11-21T07:20:38Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "yt-dlp/yt-dlp": {
       "canonical_repo": "yt-dlp/yt-dlp",
       "url": "https://github.com/yt-dlp/yt-dlp",
-      "stars": 212451,
-      "forks": 18846,
+      "stars": 212484,
+      "forks": 18849,
       "archived": false,
       "disabled": false,
       "license_spdx": "Unlicense",
@@ -2169,19 +2169,19 @@
       "commits_30d": 66,
       "commits_90d": 104,
       "pushed_at": "2026-12-02T23:15:54Z",
-      "updated_at": "2026-12-03T00:43:57Z",
+      "updated_at": "2026-12-03T04:03:00Z",
       "latest_release": {
         "tagName": "2026.11.23",
         "publishedAt": "2026-11-23T23:49:56Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "imputnet/cobalt": {
       "canonical_repo": "imputnet/cobalt",
       "url": "https://github.com/imputnet/cobalt",
-      "stars": 47719,
+      "stars": 47722,
       "forks": 4309,
       "archived": false,
       "disabled": false,
@@ -2193,9 +2193,9 @@
       "commits_30d": 0,
       "commits_90d": 0,
       "pushed_at": "2026-04-06T11:59:56Z",
-      "updated_at": "2026-12-03T00:17:43Z",
+      "updated_at": "2026-12-03T03:45:59Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "soimort/you-get": {
@@ -2219,7 +2219,7 @@
         "publishedAt": "2025-01-04T01:58:50Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "iawia002/lux": {
@@ -2237,19 +2237,19 @@
       "commits_30d": 0,
       "commits_90d": 0,
       "pushed_at": "2026-03-29T18:18:56Z",
-      "updated_at": "2026-12-02T20:53:08Z",
+      "updated_at": "2026-12-03T02:59:59Z",
       "latest_release": {
         "tagName": "v0.24.1",
         "publishedAt": "2024-05-06T01:32:39Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "streamlink/streamlink": {
       "canonical_repo": "streamlink/streamlink",
       "url": "https://github.com/streamlink/streamlink",
-      "stars": 12021,
+      "stars": 12022,
       "forks": 1221,
       "archived": false,
       "disabled": false,
@@ -2260,21 +2260,21 @@
       "last_commit_at": "2026-12-02T21:07:41Z",
       "commits_30d": 26,
       "commits_90d": 143,
-      "pushed_at": "2026-12-02T21:07:42Z",
-      "updated_at": "2026-12-02T11:09:40Z",
+      "pushed_at": "2026-12-03T02:05:57Z",
+      "updated_at": "2026-12-03T01:26:22Z",
       "latest_release": {
         "tagName": "8.6.3",
         "publishedAt": "2026-10-29T18:58:33Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "FFmpeg/FFmpeg": {
       "canonical_repo": "FFmpeg/FFmpeg",
       "url": "https://github.com/FFmpeg/FFmpeg",
-      "stars": 68747,
-      "forks": 14839,
+      "stars": 68754,
+      "forks": 14840,
       "archived": false,
       "disabled": false,
       "license_spdx": "NOASSERTION",
@@ -2285,9 +2285,9 @@
       "commits_30d": 551,
       "commits_90d": 3064,
       "pushed_at": "2026-12-02T21:49:29Z",
-      "updated_at": "2026-12-03T00:48:09Z",
+      "updated_at": "2026-12-03T04:03:38Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "Visko-Platform/VEFX-Bench": {
@@ -2307,7 +2307,7 @@
       "pushed_at": "2026-05-16T13:47:37Z",
       "updated_at": "2026-11-09T14:02:08Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "AlibabaResearch/cut-craft-bench": {
@@ -2327,7 +2327,7 @@
       "pushed_at": "2026-09-14T07:22:32Z",
       "updated_at": "2026-11-27T02:41:01Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "yeates/Aurora": {
@@ -2347,7 +2347,7 @@
       "pushed_at": "2026-11-13T23:56:51Z",
       "updated_at": "2026-11-26T06:42:10Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "Video-Bench/Video-Bench": {
@@ -2367,7 +2367,7 @@
       "pushed_at": "2025-06-09T15:29:25Z",
       "updated_at": "2026-10-20T07:10:23Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "adobe-research/EditVerse": {
@@ -2387,14 +2387,14 @@
       "pushed_at": "2025-10-09T03:55:32Z",
       "updated_at": "2026-09-03T03:34:04Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "devanasolver/awesome-video-editing": {
       "canonical_repo": "devanasolver/awesome-video-editing",
       "url": "https://github.com/devanasolver/awesome-video-editing",
       "stars": 6,
-      "forks": 8,
+      "forks": 9,
       "archived": false,
       "disabled": false,
       "license_spdx": "NOASSERTION",
@@ -2407,7 +2407,7 @@
       "pushed_at": "2026-10-17T18:59:11Z",
       "updated_at": "2026-11-26T04:05:44Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "sasateguh/awesome-ai-video-for-creators": {
@@ -2427,14 +2427,14 @@
       "pushed_at": "2026-11-30T12:14:07Z",
       "updated_at": "2026-11-28T15:35:20Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "thoxakihiko/awesome-ai-video": {
       "canonical_repo": "thoxakihiko/awesome-ai-video",
       "url": "https://github.com/thoxakihiko/awesome-ai-video",
       "stars": 3,
-      "forks": 17,
+      "forks": 18,
       "archived": false,
       "disabled": false,
       "license_spdx": "CC0-1.0",
@@ -2447,7 +2447,7 @@
       "pushed_at": "2026-09-27T17:55:55Z",
       "updated_at": "2026-11-18T01:02:18Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "Remocn/remocn": {
@@ -2467,7 +2467,7 @@
       "pushed_at": "2026-11-30T10:06:27Z",
       "updated_at": "2026-12-02T21:05:49Z",
       "latest_release": null,
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "frankxai/awesome-motion-design-agent-skills": {
@@ -2491,31 +2491,31 @@
         "publishedAt": "2026-10-02T04:56:35Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "robbietilton/Editroom": {
       "canonical_repo": "robbietilton/Editroom",
       "url": "https://github.com/robbietilton/Editroom",
-      "stars": 1735,
-      "forks": 237,
+      "stars": 1751,
+      "forks": 242,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
       "license_name": "MIT License",
       "default_branch": "main",
-      "head_sha": "dd4e12565be9ef80aedaaee017c008f04e18a70f",
-      "last_commit_at": "2026-12-03T00:00:52Z",
-      "commits_30d": 522,
-      "commits_90d": 522,
-      "pushed_at": "2026-12-03T00:01:24Z",
-      "updated_at": "2026-12-03T00:50:22Z",
+      "head_sha": "b119f9ddd3f52fab9ccbdeb45dbd2971655a179b",
+      "last_commit_at": "2026-12-03T02:26:47Z",
+      "commits_30d": 525,
+      "commits_90d": 525,
+      "pushed_at": "2026-12-03T02:26:48Z",
+      "updated_at": "2026-12-03T03:55:43Z",
       "latest_release": {
-        "tagName": "v1.2.5",
-        "publishedAt": "2026-12-02T01:53:07Z",
+        "tagName": "v1.2.6",
+        "publishedAt": "2026-12-03T02:26:46Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "sirioberati/ai-filmmaking-camera-control-seedance-2-5": {
@@ -2539,31 +2539,31 @@
         "publishedAt": "2026-11-07T21:43:30Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     },
     "jtydhr88/ComfyReel": {
       "canonical_repo": "jtydhr88/ComfyReel",
       "url": "https://github.com/jtydhr88/ComfyReel",
-      "stars": 192,
-      "forks": 25,
+      "stars": 196,
+      "forks": 27,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
       "license_name": "MIT License",
       "default_branch": "main",
-      "head_sha": "5c28d22151b421d757e194e2683c102433f6c7e9",
-      "last_commit_at": "2026-12-02T22:31:46Z",
-      "commits_30d": 114,
-      "commits_90d": 114,
-      "pushed_at": "2026-12-02T22:31:53Z",
-      "updated_at": "2026-12-02T15:14:16Z",
+      "head_sha": "937fa1db05f51acbe10008ce33427ed7c4a21d90",
+      "last_commit_at": "2026-12-03T03:00:37Z",
+      "commits_30d": 115,
+      "commits_90d": 115,
+      "pushed_at": "2026-12-03T03:03:53Z",
+      "updated_at": "2026-12-03T04:01:37Z",
       "latest_release": {
-        "tagName": "v1.5.0",
-        "publishedAt": "2026-12-02T19:50:06Z",
+        "tagName": "v1.5.1",
+        "publishedAt": "2026-12-03T03:04:27Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-03T00:51:08+00:00",
+      "collected_at": "2026-12-03T04:05:00+00:00",
       "source": "https://api.github.com/graphql"
     }
   }

@@ -140,10 +140,10 @@
     "license_note": "Root LICENSE is Apache-2.0; model, media and third-party service terms are separate."
   },
   "shijue-aid/aid-studio": {
-    "description": "Self-hostable AI workbench for comic dramas, short dramas and film/TV creation covering scripts, characters and scenes, storyboards, image and video generation, voiceover, infinite canvas and 3D previs.",
-    "boundary": "Model calls, storage and compute may cost extra; official example image/audio/video asset packs ship separately per release; deployment needs MySQL, Redis, Docker and other dependencies, and rights for generated content, scripts, characters and assets must be verified by the user.",
+    "description": "Self-hostable AI workbench for comic dramas, short dramas and film/TV: a script-to-cut pipeline, infinite canvas, director's desk and 3D previs stage, plus an admin console for models, billing, Agents/Skills and compute nodes.",
+    "boundary": "Model calls, storage and compute may cost extra, and providers and billing are bound in the admin console. Production deployment needs 64-bit Linux, with a floor of 2 CPU cores, 4 GB RAM and 40 GB disk when middleware runs on the same host without RocketMQ; the unified installer is downloaded from the AtomGit API, and local development additionally needs JDK 17, Maven, Docker, MySQL and Redis. Official example image, audio and video asset packs ship separately per release and can be imported into local storage or OSS/COS. Gallery submissions are reviewed before they become public, and the repo is hosted on both GitHub and AtomGit. Rights for generated content, scripts, characters and assets must be verified by the user.",
     "license_label": "MIT",
-    "license_note": "Repo-root LICENSE is MIT, with NOTICE retaining attribution such as RuoYi-Vue; official example asset packs ship separately, and model-provider, storage and compute terms are separate"
+    "license_note": "Repo-root LICENSE is MIT with copyright held by Guangzi Xunxi (Hangzhou) Technology Co., Ltd., and NOTICE retains third-party attribution such as RuoYi-Vue; official example asset packs ship separately, and model-provider, storage and compute terms are separate"
   },
   "waooAI/waoowaoo": {
     "description": "AI image and video creation workbench that manages reference media, generates content and merges clips via a canvas and an Assistant.",

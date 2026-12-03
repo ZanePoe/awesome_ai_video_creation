@@ -28,7 +28,7 @@ flowchart LR
 
 ## 当前收录
 
-**114 个项目，其中 22 个为用户参考项目，92 个为本轮新增。** 功能核验：2026-11-30；指标快照：`2026-12-03T00:51:08+00:00`（UTC）。
+**114 个项目，其中 22 个为用户参考项目，92 个为本轮新增。** 功能核验：2026-12-03；指标快照：`2026-12-03T04:05:00+00:00`（UTC）。
 
 每个分类先按维护状态分层，再综合 star（40%）、90 天默认分支提交（35%）和最近提交（25%）排序。维护分不代表成片质量、模型能力、版权安全或生产成熟度。
 
@@ -38,18 +38,18 @@ flowchart LR
 
 | 项目 | 定位 | Stars | 90天提交 | 最近提交 UTC | 维护分 |
 | --- | --- | --- | --- | --- | --- |
-| [HyperFrames](https://github.com/heygen-com/hyperframes) | 基于 HTML/CSS/JS 的代码视频与 Agent Skill 生态，可从 Remotion 等迁移并逐帧验证。 | 94,790 | 4,361 | 2026-12-03 | 99.8 |
-| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 面向 coding agent 的多管线视频生产系统，覆盖研究、脚本、素材、配音、字幕和渲染。 | 85,117 | 258 | 2026-12-01 | 95.4 |
-| [Concat](https://github.com/jub0t/Concat) | 本地跨平台多轨编辑器，含字幕、TTS、抠图、关键帧、特效和 4K 导出。 | 24,176 | 1,595 | 2026-12-02 | 94.9 |
-| [OpenMotion](https://github.com/nexu-io/openmotion) | 面向本地 coding agent 的参考视频复刻与品牌化动效工作台，支持 Motion.md、可视化时间线和 MP4 导出。 | 18,360 | 902 | 2026-12-02 | 94.0 |
-| [FFmpeg Skill](https://github.com/kajisho5/ffmpeg-skill) | 为 coding agent 提供本地 FFmpeg 剪辑、字幕、格式导出和输出检查的 CLI 与 MCP。 | 13,717 | 1,090 | 2026-12-01 | 92.8 |
-| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | 支持大量站点的功能丰富命令行音视频下载器。 | 212,451 | 104 | 2026-12-02 | 91.2 |
-| [Jellyfish](https://github.com/Forget-C/Jellyfish) | AI 短剧生产工作台，覆盖剧本拆解、分镜、角色与场景资产管理、镜头生成和导出。 | 7,523 | 1,955 | 2026-11-28 | 89.7 |
-| [OpenFilm](https://github.com/openfilm/openfilm) | 让 coding agent 以代码创建、检查、编辑和渲染视频，并提供可编辑界面。 | 10,174 | 313 | 2026-12-03 | 89.4 |
-| [Clypra](https://github.com/AIEraDev/Clypra) | Rust/Tauri/React 构建的硬件加速跨平台视频编辑器。 | 3,405 | 1,263 | 2026-12-01 | 87.9 |
+| [HyperFrames](https://github.com/heygen-com/hyperframes) | 基于 HTML/CSS/JS 的代码视频与 Agent Skill 生态，可从 Remotion 等迁移并逐帧验证。 | 94,871 | 4,364 | 2026-12-03 | 99.8 |
+| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 面向 coding agent 的多管线视频生产系统，覆盖研究、脚本、素材、配音、字幕和渲染。 | 85,145 | 258 | 2026-12-01 | 95.3 |
+| [Concat](https://github.com/jub0t/Concat) | 本地跨平台多轨编辑器，含字幕、TTS、抠图、关键帧、特效和 4K 导出。 | 24,229 | 1,592 | 2026-12-02 | 94.9 |
+| [OpenMotion](https://github.com/nexu-io/openmotion) | 面向本地 coding agent 的参考视频复刻与品牌化动效工作台，支持 Motion.md、可视化时间线和 MP4 导出。 | 18,403 | 902 | 2026-12-02 | 94.0 |
+| [FFmpeg Skill](https://github.com/kajisho5/ffmpeg-skill) | 为 coding agent 提供本地 FFmpeg 剪辑、字幕、格式导出和输出检查的 CLI 与 MCP。 | 13,759 | 1,087 | 2026-12-01 | 92.7 |
+| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | 支持大量站点的功能丰富命令行音视频下载器。 | 212,484 | 104 | 2026-12-02 | 91.2 |
+| [Jellyfish](https://github.com/Forget-C/Jellyfish) | AI 短剧生产工作台，覆盖剧本拆解、分镜、角色与场景资产管理、镜头生成和导出。 | 7,525 | 1,955 | 2026-11-28 | 89.7 |
+| [OpenFilm](https://github.com/openfilm/openfilm) | 让 coding agent 以代码创建、检查、编辑和渲染视频，并提供可编辑界面。 | 10,194 | 315 | 2026-12-03 | 89.4 |
+| [Clypra](https://github.com/AIEraDev/Clypra) | Rust/Tauri/React 构建的硬件加速跨平台视频编辑器。 | 3,408 | 1,263 | 2026-12-01 | 87.8 |
 | [Agent Video Toolkit](https://github.com/digitalsamba/agent-video-toolkit) | 为 Claude Code 提供脚本、配音、音乐、图像与视频生成、质检、渲染和发布的 Skills、模板、命令与工具，并可迁移到 Codex、Kiro CLI。 | 2,938 | 551 | 2026-11-30 | 87.1 |
-| [OpenChatCut](https://github.com/0xsline/OpenChatCut) | 本地优先的对话式 AI 视频编辑器，含多轨时间线、Agent Skills、MCP 与 Remotion 渲染。 | 3,458 | 377 | 2026-12-02 | 86.6 |
-| [CozyClay](https://github.com/HaD0Yun/CozyClay) | 浏览器内的场景搭建、角色走位、镜头剪切与 AI 视频预演工具。 | 1,897 | 2,136 | 2026-12-02 | 86.1 |
+| [OpenChatCut](https://github.com/0xsline/OpenChatCut) | 本地优先的对话式 AI 视频编辑器，含多轨时间线、Agent Skills、MCP 与 Remotion 渲染。 | 3,461 | 377 | 2026-12-02 | 86.6 |
+| [CozyClay](https://github.com/HaD0Yun/CozyClay) | 浏览器内的场景搭建、角色走位、镜头剪切与 AI 视频预演工具。 | 1,900 | 2,136 | 2026-12-02 | 86.0 |
 
 ## 分类目录
 
@@ -73,53 +73,53 @@ flowchart LR
 
 | 项目 | 定位 | Stars | 90天提交 | 最近提交 UTC | 维护分 | 许可 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Concat](https://github.com/jub0t/Concat) · ★用户参考 | 本地跨平台多轨编辑器，含字幕、TTS、抠图、关键帧、特效和 4K 导出。 | 24,176 | 1,595 | 2026-12-02 | 94.9 | AGPL-3.0 |
-| [Jellyfish](https://github.com/Forget-C/Jellyfish) | AI 短剧生产工作台，覆盖剧本拆解、分镜、角色与场景资产管理、镜头生成和导出。 | 7,523 | 1,955 | 2026-11-28 | 89.7 | Apache-2.0 |
-| [Clypra](https://github.com/AIEraDev/Clypra) · ★用户参考 | Rust/Tauri/React 构建的硬件加速跨平台视频编辑器。 | 3,405 | 1,263 | 2026-12-01 | 87.9 | MIT |
-| [OpenChatCut](https://github.com/0xsline/OpenChatCut) · ★用户参考 | 本地优先的对话式 AI 视频编辑器，含多轨时间线、Agent Skills、MCP 与 Remotion 渲染。 | 3,458 | 377 | 2026-12-02 | 86.6 | AGPL-3.0 |
-| [CozyClay](https://github.com/HaD0Yun/CozyClay) · ★用户参考 | 浏览器内的场景搭建、角色走位、镜头剪切与 AI 视频预演工具。 | 1,897 | 2,136 | 2026-12-02 | 86.1 | AGPL-3.0 |
-| [Editroom](https://github.com/robbietilton/Editroom) · 许可注意 | macOS 原生 Swift 视频编辑器：4K 实时剪辑不建代理，内置调色、变速曲线、转场、混音与响度目标导出，还能用自然语言让 Claude、ChatGPT 或端侧模型下刀。 | 1,735 | 522 | 2026-12-03 | 85.9 | MIT（应用）+ 内置 FFmpeg LGPL-2.1+、Sparkle MIT |
-| [火宝短剧 Huobao Drama](https://github.com/chatfire-AI/huobao-drama) · 许可注意 | 一句话或粘贴小说即可自动改写剧本、出图、生成分镜视频、配音、上字幕并合成整部短剧的 Web/桌面平台，后端由 Mastra Agent 编排且技能可在界面编辑。 | 18,179 | 103 | 2026-12-02 | 85.1 | CC BY-NC-SA-4.0（禁止商用） |
-| [OpenDirector](https://github.com/ThinkFlowLab/OpenDirector) | 从对话、画布、素材组织到时间线导出的 Agent 视频创作工作流。 | 522 | 403 | 2026-12-02 | 80.5 | Apache-2.0 |
-| [OpenReel Video](https://github.com/Augani/openreel-video) · ★用户参考 | 浏览器与桌面端开源时间线编辑器，支持剪切、字幕、混音和无水印导出。 | 6,656 | 59 | 2026-11-30 | 77.8 | MIT |
-| [AID Studio](https://github.com/shijue-aid/aid-studio) | 可自托管的 AI 漫剧、短剧与影视创作工作台，覆盖剧本、角色场景、分镜、图片与视频生成、配音、无限画布和 3D 预演。 | 1,902 | 114 | 2026-11-27 | 76.5 | MIT |
-| [CutVoke](https://github.com/frankShan001/CutVoke) | 本地优先的跨平台开源视频剪辑器，内置 MCP server，让 Claude Code、Codex、Cursor 等 Agent 与人在同一条非破坏性多轨时间线上剪辑。 | 59 | 582 | 2026-12-02 | 74.0 | MIT |
-| [AI Video Production Editor](https://github.com/LudwigKienle/ai-video-production-editor) · ★用户参考 | 从脚本、导演处理、故事板、生成镜头到剪辑、调色和导出的本地工作台。 | 200 | 160 | 2026-12-02 | 72.0 | GPL-3.0 |
-| [ComfyReel](https://github.com/jtydhr88/ComfyReel) | 跑在自己 ComfyUI 里的开源无限画布影视工作台：剧本、角色、镜头、片段、音乐与配音都是节点，含 3D Director、多轨时间线 Smart Edit 与可驱动全部功能的 Agent/MCP。 | 192 | 114 | 2026-12-02 | 70.0 | MIT |
-| [MakeMyClip Editor](https://github.com/MakeMyClip/editor) | 用本地浏览器时间线、CLI、MCP 和 Skill 封装 FFmpeg 剪辑能力。 | 73 | 184 | 2026-12-02 | 69.3 | MIT |
+| [Concat](https://github.com/jub0t/Concat) · ★用户参考 | 本地跨平台多轨编辑器，含字幕、TTS、抠图、关键帧、特效和 4K 导出。 | 24,229 | 1,592 | 2026-12-02 | 94.9 | AGPL-3.0 |
+| [Jellyfish](https://github.com/Forget-C/Jellyfish) | AI 短剧生产工作台，覆盖剧本拆解、分镜、角色与场景资产管理、镜头生成和导出。 | 7,525 | 1,955 | 2026-11-28 | 89.7 | Apache-2.0 |
+| [Clypra](https://github.com/AIEraDev/Clypra) · ★用户参考 | Rust/Tauri/React 构建的硬件加速跨平台视频编辑器。 | 3,408 | 1,263 | 2026-12-01 | 87.8 | MIT |
+| [OpenChatCut](https://github.com/0xsline/OpenChatCut) · ★用户参考 | 本地优先的对话式 AI 视频编辑器，含多轨时间线、Agent Skills、MCP 与 Remotion 渲染。 | 3,461 | 377 | 2026-12-02 | 86.6 | AGPL-3.0 |
+| [CozyClay](https://github.com/HaD0Yun/CozyClay) · ★用户参考 | 浏览器内的场景搭建、角色走位、镜头剪切与 AI 视频预演工具。 | 1,900 | 2,136 | 2026-12-02 | 86.0 | AGPL-3.0 |
+| [Editroom](https://github.com/robbietilton/Editroom) · 许可注意 | macOS 原生 Swift 视频编辑器：4K 实时剪辑不建代理，内置调色、变速曲线、转场、混音与响度目标导出，还能用自然语言让 Claude、ChatGPT 或端侧模型下刀。 | 1,751 | 525 | 2026-12-03 | 85.9 | MIT（应用）+ 内置 FFmpeg LGPL-2.1+、Sparkle MIT |
+| [火宝短剧 Huobao Drama](https://github.com/chatfire-AI/huobao-drama) · 许可注意 | 一句话或粘贴小说即可自动改写剧本、出图、生成分镜视频、配音、上字幕并合成整部短剧的 Web/桌面平台，后端由 Mastra Agent 编排且技能可在界面编辑。 | 18,183 | 103 | 2026-12-02 | 85.1 | CC BY-NC-SA-4.0（禁止商用） |
+| [OpenDirector](https://github.com/ThinkFlowLab/OpenDirector) | 从对话、画布、素材组织到时间线导出的 Agent 视频创作工作流。 | 524 | 404 | 2026-12-03 | 80.5 | Apache-2.0 |
+| [AID Studio](https://github.com/shijue-aid/aid-studio) | 可自托管的 AI 漫剧、短剧与影视创作工作台：剧本成片流水线、无限画布、导演台、3D 预演台，外加配置模型、计费、Agent/Skill 与计算节点的管理后台。 | 1,907 | 116 | 2026-12-03 | 78.0 | MIT |
+| [OpenReel Video](https://github.com/Augani/openreel-video) · ★用户参考 | 浏览器与桌面端开源时间线编辑器，支持剪切、字幕、混音和无水印导出。 | 6,661 | 59 | 2026-11-30 | 77.8 | MIT |
+| [CutVoke](https://github.com/frankShan001/CutVoke) | 本地优先的跨平台开源视频剪辑器，内置 MCP server，让 Claude Code、Codex、Cursor 等 Agent 与人在同一条非破坏性多轨时间线上剪辑。 | 59 | 583 | 2026-12-03 | 74.2 | MIT |
+| [AI Video Production Editor](https://github.com/LudwigKienle/ai-video-production-editor) · ★用户参考 | 从脚本、导演处理、故事板、生成镜头到剪辑、调色和导出的本地工作台。 | 200 | 160 | 2026-12-02 | 71.9 | GPL-3.0 |
+| [ComfyReel](https://github.com/jtydhr88/ComfyReel) | 跑在自己 ComfyUI 里的开源无限画布影视工作台：剧本、角色、镜头、片段、音乐与配音都是节点，含 3D Director、多轨时间线 Smart Edit 与可驱动全部功能的 Agent/MCP。 | 196 | 115 | 2026-12-03 | 70.1 | MIT |
+| [MakeMyClip Editor](https://github.com/MakeMyClip/editor) | 用本地浏览器时间线、CLI、MCP 和 Skill 封装 FFmpeg 剪辑能力。 | 74 | 184 | 2026-12-02 | 69.3 | MIT |
 | [OpenKatana](https://github.com/rk0neki/OpenKatana) | 由 Agent 驱动的 Studio、CLI、MCP 与 ComfyUI 视频编辑引擎。 | 96 | 126 | 2026-11-04 | 61.3 | Apache-2.0 |
-| [OpenScene](https://github.com/Theorvane/OpenScene) | 本地桌面视频编辑器，允许 AI Agent 操作时间线、生成媒体并导出。 | 10 | 116 | 2026-12-03 | 60.1 | MIT |
+| [OpenScene](https://github.com/Theorvane/OpenScene) | 本地桌面视频编辑器，允许 AI Agent 操作时间线、生成媒体并导出。 | 10 | 117 | 2026-12-03 | 60.2 | MIT |
 | [ScriptCut](https://github.com/FernandoAbishai/ScriptCut) | 通过编辑转录文本完成本地剪辑、短视频打包和社交媒体导出。 | 23 | 62 | 2026-11-27 | 57.8 | AGPL-3.0 |
 | [魔因漫创 Moyin Creator](https://github.com/MemeCalculate/moyin-creator) · 许可注意 | AI 影视生产级 Electron 桌面工具，按剧本→角色→场景→导演→Seedance 2.0 五段流水线上自动衔接，批量产出短剧与动漫番剧。 | 4,899 | 1 | 2026-11-30 | 57.7 | AGPL-3.0 + 商业双重许可 |
-| [Waoowaoo](https://github.com/waooAI/waoowaoo) · 许可注意 | AI 图片与视频创作工作台，通过画布和 Assistant 管理参考素材、生成内容并合并视频片段。 | 15,029 | 5 | 2026-09-21 | 54.7 | Elastic License 2.0 |
-| [SeeCut](https://github.com/YeJe-cpu/SeeCut) · ★用户参考 · 许可注意 | 让 coding agent 自动理解、剪辑、渲染并视觉质检口播短视频的 Skill 工作区。 | 537 | 11 | 2026-10-30 | 53.0 | PolyForm Noncommercial-1.0.0 |
+| [Waoowaoo](https://github.com/waooAI/waoowaoo) · 许可注意 | AI 图片与视频创作工作台，通过画布和 Assistant 管理参考素材、生成内容并合并视频片段。 | 15,030 | 5 | 2026-09-21 | 54.6 | Elastic License 2.0 |
+| [SeeCut](https://github.com/YeJe-cpu/SeeCut) · ★用户参考 · 许可注意 | 让 coding agent 自动理解、剪辑、渲染并视觉质检口播短视频的 Skill 工作区。 | 541 | 11 | 2026-10-30 | 53.0 | PolyForm Noncommercial-1.0.0 |
 | [Cutline](https://github.com/Aepzie/cutline) | 浏览器时间线编辑器，提供一等 MCP 接口让 Agent 实时操作。 | 1 | 109 | 2026-10-16 | 43.6 | MIT |
 
 ### Agent 视频生产与自动化
 
 | 项目 | 定位 | Stars | 90天提交 | 最近提交 UTC | 维护分 | 许可 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 面向 coding agent 的多管线视频生产系统，覆盖研究、脚本、素材、配音、字幕和渲染。 | 85,117 | 258 | 2026-12-01 | 95.4 | AGPL-3.0 |
-| [Hypit](https://github.com/hypit-ai/hypit) · 许可注意 | 让 coding agent 把参考视频复刻为可编辑、可重复运行的完整工作流，并批量生成内容变体。 | 32,173 | 504 | 2026-11-30 | 95.4 | Hypit Open Source License（修改版 Apache-2.0） |
-| [OpenMotion](https://github.com/nexu-io/openmotion) | 面向本地 coding agent 的参考视频复刻与品牌化动效工作台，支持 Motion.md、可视化时间线和 MP4 导出。 | 18,360 | 902 | 2026-12-02 | 94.0 | Apache-2.0 |
-| [Rea Video](https://github.com/JuneYaooo/rea-video) · ★用户参考 | 逆向拆解视频的实拍、AI 与代码成分，输出分镜级复刻方案和 VIDEO.md。 | 15,704 | 249 | 2026-12-02 | 89.6 | Apache-2.0 |
-| [OpenFilm](https://github.com/openfilm/openfilm) | 让 coding agent 以代码创建、检查、编辑和渲染视频，并提供可编辑界面。 | 10,174 | 313 | 2026-12-03 | 89.4 | MIT |
+| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 面向 coding agent 的多管线视频生产系统，覆盖研究、脚本、素材、配音、字幕和渲染。 | 85,145 | 258 | 2026-12-01 | 95.3 | AGPL-3.0 |
+| [Hypit](https://github.com/hypit-ai/hypit) · 许可注意 | 让 coding agent 把参考视频复刻为可编辑、可重复运行的完整工作流，并批量生成内容变体。 | 32,202 | 504 | 2026-11-30 | 95.3 | Hypit Open Source License（修改版 Apache-2.0） |
+| [OpenMotion](https://github.com/nexu-io/openmotion) | 面向本地 coding agent 的参考视频复刻与品牌化动效工作台，支持 Motion.md、可视化时间线和 MP4 导出。 | 18,403 | 902 | 2026-12-02 | 94.0 | Apache-2.0 |
+| [Rea Video](https://github.com/JuneYaooo/rea-video) · ★用户参考 | 逆向拆解视频的实拍、AI 与代码成分，输出分镜级复刻方案和 VIDEO.md。 | 15,753 | 249 | 2026-12-02 | 89.5 | Apache-2.0 |
+| [OpenFilm](https://github.com/openfilm/openfilm) | 让 coding agent 以代码创建、检查、编辑和渲染视频，并提供可编辑界面。 | 10,194 | 315 | 2026-12-03 | 89.4 | MIT |
 | [Video Autopilot Kit](https://github.com/Hao0321/video-autopilot-kit) · ★用户参考 | 负责视频计划、审计、审片和效果学习的自动化框架。 | 2,384 | 37 | 2026-12-02 | 72.3 | MIT |
-| [Video Director](https://github.com/win4r/video-director) · ★用户参考 | 指导 Claude Code 用 HTML/Canvas/SVG/Three.js/GSAP/Remotion 计划、渲染和检查短片。 | 577 | 21 | 2026-12-01 | 64.0 | MIT |
-| [Video Use](https://github.com/browser-use/video-use) | 通过 coding agent 与 FFmpeg 对原始素材进行剪辑、字幕、调色、动效叠加和输出检查。 | 31,866 | 2 | 2026-10-08 | 55.8 | MIT |
-| [WeVisCut](https://github.com/Tencent/WeVisCut) | 将知识文章或解说稿通过规划、素材检索、剪辑、检查和修复生成多分钟视频。 | 124 | 25 | 2026-10-30 | 52.3 | Apache-2.0 |
+| [Video Director](https://github.com/win4r/video-director) · ★用户参考 | 指导 Claude Code 用 HTML/Canvas/SVG/Three.js/GSAP/Remotion 计划、渲染和检查短片。 | 578 | 21 | 2026-12-01 | 64.0 | MIT |
+| [Video Use](https://github.com/browser-use/video-use) | 通过 coding agent 与 FFmpeg 对原始素材进行剪辑、字幕、调色、动效叠加和输出检查。 | 31,871 | 2 | 2026-10-08 | 55.7 | MIT |
+| [WeVisCut](https://github.com/Tencent/WeVisCut) | 将知识文章或解说稿通过规划、素材检索、剪辑、检查和修复生成多分钟视频。 | 124 | 25 | 2026-10-30 | 52.2 | Apache-2.0 |
 
 ### 知识类短视频、切片与讲解
 
 | 项目 | 定位 | Stars | 90天提交 | 最近提交 UTC | 维护分 | 许可 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [NeonClipping](https://github.com/iamajmeena/neonclipping) | 粘贴链接就在本地把 YouTube/Twitch/Kick 长视频或自有 MP4 切成带烧录字幕的 9:16 片段，并生成标题与钩子。 | 3,230 | 89 | 2026-11-24 | 76.2 | MIT |
-| [Clipmint](https://github.com/kleZ799/clipmint) | 把播客、访谈、教程和 VOD 变成带字幕的竖屏 Shorts/Reels/TikTok。 | 78 | 587 | 2026-12-02 | 75.2 | MIT |
-| [ChrisHKAI Video](https://github.com/ChrisHKAI/ChrisHKAI-Video) · ★用户参考 | 把创作者公开资料组织为 3D 玩具风短片的 coding-agent Skill。 | 174 | 214 | 2026-12-02 | 73.0 | MIT |
-| [Lanshu AI Presenter Video](https://github.com/cclank/lanshu-create-ai-presenter-video) · ★用户参考 | 把主题或脚本制作成经核验的数字人/风格化讲解视频的 Agent Skill。 | 3,101 | 17 | 2026-11-26 | 67.6 | MIT |
-| [Claude Animated Shorts](https://github.com/mromidev/claude-animated-shorts) · ★用户参考 | 用 Three.js、Remotion、配乐与音效制作竖屏动画故事短片的 Skill。 | 5,978 | 2 | 2026-11-01 | 54.0 | MIT |
-| [Vibe Knowledge](https://github.com/andyhuo520/vibe-knowledge) · ★用户参考 | 从知识点查证、写稿、配音、代码成片到质检和发布包的知识短片 Skill。 | 989 | 3 | 2026-10-28 | 48.6 | MIT |
-| [Vox Director](https://github.com/alisa0808/vox-director) | 从主题到 Vox 风纸张拼贴讲解/广告视频的端到端 Agent Skill。 | 3,366 | 1 | 2026-10-05 | 45.2 | MIT |
+| [NeonClipping](https://github.com/iamajmeena/neonclipping) | 粘贴链接就在本地把 YouTube/Twitch/Kick 长视频或自有 MP4 切成带烧录字幕的 9:16 片段，并生成标题与钩子。 | 3,232 | 89 | 2026-11-24 | 76.1 | MIT |
+| [Clipmint](https://github.com/kleZ799/clipmint) | 把播客、访谈、教程和 VOD 变成带字幕的竖屏 Shorts/Reels/TikTok。 | 78 | 587 | 2026-12-02 | 75.1 | MIT |
+| [ChrisHKAI Video](https://github.com/ChrisHKAI/ChrisHKAI-Video) · ★用户参考 | 把创作者公开资料组织为 3D 玩具风短片的 coding-agent Skill。 | 174 | 214 | 2026-12-02 | 72.9 | MIT |
+| [Lanshu AI Presenter Video](https://github.com/cclank/lanshu-create-ai-presenter-video) · ★用户参考 | 把主题或脚本制作成经核验的数字人/风格化讲解视频的 Agent Skill。 | 3,101 | 17 | 2026-11-26 | 67.5 | MIT |
+| [Claude Animated Shorts](https://github.com/mromidev/claude-animated-shorts) · ★用户参考 | 用 Three.js、Remotion、配乐与音效制作竖屏动画故事短片的 Skill。 | 5,991 | 2 | 2026-11-01 | 53.9 | MIT |
+| [Vibe Knowledge](https://github.com/andyhuo520/vibe-knowledge) · ★用户参考 | 从知识点查证、写稿、配音、代码成片到质检和发布包的知识短片 Skill。 | 996 | 3 | 2026-10-28 | 48.6 | MIT |
+| [Vox Director](https://github.com/alisa0808/vox-director) | 从主题到 Vox 风纸张拼贴讲解/广告视频的端到端 Agent Skill。 | 3,368 | 1 | 2026-10-05 | 45.2 | MIT |
 | [Video to Shorts Skill](https://github.com/social-media-skills/video-to-shorts-skill) | 让 Agent 把长视频或播客变成逐词字幕竖屏短片并可选发布。 | 4 | 3 | 2026-11-11 | 33.1 | MIT |
 | [Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video) | 输入主题后生成文案、配图或视频、配音并合成短视频，支持 ComfyUI 工作流与媒体 API。 | 30,676 | 0 | 2026-06-14 | 39.6 | Apache-2.0 |
 | [Atlas Explainer](https://github.com/AtlasCloudAI/atlas-explainer) | 从一个主题生成配音、纸艺风知识讲解视频的 Skill/CLI。 | 3 | 0 | 2026-07-10 | 9.8 | MIT |
@@ -128,56 +128,56 @@ flowchart LR
 
 | 项目 | 定位 | Stars | 90天提交 | 最近提交 UTC | 维护分 | 许可 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [FFmpeg Skill](https://github.com/kajisho5/ffmpeg-skill) | 为 coding agent 提供本地 FFmpeg 剪辑、字幕、格式导出和输出检查的 CLI 与 MCP。 | 13,717 | 1,090 | 2026-12-01 | 92.8 | MIT |
+| [FFmpeg Skill](https://github.com/kajisho5/ffmpeg-skill) | 为 coding agent 提供本地 FFmpeg 剪辑、字幕、格式导出和输出检查的 CLI 与 MCP。 | 13,759 | 1,087 | 2026-12-01 | 92.7 | MIT |
 | [Agent Video Toolkit](https://github.com/digitalsamba/agent-video-toolkit) | 为 Claude Code 提供脚本、配音、音乐、图像与视频生成、质检、渲染和发布的 Skills、模板、命令与工具，并可迁移到 Codex、Kiro CLI。 | 2,938 | 551 | 2026-11-30 | 87.1 | MIT |
-| [Video Shotcraft](https://github.com/Vincentwei1021/video-shotcraft) · ★用户参考 | 为 Agent 提供镜头配方、故事板、Remotion 动画、节拍剪辑与逐帧检查。 | 24,296 | 56 | 2026-12-02 | 82.7 | Apache-2.0 |
+| [Video Shotcraft](https://github.com/Vincentwei1021/video-shotcraft) · ★用户参考 | 为 Agent 提供镜头配方、故事板、Remotion 动画、节拍剪辑与逐帧检查。 | 24,347 | 56 | 2026-12-02 | 82.6 | Apache-2.0 |
 | [Remocn](https://github.com/Remocn/remocn) | 面向 Remotion 出片的 Claude Code 插件、Agent Skill 与 MCP server，用 935 个 MIT 组件先出分镜再写视频代码。 | 2,073 | 198 | 2026-11-30 | 80.6 | MIT |
 | [Kinocut](https://github.com/KyaniteLabs/kinocut) | 带防护、预检、收据和质量门的本地视频编辑 MCP/Python/CLI。 | 295 | 676 | 2026-11-25 | 77.7 | Apache-2.0 |
-| [Remotion Agent Skills](https://github.com/remotion-dev/skills) · 许可注意 | 供 coding agent 创建、预览和渲染 Remotion 视频的官方 Skills。 | 8,630 | 29 | 2026-11-30 | 75.0 | 许可待核验 |
-| [漫剧老李 Skill](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) | 面向 AI 漫剧与短剧的 OpenClaw Skill 套装，覆盖剧本、资产锁定、分镜、打戏、Seedance 投喂提示词与机检。 | 3,567 | 50 | 2026-11-26 | 73.8 | MIT |
-| [Wallstreet Explainer](https://github.com/HeyChengC/wallstreet-explainer) · 许可注意 | 华尔街式财经/科技解读短片的 coding agent Skill，含风格语言、图形组件模板与找片、截图、配音、抠像、渲染、混音脚本。 | 1,463 | 19 | 2026-12-02 | 67.1 | MIT（代码与文档）+ 样片第三方素材除外 |
-| [pixelfx](https://github.com/patch-gg/pixelfx) · 许可注意 | 244 个以代码绘制的像素特效与动画库，附 Claude Code 特效生成 Skill 和精灵表、GIF/MP4 导出工具。 | 10,605 | 10 | 2026-11-12 | 65.6 | MIT（代码与特效）+ Patch Pixel 字体除外 |
+| [Remotion Agent Skills](https://github.com/remotion-dev/skills) · 许可注意 | 供 coding agent 创建、预览和渲染 Remotion 视频的官方 Skills。 | 8,639 | 29 | 2026-11-30 | 74.9 | 许可待核验 |
+| [漫剧老李 Skill](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) | 面向 AI 漫剧与短剧的 OpenClaw Skill 套装，覆盖剧本、资产锁定、分镜、打戏、Seedance 投喂提示词与机检。 | 3,576 | 50 | 2026-11-26 | 73.8 | MIT |
+| [Wallstreet Explainer](https://github.com/HeyChengC/wallstreet-explainer) · 许可注意 | 华尔街式财经/科技解读短片的 coding agent Skill，含风格语言、图形组件模板与找片、截图、配音、抠像、渲染、混音脚本。 | 1,466 | 19 | 2026-12-02 | 67.1 | MIT（代码与文档）+ 样片第三方素材除外 |
+| [pixelfx](https://github.com/patch-gg/pixelfx) · 许可注意 | 244 个以代码绘制的像素特效与动画库，附 Claude Code 特效生成 Skill 和精灵表、GIF/MP4 导出工具。 | 10,664 | 10 | 2026-11-12 | 65.6 | MIT（代码与特效）+ Patch Pixel 字体除外 |
 | [Video Agent Skills](https://github.com/Melvynx/video-agent-skills) | 用 Markdown Skills 组织短视频/YouTube 的脚本、研究、剪辑、翻译和发布。 | 247 | 29 | 2026-11-30 | 62.5 | MIT |
 | [Awesome Motion Design Agent Skills](https://github.com/frankxai/awesome-motion-design-agent-skills) | 五个可安装的 SKILL.md 动效工作流（含 remotion-video-agent、web-motion-auditor）加 GSAP、Motion、Remotion、Rive、Lottie 与 3D 工具索引。 | 326 | 21 | 2026-11-30 | 61.8 | CC0-1.0 |
 | [ReelBench Skills](https://github.com/eternityspring/reelbench-skills) · ★用户参考 | 面向 Claude Code/Codex 的视频分析、复刻和制作 Skill 集合。 | 1,270 | 21 | 2026-11-09 | 61.5 | Apache-2.0 |
-| [AI Filmmaking Camera Control (Seedance 2.5)](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5) · 许可注意 | 137 套电影级运镜模板与 previs 管线：用 three.js + Remotion 渲染「条纹胶囊」参考视频，配现成提示词交给 Seedance 2.5 生成，含 Tein MCP/API 接入与 cinematic-previs 技能。 | 455 | 5 | 2026-11-07 | 50.3 | MIT（代码/提示词/笔记/pill 片段）+ Remotion 自有许可、Quaternius CC0、第三方素材除外 |
+| [AI Filmmaking Camera Control (Seedance 2.5)](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5) · 许可注意 | 137 套电影级运镜模板与 previs 管线：用 three.js + Remotion 渲染「条纹胶囊」参考视频，配现成提示词交给 Seedance 2.5 生成，含 Tein MCP/API 接入与 cinematic-previs 技能。 | 455 | 5 | 2026-11-07 | 50.2 | MIT（代码/提示词/笔记/pill 片段）+ Remotion 自有许可、Quaternius CC0、第三方素材除外 |
 | [HyperFrames Motion Library](https://github.com/nutllwhy/hyperframes-motion-library) · ★用户参考 | 以 HyperFrames 为内核的本地动效模板与参数化资产库。 | 352 | 2 | 2026-10-28 | 43.4 | MIT |
-| [Video Editing Skill](https://github.com/social-media-skills/video-editing-skill) | 让 Agent 对口播、课程、访谈和 vlog 执行第一遍剪辑与字幕处理。 | 22 | 3 | 2026-11-11 | 38.4 | MIT |
-| [GSAP Skills](https://github.com/greensock/gsap-skills) | 官方 Agent Skills，指导 coding agent 使用 GSAP 时间线、动效和插件。 | 19,450 | 0 | 2026-04-21 | 36.4 | MIT |
+| [Video Editing Skill](https://github.com/social-media-skills/video-editing-skill) | 让 Agent 对口播、课程、访谈和 vlog 执行第一遍剪辑与字幕处理。 | 23 | 3 | 2026-11-11 | 38.5 | MIT |
+| [GSAP Skills](https://github.com/greensock/gsap-skills) | 官方 Agent Skills，指导 coding agent 使用 GSAP 时间线、动效和插件。 | 19,455 | 0 | 2026-04-21 | 36.4 | MIT |
 | [Narrator AI CLI Skill](https://github.com/NarratorAI-Studio/narrator-ai-cli-skill) · ★用户参考 | 指导 Agent 调用 narrator-ai-cli 自动制作影视解说视频。 | 3,381 | 0 | 2026-07-05 | 32.9 | MIT |
-| [OpenClip Agent Skills](https://github.com/OpenClip-App/agent-skills) | 为 Agent 提供长视频切片、转录、转换、缩略图、抠图和 UGC 创意 Skill。 | 4 | 0 | 2026-08-07 | 12.4 | MIT |
+| [OpenClip Agent Skills](https://github.com/OpenClip-App/agent-skills) | 为 Agent 提供长视频切片、转录、转换、缩略图、抠图和 UGC 创意 Skill。 | 4 | 0 | 2026-08-07 | 12.3 | MIT |
 | [MCP Video Editing](https://github.com/mfortne/mcp-video-editing) | 以 MCP、Python 库和 CLI 封装 FFmpeg、HyperFrames 与本地复用流程。 | 2 | 0 | 2026-06-04 | 7.2 | Apache-2.0 |
 
 ### Code-to-video 与动效
 
 | 项目 | 定位 | Stars | 90天提交 | 最近提交 UTC | 维护分 | 许可 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [HyperFrames](https://github.com/heygen-com/hyperframes) | 基于 HTML/CSS/JS 的代码视频与 Agent Skill 生态，可从 Remotion 等迁移并逐帧验证。 | 94,790 | 4,361 | 2026-12-03 | 99.8 | Apache-2.0 |
-| [Remotion](https://github.com/remotion-dev/remotion) · 许可注意 | 用 React/TypeScript 以代码创建和渲染视频的基础框架。 | 77,289 | 6,826 | 2026-12-02 | 99.0 | Remotion License |
-| [raea](https://github.com/shinyobjectz/raea) · 许可注意 | 用 React/TypeScript 编写视频、动效、3D 与游戏，并在本地 GPU 渲染的引擎与桌面 Agent 工作台。 | 5,635 | 1,659 | 2026-12-02 | 89.8 | FSL-1.1-ALv2 |
-| [Lemo Opuscar](https://github.com/lemomo-ai/lemo-opuscar) · 许可注意 | 提供电影风格、示例与 STYLE.md 指引，供 coding agent 用代码制作视频。 | 24,264 | 151 | 2026-11-26 | 86.6 | MIT 代码 + CC BY-NC 文档（附加许可） |
-| [Manim Community](https://github.com/ManimCommunity/manim) | 用 Python 编程制作数学与知识讲解动画的视频引擎。 | 43,264 | 75 | 2026-11-30 | 85.8 | MIT |
-| [GiveMotion](https://github.com/givemotion/givemotion) | 让 Agent 编写 HTML/CSS、预览检查并渲染 MP4 的代码视频引擎。 | 120 | 255 | 2026-11-27 | 71.3 | MIT |
-| [SenseNova Code2Video](https://github.com/OpenSenseNova/SenseNova-6.8-Code2Video) · ★用户参考 · 许可注意 | 用小型开放模型生成可执行代码并渲染短视频。 | 811 | 3 | 2026-11-26 | 54.3 | 待核验 |
-| [Manim](https://github.com/3b1b/manim) | 面向数学讲解的 Python 动画引擎。 | 97,202 | 1 | 2026-09-09 | 53.6 | MIT |
-| [Motion Canvas](https://github.com/motion-canvas/motion-canvas) | 用 TypeScript 和生成器函数创建动画、讲解和动态图形。 | 20,703 | 0 | 2026-07-02 | 39.1 | MIT |
+| [HyperFrames](https://github.com/heygen-com/hyperframes) | 基于 HTML/CSS/JS 的代码视频与 Agent Skill 生态，可从 Remotion 等迁移并逐帧验证。 | 94,871 | 4,364 | 2026-12-03 | 99.8 | Apache-2.0 |
+| [Remotion](https://github.com/remotion-dev/remotion) · 许可注意 | 用 React/TypeScript 以代码创建和渲染视频的基础框架。 | 77,317 | 6,826 | 2026-12-02 | 99.0 | Remotion License |
+| [raea](https://github.com/shinyobjectz/raea) · 许可注意 | 用 React/TypeScript 编写视频、动效、3D 与游戏，并在本地 GPU 渲染的引擎与桌面 Agent 工作台。 | 5,641 | 1,659 | 2026-12-02 | 89.8 | FSL-1.1-ALv2 |
+| [Lemo Opuscar](https://github.com/lemomo-ai/lemo-opuscar) · 许可注意 | 提供电影风格、示例与 STYLE.md 指引，供 coding agent 用代码制作视频。 | 24,364 | 151 | 2026-11-26 | 86.6 | MIT 代码 + CC BY-NC 文档（附加许可） |
+| [Manim Community](https://github.com/ManimCommunity/manim) | 用 Python 编程制作数学与知识讲解动画的视频引擎。 | 43,273 | 75 | 2026-11-30 | 85.7 | MIT |
+| [GiveMotion](https://github.com/givemotion/givemotion) | 让 Agent 编写 HTML/CSS、预览检查并渲染 MP4 的代码视频引擎。 | 121 | 255 | 2026-11-27 | 71.3 | MIT |
+| [SenseNova Code2Video](https://github.com/OpenSenseNova/SenseNova-6.8-Code2Video) · ★用户参考 · 许可注意 | 用小型开放模型生成可执行代码并渲染短视频。 | 811 | 3 | 2026-11-26 | 54.2 | 待核验 |
+| [Manim](https://github.com/3b1b/manim) | 面向数学讲解的 Python 动画引擎。 | 97,212 | 1 | 2026-09-09 | 53.6 | MIT |
+| [Motion Canvas](https://github.com/motion-canvas/motion-canvas) | 用 TypeScript 和生成器函数创建动画、讲解和动态图形。 | 20,704 | 0 | 2026-07-02 | 39.1 | MIT |
 
 ### 动画、3D 与编码基础组件
 
 | 项目 | 定位 | Stars | 90天提交 | 最近提交 UTC | 维护分 | 许可 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [three.js](https://github.com/mrdoob/three.js) | JavaScript 三维场景和渲染库，可为代码动效提供 3D 内容。 | 120,100 | 902 | 2026-12-03 | 100.0 | MIT |
-| [Godot](https://github.com/godotengine/godot) | 用于构建二维和三维场景、交互及动画的开源游戏引擎。 | 121,352 | 1,769 | 2026-12-02 | 99.9 | MIT |
-| [Blender](https://github.com/blender/blender) | 覆盖建模、角色绑定、动画、渲染、合成和视频剪辑的 3D 创作套件。 | 22,950 | 3,360 | 2026-12-02 | 94.9 | GPL-2.0-or-later |
-| [Motion](https://github.com/motiondivision/motion) | 面向 JavaScript、React 和 Vue 的界面与布局动画库。 | 36,015 | 1,385 | 2026-11-26 | 94.7 | MIT |
-| [Babylon.js](https://github.com/BabylonJS/Babylon.js) | JavaScript 3D 场景、游戏与渲染引擎，可作为代码动效基础。 | 26,572 | 364 | 2026-12-02 | 93.6 | Apache-2.0 |
-| [Konva](https://github.com/konvajs/konva) | 二维 Canvas 场景图库，支持对象交互、变换、动画和导出。 | 15,086 | 220 | 2026-11-30 | 88.2 | MIT |
-| [Two.js](https://github.com/jonobr1/two.js) | 通过 WebGL、Canvas 或 SVG 创建二维图形和动画场景。 | 8,835 | 44 | 2026-11-17 | 74.0 | MIT |
-| [Anime.js](https://github.com/juliangarnier/anime) | 对 CSS、SVG、DOM 和 JavaScript 属性制作时间线动画。 | 75,431 | 5 | 2026-12-01 | 73.8 | MIT |
+| [three.js](https://github.com/mrdoob/three.js) | JavaScript 三维场景和渲染库，可为代码动效提供 3D 内容。 | 120,114 | 902 | 2026-12-03 | 100.0 | MIT |
+| [Godot](https://github.com/godotengine/godot) | 用于构建二维和三维场景、交互及动画的开源游戏引擎。 | 121,368 | 1,768 | 2026-12-02 | 99.9 | MIT |
+| [Blender](https://github.com/blender/blender) | 覆盖建模、角色绑定、动画、渲染、合成和视频剪辑的 3D 创作套件。 | 22,956 | 3,364 | 2026-12-03 | 94.9 | GPL-2.0-or-later |
+| [Motion](https://github.com/motiondivision/motion) | 面向 JavaScript、React 和 Vue 的界面与布局动画库。 | 36,023 | 1,385 | 2026-11-26 | 94.7 | MIT |
+| [Babylon.js](https://github.com/BabylonJS/Babylon.js) | JavaScript 3D 场景、游戏与渲染引擎，可作为代码动效基础。 | 26,574 | 364 | 2026-12-02 | 93.6 | Apache-2.0 |
+| [Konva](https://github.com/konvajs/konva) | 二维 Canvas 场景图库，支持对象交互、变换、动画和导出。 | 15,087 | 220 | 2026-11-30 | 88.1 | MIT |
+| [Two.js](https://github.com/jonobr1/two.js) | 通过 WebGL、Canvas 或 SVG 创建二维图形和动画场景。 | 8,836 | 44 | 2026-11-17 | 74.0 | MIT |
+| [Anime.js](https://github.com/juliangarnier/anime) | 对 CSS、SVG、DOM 和 JavaScript 属性制作时间线动画。 | 75,444 | 5 | 2026-12-01 | 73.7 | MIT |
 | [Shifty](https://github.com/jeremyckahn/shifty) | TypeScript 补间动画引擎，提供缓动与播放控制。 | 1,668 | 12 | 2026-12-01 | 64.7 | MIT |
 | [Ola](https://github.com/franciscop/ola) | 用于实时数值平滑插值的轻量动画库。 | 1,953 | 3 | 2026-10-24 | 50.3 | MIT |
 | [Proton](https://github.com/drawcall/Proton) | JavaScript 粒子动画库，可制作火焰、烟花和爆炸等粒子效果。 | 2,596 | 0 | 2026-03-06 | 28.5 | MIT |
-| [Lottie Web](https://github.com/airbnb/lottie-web) | 在网页中解析和渲染导出的 Lottie 矢量动画。 | 32,778 | 0 | 2024-11-19 | 36.1 | MIT |
+| [Lottie Web](https://github.com/airbnb/lottie-web) | 在网页中解析和渲染导出的 Lottie 矢量动画。 | 32,779 | 0 | 2024-11-19 | 36.1 | MIT |
 | [TweenJS](https://github.com/CreateJS/TweenJS) | 为 JavaScript 数值和 CSS 属性提供补间及链式播放。 | 3,632 | 0 | 2021-03-27 | 28.5 | MIT |
 | [LUME](https://github.com/lume/lume) | 使用 HTML 元素构建交互式二维和三维图形场景。 | 1,632 | 0 | 2025-10-14 | 25.9 | MIT |
 | [gifenc](https://github.com/mattdesl/gifenc) | 在浏览器或 Node.js 中编码支持动画和透明度的 GIF。 | 434 | 0 | 2024-09-19 | 21.1 | MIT |
@@ -187,12 +187,12 @@ flowchart LR
 | 项目 | 定位 | Stars | 90天提交 | 最近提交 UTC | 维护分 | 许可 |
 | --- | --- | --- | --- | --- | --- | --- |
 | [VRGameDevGirl AI Video Builder](https://github.com/vrgamegirl19/comfyui-vrgamedevgirl) · ★用户参考 · 许可注意 | 在 ComfyUI 中按场景管理规划、提示、生成、节奏、审阅和最终拼接。 | 954 | 651 | 2026-11-28 | 82.7 | VRGameDevGirl Community and Commercial License |
-| [LTX-Video](https://github.com/Lightricks/LTX-Video) | 面向文本/图像到视频及音画生成的开放视频模型与推理工具。 | 11,585 | 2 | 2026-11-02 | 56.6 | Apache-2.0 |
+| [LTX-Video](https://github.com/Lightricks/LTX-Video) | 面向文本/图像到视频及音画生成的开放视频模型与推理工具。 | 11,587 | 2 | 2026-11-02 | 56.5 | Apache-2.0 |
 | [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) · 许可注意 | 腾讯开源的大型视频生成基础模型与推理框架。 | 12,867 | 3 | 2026-10-08 | 54.1 | Tencent Hunyuan Community License |
-| [Wan2.2](https://github.com/Wan-Video/Wan2.2) | 阿里 Wan 系列开放视频生成模型，覆盖文本/图像到视频等任务。 | 19,128 | 2 | 2026-09-21 | 51.6 | Apache-2.0 |
+| [Wan2.2](https://github.com/Wan-Video/Wan2.2) | 阿里 Wan 系列开放视频生成模型，覆盖文本/图像到视频等任务。 | 19,130 | 2 | 2026-09-21 | 51.6 | Apache-2.0 |
 | [Mochi](https://github.com/genmoai/mochi) | Genmo 的开源视频生成模型与推理代码。 | 3,772 | 2 | 2026-10-22 | 50.6 | Apache-2.0 |
 | [Open-Sora](https://github.com/hpcaitech/Open-Sora) | 开源高效视频生成训练与推理框架。 | 29,979 | 0 | 2026-04-09 | 37.6 | Apache-2.0 |
-| [Bernini](https://github.com/bytedance/Bernini) | 结合语义规划器和 DiT 渲染器的视频生成与编辑研究框架。 | 1,376 | 0 | 2026-08-13 | 32.4 | Apache-2.0 |
+| [Bernini](https://github.com/bytedance/Bernini) | 结合语义规划器和 DiT 渲染器的视频生成与编辑研究框架。 | 1,376 | 0 | 2026-08-13 | 32.3 | Apache-2.0 |
 | [HunyuanVideo-I2V](https://github.com/Tencent-Hunyuan/HunyuanVideo-I2V) · 许可注意 | 基于 HunyuanVideo 的可定制图生视频框架。 | 1,858 | 0 | 2026-04-07 | 27.9 | Tencent Hunyuan Community License |
 | [CogVideo / CogVideoX](https://github.com/zai-org/CogVideo) | 开源文本/图像到视频模型与推理代码。 | 13,246 | 0 | 2025-11-04 | 33.3 | Apache-2.0 |
 
@@ -200,22 +200,22 @@ flowchart LR
 
 | 项目 | 定位 | Stars | 90天提交 | 最近提交 UTC | 维护分 | 许可 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [LiveTalking](https://github.com/lipku/LiveTalking) | 结合多种数字人后端的实时交互式流媒体系统。 | 11,686 | 15 | 2026-12-02 | 73.0 | Apache-2.0 |
-| [MuseTalk](https://github.com/TMElyralab/MuseTalk) | 面向实时高质量唇同步的音频驱动虚拟人模型。 | 7,117 | 2 | 2026-11-30 | 61.3 | MIT |
-| [LivePortrait](https://github.com/KlingAIResearch/LivePortrait) | 高效肖像动画、拼接和重定向控制框架。 | 19,659 | 0 | 2026-06-01 | 37.6 | MIT |
+| [LiveTalking](https://github.com/lipku/LiveTalking) | 结合多种数字人后端的实时交互式流媒体系统。 | 11,706 | 15 | 2026-12-02 | 73.0 | Apache-2.0 |
+| [MuseTalk](https://github.com/TMElyralab/MuseTalk) | 面向实时高质量唇同步的音频驱动虚拟人模型。 | 7,118 | 2 | 2026-11-30 | 61.2 | MIT |
+| [LivePortrait](https://github.com/KlingAIResearch/LivePortrait) | 高效肖像动画、拼接和重定向控制框架。 | 19,661 | 0 | 2026-06-01 | 37.6 | MIT |
 | [SadTalker](https://github.com/OpenTalker/SadTalker) | 从单张人像和音频生成说话头像视频。 | 14,235 | 0 | 2023-10-10 | 33.2 | Apache-2.0 |
-| [Wav2Lip](https://github.com/Rudrabha/Wav2Lip) · 许可注意 | 经典音视频唇同步研究实现。 | 13,301 | 0 | 2025-06-22 | 33.1 | 个人/研究/非商业许可 |
+| [Wav2Lip](https://github.com/Rudrabha/Wav2Lip) · 许可注意 | 经典音视频唇同步研究实现。 | 13,302 | 0 | 2025-06-22 | 33.1 | 个人/研究/非商业许可 |
 
 ### 下载、采集、转码与素材 CLI
 
 | 项目 | 定位 | Stars | 90天提交 | 最近提交 UTC | 维护分 | 许可 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [FFmpeg](https://github.com/FFmpeg/FFmpeg) · 许可注意 | 视频转码、滤镜、封装、合成和流处理的底层工具链。 | 68,747 | 3,064 | 2026-12-02 | 98.7 | LGPL-2.1+；启用 GPL 组件后为 GPL-2.0+ |
-| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | 支持大量站点的功能丰富命令行音视频下载器。 | 212,451 | 104 | 2026-12-02 | 91.2 | Unlicense |
-| [Streamlink](https://github.com/streamlink/streamlink) | 把在线直播流解析并管道传给本地播放器的 CLI。 | 12,021 | 143 | 2026-12-02 | 85.6 | BSD-2-Clause |
-| [Downvid](https://github.com/Downvid/downvid) · ★用户参考 | 基于 yt-dlp 与 FFmpeg 的跨平台视频下载 GUI/WebUI。 | 1,722 | 349 | 2026-11-28 | 82.6 | MIT |
-| [VidBee](https://github.com/nexmoe/VidBee) | 下载媒体，并在本地执行转录、说话人标注、摘要、翻译和媒体对话。 | 11,248 | 49 | 2026-11-21 | 76.4 | MIT |
-| [cobalt](https://github.com/imputnet/cobalt) · 许可注意 | 无广告和追踪的媒体下载 Web 应用与可自托管 API，覆盖 YouTube、TikTok、Instagram 等站点。 | 47,719 | 0 | 2026-04-06 | 39.2 | AGPL-3.0（api 与其余部分）+ CC-BY-NC-SA-4.0（web） |
+| [FFmpeg](https://github.com/FFmpeg/FFmpeg) · 许可注意 | 视频转码、滤镜、封装、合成和流处理的底层工具链。 | 68,754 | 3,064 | 2026-12-02 | 98.6 | LGPL-2.1+；启用 GPL 组件后为 GPL-2.0+ |
+| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | 支持大量站点的功能丰富命令行音视频下载器。 | 212,484 | 104 | 2026-12-02 | 91.2 | Unlicense |
+| [Streamlink](https://github.com/streamlink/streamlink) | 把在线直播流解析并管道传给本地播放器的 CLI。 | 12,022 | 143 | 2026-12-02 | 85.5 | BSD-2-Clause |
+| [Downvid](https://github.com/Downvid/downvid) · ★用户参考 | 基于 yt-dlp 与 FFmpeg 的跨平台视频下载 GUI/WebUI。 | 1,723 | 349 | 2026-11-28 | 82.6 | MIT |
+| [VidBee](https://github.com/nexmoe/VidBee) | 下载媒体，并在本地执行转录、说话人标注、摘要、翻译和媒体对话。 | 11,249 | 49 | 2026-11-21 | 76.3 | MIT |
+| [cobalt](https://github.com/imputnet/cobalt) · 许可注意 | 无广告和追踪的媒体下载 Web 应用与可自托管 API，覆盖 YouTube、TikTok、Instagram 等站点。 | 47,722 | 0 | 2026-04-06 | 39.1 | AGPL-3.0（api 与其余部分）+ CC-BY-NC-SA-4.0（web） |
 | [Lux](https://github.com/iawia002/lux) | Go 编写的多站点视频下载 CLI。 | 31,869 | 0 | 2025-12-29 | 36.6 | MIT |
 | [you-get](https://github.com/soimort/you-get) | 从网页下载媒体内容的 Python 命令行工具。 | 56,843 | 0 | 2025-04-27 | 38.1 | MIT |
 
@@ -224,7 +224,7 @@ flowchart LR
 | 项目 | 定位 | Stars | 90天提交 | 最近提交 UTC | 维护分 | 许可 |
 | --- | --- | --- | --- | --- | --- | --- |
 | [Awesome AI Video for Creators](https://github.com/sasateguh/awesome-ai-video-for-creators) | 按创作者工作流整理开源剪辑、字幕、切片、配音和代码视频工具。 | 27 | 16 | 2026-11-30 | 51.8 | CC0-1.0 |
-| [Aurora / AgentEdit-Bench](https://github.com/yeates/Aurora) | 用工具使用型 Agent 统一视频编辑，并提供 AgentEdit-Bench。 | 470 | 4 | 2026-11-13 | 50.7 | MIT |
+| [Aurora / AgentEdit-Bench](https://github.com/yeates/Aurora) | 用工具使用型 Agent 统一视频编辑，并提供 AgentEdit-Bench。 | 470 | 4 | 2026-11-13 | 50.6 | MIT |
 | [CutCraft Bench](https://github.com/AlibabaResearch/cut-craft-bench) · 许可注意 | 评测多镜头音视频生成中的专业剪辑技法执行，并提供 Agent baseline。 | 45 | 5 | 2026-09-14 | 33.7 | 待核验 |
 | [Awesome Video Editing](https://github.com/devanasolver/awesome-video-editing) | 整理开源视频编辑工具、Agent Skills 与可用素材。 | 6 | 2 | 2026-10-17 | 27.9 | CC0-1.0 |
 | [Awesome AI Video](https://github.com/thoxakihiko/awesome-ai-video) | 整理文本/图像到视频模型、工具和资源。 | 3 | 3 | 2026-09-27 | 24.6 | CC0-1.0 |
@@ -236,7 +236,7 @@ flowchart LR
 
 | 项目 | 定位 | Stars | 90天提交 | 最近提交 UTC | 维护分 | 许可 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Palmier Pro](https://github.com/palmier-io/palmier-pro) · ★用户参考 · 归档/历史 · 许可注意 | 面向 AI 的视频编辑器，旧版本源码曾以 GPLv3 发布。 | 14,836 | 11 | 2026-12-01 | 71.9 | GPL-3.0（至 v0.7.6 源码）/ 后续二进制专有 |
+| [Palmier Pro](https://github.com/palmier-io/palmier-pro) · ★用户参考 · 归档/历史 · 许可注意 | 面向 AI 的视频编辑器，旧版本源码曾以 GPLv3 发布。 | 14,837 | 11 | 2026-12-01 | 71.9 | GPL-3.0（至 v0.7.6 源码）/ 后续二进制专有 |
 
 ## 如何选择
 

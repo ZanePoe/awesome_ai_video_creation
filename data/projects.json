@@ -674,37 +674,49 @@
     "name": "AID Studio",
     "category": "workbenches",
     "scope": "core",
-    "description": "可自托管的 AI 漫剧、短剧与影视创作工作台，覆盖剧本、角色场景、分镜、图片与视频生成、配音、无限画布和 3D 预演。",
-    "boundary": "模型调用、存储和计算资源可能另行收费；官方示例图片、音频和视频资产包随版本单独分发；部署需要 MySQL、Redis、Docker 等依赖，生成内容与剧本、人物、素材的授权须自行核验。",
+    "description": "可自托管的 AI 漫剧、短剧与影视创作工作台：剧本成片流水线、无限画布、导演台、3D 预演台，外加配置模型、计费、Agent/Skill 与计算节点的管理后台。",
+    "boundary": "模型调用、存储和计算资源可能另行收费，供应商与计费在管理后台自行绑定；生产部署要 64 位 Linux，中间件同机且未启用 RocketMQ 时最低 2 核 CPU / 4 GB 内存 / 40 GB 磁盘，统一安装器从 AtomGit API 下载，本地开发另需 JDK 17、Maven、Docker 与 MySQL、Redis；官方示例图片、音频、视频资产包随版本单独分发，可导入本地存储或 OSS/COS；案例广场需审核后才公开展示；仓库同时托管在 GitHub 与 AtomGit；生成内容与剧本、人物、素材的授权须自行核验。",
     "baseline": false,
-    "reviewed_at": "2026-11-23",
+    "reviewed_at": "2026-12-03",
     "readme_path": "README.md",
     "evidence": [
       {
         "path": "README.md",
         "line": 13,
-        "url": "https://github.com/shijue-aid/aid-studio/blob/9b78452d047b577d31d301c8998287139c93a312/README.md#L13",
+        "url": "https://github.com/shijue-aid/aid-studio/blob/af612b82666a3ca4c1cac0257e1bde6a44991217/README.md#L13",
         "note": "官方 README 的自托管影视创作工作台定位；非实机测试"
       },
       {
         "path": "README.md",
-        "line": 43,
-        "url": "https://github.com/shijue-aid/aid-studio/blob/9b78452d047b577d31d301c8998287139c93a312/README.md#L43",
-        "note": "官方 README 的剧本、角色场景、分镜视频、配音与成片流程；非实机测试"
+        "line": 47,
+        "url": "https://github.com/shijue-aid/aid-studio/blob/af612b82666a3ca4c1cac0257e1bde6a44991217/README.md#L47",
+        "note": "官方 README 的管理后台：模型、计费、业务绑定与 Agent/Skill/计算节点/任务；非实机测试"
       },
       {
         "path": "README.md",
-        "line": 46,
-        "url": "https://github.com/shijue-aid/aid-studio/blob/9b78452d047b577d31d301c8998287139c93a312/README.md#L46",
-        "note": "官方 README 的无限画布、导演台与 3D 预演台说明；非实机测试"
+        "line": 131,
+        "url": "https://github.com/shijue-aid/aid-studio/blob/af612b82666a3ca4c1cac0257e1bde6a44991217/README.md#L131",
+        "note": "官方 README 的生产部署系统与最低资源要求；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 170,
+        "url": "https://github.com/shijue-aid/aid-studio/blob/af612b82666a3ca4c1cac0257e1bde6a44991217/README.md#L170",
+        "note": "官方 README 的示例资产包单独分发与导入存储方式；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 192,
+        "url": "https://github.com/shijue-aid/aid-studio/blob/af612b82666a3ca4c1cac0257e1bde6a44991217/README.md#L192",
+        "note": "官方 README 的 MIT 许可、版权归属与 NOTICE 第三方声明；非实机测试"
       }
     ],
-    "evidence_commit": "9b78452d047b577d31d301c8998287139c93a312",
+    "evidence_commit": "af612b82666a3ca4c1cac0257e1bde6a44991217",
     "license_review": {
       "status": "verified",
       "label": "MIT",
-      "source": "https://github.com/shijue-aid/aid-studio/blob/9b78452d047b577d31d301c8998287139c93a312/LICENSE",
-      "note": "仓库根 LICENSE 为 MIT，NOTICE 保留 RuoYi-Vue 等第三方归属；官方示例资产包单独分发，模型供应商、存储和计算资源条款另计"
+      "source": "https://github.com/shijue-aid/aid-studio/blob/af612b82666a3ca4c1cac0257e1bde6a44991217/LICENSE",
+      "note": "仓库根 LICENSE 为 MIT，版权归光子讯息（杭州）科技有限公司，NOTICE 保留 RuoYi-Vue 等第三方归属；官方示例资产包单独分发，模型供应商、存储和计算资源条款另计"
     }
   },
   {
