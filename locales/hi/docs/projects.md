@@ -9,7 +9,7 @@
 
 - श्रेणी: वीडियो संपादक और प्रोडक्शन वर्कबेंच; मुख्य उम्मीदवार।
 - लागू सीमा: ऑफ़लाइन मॉडल पहली बार डाउनलोड करने पड़ते हैं; प्रोडक्ट के अंदर का AI और पूरी जनरेटिव वर्कफ़्लो एक ही दायरा नहीं हैं।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 430 कमिट, 90 दिन में 1499 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 411 कमिट, 90 दिन में 1512 कमिट।
 - लाइसेंस: [AGPL-3.0](https://api.github.com/repos/jub0t/Concat/license); खुला लाइसेंस सत्यापित। GitHub licenseInfo ने पहचाना; मॉडल वेट, सामग्री, फ़ॉन्ट, थर्ड-पार्टी निर्भरताएँ और होस्टेड सेवाओं के लाइसेंस अलग से जाँचें
 - फ़ंक्शन सत्यापन: 2026-11-12; [स्रोत1](https://github.com/jub0t/Concat/blob/504a814ebe61d4f47bba4cd7949dc2580ecc405c/README.md#L6)।
 
@@ -19,7 +19,7 @@
 
 - श्रेणी: वीडियो संपादक और प्रोडक्शन वर्कबेंच; मुख्य उम्मीदवार।
 - लागू सीमा: लेखक इस project को 'युवा, तेज़ी से बदलता और उपयोग के लिए तैयार' बताता है, इसलिए इस्तेमाल किए जा रहे version के features और stability स्वयं जाँचें; इसे ArtCraft brand और getartcraft.com के तहत पेश किया जाता है, जबकि GitHub repository का नाम effectcraft है; MIT या Apache-2.0 में से किसी एक के तहत dual-licensed है और NOTICE शामिल है; थर्ड-पार्टी components के अपने licenses हैं।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 1751 कमिट, 90 दिन में 6399 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 1750 कमिट, 90 दिन में 6489 कमिट।
 - लाइसेंस: [MIT OR Apache-2.0](https://github.com/storytold/effectcraft/blob/9dcb887121559bee7039f2fb4d050d7e6c103e47/LICENSE-APACHE); खुला लाइसेंस सत्यापित। Repository में LICENSE-MIT और LICENSE-APACHE दोनों हैं, जिनमें से कोई एक चुना जा सकता है, साथ ही थर्ड-पार्टी attribution के लिए NOTICE है; GitHub की SPDX पहचान केवल Apache-2.0 दिखाती है।
 - फ़ंक्शन सत्यापन: 2026-12-03; [स्रोत1](https://github.com/storytold/effectcraft/blob/9dcb887121559bee7039f2fb4d050d7e6c103e47/README.md#L18) · [स्रोत2](https://github.com/storytold/effectcraft/blob/9dcb887121559bee7039f2fb4d050d7e6c103e47/README.md#L23) · [स्रोत3](https://github.com/storytold/effectcraft/blob/9dcb887121559bee7039f2fb4d050d7e6c103e47/README.md#L24)।
 
@@ -29,7 +29,7 @@ AI शॉर्ट ड्रामा प्रोडक्शन वर्क�
 
 - श्रेणी: वीडियो संपादक और प्रोडक्शन वर्कबेंच; मुख्य उम्मीदवार।
 - लागू सीमा: एसेट रीयूज़ सुसंगतता में मदद करता है पर जनरेशन क्वालिटी की गारंटी नहीं; मॉडल सेवा, लागत और डिप्लॉयमेंट की शर्तें कॉन्फ़िगरेशन से जाँचें।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 1272 कमिट, 90 दिन में 2388 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 1110 कमिट, 90 दिन में 2388 कमिट।
 - लाइसेंस: [Apache-2.0](https://github.com/Forget-C/Jellyfish/blob/a9678194ddf2d9be3ccbe78d4287d87d5089e123/LICENSE); खुला लाइसेंस सत्यापित। रूट डायरेक्टरी की LICENSE Apache-2.0 है; मॉडल, सामग्री और थर्ड-पार्टी सेवा की शर्तें अलग से देखें।
 - फ़ंक्शन सत्यापन: 2026-11-20; [स्रोत1](https://github.com/Forget-C/Jellyfish/blob/a9678194ddf2d9be3ccbe78d4287d87d5089e123/README.md#L30)।
 
@@ -39,7 +39,7 @@ Rust/Tauri/React से बना हार्डवेयर-एक्सेल
 
 - श्रेणी: वीडियो संपादक और प्रोडक्शन वर्कबेंच; मुख्य उम्मीदवार।
 - लागू सीमा: मुख्यतः सामान्य संपादक; AI फ़ंक्शन का दायरा और मोबाइल संस्करण की परिपक्वता version के हिसाब से जाँचनी होगी।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 300 कमिट, 90 दिन में 1132 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 294 कमिट, 90 दिन में 1119 कमिट।
 - लाइसेंस: [MIT](https://api.github.com/repos/AIEraDev/Clypra/license); खुला लाइसेंस सत्यापित। GitHub licenseInfo ने पहचाना; मॉडल वेट, सामग्री, फ़ॉन्ट, थर्ड-पार्टी निर्भरताएँ और होस्टेड सेवाओं के लाइसेंस अलग से जाँचें
 - फ़ंक्शन सत्यापन: 2026-11-12; [स्रोत1](https://github.com/AIEraDev/Clypra/blob/aa6b9c619cf98f7a1dfab6446345ec5f5660b93c/README.md#L9)।
 
@@ -49,7 +49,7 @@ macOS के लिए native Swift वीडियो एडिटर: बि�
 
 - श्रेणी: वीडियो संपादक और प्रोडक्शन वर्कबेंच; मुख्य उम्मीदवार।
 - लागू सीमा: macOS 14+ और Apple silicon चाहिए; Magic का Local विकल्प अतिरिक्त रूप से macOS 26 का Apple Intelligence मांगता है, और Claude व ChatGPT विकल्पों में वे ऐप आपके plan से signed-in होने चाहिए। 7.5 MB आकार और «बिना proxy, बिना buffer» 4K README के स्वयं के दावे हैं, यहां इंस्टॉल या मापे नहीं गए; पोस्ट की 23 MB संख्या README से भी नहीं और v1.0.11 के DMG (12,238,527 bytes) से भी मेल नहीं खाती। Claude और ChatGPT MCP से खुले प्रोजेक्ट को ही संपादित करते हैं और Magic के बदलाव undo हो सकते हैं, पर हर mode का upload दायरा अपनी फुटेज व गोपनीयता आवश्यकताओं के अनुसार जांचें।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 594 कमिट, 90 दिन में 594 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 605 कमिट, 90 दिन में 605 कमिट।
 - लाइसेंस: [MIT (app) + अंदरूनी FFmpeg LGPL-2.1+, Sparkle MIT](https://github.com/robbietilton/Editroom/blob/6390ae7f3847d924126b2d4f7a964b9fee4e71a2/LICENSE); मिलित/शर्तयुक्त लाइसेंस। जड़ LICENSE MIT है; ऐप में FFmpeg 9.1 LGPL-2.1+ के तहत आता है (कोई GPL या गैर-मुक्त भाग नहीं, scripts/build-ffmpeg.sh से ffmpeg.org स्रोत से निर्मित, और केवल macOS-असमर्थित फ़ॉर्मैट rewrap करने स्वतंत्र प्रोग्राम बन चलता है), अपडेट घटक Sparkle MIT है; पुनर्वितरण में FFmpeg स्रोत व configure विकल्प देना होगा, जो Vendor/ffmpeg/README.md में दस्तावेज़ है।
 - फ़ंक्शन सत्यापन: 2026-11-27; [स्रोत1](https://github.com/robbietilton/Editroom/blob/6390ae7f3847d924126b2d4f7a964b9fee4e71a2/README.md#L5) · [स्रोत2](https://github.com/robbietilton/Editroom/blob/6390ae7f3847d924126b2d4f7a964b9fee4e71a2/README.md#L7) · [स्रोत3](https://github.com/robbietilton/Editroom/blob/6390ae7f3847d924126b2d4f7a964b9fee4e71a2/README.md#L50) · [स्रोत4](https://github.com/robbietilton/Editroom/blob/6390ae7f3847d924126b2d4f7a964b9fee4e71a2/README.md#L59) · [स्रोत5](https://github.com/robbietilton/Editroom/blob/6390ae7f3847d924126b2d4f7a964b9fee4e71a2/README.md#L87)।
 
@@ -59,9 +59,19 @@ macOS के लिए native Swift वीडियो एडिटर: बि�
 
 - श्रेणी: वीडियो संपादक और प्रोडक्शन वर्कबेंच; मुख्य उम्मीदवार।
 - लागू सीमा: आउटपुट मुख्यतः previs और शॉट संदर्भ है; अंतिम जनरेशन की क्वालिटी बाहरी वीडियो मॉडल पर निर्भर करती है।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 227 कमिट, 90 दिन में 2065 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 225 कमिट, 90 दिन में 2062 कमिट।
 - लाइसेंस: [AGPL-3.0](https://api.github.com/repos/HaD0Yun/CozyClay/license); खुला लाइसेंस सत्यापित। GitHub licenseInfo ने पहचाना; मॉडल वेट, सामग्री, फ़ॉन्ट, थर्ड-पार्टी निर्भरताएँ और होस्टेड सेवाओं के लाइसेंस अलग से जाँचें
 - फ़ंक्शन सत्यापन: 2026-11-12; [स्रोत1](https://github.com/HaD0Yun/CozyClay/blob/297dd2a8a077613b329962d68e2a9bb4355be091/README.md#L6)।
+
+## [OpenDirector](https://github.com/ThinkFlowLab/OpenDirector)
+
+बातचीत, कैनवास, सामग्री संगठन से लेकर टाइमलाइन एक्सपोर्ट तक का Agent वीडियो क्रिएशन वर्कफ़्लो।
+
+- श्रेणी: वीडियो संपादक और प्रोडक्शन वर्कबेंच; मुख्य उम्मीदवार।
+- लागू सीमा: प्रारंभिक संस्करण; पूरी प्रोडक्शन स्थिरता और मॉडल की लागत असली परीक्षण से जाँचनी होगी।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 242 कमिट, 90 दिन में 498 कमिट।
+- लाइसेंस: [Apache-2.0](https://api.github.com/repos/ThinkFlowLab/OpenDirector/license); खुला लाइसेंस सत्यापित। GitHub licenseInfo ने पहचाना; मॉडल वेट, सामग्री, फ़ॉन्ट, थर्ड-पार्टी निर्भरताएँ और होस्टेड सेवाओं के लाइसेंस अलग से जाँचें
+- फ़ंक्शन सत्यापन: 2026-11-12; [स्रोत1](https://github.com/ThinkFlowLab/OpenDirector/blob/39288dfdf4f816798e5479c53363258fceeb6e11/README.md#L18)।
 
 ## [OpenChatCut](https://github.com/0xsline/OpenChatCut)
 
@@ -69,7 +79,7 @@ macOS के लिए native Swift वीडियो एडिटर: बि�
 
 - श्रेणी: वीडियो संपादक और प्रोडक्शन वर्कबेंच; मुख्य उम्मीदवार।
 - लागू सीमा: अंदर built-in Agent, डेस्कटॉप संस्करण और बाहरी coding agent की क्षमता-सीमाएँ अलग-अलग जाँचनी होंगी।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 57 कमिट, 90 दिन में 278 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 57 कमिट, 90 दिन में 275 कमिट।
 - लाइसेंस: [AGPL-3.0](https://api.github.com/repos/0xsline/OpenChatCut/license); खुला लाइसेंस सत्यापित। GitHub licenseInfo ने पहचाना; मॉडल वेट, सामग्री, फ़ॉन्ट, थर्ड-पार्टी निर्भरताएँ और होस्टेड सेवाओं के लाइसेंस अलग से जाँचें
 - फ़ंक्शन सत्यापन: 2026-11-12; [स्रोत1](https://github.com/0xsline/OpenChatCut/blob/9242a95aea248ff3a8dab495514384e858320d47/README.md#L12)।
 
@@ -79,19 +89,9 @@ macOS के लिए native Swift वीडियो एडिटर: बि�
 
 - श्रेणी: वीडियो संपादक और प्रोडक्शन वर्कबेंच; मुख्य उम्मीदवार।
 - लागू सीमा: लाइसेंस CC BY-NC-SA-4.0 है, व्यावसायिक उपयोग (पेड सेवा, वाणिज्यिक डिप्लॉयमेंट और रीसेल सहित) साफ़ मना है; टेक्स्ट, इमेज और वीडियो तीनों क्षमताओं के लिए मॉडल सेवा API Key खुद कॉन्फ़िगर करने होंगे, README लेखक की FireMux key इस्तेमाल करने का सुझाव देता है; Seedance में लोकल संदर्भ एसेट के लिए PUBLIC_BASE_URL पर पब्लिक पता चाहिए, डेस्कटॉप संस्करण में पब्लिक एंट्री न हो तो सीधे एरर आता है; स्टोरेज SQLite और data डायरेक्टरी में है, माइग्रेशन में मीडिया फ़ाइलें हाथ से कॉपी करनी पड़ती हैं।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 26 कमिट, 90 दिन में 77 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 26 कमिट, 90 दिन में 66 कमिट।
 - लाइसेंस: [CC BY-NC-SA-4.0 (व्यावसायिक उपयोग निषिद्ध)](https://github.com/chatfire-AI/huobao-drama/blob/24d4c17612e71cf10c8eeb1a8b6439afa73e2c07/LICENSE); सोर्स उपलब्ध परंतु OSI ओपन-सोर्स नहीं। LICENSE में CC BY-NC-SA 4.0 का पूरा पाठ है, README के लाइसेंस हिस्से में व्यावसायिक उपयोग साफ़ मना है, व्यावसायिक उपयोग के लिए लेखक की लिखित अनुमति चाहिए; इसी कारण GitHub licenseInfo इसे NOASSERTION बताता है; बुलाई जाने वाली मॉडल सेवा, सामग्री और वॉइसओवर के अधिकार अलग से देखें
 - फ़ंक्शन सत्यापन: 2026-11-25; [स्रोत1](https://github.com/chatfire-AI/huobao-drama/blob/24d4c17612e71cf10c8eeb1a8b6439afa73e2c07/README.md#L33) · [स्रोत2](https://github.com/chatfire-AI/huobao-drama/blob/24d4c17612e71cf10c8eeb1a8b6439afa73e2c07/README.md#L55) · [स्रोत3](https://github.com/chatfire-AI/huobao-drama/blob/24d4c17612e71cf10c8eeb1a8b6439afa73e2c07/README.md#L131)।
-
-## [OpenDirector](https://github.com/ThinkFlowLab/OpenDirector)
-
-बातचीत, कैनवास, सामग्री संगठन से लेकर टाइमलाइन एक्सपोर्ट तक का Agent वीडियो क्रिएशन वर्कफ़्लो।
-
-- श्रेणी: वीडियो संपादक और प्रोडक्शन वर्कबेंच; मुख्य उम्मीदवार।
-- लागू सीमा: प्रारंभिक संस्करण; पूरी प्रोडक्शन स्थिरता और मॉडल की लागत असली परीक्षण से जाँचनी होगी।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 249 कमिट, 90 दिन में 491 कमिट।
-- लाइसेंस: [Apache-2.0](https://api.github.com/repos/ThinkFlowLab/OpenDirector/license); खुला लाइसेंस सत्यापित। GitHub licenseInfo ने पहचाना; मॉडल वेट, सामग्री, फ़ॉन्ट, थर्ड-पार्टी निर्भरताएँ और होस्टेड सेवाओं के लाइसेंस अलग से जाँचें
-- फ़ंक्शन सत्यापन: 2026-11-12; [स्रोत1](https://github.com/ThinkFlowLab/OpenDirector/blob/39288dfdf4f816798e5479c53363258fceeb6e11/README.md#L18)।
 
 ## [AID Studio](https://github.com/shijue-aid/aid-studio)
 
@@ -113,13 +113,23 @@ macOS के लिए native Swift वीडियो एडिटर: बि�
 - लाइसेंस: [MIT](https://api.github.com/repos/Augani/openreel-video/license); खुला लाइसेंस सत्यापित। GitHub licenseInfo ने पहचाना; मॉडल वेट, सामग्री, फ़ॉन्ट, थर्ड-पार्टी निर्भरताएँ और होस्टेड सेवाओं के लाइसेंस अलग से जाँचें
 - फ़ंक्शन सत्यापन: 2026-11-12; [स्रोत1](https://github.com/Augani/openreel-video/blob/367d7e90b61b5181f9861b852bb8b9d7a7d2954a/README.md#L7)।
 
+## [ComfyReel](https://github.com/jtydhr88/ComfyReel)
+
+अपने ComfyUI के अंदर चलने वाला open-source infinite-canvas फ़िल्म-वीडियो वर्कबेंच: स्क्रिप्ट, किरदार, शॉट, क्लिप, संगीत और आवाज़ें नोड हैं, साथ में 3D Director, multi-track Smart Edit टाइमलाइन और हर feature चलाने वाला Agent/MCP।
+
+- श्रेणी: वीडियो संपादक और प्रोडक्शन वर्कबेंच; मुख्य उम्मीदवार।
+- लागू सीमा: custom_nodes के रूप में इंस्टॉल होता है और अपने ComfyUI के साथ हर feature के मॉडल weights चाहिए (Qwen Image 2.1, Z-Image Turbo, MiniMax H3, और ऑडियो हेतु Kokoro, CosyVoice 3, IndexTTS 2, VoxCPM2 या Hybrid Demucs); फ़ॉन्ट लाइब्रेरी व मॉडल पहली बार में डाउनलोड होते हैं, यानी डेटा मशीन से बाहर जाता है; दस्तावेज़ित सीमाएँ: MiniMax H3 प्रति क्लिप 5–15 सेकंड, video edit/subject replace/restyle केवल ≤15 सेकंड क्लिप, box/brush एडिट में स्थिर कैमरा चाहिए, subtitle हटाना केवल burned-in (जले हुए) चीनी-अंग्रेज़ी सबटाइटल तक, और वाणी-विराम लिखाई से छोटे बनते हैं; Smart Edit MP4, Premiere या CapCut में export करता है; नेटवर्क की अन्य ComfyUI मशीनें --listen से चलनी होंगी और नतीजे इसी canvas पर लौटते हैं; ComfyReel Agent व MCP सीधे canvas बदलते हैं और generation चलाते हैं, voice cloning या असली व्यक्ति के reference के लिए अनुमति स्वयं लेनी होगी; यहां इंस्टॉल करके नहीं चलाया गया, feature और सीमाएँ pinned README व docs-site पृष्ठों से हैं।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 235 कमिट, 90 दिन में 235 कमिट।
+- लाइसेंस: [MIT](https://github.com/jtydhr88/ComfyReel/blob/4c854433cef3ec15f4b2f8ddc74a24756b6030a7/LICENSE); खुला लाइसेंस सत्यापित। जड़ LICENSE MIT है; nodes/vendor/mossformer2/ ClearerVoice-Studio (Apache-2.0) से पोर्ट है और nodes/vendor/torchaudio_ports/ का Hybrid Demucs पृथक्करण व phase vocoder torchaudio (MIT तथा BSD-2-Clause) से आता है, लाइसेंस व नोटिस उन फ़ोल्डरों में रखे हैं; Qwen, MiniMax, Kokoro, CosyVoice, IndexTTS, VoxCPM weights और स्रोत सामग्री अपने-अपने लाइसेंस पर हैं, अतः generated परिणाम प्रकाशित करने से पहले उन्हें जाँचें।
+- फ़ंक्शन सत्यापन: 2026-11-30; [स्रोत1](https://github.com/jtydhr88/ComfyReel/blob/4c854433cef3ec15f4b2f8ddc74a24756b6030a7/README.md#L7) · [स्रोत2](https://github.com/jtydhr88/ComfyReel/blob/4c854433cef3ec15f4b2f8ddc74a24756b6030a7/README.md#L21) · [स्रोत3](https://github.com/jtydhr88/ComfyReel/blob/4c854433cef3ec15f4b2f8ddc74a24756b6030a7/README.md#L24) · [स्रोत4](https://github.com/jtydhr88/ComfyReel/blob/4c854433cef3ec15f4b2f8ddc74a24756b6030a7/README.md#L52) · [स्रोत5](https://github.com/jtydhr88/ComfyReel/blob/4c854433cef3ec15f4b2f8ddc74a24756b6030a7/docs-site/guides/comfyui-instances.mdx#L5)।
+
 ## [CutVoke](https://github.com/frankShan001/CutVoke)
 
 लोकल-प्राथमिक क्रॉस-प्लेटफ़ॉर्म ओपन-सोर्स वीडियो एडिटर, भीतर MCP server, जिससे Claude Code, Codex, Cursor जैसे Agent और इंसान एक ही नॉन-डेस्ट्रक्टिव मल्टी-ट्रैक टाइमलाइन पर काट सकते हैं।
 
 - श्रेणी: वीडियो संपादक और प्रोडक्शन वर्कबेंच; मुख्य उम्मीदवार।
 - लागू सीमा: डेस्कटॉप पैकेज में FFmpeg (GPLv3) जैसे थर्ड-पार्टी घटक आते हैं; सबटाइटल के लिए वैकल्पिक लोकल faster-whisper लगता है और उसका मॉडल पहली बार डाउनलोड करना पड़ता है; जुड़ने वाले Agent ज़्यादातर क्लाउड सर्विस हैं, अकाउंट, खर्च और डेटा पॉलिसी अलग से देखें; v0.3.6 freeze-प्रीव्यू है और main से सिंक नहीं, आधिकारिक तौर पर एक्सपोर्ट विंडो रीयूज़, प्रीव्यू का टाइमआउट, 9:16 में लंबे सबटाइटल कट जाना जैसे ज्ञात बग सूचीबद्ध हैं; macOS पैकेज सिर्फ़ ad-hoc साइन्ड है, notarize नहीं; प्रोजेक्ट 2026-09 में बना, परिपक्वता कम है।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 431 कमिट, 90 दिन में 608 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 429 कमिट, 90 दिन में 613 कमिट।
 - लाइसेंस: [MIT](https://github.com/frankShan001/CutVoke/blob/a4920ad493c6317774141a9bccbd55eafe439b7c/LICENSE); खुला लाइसेंस सत्यापित। रूट की LICENSE MIT है; डेस्कटॉप पैकेज में FFmpeg (GPLv3) जैसे अपने-अपने लाइसेंस वाले थर्ड-पार्टी घटक आते हैं, कम्युनिटी इफ़ेक्ट प्रीसेट, faster-whisper मॉडल और जुड़ने वाली AI सेवा की शर्तें अलग से देखें
 - फ़ंक्शन सत्यापन: 2026-11-25; [स्रोत1](https://github.com/frankShan001/CutVoke/blob/a4920ad493c6317774141a9bccbd55eafe439b7c/README.md#L28) · [स्रोत2](https://github.com/frankShan001/CutVoke/blob/a4920ad493c6317774141a9bccbd55eafe439b7c/README.md#L121) · [स्रोत3](https://github.com/frankShan001/CutVoke/blob/a4920ad493c6317774141a9bccbd55eafe439b7c/README.md#L159)।
 
@@ -133,23 +143,13 @@ macOS के लिए native Swift वीडियो एडिटर: बि�
 - लाइसेंस: [MIT](https://api.github.com/repos/MakeMyClip/editor/license); खुला लाइसेंस सत्यापित। GitHub licenseInfo ने पहचाना; मॉडल वेट, सामग्री, फ़ॉन्ट, थर्ड-पार्टी निर्भरताएँ और होस्टेड सेवाओं के लाइसेंस अलग से जाँचें
 - फ़ंक्शन सत्यापन: 2026-11-12; [स्रोत1](https://github.com/MakeMyClip/editor/blob/f6f05206c1d2234d74134da27d322caebb260e6d/README.md#L7)।
 
-## [ComfyReel](https://github.com/jtydhr88/ComfyReel)
-
-अपने ComfyUI के अंदर चलने वाला open-source infinite-canvas फ़िल्म-वीडियो वर्कबेंच: स्क्रिप्ट, किरदार, शॉट, क्लिप, संगीत और आवाज़ें नोड हैं, साथ में 3D Director, multi-track Smart Edit टाइमलाइन और हर feature चलाने वाला Agent/MCP।
-
-- श्रेणी: वीडियो संपादक और प्रोडक्शन वर्कबेंच; मुख्य उम्मीदवार।
-- लागू सीमा: custom_nodes के रूप में इंस्टॉल होता है और अपने ComfyUI के साथ हर feature के मॉडल weights चाहिए (Qwen Image 2.1, Z-Image Turbo, MiniMax H3, और ऑडियो हेतु Kokoro, CosyVoice 3, IndexTTS 2, VoxCPM2 या Hybrid Demucs); फ़ॉन्ट लाइब्रेरी व मॉडल पहली बार में डाउनलोड होते हैं, यानी डेटा मशीन से बाहर जाता है; दस्तावेज़ित सीमाएँ: MiniMax H3 प्रति क्लिप 5–15 सेकंड, video edit/subject replace/restyle केवल ≤15 सेकंड क्लिप, box/brush एडिट में स्थिर कैमरा चाहिए, subtitle हटाना केवल burned-in (जले हुए) चीनी-अंग्रेज़ी सबटाइटल तक, और वाणी-विराम लिखाई से छोटे बनते हैं; Smart Edit MP4, Premiere या CapCut में export करता है; नेटवर्क की अन्य ComfyUI मशीनें --listen से चलनी होंगी और नतीजे इसी canvas पर लौटते हैं; ComfyReel Agent व MCP सीधे canvas बदलते हैं और generation चलाते हैं, voice cloning या असली व्यक्ति के reference के लिए अनुमति स्वयं लेनी होगी; यहां इंस्टॉल करके नहीं चलाया गया, feature और सीमाएँ pinned README व docs-site पृष्ठों से हैं।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 210 कमिट, 90 दिन में 210 कमिट।
-- लाइसेंस: [MIT](https://github.com/jtydhr88/ComfyReel/blob/4c854433cef3ec15f4b2f8ddc74a24756b6030a7/LICENSE); खुला लाइसेंस सत्यापित। जड़ LICENSE MIT है; nodes/vendor/mossformer2/ ClearerVoice-Studio (Apache-2.0) से पोर्ट है और nodes/vendor/torchaudio_ports/ का Hybrid Demucs पृथक्करण व phase vocoder torchaudio (MIT तथा BSD-2-Clause) से आता है, लाइसेंस व नोटिस उन फ़ोल्डरों में रखे हैं; Qwen, MiniMax, Kokoro, CosyVoice, IndexTTS, VoxCPM weights और स्रोत सामग्री अपने-अपने लाइसेंस पर हैं, अतः generated परिणाम प्रकाशित करने से पहले उन्हें जाँचें।
-- फ़ंक्शन सत्यापन: 2026-11-30; [स्रोत1](https://github.com/jtydhr88/ComfyReel/blob/4c854433cef3ec15f4b2f8ddc74a24756b6030a7/README.md#L7) · [स्रोत2](https://github.com/jtydhr88/ComfyReel/blob/4c854433cef3ec15f4b2f8ddc74a24756b6030a7/README.md#L21) · [स्रोत3](https://github.com/jtydhr88/ComfyReel/blob/4c854433cef3ec15f4b2f8ddc74a24756b6030a7/README.md#L24) · [स्रोत4](https://github.com/jtydhr88/ComfyReel/blob/4c854433cef3ec15f4b2f8ddc74a24756b6030a7/README.md#L52) · [स्रोत5](https://github.com/jtydhr88/ComfyReel/blob/4c854433cef3ec15f4b2f8ddc74a24756b6030a7/docs-site/guides/comfyui-instances.mdx#L5)।
-
 ## [AI Video Production Editor](https://github.com/LudwigKienle/ai-video-production-editor)
 
 स्क्रिप्ट, डायरेक्शन, स्टोरीबोर्ड, जनरेटेड शॉट से लेकर कट, कलर ग्रेडिंग और एक्सपोर्ट तक का लोकल वर्कबेंच।
 
 - श्रेणी: वीडियो संपादक और प्रोडक्शन वर्कबेंच; मुख्य उम्मीदवार।
 - लागू सीमा: BYOK होने पर भी अनुरोध कॉन्फ़िगर की गई मॉडल सेवा को ही जाते हैं; कुछ होस्टेड/बिलिंग क्षमताओं के लिए बाहरी प्रोजेक्ट खुद लगाने पड़ते हैं।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 70 कमिट, 90 दिन में 197 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 69 कमिट, 90 दिन में 197 कमिट।
 - लाइसेंस: [GPL-3.0](https://api.github.com/repos/LudwigKienle/ai-video-production-editor/license); खुला लाइसेंस सत्यापित। GitHub licenseInfo ने पहचाना; मॉडल वेट, सामग्री, फ़ॉन्ट, थर्ड-पार्टी निर्भरताएँ और होस्टेड सेवाओं के लाइसेंस अलग से जाँचें
 - फ़ंक्शन सत्यापन: 2026-11-12; [स्रोत1](https://github.com/LudwigKienle/ai-video-production-editor/blob/a368af45b6cfd35e22bd3b5e101db198e1ac89a9/README.md#L4)।
 
@@ -159,7 +159,7 @@ macOS के लिए native Swift वीडियो एडिटर: बि�
 
 - श्रेणी: वीडियो संपादक और प्रोडक्शन वर्कबेंच; मुख्य उम्मीदवार।
 - लागू सीमा: डिफ़ॉल्ट-ब्रांच डेवलपमेंट ब्रांच है; मोबाइल और जनरेशन क्षमता मौजूदा इम्प्लीमेंटेशन से जाँचें।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 65 कमिट, 90 दिन में 129 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 65 कमिट, 90 दिन में 127 कमिट।
 - लाइसेंस: [MIT](https://api.github.com/repos/Theorvane/OpenScene/license); खुला लाइसेंस सत्यापित। GitHub licenseInfo ने पहचाना; मॉडल वेट, सामग्री, फ़ॉन्ट, थर्ड-पार्टी निर्भरताएँ और होस्टेड सेवाओं के लाइसेंस अलग से जाँचें
 - फ़ंक्शन सत्यापन: 2026-11-12; [स्रोत1](https://github.com/Theorvane/OpenScene/blob/4bd3d3c4c15fb27dd0b521065643b3a2d516be08/README.md#L8)।
 
@@ -229,7 +229,7 @@ coding agent के लिए मल्टी-पाइपलाइन वीड
 
 - श्रेणी: Agent वीडियो प्रोडक्शन और ऑटोमेशन; मुख्य उम्मीदवार।
 - लागू सीमा: कुछ जनरेशन और वॉइस प्रोवाइडर पेड सेवा हैं; बड़ी संख्या में Skill फ़ाइल होने का मतलब पूरे प्रवाह का एकसाथ परीक्षण नहीं।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 3 कमिट, 90 दिन में 256 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 4 कमिट, 90 दिन में 257 कमिट।
 - लाइसेंस: [AGPL-3.0](https://api.github.com/repos/OpenMontageInc/OpenMontage/license); खुला लाइसेंस सत्यापित। GitHub licenseInfo ने पहचाना; मॉडल वेट, सामग्री, फ़ॉन्ट, थर्ड-पार्टी निर्भरताएँ और होस्टेड सेवाओं के लाइसेंस अलग से जाँचें
 - फ़ंक्शन सत्यापन: 2026-11-12; [स्रोत1](https://github.com/OpenMontageInc/OpenMontage/blob/fecb9a1e3cc23ef84de30b272059457a427f16f8/README.md#L14)।
 
@@ -239,7 +239,7 @@ coding agent के लिए मल्टी-पाइपलाइन वीड
 
 - श्रेणी: Agent वीडियो प्रोडक्शन और ऑटोमेशन; मुख्य उम्मीदवार।
 - लागू सीमा: रेफ़रेंस वीडियो, व्यक्ति, संगीत, ब्रांड और सामग्री की अनुमति अलग से लेनी होगी; मीडिया जनरेशन खुद के API/सब्सक्रिप्शन पर निर्भर, अंदर के टेम्पलेट और थर्ड-पार्टी घटक अपनी-अपनी LICENSE/NOTICE पर चलते हैं।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 865 कमिट, 90 दिन में 921 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 793 कमिट, 90 दिन में 935 कमिट।
 - लाइसेंस: [Apache-2.0](https://github.com/nexu-io/openmotion/blob/fcbaa2b0296167b0f14f47aa6c414f5bdd41316f/LICENSE); खुला लाइसेंस सत्यापित। रूट की LICENSE मानक Apache-2.0 है; अंदर के टेम्पलेट, मॉडल आइकॉन और vendor घटकों की अपनी LICENSE/NOTICE हैं, वितरण या पुन: उपयोग पर उन्हें अलग रखकर जाँचना होगा
 - फ़ंक्शन सत्यापन: 2026-11-17; [स्रोत1](https://github.com/nexu-io/openmotion/blob/fcbaa2b0296167b0f14f47aa6c414f5bdd41316f/README.md#L40) · [स्रोत2](https://github.com/nexu-io/openmotion/blob/fcbaa2b0296167b0f14f47aa6c414f5bdd41316f/README.md#L308) · [स्रोत3](https://github.com/nexu-io/openmotion/blob/fcbaa2b0296167b0f14f47aa6c414f5bdd41316f/README.md#L386)।
 
@@ -249,7 +249,7 @@ coding agent को रेफ़रेंस वीडियो को एडि
 
 - श्रेणी: Agent वीडियो प्रोडक्शन और ऑटोमेशन; प्रतिबंधित लाइसेंस।
 - लागू सीमा: ट्रेंडिंग वीडियो की नकल में मूल वीडियो, व्यक्ति, संगीत, सामग्री और ब्रांड अनुमति के मुद्दे आते हैं; जनरेशन मॉडल और API वैकल्पिक बाहरी सेवा हैं, खर्च और डेटा पाथ प्रोवाइडर पर निर्भर।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 18 कमिट, 90 दिन में 355 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 18 कमिट, 90 दिन में 342 कमिट।
 - लाइसेंस: [Hypit Open Source License (संशोधित Apache-2.0)](https://github.com/hypit-ai/hypit/blob/6bacce093695ccc2bde5aa5d7de230e9682ffa79/LICENSE); सोर्स उपलब्ध परंतु OSI ओपन-सोर्स नहीं। मल्टी-टेनेंट होस्टिंग, व्यावसायिक पुनर्वितरण और ब्रांड/कॉपीराइट जानकारी हटाने पर पाबंदी है; ऐसे उपयोग के लिए वाणिज्यिक लाइसेंस लेना होगा, यह मानक Apache-2.0 नहीं
 - फ़ंक्शन सत्यापन: 2026-11-13; [स्रोत1](https://github.com/hypit-ai/hypit/blob/6bacce093695ccc2bde5aa5d7de230e9682ffa79/README.md#L51) · [स्रोत2](https://github.com/hypit-ai/hypit/blob/6bacce093695ccc2bde5aa5d7de230e9682ffa79/README.md#L164) · [स्रोत3](https://github.com/hypit-ai/hypit/blob/6bacce093695ccc2bde5aa5d7de230e9682ffa79/README.md#L338)।
 
@@ -259,7 +259,7 @@ coding agent को रेफ़रेंस वीडियो को एडि
 
 - श्रेणी: Agent वीडियो प्रोडक्शन और ऑटोमेशन; संलग्न इन्फ़्रासंरचना।
 - लागू सीमा: मुख्य काम विश्लेषण और रिप्लिकेशन प्लानिंग; फ़ाइनल एडिटिंग या जनरेटर के बराबर नहीं।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 207 कमिट, 90 दिन में 279 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 205 कमिट, 90 दिन में 281 कमिट।
 - लाइसेंस: [Apache-2.0](https://api.github.com/repos/JuneYaooo/rea-video/license); खुला लाइसेंस सत्यापित। GitHub licenseInfo ने पहचाना; मॉडल वेट, सामग्री, फ़ॉन्ट, थर्ड-पार्टी निर्भरताएँ और होस्टेड सेवाओं के लाइसेंस अलग से जाँचें
 - फ़ंक्शन सत्यापन: 2026-11-12; [स्रोत1](https://github.com/JuneYaooo/rea-video/blob/4111ad9adb4936d92f6d57657000b414fee9f01f/README.md#L8)।
 
@@ -269,7 +269,7 @@ coding agent को कोड से वीडियो बनाने, जा�
 
 - श्रेणी: Agent वीडियो प्रोडक्शन और ऑटोमेशन; मुख्य उम्मीदवार।
 - लागू सीमा: कोड-आधारित शॉट पारंपरिक फ़ुटेज टाइमलाइन से अलग हैं; सामग्री और साउंड लाइब्रेरी का लाइसेंस एसेट-दर-एसेट जाँचें।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 73 कमिट, 90 दिन में 335 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 88 कमिट, 90 दिन में 351 कमिट।
 - लाइसेंस: [MIT](https://api.github.com/repos/openfilm/openfilm/license); खुला लाइसेंस सत्यापित। GitHub licenseInfo ने पहचाना; मॉडल वेट, सामग्री, फ़ॉन्ट, थर्ड-पार्टी निर्भरताएँ और होस्टेड सेवाओं के लाइसेंस अलग से जाँचें
 - फ़ंक्शन सत्यापन: 2026-11-12; [स्रोत1](https://github.com/openfilm/openfilm/blob/f59cd4e0973feaf6917dcf3229b178b6baf9ad3f/README.md#L7)।
 
@@ -309,7 +309,7 @@ coding agent और FFmpeg से कच्ची सामग्री का�
 
 - श्रेणी: Agent वीडियो प्रोडक्शन और ऑटोमेशन; मुख्य उम्मीदवार।
 - लागू सीमा: 9B पॉलिसी मॉडल, टूल रनटाइम और Studio आधिकारिक एन्वायरनमेंट के अनुसार डिप्लॉय करने होंगे; लेखक के नतीजों को क्रॉस-प्रोजेक्ट रैंकिंग न मानें।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 0 कमिट, 90 दिन में 14 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 0 कमिट, 90 दिन में 12 कमिट।
 - लाइसेंस: [Apache-2.0](https://github.com/Tencent/WeVisCut/blob/94dc8a7fe43a5e0da21e97d5aaf470a39329db3a/LICENSE); खुला लाइसेंस सत्यापित। रूट की LICENSE स्पष्ट करती है कि कोड, पैरामीटर और सार्वजनिक वेट Apache-2.0 पर हैं; थर्ड-पार्टी घटक अलग से देखें
 - फ़ंक्शन सत्यापन: 2026-11-12; [स्रोत1](https://github.com/Tencent/WeVisCut/blob/94dc8a7fe43a5e0da21e97d5aaf470a39329db3a/README.md#L7)।
 
@@ -329,7 +329,7 @@ coding agent और FFmpeg से कच्ची सामग्री का�
 
 - श्रेणी: ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर; मुख्य उम्मीदवार।
 - लागू सीमा: हाइलाइट पहचान, क्रॉप और अपलोड लोकल मॉडल व प्लेटफ़ॉर्म सेटअप पर निर्भर हैं।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 195 कमिट, 90 दिन में 536 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 177 कमिट, 90 दिन में 511 कमिट।
 - लाइसेंस: [MIT](https://api.github.com/repos/kleZ799/clipmint/license); खुला लाइसेंस सत्यापित। GitHub licenseInfo ने पहचाना; मॉडल वेट, सामग्री, फ़ॉन्ट, थर्ड-पार्टी निर्भरताएँ और होस्टेड सेवाओं के लाइसेंस अलग से जाँचें
 - फ़ंक्शन सत्यापन: 2026-11-12; [स्रोत1](https://github.com/kleZ799/clipmint/blob/f2f7ed16871a390d0fd5274fb28b157f22ac57e3/README.md#L7)।
 
@@ -419,7 +419,7 @@ coding agent के लिए लोकल FFmpeg कट, सबटाइटल,
 
 - श्रेणी: Agent Skills, MCP और संपादन उपकरण; मुख्य उम्मीदवार।
 - लागू सीमा: मशीन पर FFmpeg और Python चाहिए; Skill, FFmpeg बिल्ड और सामग्री अपने-अपने लाइसेंस पर, असली नतीजे परीक्षित नहीं।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 643 कमिट, 90 दिन में 1035 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 651 कमिट, 90 दिन में 991 कमिट।
 - लाइसेंस: [MIT](https://github.com/kajisho5/ffmpeg-skill/blob/45df6b9ab0740cecc15d0169165e8cfbcefdfb0b/LICENSE); खुला लाइसेंस सत्यापित। स्किल रिपॉज़िटरी के रूट की LICENSE MIT है; FFmpeg और एन्कोडर के लाइसेंस विशिष्ट बिल्ड के हिसाब से जाँचने होंगे।
 - फ़ंक्शन सत्यापन: 2026-11-21; [स्रोत1](https://github.com/kajisho5/ffmpeg-skill/blob/45df6b9ab0740cecc15d0169165e8cfbcefdfb0b/README.md#L67)।
 
@@ -429,7 +429,7 @@ Claude Code के लिए स्क्रिप्ट, वॉइसओवर,
 
 - श्रेणी: Agent Skills, MCP और संपादन उपकरण; मुख्य उम्मीदवार।
 - लागू सीमा: Node 22+ और Claude Code चाहिए; AI मॉडल आपके अपने Modal/RunPod क्लाउड GPU अकाउंट में डिप्लॉय होते हैं और लागत के हिसाब से बिल होते हैं; README का $0.33 खर्च और सैंपल क्लिप लेखक के self-test हैं; कम्युनिटी प्लगइन, थर्ड-पार्टी डिज़ाइन Skill और होस्टेड पब्लिशिंग सेवाएँ अपने-अपने लाइसेंस व शर्तों पर; जनरेटेड कंटेंट, cloned आवाज़ और सामग्री के अधिकार खुद जाँचें।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 299 कमिट, 90 दिन में 551 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 269 कमिट, 90 दिन में 551 कमिट।
 - लाइसेंस: [MIT](https://github.com/digitalsamba/agent-video-toolkit/blob/b3437fcd462c23b3c46cfd28f8cb61b71039269b/LICENSE); खुला लाइसेंस सत्यापित। रूट की LICENSE MIT है (कॉपीराइट Digital Samba); बुलाए जाने वाले Qwen3-TTS, FLUX.2, Ideogram 4, ACE-Step, LTX-Video जैसे मॉडल वेट, ElevenLabs जैसी बाहरी सेवा, Remotion रेंडरर और कम्युनिटी प्लगइन (जैसे PolyForm Perimeter वाला arkiv) अपने-अपने लाइसेंस पर हैं
 - फ़ंक्शन सत्यापन: 2026-11-24; [स्रोत1](https://github.com/digitalsamba/agent-video-toolkit/blob/b3437fcd462c23b3c46cfd28f8cb61b71039269b/README.md#L9) · [स्रोत2](https://github.com/digitalsamba/agent-video-toolkit/blob/b3437fcd462c23b3c46cfd28f8cb61b71039269b/README.md#L12) · [स्रोत3](https://github.com/digitalsamba/agent-video-toolkit/blob/b3437fcd462c23b3c46cfd28f8cb61b71039269b/README.md#L66)।
 
@@ -439,7 +439,7 @@ Agent के लिए शॉट रेसिपी, स्टोरीबोर
 
 - श्रेणी: Agent Skills, MCP और संपादन उपकरण; मुख्य उम्मीदवार।
 - लागू सीमा: शॉट लाइब्रेरी क्रिएटिव मेथड और कोड एसेट है, सामान्य टाइमलाइन संपादक की जगह नहीं ले सकती।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 44 कमिट, 90 दिन में 59 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 41 कमिट, 90 दिन में 59 कमिट।
 - लाइसेंस: [Apache-2.0](https://api.github.com/repos/Vincentwei1021/video-shotcraft/license); खुला लाइसेंस सत्यापित। GitHub licenseInfo ने पहचाना; मॉडल वेट, सामग्री, फ़ॉन्ट, थर्ड-पार्टी निर्भरताएँ और होस्टेड सेवाओं के लाइसेंस अलग से जाँचें
 - फ़ंक्शन सत्यापन: 2026-11-12; [स्रोत1](https://github.com/Vincentwei1021/video-shotcraft/blob/6700db2ba80572ebc777b99d72049679fed9840c/README.md#L26)।
 
@@ -449,7 +449,7 @@ Remotion वीडियो बनाने के लिए Claude Code plugin,
 
 - श्रेणी: Agent Skills, MCP और संपादन उपकरण; मुख्य उम्मीदवार।
 - लागू सीमा: Remotion और components इंस्टॉल करने वाली shadcn CLI जरूरी हैं; `scene-reviewer` केवल स्थिर फ़्रेमों में कटा टेक्स्ट, खाली फ़्रेम और कम कंट्रास्ट जाँचता है, इसलिए फाइनल क्वालिटी व रेंडर समय मापे नहीं गए; components, फ़ॉन्ट और होस्टेड MCP की शर्तें अलग हैं, और Remotion का लाइसेंस भी अलग से देखना होगा।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 169 कमिट, 90 दिन में 219 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 143 कमिट, 90 दिन में 218 कमिट।
 - लाइसेंस: [MIT](https://github.com/Remocn/remocn/blob/ac1e4081edcc70757db4dc4af32b079cb9ae5490/LICENSE); खुला लाइसेंस सत्यापित। रिपॉज़िटरी की जड़ LICENSE MIT है; README कहता है components MIT-लाइसेंस वाले हैं, पर Remotion रेंडरर, फ़ॉन्ट और होस्टेड MCP सेवा अपनी-अपनी शर्तों में जाँचे जाएँ।
 - फ़ंक्शन सत्यापन: 2026-11-26; [स्रोत1](https://github.com/Remocn/remocn/blob/ac1e4081edcc70757db4dc4af32b079cb9ae5490/README.md#L9) · [स्रोत2](https://github.com/Remocn/remocn/blob/ac1e4081edcc70757db4dc4af32b079cb9ae5490/README.md#L37) · [स्रोत3](https://github.com/Remocn/remocn/blob/ac1e4081edcc70757db4dc4af32b079cb9ae5490/README.md#L73)।
 
@@ -459,7 +459,7 @@ Remotion वीडियो बनाने के लिए Claude Code plugin,
 
 - श्रेणी: Agent Skills, MCP और संपादन उपकरण; मुख्य उम्मीदवार।
 - लागू सीमा: FFmpeg और वैकल्पिक Whisper/HyperFrames को लपेटता है; टाइप्ड टूल संपादन-सौंदर्य की गारंटी नहीं देते।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 371 कमिट, 90 दिन में 589 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 322 कमिट, 90 दिन में 597 कमिट।
 - लाइसेंस: [Apache-2.0](https://api.github.com/repos/KyaniteLabs/kinocut/license); खुला लाइसेंस सत्यापित। GitHub licenseInfo ने पहचाना; मॉडल वेट, सामग्री, फ़ॉन्ट, थर्ड-पार्टी निर्भरताएँ और होस्टेड सेवाओं के लाइसेंस अलग से जाँचें
 - फ़ंक्शन सत्यापन: 2026-11-12; [स्रोत1](https://github.com/KyaniteLabs/kinocut/blob/4ad02dba114cf12163663e7cd39da92d4f735212/README.md#L13)।
 
@@ -503,6 +503,16 @@ Wall Street-शैली के वित्त/टेक व्याख्य�
 - लाइसेंस: [MIT (कोड और डॉक) + सैंपल वीडियो की थर्ड-पार्टी सामग्री छोड़कर](https://github.com/HeyChengC/wallstreet-explainer/blob/b79bc0573455cb5fe335e78f653012e658fa9758/LICENSE); मिलित/शर्तयुक्त लाइसेंस। LICENSE में MIT पाठ के साथ अतिरिक्त शर्तें हैं, जिनमें examples/ की वीडियो फ़्रेम, न्यूज़ स्क्रीनशॉट, logo और फ़ोटो लाइसेंस के बाहर बताई गईं; इसी कारण GitHub इसे NOASSERTION बताता है। फ़ॉन्ट खुद डाउनलोड करने होते हैं और अपने-अपने फ़ॉन्ट लाइसेंस पर चलते हैं
 - फ़ंक्शन सत्यापन: 2026-11-23; [स्रोत1](https://github.com/HeyChengC/wallstreet-explainer/blob/b79bc0573455cb5fe335e78f653012e658fa9758/README.md#L3) · [स्रोत2](https://github.com/HeyChengC/wallstreet-explainer/blob/b79bc0573455cb5fe335e78f653012e658fa9758/README.md#L37) · [स्रोत3](https://github.com/HeyChengC/wallstreet-explainer/blob/b79bc0573455cb5fe335e78f653012e658fa9758/README.md#L92)।
 
+## [Video Agent Skills](https://github.com/Melvynx/video-agent-skills)
+
+Markdown Skills से शॉर्ट वीडियो/YouTube की स्क्रिप्ट, रिसर्च, एडिटिंग, अनुवाद और पब्लिशिंग व्यवस्थित करता है।
+
+- श्रेणी: Agent Skills, MCP और संपादन उपकरण; मुख्य उम्मीदवार।
+- लागू सीमा: Skill में सारे मॉडल और रेंडरर नहीं होते; होस्ट और लोकल टूल चाहिए।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 12 कमिट, 90 दिन में 38 कमिट।
+- लाइसेंस: [MIT](https://api.github.com/repos/Melvynx/video-agent-skills/license); खुला लाइसेंस सत्यापित। GitHub licenseInfo ने पहचाना; मॉडल वेट, सामग्री, फ़ॉन्ट, थर्ड-पार्टी निर्भरताएँ और होस्टेड सेवाओं के लाइसेंस अलग से जाँचें
+- फ़ंक्शन सत्यापन: 2026-11-12; [स्रोत1](https://github.com/Melvynx/video-agent-skills/blob/f4542923f7f796a1fa0e544cbfc1109d5eec87d8/README.md#L3)।
+
 ## [pixelfx](https://github.com/patch-gg/pixelfx)
 
 कोड से बने 244 पिक्सल इफ़ेक्ट और एनिमेशन की लाइब्रेरी, साथ में Claude Code इफ़ेक्ट-जनरेशन Skill, spritesheet तथा GIF/MP4 एक्सपोर्ट टूल।
@@ -519,19 +529,9 @@ Wall Street-शैली के वित्त/टेक व्याख्य�
 
 - श्रेणी: Agent Skills, MCP और संपादन उपकरण; मुख्य उम्मीदवार।
 - लागू सीमा: इंडेक्स की प्रविष्टियाँ थर्ड-पार्टी रिपॉज़िटरी की ओर जाती हैं, जिनके लाइसेंस और उपलब्धता अलग से जाँचनी होगी; skills सिर्फ़ विधि, चेकलिस्ट और रूटिंग देती हैं, इसलिए मोशन व वीडियो क्वालिटी होस्ट Agent और चुनी गई लाइब्रेरी पर निर्भर है; README पहले थर्ड-पार्टी पैक SkillSpector से स्कैन करने की सलाह देता है।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 21 कमिट, 90 दिन में 31 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 19 कमिट, 90 दिन में 31 कमिट।
 - लाइसेंस: [CC0-1.0](https://github.com/frankxai/awesome-motion-design-agent-skills/blob/e7dc6e2e728c918ffcea5edb2d7c94e2a6f7785d/LICENSE); खुला लाइसेंस सत्यापित। रिपॉज़िटरी की जड़ LICENSE CC0 1.0 Universal है; इंडेक्स और skills जिन थर्ड-पार्टी प्रोजेक्ट्स, फ़ॉन्ट और सामग्री की ओर जाते हैं, वे अपने-अपने लाइसेंस के अंतर्गत रहेंगे।
 - फ़ंक्शन सत्यापन: 2026-11-26; [स्रोत1](https://github.com/frankxai/awesome-motion-design-agent-skills/blob/e7dc6e2e728c918ffcea5edb2d7c94e2a6f7785d/README.md#L15) · [स्रोत2](https://github.com/frankxai/awesome-motion-design-agent-skills/blob/e7dc6e2e728c918ffcea5edb2d7c94e2a6f7785d/README.md#L51) · [स्रोत3](https://github.com/frankxai/awesome-motion-design-agent-skills/blob/e7dc6e2e728c918ffcea5edb2d7c94e2a6f7785d/README.md#L57)।
-
-## [Video Agent Skills](https://github.com/Melvynx/video-agent-skills)
-
-Markdown Skills से शॉर्ट वीडियो/YouTube की स्क्रिप्ट, रिसर्च, एडिटिंग, अनुवाद और पब्लिशिंग व्यवस्थित करता है।
-
-- श्रेणी: Agent Skills, MCP और संपादन उपकरण; मुख्य उम्मीदवार।
-- लागू सीमा: Skill में सारे मॉडल और रेंडरर नहीं होते; होस्ट और लोकल टूल चाहिए।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 10 कमिट, 90 दिन में 36 कमिट।
-- लाइसेंस: [MIT](https://api.github.com/repos/Melvynx/video-agent-skills/license); खुला लाइसेंस सत्यापित। GitHub licenseInfo ने पहचाना; मॉडल वेट, सामग्री, फ़ॉन्ट, थर्ड-पार्टी निर्भरताएँ और होस्टेड सेवाओं के लाइसेंस अलग से जाँचें
-- फ़ंक्शन सत्यापन: 2026-11-12; [स्रोत1](https://github.com/Melvynx/video-agent-skills/blob/f4542923f7f796a1fa0e544cbfc1109d5eec87d8/README.md#L3)।
 
 ## [ReelBench Skills](https://github.com/eternityspring/reelbench-skills)
 
@@ -539,7 +539,7 @@ Claude Code/Codex के लिए वीडियो विश्लेषण, 
 
 - श्रेणी: Agent Skills, MCP और संपादन उपकरण; मुख्य उम्मीदवार।
 - लागू सीमा: कुछ संबंधित उत्पाद और सामग्री सेवाएँ पेड या बाहरी हैं, हर Skill अलग जाँचें।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 0 कमिट, 90 दिन में 21 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 0 कमिट, 90 दिन में 15 कमिट।
 - लाइसेंस: [Apache-2.0](https://api.github.com/repos/eternityspring/reelbench-skills/license); खुला लाइसेंस सत्यापित। GitHub licenseInfo ने पहचाना; मॉडल वेट, सामग्री, फ़ॉन्ट, थर्ड-पार्टी निर्भरताएँ और होस्टेड सेवाओं के लाइसेंस अलग से जाँचें
 - फ़ंक्शन सत्यापन: 2026-11-12; [स्रोत1](https://github.com/eternityspring/reelbench-skills/blob/8d8444894524c9beedbf8815dab517afb3ce3cbe/README.md#L5)।
 
@@ -629,7 +629,7 @@ HTML/CSS/JS आधारित कोड-वीडियो और Agent Skill �
 
 - श्रेणी: Code-to-video और मोशन; मुख्य उम्मीदवार।
 - लागू सीमा: प्रोजेक्ट और HeyGen की होस्टेड जनरेशन सेवा अलग-अलग लेयर हैं; विशेष टेम्पलेट और बाहरी सामग्री के लाइसेंस अलग से देखें।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 1899 कमिट, 90 दिन में 4567 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 1934 कमिट, 90 दिन में 4635 कमिट।
 - लाइसेंस: [Apache-2.0](https://api.github.com/repos/heygen-com/hyperframes/license); खुला लाइसेंस सत्यापित। GitHub licenseInfo ने पहचाना; मॉडल वेट, सामग्री, फ़ॉन्ट, थर्ड-पार्टी निर्भरताएँ और होस्टेड सेवाओं के लाइसेंस अलग से जाँचें
 - फ़ंक्शन सत्यापन: 2026-11-12; [स्रोत1](https://github.com/heygen-com/hyperframes/blob/234fb1aeef13f8d86b4f7f4cb1af624db3a81ec2/README.md#L5)।
 
@@ -639,7 +639,7 @@ React/TypeScript से कोड द्वारा वीडियो बन�
 
 - श्रेणी: Code-to-video और मोशन; प्रतिबंधित लाइसेंस।
 - लागू सीमा: सामान्य कोड-वीडियो इन्फ़्रासंरचना; अपने साथ Agent प्लानिंग या जनरेटिव मॉडल नहीं लाता।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 1900 कमिट, 90 दिन में 6635 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 1773 कमिट, 90 दिन में 6742 कमिट।
 - लाइसेंस: [Remotion License](https://github.com/remotion-dev/remotion/blob/51fd2b4a06a2b2ff0d4eb058dfe4db2b7275bac3/LICENSE.md); सोर्स उपलब्ध परंतु OSI ओपन-सोर्स नहीं। व्यक्ति, ग़ैर-मुनाफ़ा और छोटे संगठन मुफ़्त उपयोग कर सकते हैं; शर्त पूरी करने वाले लाभकामी संगठनों को कंपनी लाइसेंस चाहिए, यह सामान्य OSI ओपन-सोर्स नहीं
 - फ़ंक्शन सत्यापन: 2026-11-12; [स्रोत1](https://github.com/remotion-dev/remotion/blob/51fd2b4a06a2b2ff0d4eb058dfe4db2b7275bac3/README.md#L2)।
 
@@ -649,7 +649,7 @@ React/TypeScript से वीडियो, मोशन, 3D और गेम �
 
 - श्रेणी: Code-to-video और मोशन; मुख्य उम्मीदवार।
 - लागू सीमा: इंजन, CLI और डेस्कटॉप ऐप मुफ़्त इस्तेमाल हो सकते हैं, क्लाउड स्टोरेज, मशीन-के-पार खोज और पब्लिश Pro/Team में हैं; FSL-1.1-ALv2 प्रतिस्पर्धी उत्पाद को मना करता है, हर संस्करण रिलीज़ के दो साल बाद Apache-2.0 हो जाता है; सैंपल फ़ुटेज, मॉडल, बाइनरी रनटाइम, थर्ड-पार्टी घटक और अकाउंट की सामग्री के लाइसेंस अलग से देखें।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 1595 कमिट, 90 दिन में 1843 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 1494 कमिट, 90 दिन में 1849 कमिट।
 - लाइसेंस: [FSL-1.1-ALv2](https://github.com/shinyobjectz/raea/blob/0c9fc255f2287f0530fc773b895cb5d1877a6f54/LICENSE); सोर्स उपलब्ध परंतु OSI ओपन-सोर्स नहीं। रूट की LICENSE Functional Source License 1.1 (ALv2 Future License) है, जिसमें सॉफ़्टवेयर को raea या उसके मौजूदा उत्पादों की जगह लेने वाले वाणिज्यिक उत्पाद/सेवा के रूप में इस्तेमाल करना मना है, हर रिलीज़ दो साल बाद Apache-2.0 में बदल जाती है; NOTICE और LICENSES में HyperFrames पोर्ट, Bevy, FFmpeg, QuickJS आदि के थर्ड-पार्टी लाइसेंस अलग सूचीबद्ध हैं
 - फ़ंक्शन सत्यापन: 2026-11-22; [स्रोत1](https://github.com/shinyobjectz/raea/blob/0c9fc255f2287f0530fc773b895cb5d1877a6f54/README.md#L13) · [स्रोत2](https://github.com/shinyobjectz/raea/blob/0c9fc255f2287f0530fc773b895cb5d1877a6f54/README.md#L42) · [स्रोत3](https://github.com/shinyobjectz/raea/blob/0c9fc255f2287f0530fc773b895cb5d1877a6f54/README.md#L111)।
 
@@ -659,7 +659,7 @@ React/TypeScript से वीडियो, मोशन, 3D और गेम �
 
 - श्रेणी: Code-to-video और मोशन; प्रतिबंधित लाइसेंस।
 - लागू सीमा: प्रोजेक्ट Claude और ज़्यादा reasoning effort सुझाता है; डेमो की सामग्री, व्यक्ति, ब्रांड और आवाज़ का पुन: उपयोग अलग-अलग जाँच-योग्य है।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 17 कमिट, 90 दिन में 151 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 16 कमिट, 90 दिन में 151 कमिट।
 - लाइसेंस: [MIT कोड + CC BY-NC डॉक (अतिरिक्त लाइसेंस)](https://github.com/lemomo-ai/lemo-opuscar/blob/f9e204293930952b61ba921cd8944d05f121beee/LICENSE); मिलित/शर्तयुक्त लाइसेंस। कोड MIT है; Markdown डॉक CC BY-NC 4.0 पर हैं, साथ में यह अनुमति है कि उन्हें खुद की या ग्राहक की फ़िल्म के लिए पढ़ा, बदला और प्रोजेक्ट फ़ाइल के साथ दिया जा सके; इससे आगे व्यावसायिक उपयोग के लिए लाइसेंस चाहिए। सैंपल सामग्री और कुछ वॉइसओवर पर अलग पाबंदियाँ हैं।
 - फ़ंक्शन सत्यापन: 2026-11-21; [स्रोत1](https://github.com/lemomo-ai/lemo-opuscar/blob/f9e204293930952b61ba921cd8944d05f121beee/README.md#L7)।
 
@@ -699,7 +699,7 @@ Agent को HTML/CSS लिखने, प्रीव्यू-जाँच क
 
 - श्रेणी: Code-to-video और मोशन; मुख्य उम्मीदवार।
 - लागू सीमा: कोड एनिमेशन मोशन और व्याख्या के लिए अच्छा है, असली फ़ुटेज एडिटिंग या डिफ़्यूजन वीडियो जनरेशन के बराबर नहीं।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 31 कमिट, 90 दिन में 266 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 28 कमिट, 90 दिन में 266 कमिट।
 - लाइसेंस: [MIT](https://api.github.com/repos/givemotion/givemotion/license); खुला लाइसेंस सत्यापित। GitHub licenseInfo ने पहचाना; मॉडल वेट, सामग्री, फ़ॉन्ट, थर्ड-पार्टी निर्भरताएँ और होस्टेड सेवाओं के लाइसेंस अलग से जाँचें
 - फ़ंक्शन सत्यापन: 2026-11-12; [स्रोत1](https://github.com/givemotion/givemotion/blob/8a7949e685bbfaec8bde20fad9aa8734cdfa6038/README.md#L6)।
 
@@ -709,7 +709,7 @@ Agent को HTML/CSS लिखने, प्रीव्यू-जाँच क
 
 - श्रेणी: Code-to-video और मोशन; मुख्य उम्मीदवार।
 - लागू सीमा: README का मुख्य पाठ 36 styles कहता है, जबकि sample overview और captions अब भी 35 कहते हैं (पोस्ट भी 35 कहता है); मुख्य पाठ और recipe cards को आधार मानें; 35-cell overview जानबूझकर एक ही composition दोहराता है (style बदलता है, scene नहीं), इसलिए यह हर style की सामान्य composition नहीं दिखाता; पूरे samples अलग से डाउनलोड करने होंगे और नतीजे host agent तथा rendering environment पर निर्भर हैं।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 11 कमिट, 90 दिन में 33 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 11 कमिट, 90 दिन में 34 कमिट।
 - लाइसेंस: [MIT](https://github.com/alchaincyf/huashu-art-motion/blob/9febcecee7e146cc2785beead188a5ae0e21eb65/LICENSE); खुला लाइसेंस सत्यापित। Repo root LICENSE MIT है; style recipes में संदर्भित artwork, फ़ॉन्ट और ध्वनि सामग्री की शर्तें तथा copyright अवधि अलग से जाँचें।
 - फ़ंक्शन सत्यापन: 2026-12-03; [स्रोत1](https://github.com/alchaincyf/huashu-art-motion/blob/9febcecee7e146cc2785beead188a5ae0e21eb65/README.md#L9) · [स्रोत2](https://github.com/alchaincyf/huashu-art-motion/blob/9febcecee7e146cc2785beead188a5ae0e21eb65/README.md#L11) · [स्रोत3](https://github.com/alchaincyf/huashu-art-motion/blob/9febcecee7e146cc2785beead188a5ae0e21eb65/README.md#L76)।
 
@@ -719,7 +719,7 @@ Agent को HTML/CSS लिखने, प्रीव्यू-जाँच क
 
 - श्रेणी: Code-to-video और मोशन; मुख्य उम्मीदवार।
 - लागू सीमा: तैयार रचनाएँ मॉडल से सीधे जनरेट किया गया वीडियो नहीं हैं: हर रचना एक वेबपेज है जो window.renderAt(t) के जरिए फ्रेम बनाता है, फिर headless browser फ्रेम कैप्चर करके उन्हें जोड़ता है; स्टाइल और prompts लेखक के एकबारगी प्रयोग हैं और किसी दूसरे host agent या rendering environment में वही नतीजा दोहरना जरूरी नहीं; repo में tip देने का लिंक है।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 31 कमिट, 90 दिन में 39 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 29 कमिट, 90 दिन में 39 कमिट।
 - लाइसेंस: [MIT](https://github.com/Vincentwei1021/mg-styles-15/blob/96dbd78980df351f416f2940513c3cb32dfff504/LICENSE); खुला लाइसेंस सत्यापित। Repo root LICENSE MIT है; नमूना वीडियो के फ़ॉन्ट, ध्वनि प्रभाव और थर्ड-पार्टी सामग्री की शर्तें अलग से जाँचें।
 - फ़ंक्शन सत्यापन: 2026-12-03; [स्रोत1](https://github.com/Vincentwei1021/mg-styles-15/blob/96dbd78980df351f416f2940513c3cb32dfff504/README.md#L5) · [स्रोत2](https://github.com/Vincentwei1021/mg-styles-15/blob/96dbd78980df351f416f2940513c3cb32dfff504/README.md#L32) · [स्रोत3](https://github.com/Vincentwei1021/mg-styles-15/blob/96dbd78980df351f416f2940513c3cb32dfff504/README.md#L38)।
 
@@ -753,25 +753,25 @@ TypeScript और generator फ़ंक्शन से एनिमेशन, 
 - लाइसेंस: [MIT](https://api.github.com/repos/motion-canvas/motion-canvas/license); खुला लाइसेंस सत्यापित। GitHub licenseInfo ने पहचाना; मॉडल वेट, सामग्री, फ़ॉन्ट, थर्ड-पार्टी निर्भरताएँ और होस्टेड सेवाओं के लाइसेंस अलग से जाँचें
 - फ़ंक्शन सत्यापन: 2026-11-12; [स्रोत1](https://github.com/motion-canvas/motion-canvas/blob/7b91435c301d530351dcf5ebb91dd139c002e405/README.md#L6)।
 
-## [three.js](https://github.com/mrdoob/three.js)
-
-JavaScript 3D सीन और रेंडरिंग लाइब्रेरी, कोड मोशन के लिए 3D सामग्री देती है।
-
-- श्रेणी: एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक; संलग्न इन्फ़्रासंरचना।
-- लागू सीमा: सामान्य रेंडरिंग लाइब्रेरी, अपने आप वीडियो नहीं बनाती; सामग्री और WebGL/WebGPU एन्वायरनमेंट खुद संभालने होंगे।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 331 कमिट, 90 दिन में 920 कमिट।
-- लाइसेंस: [MIT](https://github.com/mrdoob/three.js/blob/8b92052852735b67cfa8393f78e707b3f07a0eec/LICENSE); खुला लाइसेंस सत्यापित। प्रोजेक्ट की लाइसेंस फ़ाइल जाँची गई; थर्ड-पार्टी घटक, सामग्री और होस्टेड सेवाएँ अलग से देखें।
-- फ़ंक्शन सत्यापन: 2026-11-20; [स्रोत1](https://github.com/mrdoob/three.js/blob/8b92052852735b67cfa8393f78e707b3f07a0eec/README.md#L11)।
-
 ## [Godot](https://github.com/godotengine/godot)
 
 2D और 3D सीन, इंटरैक्शन और एनिमेशन बनाने का ओपन-सोर्स गेम इंजन।
 
 - श्रेणी: एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक; संलग्न इन्फ़्रासंरचना।
 - लागू सीमा: गेम इंजन ऑटोमैटिक वीडियो-जनरेशन सिस्टम नहीं है; फ़ाइनल रिकॉर्डिंग या एक्सपोर्ट के लिए अलग प्रोसेस डिज़ाइन करना पड़ता है।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 427 कमिट, 90 दिन में 1688 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 398 कमिट, 90 दिन में 1666 कमिट।
 - लाइसेंस: [MIT](https://github.com/godotengine/godot/blob/73ca6be2cebd5192d8b279979d04f29ea45c266e/LICENSE.txt); खुला लाइसेंस सत्यापित। प्रोजेक्ट की लाइसेंस फ़ाइल जाँची गई; थर्ड-पार्टी घटक, सामग्री और होस्टेड सेवाएँ अलग से देखें।
 - फ़ंक्शन सत्यापन: 2026-11-20; [स्रोत1](https://github.com/godotengine/godot/blob/73ca6be2cebd5192d8b279979d04f29ea45c266e/README.md#L11)।
+
+## [three.js](https://github.com/mrdoob/three.js)
+
+JavaScript 3D सीन और रेंडरिंग लाइब्रेरी, कोड मोशन के लिए 3D सामग्री देती है।
+
+- श्रेणी: एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक; संलग्न इन्फ़्रासंरचना।
+- लागू सीमा: सामान्य रेंडरिंग लाइब्रेरी, अपने आप वीडियो नहीं बनाती; सामग्री और WebGL/WebGPU एन्वायरनमेंट खुद संभालने होंगे।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 332 कमिट, 90 दिन में 928 कमिट।
+- लाइसेंस: [MIT](https://github.com/mrdoob/three.js/blob/8b92052852735b67cfa8393f78e707b3f07a0eec/LICENSE); खुला लाइसेंस सत्यापित। प्रोजेक्ट की लाइसेंस फ़ाइल जाँची गई; थर्ड-पार्टी घटक, सामग्री और होस्टेड सेवाएँ अलग से देखें।
+- फ़ंक्शन सत्यापन: 2026-11-20; [स्रोत1](https://github.com/mrdoob/three.js/blob/8b92052852735b67cfa8393f78e707b3f07a0eec/README.md#L11)।
 
 ## [Motion](https://github.com/motiondivision/motion)
 
@@ -779,7 +779,7 @@ JavaScript, React और Vue के लिए UI और लेआउट एन�
 
 - श्रेणी: एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक; संलग्न इन्फ़्रासंरचना।
 - लागू सीमा: सामान्य मोशन घटक; वीडियो रेंडरर के साथ इस्तेमाल होता है, खुद वीडियो Agent नहीं देता।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 289 कमिट, 90 दिन में 1468 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 282 कमिट, 90 दिन में 1457 कमिट।
 - लाइसेंस: [MIT](https://github.com/motiondivision/motion/blob/cd009de7a4314e065d4d9df683057124792d5b34/LICENSE.md); खुला लाइसेंस सत्यापित। प्रोजेक्ट की लाइसेंस फ़ाइल जाँची गई; थर्ड-पार्टी घटक, सामग्री और होस्टेड सेवाएँ अलग से देखें।
 - फ़ंक्शन सत्यापन: 2026-11-20; [स्रोत1](https://github.com/motiondivision/motion/blob/cd009de7a4314e065d4d9df683057124792d5b34/README.md#L3)।
 
@@ -789,7 +789,7 @@ JavaScript, React और Vue के लिए UI और लेआउट एन�
 
 - श्रेणी: एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक; संलग्न इन्फ़्रासंरचना।
 - लागू सीमा: GitHub रिपॉज़िटरी आधिकारिक मिरर है; थर्ड-पार्टी प्लगइन, मॉडल और सामग्री अपने-अपने लाइसेंस पर चलते हैं।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 1025 कमिट, 90 दिन में 3455 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 1034 कमिट, 90 दिन में 3494 कमिट।
 - लाइसेंस: [GPL-2.0-or-later](https://github.com/blender/blender/blob/611d97903ad34434934f4cb1e586155c03eddd66/COPYING); खुला लाइसेंस सत्यापित। COPYING फ़ाइल GPL लाइसेंस के पाठ की ओर ले जाती है; थर्ड-पार्टी एसेट और घटक अलग से देखें।
 - फ़ंक्शन सत्यापन: 2026-11-20; [स्रोत1](https://github.com/blender/blender/blob/611d97903ad34434934f4cb1e586155c03eddd66/.github/README.md#L14)।
 
@@ -799,7 +799,7 @@ JavaScript 3D सीन, गेम और रेंडरिंग इंजन,
 
 - श्रेणी: एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक; संलग्न इन्फ़्रासंरचना।
 - लागू सीमा: डिफ़ॉल्ट रूप से रियल-टाइम 3D रेंडरिंग इंजन; वीडियो एन्कोडिंग अलग टूल से होती है, आधिकारिक नोट कहता है कि डेमो CDN को प्रोडक्शन में इस्तेमाल न करें।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 190 कमिट, 90 दिन में 416 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 181 कमिट, 90 दिन में 420 कमिट।
 - लाइसेंस: [Apache-2.0](https://github.com/BabylonJS/Babylon.js/blob/6226e393cef4295d8509b8a83e82572b2af4c9c9/license.md); खुला लाइसेंस सत्यापित। प्रोजेक्ट की लाइसेंस फ़ाइल जाँची गई; थर्ड-पार्टी घटक, सामग्री और होस्टेड सेवाएँ अलग से देखें।
 - फ़ंक्शन सत्यापन: 2026-11-20; [स्रोत1](https://github.com/BabylonJS/Babylon.js/blob/6226e393cef4295d8509b8a83e82572b2af4c9c9/readme.md#L1)।
 
@@ -809,7 +809,7 @@ JavaScript 3D सीन, गेम और रेंडरिंग इंजन,
 
 - श्रेणी: एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक; संलग्न इन्फ़्रासंरचना।
 - लागू सीमा: सामान्य कैनवास घटक; वीडियो या ऑडियो एक्सपोर्ट के लिए अन्य टूल चाहिए।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 37 कमिट, 90 दिन में 155 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 42 कमिट, 90 दिन में 160 कमिट।
 - लाइसेंस: [MIT](https://github.com/konvajs/konva/blob/bf1927c1cfec7f47eb608a470aff6ca99dd09aa9/LICENSE); खुला लाइसेंस सत्यापित। प्रोजेक्ट की लाइसेंस फ़ाइल जाँची गई; थर्ड-पार्टी घटक, सामग्री और होस्टेड सेवाएँ अलग से देखें।
 - फ़ंक्शन सत्यापन: 2026-11-20; [स्रोत1](https://github.com/konvajs/konva/blob/bf1927c1cfec7f47eb608a470aff6ca99dd09aa9/README.md#L16)।
 
@@ -819,7 +819,7 @@ Python audio और music signal-processing library, जो beat, onset और s
 
 - श्रेणी: एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक; संलग्न इन्फ़्रासंरचना।
 - लागू सीमा: यह analysis library है, editing, transcoding या speech-recognition tool नहीं; academic use में README के संबंधित version का DOI और मूल method papers उद्धृत करें; sample audio और numba तथा soundfile जैसी dependencies के अपने licenses हैं।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 69 कमिट, 90 दिन में 154 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 66 कमिट, 90 दिन में 155 कमिट।
 - लाइसेंस: [ISC](https://github.com/librosa/librosa/blob/c64b5a2fb02a611850226828b4655882861f4f75/LICENSE.md); खुला लाइसेंस सत्यापित। Repo का LICENSE.md ISC है; sample audio, test data और dependency libraries की अपनी licenses जाँचें।
 - फ़ंक्शन सत्यापन: 2026-12-03; [स्रोत1](https://github.com/librosa/librosa/blob/c64b5a2fb02a611850226828b4655882861f4f75/README.md#L5) · [स्रोत2](https://github.com/librosa/librosa/blob/c64b5a2fb02a611850226828b4655882861f4f75/README.md#L62)।
 
@@ -829,7 +829,7 @@ WebGL, Canvas या SVG से 2D आकृतियाँ और एनिम�
 
 - श्रेणी: एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक; संलग्न इन्फ़्रासंरचना।
 - लागू सीमा: 2D ड्रॉइंग बुनियादी लाइब्रेरी; ऑडियो-वीडियो फ़ाइल बनाने के लिए अलग रेंडरिंग और एन्कोडिंग जोड़नी होगी।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 17 कमिट, 90 दिन में 57 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 18 कमिट, 90 दिन में 58 कमिट।
 - लाइसेंस: [MIT](https://github.com/jonobr1/two.js/blob/bd48e27ff8f3333ef442fb3d032cb6b5391f26dc/LICENSE); खुला लाइसेंस सत्यापित। प्रोजेक्ट की लाइसेंस फ़ाइल जाँची गई; थर्ड-पार्टी घटक, सामग्री और होस्टेड सेवाएँ अलग से देखें।
 - फ़ंक्शन सत्यापन: 2026-11-20; [स्रोत1](https://github.com/jonobr1/two.js/blob/bd48e27ff8f3333ef442fb3d032cb6b5391f26dc/README.md#L8)।
 
@@ -859,7 +859,7 @@ TypeScript ट्वीन एनिमेशन इंजन, easing और प
 
 - श्रेणी: एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक; संलग्न इन्फ़्रासंरचना।
 - लागू सीमा: नीचे की ट्वीन लाइब्रेरी; अपने साथ वीडियो जनरेशन या एक्सपोर्ट वर्कफ़्लो नहीं लाती।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 10 कमिट, 90 दिन में 14 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 9 कमिट, 90 दिन में 14 कमिट।
 - लाइसेंस: [MIT](https://github.com/jeremyckahn/shifty/blob/ee4c8ed53503d5a6bf658ccdbba5af58674e3245/LICENSE-MIT); खुला लाइसेंस सत्यापित। प्रोजेक्ट की लाइसेंस फ़ाइल जाँची गई; थर्ड-पार्टी घटक, सामग्री और होस्टेड सेवाएँ अलग से देखें।
 - फ़ंक्शन सत्यापन: 2026-11-20; [स्रोत1](https://github.com/jeremyckahn/shifty/blob/ee4c8ed53503d5a6bf658ccdbba5af58674e3245/README.md#L7)।
 
@@ -959,7 +959,7 @@ ComfyUI में सीन-स्तर पर प्लानिंग, प्
 
 - श्रेणी: ComfyUI और ओपन-सोर्स वीडियो जनरेशन; प्रतिबंधित लाइसेंस।
 - लागू सीमा: कुछ कस्टम नोड अलग पैकेज में चले गए; मॉडल, VRAM और इंस्टॉलेशन अनुकूलता वर्कफ़्लो के अनुसार जाँचें।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 32 कमिट, 90 दिन में 631 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 30 कमिट, 90 दिन में 625 कमिट।
 - लाइसेंस: [VRGameDevGirl Community and Commercial License](https://github.com/vrgamegirl19/comfyui-vrgamedevgirl/blob/b419bb5c2468432704e0339035844620f1b3ec18/LICENSE); सोर्स उपलब्ध परंतु OSI ओपन-सोर्स नहीं। जनरेट किए गए कंटेंट का व्यावसायिक उपयोग हो सकता है; सॉफ़्टवेयर को बेचना, होस्ट करना या व्यावसायिक उत्पाद में जोड़ना लिखित वाणिज्यिक लाइसेंस के बिना नहीं
 - फ़ंक्शन सत्यापन: 2026-11-12; [स्रोत1](https://github.com/vrgamegirl19/comfyui-vrgamedevgirl/blob/b419bb5c2468432704e0339035844620f1b3ec18/README.md#L1)।
 
@@ -1099,7 +1099,7 @@ HunyuanVideo पर आधारित कस्टमाइज़ होने 
 
 - श्रेणी: डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI; संलग्न इन्फ़्रासंरचना।
 - लागू सीमा: बिल्ड विकल्पों से लाइसेंस LGPL/GPL हो सकता है; बहुत सारे ऊपरी प्रोजेक्ट केवल इसे लपेटते हैं।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 841 कमिट, 90 दिन में 3266 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 882 कमिट, 90 दिन में 3295 कमिट।
 - लाइसेंस: [LGPL-2.1+; GPL घटक चालू करने पर GPL-2.0+](https://github.com/FFmpeg/FFmpeg/blob/23c454005319dee4a5bcae5c370f75fdeb325230/LICENSE.md); मिलित/शर्तयुक्त लाइसेंस। अंतिम लाइसेंस कम्पाइल विकल्पों और लिंक किए घटकों पर निर्भर है
 - फ़ंक्शन सत्यापन: 2026-11-12; [स्रोत1](https://github.com/FFmpeg/FFmpeg/blob/23c454005319dee4a5bcae5c370f75fdeb325230/README.md#L1)।
 
@@ -1109,7 +1109,7 @@ HunyuanVideo पर आधारित कस्टमाइज़ होने 
 
 - श्रेणी: डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI; मुख्य उम्मीदवार।
 - लागू सीमा: यह Downvid/VidBee जैसे उत्पादों का नीचे का पार्सिंग CLI है, पूरा एडिटिंग वर्कबेंच नहीं देता।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 93 कमिट, 90 दिन में 133 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 95 कमिट, 90 दिन में 135 कमिट।
 - लाइसेंस: [Unlicense](https://api.github.com/repos/yt-dlp/yt-dlp/license); खुला लाइसेंस सत्यापित। GitHub licenseInfo ने पहचाना; मॉडल वेट, सामग्री, फ़ॉन्ट, थर्ड-पार्टी निर्भरताएँ और होस्टेड सेवाओं के लाइसेंस अलग से जाँचें
 - फ़ंक्शन सत्यापन: 2026-11-12; [स्रोत1](https://github.com/yt-dlp/yt-dlp/blob/412e7f0a4b0588fe884a02b344ac66a06538475b/README.md#L16)।
 
@@ -1119,7 +1119,7 @@ yt-dlp और FFmpeg पर बना क्रॉस-प्लेटफ़ॉ�
 
 - श्रेणी: डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI; मुख्य उम्मीदवार।
 - लागू सीमा: मुख्यतः प्रोडक्ट-लेयर रैपर; साइट पार्सिंग yt-dlp से आती है, उपयोग में प्लेटफ़ॉर्म के नियम और सामग्री अनुमति माननी होगी।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 77 कमिट, 90 दिन में 397 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 77 कमिट, 90 दिन में 402 कमिट।
 - लाइसेंस: [MIT](https://api.github.com/repos/Downvid/downvid/license); खुला लाइसेंस सत्यापित। GitHub licenseInfo ने पहचाना; मॉडल वेट, सामग्री, फ़ॉन्ट, थर्ड-पार्टी निर्भरताएँ और होस्टेड सेवाओं के लाइसेंस अलग से जाँचें
 - फ़ंक्शन सत्यापन: 2026-11-12; [स्रोत1](https://github.com/Downvid/downvid/blob/770bd3e3bf6157f1a2dd0ccb67ea6ce2a4b31807/README.md#L7)।
 
@@ -1129,7 +1129,7 @@ yt-dlp और FFmpeg पर बना क्रॉस-प्लेटफ़ॉ�
 
 - श्रेणी: डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI; मुख्य उम्मीदवार।
 - लागू सीमा: मुख्यतः स्ट्रीम प्लेबैक/रिकॉर्डिंग के लिए; सामान्य ऑन-डिमांड डाउनलोड या संपादक के बराबर नहीं।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 20 कमिट, 90 दिन में 120 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 17 कमिट, 90 दिन में 119 कमिट।
 - लाइसेंस: [BSD-2-Clause](https://api.github.com/repos/streamlink/streamlink/license); खुला लाइसेंस सत्यापित। GitHub licenseInfo ने पहचाना; मॉडल वेट, सामग्री, फ़ॉन्ट, थर्ड-पार्टी निर्भरताएँ और होस्टेड सेवाओं के लाइसेंस अलग से जाँचें
 - फ़ंक्शन सत्यापन: 2026-11-12; [स्रोत1](https://github.com/streamlink/streamlink/blob/993f9f1b63bd7a87292e05eda98d461ddc1f62c9/README.md#L13)।
 
@@ -1139,7 +1139,7 @@ yt-dlp और FFmpeg पर बना क्रॉस-प्लेटफ़ॉ�
 
 - श्रेणी: डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI; संलग्न इन्फ़्रासंरचना।
 - लागू सीमा: पोस्ट में repository नहीं, API endpoint (api.openverse.org/v1/) का लिंक था; यह project search engine और API है, download CLI नहीं; हर asset की license और attribution जाँचें, क्योंकि aggregated sources के license metadata गलत हो सकते हैं; self-hosting के लिए catalog, API और frontend तीनों चलाने होंगे, जबकि public API पर rate limits और registration आवश्यकताएँ हैं।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 214 कमिट, 90 दिन में 245 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 214 कमिट, 90 दिन में 243 कमिट।
 - लाइसेंस: [MIT](https://github.com/WordPress/openverse/blob/4088559a0a0f0b1e98c22133dcda785922f9e609/LICENSE); खुला लाइसेंस सत्यापित। Repo root LICENSE MIT है और search-engine code को कवर करता है; प्राप्त images, audio तथा अन्य media पर उनकी अपनी CC या public-domain शर्तें लागू होती हैं, जिन्हें हर item के लिए license और attribution के लिहाज़ से जाँचना चाहिए।
 - फ़ंक्शन सत्यापन: 2026-12-03; [स्रोत1](https://github.com/WordPress/openverse/blob/4088559a0a0f0b1e98c22133dcda785922f9e609/README.md#L16) · [स्रोत2](https://github.com/WordPress/openverse/blob/4088559a0a0f0b1e98c22133dcda785922f9e609/README.md#L24) · [स्रोत3](https://github.com/WordPress/openverse/blob/4088559a0a0f0b1e98c22133dcda785922f9e609/README.md#L28) · [स्रोत4](https://github.com/WordPress/openverse/blob/4088559a0a0f0b1e98c22133dcda785922f9e609/README.md#L63)।
 
@@ -1149,7 +1149,7 @@ yt-dlp और FFmpeg पर बना क्रॉस-प्लेटफ़ॉ�
 
 - श्रेणी: डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI; मुख्य उम्मीदवार।
 - लागू सीमा: डाउनलोड yt-dlp इकोसिस्टम से होता है; AI सारांश उपयोगकर्ता-चुनी दूरस्थ मॉडल सेवा पर जा सकता है।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 10 कमिट, 90 दिन में 51 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 10 कमिट, 90 दिन में 50 कमिट।
 - लाइसेंस: [MIT](https://api.github.com/repos/nexmoe/VidBee/license); खुला लाइसेंस सत्यापित। GitHub licenseInfo ने पहचाना; मॉडल वेट, सामग्री, फ़ॉन्ट, थर्ड-पार्टी निर्भरताएँ और होस्टेड सेवाओं के लाइसेंस अलग से जाँचें
 - फ़ंक्शन सत्यापन: 2026-11-12; [स्रोत1](https://github.com/nexmoe/VidBee/blob/6082e2604f0c37d942cdb896040aa0c88b5c527f/README.md#L2)।
 
@@ -1189,7 +1189,7 @@ Go में लिखा मल्टी-साइट वीडियो डा
 
 - श्रेणी: बेंचमार्क, शोध और बाहरी इंडेक्स; संलग्न इन्फ़्रासंरचना।
 - लागू सीमा: बाहरी star स्नैपशॉट बदलता रहता है, अंतिम डेटा आधिकारिक रिपॉज़िटरी से लिया जाता है।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 9 कमिट, 90 दिन में 19 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 8 कमिट, 90 दिन में 19 कमिट।
 - लाइसेंस: [CC0-1.0](https://api.github.com/repos/sasateguh/awesome-ai-video-for-creators/license); खुला लाइसेंस सत्यापित। GitHub licenseInfo ने पहचाना; मॉडल वेट, सामग्री, फ़ॉन्ट, थर्ड-पार्टी निर्भरताएँ और होस्टेड सेवाओं के लाइसेंस अलग से जाँचें
 - फ़ंक्शन सत्यापन: 2026-11-12; [स्रोत1](https://github.com/sasateguh/awesome-ai-video-for-creators/blob/3b88db72b425a89b751b6ea279532e3ae0a3d6f9/README.md#L1)।
 
@@ -1269,6 +1269,6 @@ AI-केन्द्रित वीडियो संपादक, जिस�
 
 - श्रेणी: ऐतिहासिक और प्रतिबंधित संस्करण; ऐतिहासिक संदर्भ।
 - लागू सीमा: v0.7.6 के बाद की बाइनरी प्रोप्राइटेरी हैं, मौजूदा सोर्स सार्वजनिक नहीं; केवल last-gpl-source को ऐतिहासिक ओपन-सोर्स संस्करण मानें।
-- मेंटेनेंस स्थिति: संग्रहित / ऐतिहासिक; 30 दिन में 9 कमिट, 90 दिन में 14 कमिट।
+- मेंटेनेंस स्थिति: संग्रहित / ऐतिहासिक; 30 दिन में 10 कमिट, 90 दिन में 15 कमिट।
 - लाइसेंस: [GPL-3.0 (v0.7.6 तक के सोर्स) / बाद की बाइनरी प्रोप्राइटेरी](https://github.com/palmier-io/palmier-pro/blob/dfc810b561f1692947eb81bbb689e078923ebb59/README.md#L112); मिलित/शर्तयुक्त लाइसेंस। last-gpl-source और v0.7.6 से पहले का सोर्स GPLv3 है; बाद की बाइनरी का मेल खाता पब्लिक सोर्स नहीं है
 - फ़ंक्शन सत्यापन: 2026-11-12; [स्रोत1](https://github.com/palmier-io/palmier-pro/blob/dfc810b561f1692947eb81bbb689e078923ebb59/README.md#L2)।
