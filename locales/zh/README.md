@@ -28,7 +28,7 @@ flowchart LR
 
 ## 当前收录
 
-**127 个项目，其中 22 个为用户参考项目，105 个为本轮新增。** 功能核验：2026-12-03；指标快照：`2026-12-17T08:42:47+00:00`（UTC）。
+**128 个项目，其中 22 个为用户参考项目，106 个为本轮新增。** 功能核验：2026-12-17；指标快照：`2026-12-17T08:42:47+00:00`（UTC）。
 
 每个分类先按维护状态分层，再综合 star（40%）、90 天默认分支提交（35%）和最近提交（25%）排序。维护分不代表成片质量、模型能力、版权安全或生产成熟度。
 
@@ -57,7 +57,7 @@ flowchart LR
 
 | 分类 | 数量 | 维护排序靠前的项目 |
 | --- | --- | --- |
-| 视频编辑器与制作工作台 | 22 | Concat、EffectCraft、Jellyfish |
+| 视频编辑器与制作工作台 | 23 | Concat、EffectCraft、Jellyfish |
 | Agent 视频生产与自动化 | 9 | OpenMontage、OpenMotion、Rea Video |
 | 知识类短视频、切片与讲解 | 10 | NeonClipping、Clipmint、ChrisHKAI Video |
 | Agent Skills、MCP 与剪辑工具 | 21 | FFmpeg Skill、Agent Video Toolkit、Video Shotcraft |
@@ -94,6 +94,7 @@ flowchart LR
 | [SeeCut](https://github.com/YeJe-cpu/SeeCut) · ★用户参考 · 许可注意 | 让 coding agent 自动理解、剪辑、渲染并视觉质检口播短视频的 Skill 工作区。 | 610 | 11 | 2026-10-30 | 51.0 | PolyForm Noncommercial-1.0.0 |
 | [ScriptCut](https://github.com/FernandoAbishai/ScriptCut) | 通过编辑转录文本完成本地剪辑、短视频打包和社交媒体导出。 | 23 | 20 | 2026-11-27 | 48.2 | AGPL-3.0 |
 | [Waoowaoo](https://github.com/waooAI/waoowaoo) · 许可注意 | AI 图片与视频创作工作台，通过画布和 Assistant 管理参考素材、生成内容并合并视频片段。 | 15,101 | 1 | 2026-09-21 | 46.9 | Elastic License 2.0 |
+| [DramaMesh](https://github.com/Zoybzo/drama-mesh) | 开源 Web AI 短剧 / 漫剧生产工作台，支持局域网零配置多人实时协作、15 条确定性质量门、多 Agent 剧组编排、2D 走位与无限画布、对标拉片及 FFmpeg 1080p 成片导出。 | 0 | 33 | 2026-12-17 | 44.9 | MIT |
 | [Cutline](https://github.com/Aepzie/cutline) | 浏览器时间线编辑器，提供一等 MCP 接口让 Agent 实时操作。 | 1 | 109 | 2026-10-16 | 41.4 | MIT |
 
 ### Agent 视频生产与自动化

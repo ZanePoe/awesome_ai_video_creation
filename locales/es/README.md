@@ -28,7 +28,7 @@ La primera versión ofrece un mapa verificable del ecosistema; no pretende agota
 
 ## Catálogo actual
 
-**127 proyectos, de los cuales 22 son proyectos de referencia del usuario y 105 se han añadido en esta ronda.** Verificación funcional: 2026-12-03; instantánea de métricas: `2026-12-17T08:42:47+00:00` (UTC).
+**128 proyectos, de los cuales 22 son proyectos de referencia del usuario y 106 se han añadido en esta ronda.** Verificación funcional: 2026-12-17; instantánea de métricas: `2026-12-17T08:42:47+00:00` (UTC).
 
 Dentro de cada categoría se estratifica primero por estado de mantenimiento y luego se ordena combinando estrellas (40%), commits en la rama por defecto a 90 días (35%) y último commit (25%). La puntuación de mantenimiento no representa la calidad del montaje final, la capacidad de los modelos, la seguridad de derechos ni la madurez de producción.
 
@@ -57,7 +57,7 @@ Solo se muestran los candidatos principales con licencia abierta verificada y co
 
 | Categoría | Cantidad | Proyectos mejor posicionados por mantenimiento |
 | --- | --- | --- |
-| Editores de vídeo y estudios de producción | 22 | Concat, EffectCraft, Jellyfish |
+| Editores de vídeo y estudios de producción | 23 | Concat, EffectCraft, Jellyfish |
 | Producción de vídeo con agentes y automatización | 9 | OpenMontage, OpenMotion, Rea Video |
 | Vídeos cortos de conocimiento, clips y explicaciones | 10 | NeonClipping, Clipmint, ChrisHKAI Video |
 | Agent Skills, MCP y herramientas de edición | 21 | FFmpeg Skill, Agent Video Toolkit, Video Shotcraft |
@@ -94,6 +94,7 @@ Solo se muestran los candidatos principales con licencia abierta verificada y co
 | [SeeCut](https://github.com/YeJe-cpu/SeeCut) · ★Referencia del usuario · Aviso de licencia | Espacio de trabajo de Skills que hace que un agente de codificación entienda, edite, renderice y haga el control visual de calidad de vídeos cortos hablados a cámara. | 610 | 11 | 2026-10-30 | 51.0 | PolyForm Noncommercial-1.0.0 |
 | [ScriptCut](https://github.com/FernandoAbishai/ScriptCut) | Edición local a partir de la edición del texto transcrito, con empaquetado de clips verticales y exportación para redes sociales. | 23 | 20 | 2026-11-27 | 48.2 | AGPL-3.0 |
 | [Waoowaoo](https://github.com/waooAI/waoowaoo) · Aviso de licencia | Estudio de creación de imágenes y vídeos con IA que gestiona material de referencia, contenido generado y fusión de clips mediante un lienzo y un Assistant. | 15,101 | 1 | 2026-09-21 | 46.9 | Elastic License 2.0 |
+| [DramaMesh](https://github.com/Zoybzo/drama-mesh) | Estudio web de código abierto para producción de dramas cortos y cómics animados con IA: colaboración en tiempo real en LAN sin configuración, 15 controles deterministas de calidad, equipo multi-agente, puesta en escena 2D, lienzo infinito de guion gráfico, análisis de videos de referencia y exportación FFmpeg 1080p. | 0 | 33 | 2026-12-17 | 44.9 | MIT |
 | [Cutline](https://github.com/Aepzie/cutline) | Editor de línea de tiempo en el navegador con una interfaz MCP de primer nivel para que los agentes operen en tiempo real. | 1 | 109 | 2026-10-16 | 41.4 | MIT |
 
 ### Producción de vídeo con agentes y automatización

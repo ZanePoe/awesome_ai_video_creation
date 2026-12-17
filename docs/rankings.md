@@ -96,6 +96,7 @@ Snapshot: `2026-12-17T08:42:47+00:00`. This is a ranking of GitHub maintenance m
 | [Waoowaoo](https://github.com/waooAI/waoowaoo) | Video editors and production workbenches | Commits within the last 90 days | 15101 | 1 | 2026-09-21 | 46.85 |
 | [Vibe Knowledge](https://github.com/andyhuo520/vibe-knowledge) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 1205 | 3 | 2026-10-28 | 46.84 |
 | [WeVisCut](https://github.com/Tencent/WeVisCut) | Agent video production and automation | Commits within the last 90 days | 129 | 10 | 2026-10-30 | 45.03 |
+| [DramaMesh](https://github.com/Zoybzo/drama-mesh) | Video editors and production workbenches | Commits within the last 90 days | 0 | 33 | 2026-12-17 | 44.85 |
 | [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 2282 | 2 | 2026-10-06 | 44.34 |
 | [Vox Director](https://github.com/alisa0808/vox-director) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 3641 | 1 | 2026-10-05 | 43.54 |
 | [Cutline](https://github.com/Aepzie/cutline) | Video editors and production workbenches | Commits within the last 90 days | 1 | 109 | 2026-10-16 | 41.44 |
@@ -236,6 +237,7 @@ Snapshot: `2026-12-17T08:42:47+00:00`. This is a ranking of GitHub maintenance m
 | [Video to Shorts Skill](https://github.com/social-media-skills/video-to-shorts-skill) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 5 | 3 | 2026-11-11 | 30.85 |
 | [Awesome AI Video](https://github.com/thoxakihiko/awesome-ai-video) | Benchmarks, research and external indexes | Commits within the last 90 days | 3 | 3 | 2026-09-27 | 22.83 |
 | [Cutline](https://github.com/Aepzie/cutline) | Video editors and production workbenches | Commits within the last 90 days | 1 | 109 | 2026-10-16 | 41.44 |
+| [DramaMesh](https://github.com/Zoybzo/drama-mesh) | Video editors and production workbenches | Commits within the last 90 days | 0 | 33 | 2026-12-17 | 44.85 |
 | [Manim](https://github.com/3b1b/manim) | Code-to-video and motion graphics | No commits for 91–365 days | 97845 | 0 | 2026-09-09 | 48.28 |
 | [cobalt](https://github.com/imputnet/cobalt) | Download, capture, transcoding and media CLIs | No commits for 91–365 days | 48012 | 0 | 2026-04-06 | 38.92 |
 | [Lux](https://github.com/iawia002/lux) | Download, capture, transcoding and media CLIs | No commits for 91–365 days | 31875 | 0 | 2025-12-29 | 36.52 |
@@ -331,6 +333,7 @@ Snapshot: `2026-12-17T08:42:47+00:00`. This is a ranking of GitHub maintenance m
 | [Video Agent Skills](https://github.com/Melvynx/video-agent-skills) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 320 | 39 | 2026-12-13 | 64.66 |
 | [Video Autopilot Kit](https://github.com/Hao0321/video-autopilot-kit) | Agent video production and automation | Commits within the last 90 days | 2440 | 37 | 2026-12-02 | 68.72 |
 | [huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion) | Code-to-video and motion graphics | Commits within the last 90 days | 8830 | 35 | 2026-12-11 | 75.14 |
+| [DramaMesh](https://github.com/Zoybzo/drama-mesh) | Video editors and production workbenches | Commits within the last 90 days | 0 | 33 | 2026-12-17 | 44.85 |
 | [Awesome Motion Design Agent Skills](https://github.com/frankxai/awesome-motion-design-agent-skills) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 358 | 31 | 2026-12-07 | 62.44 |
 | [Remotion Agent Skills](https://github.com/remotion-dev/skills) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 9591 | 25 | 2026-12-14 | 74.44 |
 | [Wallstreet Explainer](https://github.com/HeyChengC/wallstreet-explainer) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 1570 | 21 | 2026-12-12 | 66.68 |
@@ -402,6 +405,7 @@ Snapshot: `2026-12-17T08:42:47+00:00`. This is a ranking of GitHub maintenance m
 
 | Project | Category | Maintenance tier | Stars | 90-day commits | Last commit (UTC) | Maintenance score |
 | --- | --- | --- | --- | --- | --- | --- |
+| [DramaMesh](https://github.com/Zoybzo/drama-mesh) | Video editors and production workbenches | Commits within the last 90 days | 0 | 33 | 2026-12-17 | 44.85 |
 | [three.js](https://github.com/mrdoob/three.js) | Animation, 3D and coding building blocks | Commits within the last 90 days | 121443 | 955 | 2026-12-17 | 100.0 |
 | [OpenDirector](https://github.com/ThinkFlowLab/OpenDirector) | Video editors and production workbenches | Commits within the last 90 days | 949 | 606 | 2026-12-17 | 83.82 |
 | [FFmpeg Skill](https://github.com/kajisho5/ffmpeg-skill) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 17336 | 861 | 2026-12-17 | 93.91 |

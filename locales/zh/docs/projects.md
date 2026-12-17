@@ -213,6 +213,16 @@ AI 图片与视频创作工作台，通过画布和 Assistant 管理参考素材
 - 许可：[Elastic License 2.0](https://github.com/waooAI/waoowaoo/blob/dfec20e32298ed675050329e4a41477024148399/LICENSE)；源码可见但非 OSI 开源。自 v0.5.0-beta.1 起采用 ELv2，禁止未经许可向第三方提供主要功能的托管服务；不是 OSI 开源许可，旧版本许可可能不同。
 - 功能核验：2026-11-20；[来源1](https://github.com/waooAI/waoowaoo/blob/dfec20e32298ed675050329e4a41477024148399/README_zh.md#L24)。
 
+## [DramaMesh](https://github.com/Zoybzo/drama-mesh)
+
+开源 Web AI 短剧 / 漫剧生产工作台，支持局域网零配置多人实时协作、15 条确定性质量门、多 Agent 剧组编排、2D 走位与无限画布、对标拉片及 FFmpeg 1080p 成片导出。
+
+- 分类：视频编辑器与制作工作台；核心候选。
+- 适用边界：运行需 Node.js 23+（使用内置 node:sqlite）与 pnpm；内置离线 Local Studio 引擎可零 API Key 跑通，但外部图/视频/语音模型需用户自行配置第三方 API Key 并承担调用费用；MP4 与运镜视频导出依赖本机 FFmpeg，未安装时仅可输出静态帧与 SRT/CSV/投产包；局域网协作默认面向受信任内网（可开启房间 PIN）；剧本、素材与生成内容的版权须自行核验。
+- 维护状态：近90天有提交；30 天提交 33 次，90 天提交 33 次。
+- 许可：[MIT](https://github.com/Zoybzo/drama-mesh/blob/7f5226b77a7474dcaf88ce5c57ce31b6b494a1b3/LICENSE)；开放许可证已核验。仓库根 LICENSE 为 MIT，Copyright (c) 2026 DramaMesh Contributors；第三方外部模型 API、本机 FFmpeg 及用户素材条款另计
+- 功能核验：2026-12-17；[来源1](https://github.com/Zoybzo/drama-mesh/blob/7f5226b77a7474dcaf88ce5c57ce31b6b494a1b3/README.md#L9) · [来源2](https://github.com/Zoybzo/drama-mesh/blob/7f5226b77a7474dcaf88ce5c57ce31b6b494a1b3/README.md#L86) · [来源3](https://github.com/Zoybzo/drama-mesh/blob/7f5226b77a7474dcaf88ce5c57ce31b6b494a1b3/README.md#L98) · [来源4](https://github.com/Zoybzo/drama-mesh/blob/7f5226b77a7474dcaf88ce5c57ce31b6b494a1b3/README.md#L201) · [来源5](https://github.com/Zoybzo/drama-mesh/blob/7f5226b77a7474dcaf88ce5c57ce31b6b494a1b3/README.md#L341)。
+
 ## [Cutline](https://github.com/Aepzie/cutline)
 
 浏览器时间线编辑器，提供一等 MCP 接口让 Agent 实时操作。

@@ -96,6 +96,7 @@
 | [Waoowaoo](https://github.com/waooAI/waoowaoo) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 15101 | 1 | 2026-09-21 | 46.85 |
 | [Vibe Knowledge](https://github.com/andyhuo520/vibe-knowledge) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 1205 | 3 | 2026-10-28 | 46.84 |
 | [WeVisCut](https://github.com/Tencent/WeVisCut) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 129 | 10 | 2026-10-30 | 45.03 |
+| [DramaMesh](https://github.com/Zoybzo/drama-mesh) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 0 | 33 | 2026-12-17 | 44.85 |
 | [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 2282 | 2 | 2026-10-06 | 44.34 |
 | [Vox Director](https://github.com/alisa0808/vox-director) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 3641 | 1 | 2026-10-05 | 43.54 |
 | [Cutline](https://github.com/Aepzie/cutline) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 1 | 109 | 2026-10-16 | 41.44 |
@@ -236,6 +237,7 @@
 | [Video to Shorts Skill](https://github.com/social-media-skills/video-to-shorts-skill) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 5 | 3 | 2026-11-11 | 30.85 |
 | [Awesome AI Video](https://github.com/thoxakihiko/awesome-ai-video) | बेंचमार्क, शोध और बाहरी इंडेक्स | पिछले 90 दिनों में कमिट | 3 | 3 | 2026-09-27 | 22.83 |
 | [Cutline](https://github.com/Aepzie/cutline) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 1 | 109 | 2026-10-16 | 41.44 |
+| [DramaMesh](https://github.com/Zoybzo/drama-mesh) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 0 | 33 | 2026-12-17 | 44.85 |
 | [Manim](https://github.com/3b1b/manim) | Code-to-video और मोशन | 91–365 दिन बिना कमिट | 97845 | 0 | 2026-09-09 | 48.28 |
 | [cobalt](https://github.com/imputnet/cobalt) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | 91–365 दिन बिना कमिट | 48012 | 0 | 2026-04-06 | 38.92 |
 | [Lux](https://github.com/iawia002/lux) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | 91–365 दिन बिना कमिट | 31875 | 0 | 2025-12-29 | 36.52 |
@@ -331,6 +333,7 @@
 | [Video Agent Skills](https://github.com/Melvynx/video-agent-skills) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 320 | 39 | 2026-12-13 | 64.66 |
 | [Video Autopilot Kit](https://github.com/Hao0321/video-autopilot-kit) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 2440 | 37 | 2026-12-02 | 68.72 |
 | [huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 8830 | 35 | 2026-12-11 | 75.14 |
+| [DramaMesh](https://github.com/Zoybzo/drama-mesh) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 0 | 33 | 2026-12-17 | 44.85 |
 | [Awesome Motion Design Agent Skills](https://github.com/frankxai/awesome-motion-design-agent-skills) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 358 | 31 | 2026-12-07 | 62.44 |
 | [Remotion Agent Skills](https://github.com/remotion-dev/skills) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 9591 | 25 | 2026-12-14 | 74.44 |
 | [Wallstreet Explainer](https://github.com/HeyChengC/wallstreet-explainer) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 1570 | 21 | 2026-12-12 | 66.68 |
@@ -402,6 +405,7 @@
 
 | प्रोजेक्ट | श्रेणी | मेंटेनेंस लेयर | Stars | 90-दिन कमिट | नवीनतम कमिट UTC | मेंटेनेंस स्कोर |
 | --- | --- | --- | --- | --- | --- | --- |
+| [DramaMesh](https://github.com/Zoybzo/drama-mesh) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 0 | 33 | 2026-12-17 | 44.85 |
 | [three.js](https://github.com/mrdoob/three.js) | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | पिछले 90 दिनों में कमिट | 121443 | 955 | 2026-12-17 | 100.0 |
 | [OpenDirector](https://github.com/ThinkFlowLab/OpenDirector) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 949 | 606 | 2026-12-17 | 83.82 |
 | [FFmpeg Skill](https://github.com/kajisho5/ffmpeg-skill) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 17336 | 861 | 2026-12-17 | 93.91 |

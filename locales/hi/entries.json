@@ -685,8 +685,7 @@
     "boundary": "custom_nodes के रूप में इंस्टॉल होता है और अपने ComfyUI के साथ हर feature के मॉडल weights चाहिए (Qwen Image 2.1, Z-Image Turbo, MiniMax H3, और ऑडियो हेतु Kokoro, CosyVoice 3, IndexTTS 2, VoxCPM2 या Hybrid Demucs); फ़ॉन्ट लाइब्रेरी व मॉडल पहली बार में डाउनलोड होते हैं, यानी डेटा मशीन से बाहर जाता है; दस्तावेज़ित सीमाएँ: MiniMax H3 प्रति क्लिप 5–15 सेकंड, video edit/subject replace/restyle केवल ≤15 सेकंड क्लिप, box/brush एडिट में स्थिर कैमरा चाहिए, subtitle हटाना केवल burned-in (जले हुए) चीनी-अंग्रेज़ी सबटाइटल तक, और वाणी-विराम लिखाई से छोटे बनते हैं; Smart Edit MP4, Premiere या CapCut में export करता है; नेटवर्क की अन्य ComfyUI मशीनें --listen से चलनी होंगी और नतीजे इसी canvas पर लौटते हैं; ComfyReel Agent व MCP सीधे canvas बदलते हैं और generation चलाते हैं, voice cloning या असली व्यक्ति के reference के लिए अनुमति स्वयं लेनी होगी; यहां इंस्टॉल करके नहीं चलाया गया, feature और सीमाएँ pinned README व docs-site पृष्ठों से हैं।",
     "license_label": "MIT",
     "license_note": "जड़ LICENSE MIT है; nodes/vendor/mossformer2/ ClearerVoice-Studio (Apache-2.0) से पोर्ट है और nodes/vendor/torchaudio_ports/ का Hybrid Demucs पृथक्करण व phase vocoder torchaudio (MIT तथा BSD-2-Clause) से आता है, लाइसेंस व नोटिस उन फ़ोल्डरों में रखे हैं; Qwen, MiniMax, Kokoro, CosyVoice, IndexTTS, VoxCPM weights और स्रोत सामग्री अपने-अपने लाइसेंस पर हैं, अतः generated परिणाम प्रकाशित करने से पहले उन्हें जाँचें।"
-  }
-,
+  },
   "Vincentwei1021/mg-styles-15": {
     "description": "15 motion-design स्टाइल, हर एक 10-सेकंड की तैयार रचना के रूप में, सभी Claude Opus 5.5 से कोड की गईं; हर स्टाइल का विवरण, पूरा prompt और संपूर्ण source भी प्रकाशित है।",
     "boundary": "तैयार रचनाएँ मॉडल से सीधे जनरेट किया गया वीडियो नहीं हैं: हर रचना एक वेबपेज है जो window.renderAt(t) के जरिए फ्रेम बनाता है, फिर headless browser फ्रेम कैप्चर करके उन्हें जोड़ता है; स्टाइल और prompts लेखक के एकबारगी प्रयोग हैं और किसी दूसरे host agent या rendering environment में वही नतीजा दोहरना जरूरी नहीं; repo में tip देने का लिंक है।",
@@ -764,5 +763,11 @@
     "boundary": "पोस्ट में repository नहीं, API endpoint (api.openverse.org/v1/) का लिंक था; यह project search engine और API है, download CLI नहीं; हर asset की license और attribution जाँचें, क्योंकि aggregated sources के license metadata गलत हो सकते हैं; self-hosting के लिए catalog, API और frontend तीनों चलाने होंगे, जबकि public API पर rate limits और registration आवश्यकताएँ हैं।",
     "license_label": "MIT",
     "license_note": "Repo root LICENSE MIT है और search-engine code को कवर करता है; प्राप्त images, audio तथा अन्य media पर उनकी अपनी CC या public-domain शर्तें लागू होती हैं, जिन्हें हर item के लिए license और attribution के लिहाज़ से जाँचना चाहिए।"
+  },
+  "Zoybzo/drama-mesh": {
+    "description": "ओपन-सोर्स वेब AI शॉर्ट-ड्रामा और कॉमिक-ड्रामा प्रोडक्शन स्टूडियो: ज़ीरो-कॉन्फ़िग LAN रीयल-टाइम सहयोग, 15 निर्धारित गुणवत्ता जाँच, मल्टी-एजेंट क्रू ऑर्केस्ट्रेटर, 2D स्टेजिंग, अनंत स्टोरीबोर्ड कैनवास, बेंचमार्क वीडियो विश्लेषण और FFmpeg 1080p एक्सपोर्ट।",
+    "boundary": "चलाने के लिए Node.js 23+ (बिल्ट-इन node:sqlite) और pnpm चाहिए। बिल्ट-इन ऑफ़लाइन Local Studio इंजन बिना API कुंजी चलता है, जबकि बाहरी इमेज, वीडियो और TTS प्रदाताओं के लिए अपनी API कुंजी व अलग शुल्क लगता है। MP4 और कैमरा-मोशन क्लिप एक्सपोर्ट स्थानीय FFmpeg पर निर्भर है (बिना FFmpeg के स्टैटिक फ़्रेम और SRT/CSV/प्रोडक्शन पैक एक्सपोर्ट उपलब्ध रहते हैं)। LAN सहयोग विश्वसनीय लोकल नेटवर्क के लिए है (वैकल्पिक रूम PIN के साथ)। स्क्रिप्ट, सामग्री और जनरेटेड मीडिया के अधिकार स्वयं जाँचें।",
+    "license_label": "MIT",
+    "license_note": "रूट LICENSE MIT है (Copyright (c) 2026 DramaMesh Contributors); थर्ड-पार्टी मॉडल API, स्थानीय FFmpeg और उपयोगकर्ता मीडिया की शर्तें अलग हैं"
   }
 }

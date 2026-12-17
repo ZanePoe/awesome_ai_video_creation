@@ -213,6 +213,16 @@ Atelier de création d'images et de vidéos IA gérant médias de référence et
 - Licence : [Elastic License 2.0](https://github.com/waooAI/waoowaoo/blob/dfec20e32298ed675050329e4a41477024148399/LICENSE) ; Code source visible mais non open source OSI. Sous ELv2 depuis v0.5.0-beta.1 : interdit d'héberger les fonctions principales comme service pour des tiers sans autorisation ; ce n'est pas une licence OSI open source, les versions anciennes peuvent être sous une autre licence.
 - Vérification fonctionnelle : 2026-11-20 ; [Source1](https://github.com/waooAI/waoowaoo/blob/dfec20e32298ed675050329e4a41477024148399/README_zh.md#L24).
 
+## [DramaMesh](https://github.com/Zoybzo/drama-mesh)
+
+Studio web open-source de production de dramas courts et BD animées par IA : collaboration temps réel sur réseau local sans configuration, 15 contrôles qualité déterministes, équipe multi-agents, mise en scène 2D, canvas infini de storyboard, analyse de vidéos de référence et export FFmpeg 1080p.
+
+- Catégorie : Éditeurs vidéo et ateliers de production ; Candidat principal.
+- Périmètre d'application : Nécessite Node.js 23+ (utilise node:sqlite intégré) et pnpm. Inclut un moteur hors ligne Local Studio utilisable sans clé API, tandis que les fournisseurs externes d'image, vidéo et voix nécessitent des clés et une facturation propres. L'export MP4 et les clips à mouvement de caméra dépendent de FFmpeg en local (sans FFmpeg, les images fixes et exports SRT/CSV/pack de production restent disponibles). La collaboration LAN vise un réseau local de confiance (code PIN de salle optionnel). Les droits des scripts, médias et contenus générés restent à vérifier.
+- État de maintenance : Commits sur les 90 derniers jours ; 33 commits sur 30 jours, 33 commits sur 90 jours.
+- Licence : [MIT](https://github.com/Zoybzo/drama-mesh/blob/7f5226b77a7474dcaf88ce5c57ce31b6b494a1b3/LICENSE) ; Licence ouverte vérifiée. La LICENSE racine est MIT (Copyright (c) 2026 DramaMesh Contributors) ; les API de modèles tiers, FFmpeg local et les médias de l'utilisateur relèvent de leurs propres conditions
+- Vérification fonctionnelle : 2026-12-17 ; [Source1](https://github.com/Zoybzo/drama-mesh/blob/7f5226b77a7474dcaf88ce5c57ce31b6b494a1b3/README.md#L9) · [Source2](https://github.com/Zoybzo/drama-mesh/blob/7f5226b77a7474dcaf88ce5c57ce31b6b494a1b3/README.md#L86) · [Source3](https://github.com/Zoybzo/drama-mesh/blob/7f5226b77a7474dcaf88ce5c57ce31b6b494a1b3/README.md#L98) · [Source4](https://github.com/Zoybzo/drama-mesh/blob/7f5226b77a7474dcaf88ce5c57ce31b6b494a1b3/README.md#L201) · [Source5](https://github.com/Zoybzo/drama-mesh/blob/7f5226b77a7474dcaf88ce5c57ce31b6b494a1b3/README.md#L341).
+
 ## [Cutline](https://github.com/Aepzie/cutline)
 
 Éditeur timeline dans le navigateur offrant une interface MCP de premier plan pour une manipulation en direct par des agents.

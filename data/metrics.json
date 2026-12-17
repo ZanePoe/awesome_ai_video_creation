@@ -2867,6 +2867,30 @@
       },
       "collected_at": "2026-12-17T08:42:47+00:00",
       "source": "https://api.github.com/graphql"
+    },
+    "Zoybzo/drama-mesh": {
+      "canonical_repo": "Zoybzo/drama-mesh",
+      "url": "https://github.com/Zoybzo/drama-mesh",
+      "stars": 0,
+      "forks": 0,
+      "archived": false,
+      "disabled": false,
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "default_branch": "main",
+      "head_sha": "7f5226b77a7474dcaf88ce5c57ce31b6b494a1b3",
+      "last_commit_at": "2026-12-17T11:34:48Z",
+      "commits_30d": 33,
+      "commits_90d": 33,
+      "pushed_at": "2026-12-17T11:34:50Z",
+      "updated_at": "2026-12-17T09:46:35Z",
+      "latest_release": {
+        "tagName": "v0.2.0",
+        "publishedAt": "2026-12-17T11:19:41Z",
+        "isPrerelease": false
+      },
+      "collected_at": "2026-12-17T08:42:47+00:00",
+      "source": "https://api.github.com/repos/Zoybzo/drama-mesh"
     }
   }
 }
