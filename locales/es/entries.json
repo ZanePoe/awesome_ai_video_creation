@@ -685,8 +685,7 @@
     "boundary": "Se instala como custom node y requiere tu propio ComfyUI más los pesos que use cada función (Qwen Image 2.1, Z-Image Turbo, MiniMax H3 y Kokoro, CosyVoice 3, IndexTTS 2, VoxCPM2 o Hybrid Demucs para audio); la biblioteca de fuentes y los modelos se descargan en el primer uso, así que salen datos de la máquina; los límites documentados son de 5 a 15 segundos por clip de MiniMax H3, edición de vídeo, reemplazo de sujeto y restyle limitados a clips de 15 segundos o menos, las ediciones por caja o pincel exigen cámara fija, el borrado de subtítulos solo cubre subtítulos quemados en chino e inglés y las pausas de voz salen más cortas que lo escrito; Smart Edit exporta a MP4, Premiere o CapCut; otras máquinas ComfyUI de la red deben ejecutarse con --listen y los resultados vuelven a este lienzo; el Agente y MCP de ComfyReel modifican el lienzo activo y lanzan generación, y la clonación de voz o las referencias de personas reales requieren autorización propia; nada se instaló aquí, funciones y límites provienen del README y las páginas de docs-site en el commit fijado.",
     "license_label": "MIT",
     "license_note": "La LICENSE raíz es MIT; nodes/vendor/mossformer2/ es un puerto de ClearerVoice-Studio (Apache-2.0) y la separación Hybrid Demucs y el vocoder de fase en nodes/vendor/torchaudio_ports/ provienen de torchaudio (MIT y BSD-2-Clause), con sus licencias y avisos conservados en esas carpetas; los pesos de Qwen, MiniMax, Kokoro, CosyVoice, IndexTTS y VoxCPM y los materiales de origen siguen sus propias licencias, así que hay que verificarlos antes de publicar resultados generados."
-  }
-,
+  },
   "Vincentwei1021/mg-styles-15": {
     "description": "Quince estilos de motion design, cada uno presentado como una pieza final de 10 segundos, todos creados con código por Claude Opus 5.5, con una descripción del estilo, el prompt completo y todo el código fuente publicados para cada uno.",
     "boundary": "Las piezas no son vídeos generados directamente por un modelo: cada una es una página web que dibuja fotogramas mediante window.renderAt(t), capturados después por un navegador sin interfaz para montarlos; los estilos y prompts son experimentos puntuales del autor y quizá no reproduzcan el mismo resultado con otro agente anfitrión o entorno de renderizado; el repositorio incluye un enlace para dar propinas.",
@@ -764,5 +763,11 @@
     "boundary": "El post enlazaba el endpoint de la API (api.openverse.org/v1/), no el repositorio; este proyecto es un motor de búsqueda y una API, no una CLI de descarga; comprueba la licencia y atribución de cada recurso, ya que los metadatos de licencia de las fuentes agregadas pueden ser erróneos; para alojarlo por cuenta propia hacen falta el catálogo, la API y el frontend, mientras que la API pública tiene límites de uso y requisitos de registro.",
     "license_label": "MIT",
     "license_note": "La LICENSE raíz del repositorio es MIT y cubre el código del motor de búsqueda; las imágenes, el audio y otros medios obtenidos tienen sus propias condiciones CC o de dominio público, que deben comprobarse por elemento en cuanto a licencia y atribución."
+  },
+  "Zoybzo/drama-mesh": {
+    "description": "Estudio web de código abierto para producción de dramas cortos y cómics animados con IA: colaboración en tiempo real en LAN sin configuración, 15 controles deterministas de calidad, equipo multi-agente, puesta en escena 2D, lienzo infinito de guion gráfico, análisis de videos de referencia y exportación FFmpeg 1080p.",
+    "boundary": "Requiere Node.js 23+ (usa node:sqlite integrado) y pnpm. Incluye un motor local sin conexión (Local Studio) que funciona sin claves API, mientras que los proveedores externos de imagen, video y voz requieren claves y facturación propias. La exportación a MP4 y clips con movimiento de cámara depende de FFmpeg local (sin FFmpeg siguen disponibles cuadros estáticos y exportación SRT/CSV/paquete de producción). La colaboración LAN está pensada para redes locales de confianza (con PIN de sala opcional). Los derechos de guiones, activos y contenido generado deben verificarse por cuenta propia.",
+    "license_label": "MIT",
+    "license_note": "La LICENSE raíz es MIT (Copyright (c) 2026 DramaMesh Contributors); las API de modelos externos, FFmpeg local y los medios del usuario se rigen por sus propias condiciones"
   }
 }

@@ -96,6 +96,7 @@ Instantánea: `2026-12-17T08:42:47+00:00`. Es una ordenación por metadatos de m
 | [Waoowaoo](https://github.com/waooAI/waoowaoo) | Editores de vídeo y estudios de producción | Con commits en los últimos 90 días | 15101 | 1 | 2026-09-21 | 46.85 |
 | [Vibe Knowledge](https://github.com/andyhuo520/vibe-knowledge) | Vídeos cortos de conocimiento, clips y explicaciones | Con commits en los últimos 90 días | 1205 | 3 | 2026-10-28 | 46.84 |
 | [WeVisCut](https://github.com/Tencent/WeVisCut) | Producción de vídeo con agentes y automatización | Con commits en los últimos 90 días | 129 | 10 | 2026-10-30 | 45.03 |
+| [DramaMesh](https://github.com/Zoybzo/drama-mesh) | Editores de vídeo y estudios de producción | Con commits en los últimos 90 días | 0 | 33 | 2026-12-17 | 44.85 |
 | [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) | Agent Skills, MCP y herramientas de edición | Con commits en los últimos 90 días | 2282 | 2 | 2026-10-06 | 44.34 |
 | [Vox Director](https://github.com/alisa0808/vox-director) | Vídeos cortos de conocimiento, clips y explicaciones | Con commits en los últimos 90 días | 3641 | 1 | 2026-10-05 | 43.54 |
 | [Cutline](https://github.com/Aepzie/cutline) | Editores de vídeo y estudios de producción | Con commits en los últimos 90 días | 1 | 109 | 2026-10-16 | 41.44 |
@@ -236,6 +237,7 @@ Instantánea: `2026-12-17T08:42:47+00:00`. Es una ordenación por metadatos de m
 | [Video to Shorts Skill](https://github.com/social-media-skills/video-to-shorts-skill) | Vídeos cortos de conocimiento, clips y explicaciones | Con commits en los últimos 90 días | 5 | 3 | 2026-11-11 | 30.85 |
 | [Awesome AI Video](https://github.com/thoxakihiko/awesome-ai-video) | Evaluación, investigación e índices externos | Con commits en los últimos 90 días | 3 | 3 | 2026-09-27 | 22.83 |
 | [Cutline](https://github.com/Aepzie/cutline) | Editores de vídeo y estudios de producción | Con commits en los últimos 90 días | 1 | 109 | 2026-10-16 | 41.44 |
+| [DramaMesh](https://github.com/Zoybzo/drama-mesh) | Editores de vídeo y estudios de producción | Con commits en los últimos 90 días | 0 | 33 | 2026-12-17 | 44.85 |
 | [Manim](https://github.com/3b1b/manim) | Code-to-video y motion graphics | Sin commits desde hace 91–365 días | 97845 | 0 | 2026-09-09 | 48.28 |
 | [cobalt](https://github.com/imputnet/cobalt) | Descarga, captura, transcodificación y CLIs de material | Sin commits desde hace 91–365 días | 48012 | 0 | 2026-04-06 | 38.92 |
 | [Lux](https://github.com/iawia002/lux) | Descarga, captura, transcodificación y CLIs de material | Sin commits desde hace 91–365 días | 31875 | 0 | 2025-12-29 | 36.52 |
@@ -331,6 +333,7 @@ Instantánea: `2026-12-17T08:42:47+00:00`. Es una ordenación por metadatos de m
 | [Video Agent Skills](https://github.com/Melvynx/video-agent-skills) | Agent Skills, MCP y herramientas de edición | Con commits en los últimos 90 días | 320 | 39 | 2026-12-13 | 64.66 |
 | [Video Autopilot Kit](https://github.com/Hao0321/video-autopilot-kit) | Producción de vídeo con agentes y automatización | Con commits en los últimos 90 días | 2440 | 37 | 2026-12-02 | 68.72 |
 | [huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion) | Code-to-video y motion graphics | Con commits en los últimos 90 días | 8830 | 35 | 2026-12-11 | 75.14 |
+| [DramaMesh](https://github.com/Zoybzo/drama-mesh) | Editores de vídeo y estudios de producción | Con commits en los últimos 90 días | 0 | 33 | 2026-12-17 | 44.85 |
 | [Awesome Motion Design Agent Skills](https://github.com/frankxai/awesome-motion-design-agent-skills) | Agent Skills, MCP y herramientas de edición | Con commits en los últimos 90 días | 358 | 31 | 2026-12-07 | 62.44 |
 | [Remotion Agent Skills](https://github.com/remotion-dev/skills) | Agent Skills, MCP y herramientas de edición | Con commits en los últimos 90 días | 9591 | 25 | 2026-12-14 | 74.44 |
 | [Wallstreet Explainer](https://github.com/HeyChengC/wallstreet-explainer) | Agent Skills, MCP y herramientas de edición | Con commits en los últimos 90 días | 1570 | 21 | 2026-12-12 | 66.68 |
@@ -402,6 +405,7 @@ Instantánea: `2026-12-17T08:42:47+00:00`. Es una ordenación por metadatos de m
 
 | Proyecto | Categoría | Capa de mantenimiento | Estrellas | Commits 90 d | Último commit UTC | Puntuación de mantenimiento |
 | --- | --- | --- | --- | --- | --- | --- |
+| [DramaMesh](https://github.com/Zoybzo/drama-mesh) | Editores de vídeo y estudios de producción | Con commits en los últimos 90 días | 0 | 33 | 2026-12-17 | 44.85 |
 | [three.js](https://github.com/mrdoob/three.js) | Animación, 3D y componentes base de codificación | Con commits en los últimos 90 días | 121443 | 955 | 2026-12-17 | 100.0 |
 | [OpenDirector](https://github.com/ThinkFlowLab/OpenDirector) | Editores de vídeo y estudios de producción | Con commits en los últimos 90 días | 949 | 606 | 2026-12-17 | 83.82 |
 | [FFmpeg Skill](https://github.com/kajisho5/ffmpeg-skill) | Agent Skills, MCP y herramientas de edición | Con commits en los últimos 90 días | 17336 | 861 | 2026-12-17 | 93.91 |

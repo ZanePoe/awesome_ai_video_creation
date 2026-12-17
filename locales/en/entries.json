@@ -685,8 +685,7 @@
     "boundary": "Installed as a custom node, it needs your own ComfyUI plus the model weights each feature uses (Qwen Image 2.1, Z-Image Turbo, MiniMax H3, and Kokoro, CosyVoice 3, IndexTTS 2, VoxCPM2 or Hybrid Demucs for audio), and the font library and models download on first use, so data leaves the machine; the documented limits are 5 to 15 seconds per MiniMax H3 clip, video edit, subject replace and restyle capped at 15-second clips, boxed or brushed edits needing a locked-off camera, subtitle removal only for burned-in Chinese and English text, and speech pauses shorter than written; Smart Edit exports MP4, Premiere or CapCut; other ComfyUI machines on the network must run with --listen and results return to this canvas; ComfyReel Agent and MCP modify the live canvas and call generation, and voice cloning or real-person references need your own clearance; nothing was installed here, features and limits come from the pinned README and docs-site pages.",
     "license_label": "MIT",
     "license_note": "Repo root LICENSE is MIT; nodes/vendor/mossformer2/ is ported from ClearerVoice-Studio (Apache-2.0) and the Hybrid Demucs separation and phase vocoder in nodes/vendor/torchaudio_ports/ come from torchaudio (MIT and BSD-2-Clause), with their licences and notices kept in those folders; the Qwen, MiniMax, Kokoro, CosyVoice, IndexTTS and VoxCPM weights and any source media follow their own licences, so check them before publishing generated results."
-  }
-,
+  },
   "Vincentwei1021/mg-styles-15": {
     "description": "Fifteen motion-design styles, each presented as a 10-second finished piece, all coded by Claude Opus 5.5, with a public style brief, full prompt and complete source for each.",
     "boundary": "The finished pieces are not direct model-generated video: each is a web page that draws frames via window.renderAt(t), then a headless browser captures frames for assembly; the styles and prompts are one-off author experiments and may not reproduce the same results with a different host agent or rendering environment; the repo includes a tip link.",
@@ -764,5 +763,11 @@
     "boundary": "The post linked the API endpoint (api.openverse.org/v1/), not the repository; this project is a search engine and API, not a download CLI; check each asset's license and attribution, since license metadata from aggregated sources may be wrong; self-hosting requires the catalog, API and frontend together, while the public API has rate and registration requirements.",
     "license_label": "MIT",
     "license_note": "Repo root LICENSE is MIT and covers the search-engine code; retrieved images, audio and other media have their own CC or public-domain terms, which must be checked per item for license and attribution."
+  },
+  "Zoybzo/drama-mesh": {
+    "description": "Open-source web AI short-drama and comic-drama production studio with zero-config LAN realtime collaboration, 15 deterministic quality gates, a multi-agent crew orchestrator, 2D staging, an infinite storyboard canvas, benchmark video breakdown, and FFmpeg 1080p export.",
+    "boundary": "Requires Node.js 23+ (uses built-in node:sqlite) and pnpm. Ships with an offline Local Studio engine that runs without API keys, while external image, video and TTS providers require user-supplied API keys and separate billing. MP4 and camera-motion clip export requires local FFmpeg (without FFmpeg, static frames and SRT/CSV/production-pack exports still work). LAN collaboration is intended for trusted local networks (optional room PIN). Rights for scripts, assets and generated media must be verified by the user.",
+    "license_label": "MIT",
+    "license_note": "Repo-root LICENSE is MIT (Copyright (c) 2026 DramaMesh Contributors); third-party model APIs, local FFmpeg, and user-supplied media are governed by their own terms"
   }
 }

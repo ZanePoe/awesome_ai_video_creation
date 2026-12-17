@@ -96,6 +96,7 @@
 | [Waoowaoo](https://github.com/waooAI/waoowaoo) | 视频编辑器与制作工作台 | 近90天有提交 | 15101 | 1 | 2026-09-21 | 46.85 |
 | [Vibe Knowledge](https://github.com/andyhuo520/vibe-knowledge) | 知识类短视频、切片与讲解 | 近90天有提交 | 1205 | 3 | 2026-10-28 | 46.84 |
 | [WeVisCut](https://github.com/Tencent/WeVisCut) | Agent 视频生产与自动化 | 近90天有提交 | 129 | 10 | 2026-10-30 | 45.03 |
+| [DramaMesh](https://github.com/Zoybzo/drama-mesh) | 视频编辑器与制作工作台 | 近90天有提交 | 0 | 33 | 2026-12-17 | 44.85 |
 | [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 2282 | 2 | 2026-10-06 | 44.34 |
 | [Vox Director](https://github.com/alisa0808/vox-director) | 知识类短视频、切片与讲解 | 近90天有提交 | 3641 | 1 | 2026-10-05 | 43.54 |
 | [Cutline](https://github.com/Aepzie/cutline) | 视频编辑器与制作工作台 | 近90天有提交 | 1 | 109 | 2026-10-16 | 41.44 |
@@ -236,6 +237,7 @@
 | [Video to Shorts Skill](https://github.com/social-media-skills/video-to-shorts-skill) | 知识类短视频、切片与讲解 | 近90天有提交 | 5 | 3 | 2026-11-11 | 30.85 |
 | [Awesome AI Video](https://github.com/thoxakihiko/awesome-ai-video) | 评测、研究与外部索引 | 近90天有提交 | 3 | 3 | 2026-09-27 | 22.83 |
 | [Cutline](https://github.com/Aepzie/cutline) | 视频编辑器与制作工作台 | 近90天有提交 | 1 | 109 | 2026-10-16 | 41.44 |
+| [DramaMesh](https://github.com/Zoybzo/drama-mesh) | 视频编辑器与制作工作台 | 近90天有提交 | 0 | 33 | 2026-12-17 | 44.85 |
 | [Manim](https://github.com/3b1b/manim) | Code-to-video 与动效 | 91–365天未提交 | 97845 | 0 | 2026-09-09 | 48.28 |
 | [cobalt](https://github.com/imputnet/cobalt) | 下载、采集、转码与素材 CLI | 91–365天未提交 | 48012 | 0 | 2026-04-06 | 38.92 |
 | [Lux](https://github.com/iawia002/lux) | 下载、采集、转码与素材 CLI | 91–365天未提交 | 31875 | 0 | 2025-12-29 | 36.52 |
@@ -331,6 +333,7 @@
 | [Video Agent Skills](https://github.com/Melvynx/video-agent-skills) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 320 | 39 | 2026-12-13 | 64.66 |
 | [Video Autopilot Kit](https://github.com/Hao0321/video-autopilot-kit) | Agent 视频生产与自动化 | 近90天有提交 | 2440 | 37 | 2026-12-02 | 68.72 |
 | [huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion) | Code-to-video 与动效 | 近90天有提交 | 8830 | 35 | 2026-12-11 | 75.14 |
+| [DramaMesh](https://github.com/Zoybzo/drama-mesh) | 视频编辑器与制作工作台 | 近90天有提交 | 0 | 33 | 2026-12-17 | 44.85 |
 | [Awesome Motion Design Agent Skills](https://github.com/frankxai/awesome-motion-design-agent-skills) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 358 | 31 | 2026-12-07 | 62.44 |
 | [Remotion Agent Skills](https://github.com/remotion-dev/skills) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 9591 | 25 | 2026-12-14 | 74.44 |
 | [Wallstreet Explainer](https://github.com/HeyChengC/wallstreet-explainer) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 1570 | 21 | 2026-12-12 | 66.68 |
@@ -402,6 +405,7 @@
 
 | 项目 | 分类 | 维护层 | Stars | 90天提交 | 最近提交 UTC | 维护分 |
 | --- | --- | --- | --- | --- | --- | --- |
+| [DramaMesh](https://github.com/Zoybzo/drama-mesh) | 视频编辑器与制作工作台 | 近90天有提交 | 0 | 33 | 2026-12-17 | 44.85 |
 | [three.js](https://github.com/mrdoob/three.js) | 动画、3D 与编码基础组件 | 近90天有提交 | 121443 | 955 | 2026-12-17 | 100.0 |
 | [OpenDirector](https://github.com/ThinkFlowLab/OpenDirector) | 视频编辑器与制作工作台 | 近90天有提交 | 949 | 606 | 2026-12-17 | 83.82 |
 | [FFmpeg Skill](https://github.com/kajisho5/ffmpeg-skill) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 17336 | 861 | 2026-12-17 | 93.91 |

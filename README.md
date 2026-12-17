@@ -26,7 +26,7 @@ The first release provides a verifiable ecosystem map; it does not claim to cove
 
 ## Current coverage
 
-**127 projects, of which 22 are user-reference projects and 105 were added in this round.** Feature verification: 2026-12-03; metrics snapshot: `2026-12-17T08:42:47+00:00` (UTC).
+**128 projects, of which 22 are user-reference projects and 106 were added in this round.** Feature verification: 2026-12-17; metrics snapshot: `2026-12-17T08:42:47+00:00` (UTC).
 
 Within each category, projects are first tiered by maintenance status, then ranked by a blend of stars (40%), 90-day default-branch commits (35%) and recency of the last commit (25%). The maintenance score does not represent final-video quality, model capability, copyright safety or production readiness.
 
@@ -55,7 +55,7 @@ Shows only core candidates with a verified open license and commits in the last 
 
 | Category | Count | Top projects by maintenance rank |
 | --- | --- | --- |
-| Video editors and production workbenches | 22 | Concat, EffectCraft, Jellyfish |
+| Video editors and production workbenches | 23 | Concat, EffectCraft, Jellyfish |
 | Agent video production and automation | 9 | OpenMontage, OpenMotion, Rea Video |
 | Knowledge shorts, clipping and explainers | 10 | NeonClipping, Clipmint, ChrisHKAI Video |
 | Agent Skills, MCP and editing tools | 21 | FFmpeg Skill, Agent Video Toolkit, Video Shotcraft |
@@ -92,6 +92,7 @@ Shows only core candidates with a verified open license and commits in the last 
 | [SeeCut](https://github.com/YeJe-cpu/SeeCut) · ★User reference · License caution | Skill workspace where a coding agent understands, cuts, renders and visually QA-checks talking-head shorts. | 610 | 11 | 2026-10-30 | 51.0 | PolyForm Noncommercial-1.0.0 |
 | [ScriptCut](https://github.com/FernandoAbishai/ScriptCut) | Edit the transcript to cut locally, package shorts and export for social media. | 23 | 20 | 2026-11-27 | 48.2 | AGPL-3.0 |
 | [Waoowaoo](https://github.com/waooAI/waoowaoo) · License caution | AI image and video creation workbench that manages reference media, generates content and merges clips via a canvas and an Assistant. | 15,101 | 1 | 2026-09-21 | 46.9 | Elastic License 2.0 |
+| [DramaMesh](https://github.com/Zoybzo/drama-mesh) | Open-source web AI short-drama and comic-drama production studio with zero-config LAN realtime collaboration, 15 deterministic quality gates, a multi-agent crew orchestrator, 2D staging, an infinite storyboard canvas, benchmark video breakdown, and FFmpeg 1080p export. | 0 | 33 | 2026-12-17 | 44.9 | MIT |
 | [Cutline](https://github.com/Aepzie/cutline) | Browser timeline editor with a first-class MCP interface for live agent operation. | 1 | 109 | 2026-10-16 | 41.4 | MIT |
 
 ### Agent video production and automation

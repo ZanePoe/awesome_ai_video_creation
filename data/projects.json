@@ -3238,12 +3238,32 @@
     "reviewed_at": "2026-12-03",
     "readme_path": "README.md",
     "evidence": [
-      {"path": "README.md", "line": 5, "url": "https://github.com/Vincentwei1021/mg-styles-15/blob/96dbd78980df351f416f2940513c3cb32dfff504/README.md#L5", "note": "官方 README 的 15 风格 / 10 秒 / Claude Opus 5.5 写代码定位；非实机测试"},
-      {"path": "README.md", "line": 32, "url": "https://github.com/Vincentwei1021/mg-styles-15/blob/96dbd78980df351f416f2940513c3cb32dfff504/README.md#L32", "note": "官方 README 声明成片、风格说明、提示词与源码全部公开；非实机测试"},
-      {"path": "README.md", "line": 38, "url": "https://github.com/Vincentwei1021/mg-styles-15/blob/96dbd78980df351f416f2940513c3cb32dfff504/README.md#L38", "note": "官方 README 的 renderAt(t) 网页绘帧与无头浏览器抓帧流程；非实机测试"}
+      {
+        "path": "README.md",
+        "line": 5,
+        "url": "https://github.com/Vincentwei1021/mg-styles-15/blob/96dbd78980df351f416f2940513c3cb32dfff504/README.md#L5",
+        "note": "官方 README 的 15 风格 / 10 秒 / Claude Opus 5.5 写代码定位；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 32,
+        "url": "https://github.com/Vincentwei1021/mg-styles-15/blob/96dbd78980df351f416f2940513c3cb32dfff504/README.md#L32",
+        "note": "官方 README 声明成片、风格说明、提示词与源码全部公开；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 38,
+        "url": "https://github.com/Vincentwei1021/mg-styles-15/blob/96dbd78980df351f416f2940513c3cb32dfff504/README.md#L38",
+        "note": "官方 README 的 renderAt(t) 网页绘帧与无头浏览器抓帧流程；非实机测试"
+      }
     ],
     "evidence_commit": "96dbd78980df351f416f2940513c3cb32dfff504",
-    "license_review": {"status": "verified", "label": "MIT", "source": "https://github.com/Vincentwei1021/mg-styles-15/blob/96dbd78980df351f416f2940513c3cb32dfff504/LICENSE", "note": "仓库根 LICENSE 为 MIT；样片中的字体、音效与第三方素材按各自条款核验。"}
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://github.com/Vincentwei1021/mg-styles-15/blob/96dbd78980df351f416f2940513c3cb32dfff504/LICENSE",
+      "note": "仓库根 LICENSE 为 MIT；样片中的字体、音效与第三方素材按各自条款核验。"
+    }
   },
   {
     "repo": "Tejashmakwana/motionmaxxing",
@@ -3256,13 +3276,38 @@
     "reviewed_at": "2026-12-03",
     "readme_path": "README.md",
     "evidence": [
-      {"path": "README.md", "line": 13, "url": "https://github.com/Tejashmakwana/motionmaxxing/blob/8c8ec0f2a6f6c9a0da15cd24f7b1298ab298368c/README.md#L13", "note": "官方 README 的「把 AI slop 视频打磨成动效作品」定位；非实机测试"},
-      {"path": "README.md", "line": 19, "url": "https://github.com/Tejashmakwana/motionmaxxing/blob/8c8ec0f2a6f6c9a0da15cd24f7b1298ab298368c/README.md#L19", "note": "官方 README 的 Node 22+ 要求；非实机测试"},
-      {"path": "README.md", "line": 20, "url": "https://github.com/Tejashmakwana/motionmaxxing/blob/8c8ec0f2a6f6c9a0da15cd24f7b1298ab298368c/README.md#L20", "note": "官方 README 的 Chrome + ffmpeg 渲染依赖；非实机测试"},
-      {"path": "README.md", "line": 22, "url": "https://github.com/Tejashmakwana/motionmaxxing/blob/8c8ec0f2a6f6c9a0da15cd24f7b1298ab298368c/README.md#L22", "note": "官方 README 的 G0–G5 mog check 闸门；非实机测试"}
+      {
+        "path": "README.md",
+        "line": 13,
+        "url": "https://github.com/Tejashmakwana/motionmaxxing/blob/8c8ec0f2a6f6c9a0da15cd24f7b1298ab298368c/README.md#L13",
+        "note": "官方 README 的「把 AI slop 视频打磨成动效作品」定位；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 19,
+        "url": "https://github.com/Tejashmakwana/motionmaxxing/blob/8c8ec0f2a6f6c9a0da15cd24f7b1298ab298368c/README.md#L19",
+        "note": "官方 README 的 Node 22+ 要求；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 20,
+        "url": "https://github.com/Tejashmakwana/motionmaxxing/blob/8c8ec0f2a6f6c9a0da15cd24f7b1298ab298368c/README.md#L20",
+        "note": "官方 README 的 Chrome + ffmpeg 渲染依赖；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 22,
+        "url": "https://github.com/Tejashmakwana/motionmaxxing/blob/8c8ec0f2a6f6c9a0da15cd24f7b1298ab298368c/README.md#L22",
+        "note": "官方 README 的 G0–G5 mog check 闸门；非实机测试"
+      }
     ],
     "evidence_commit": "8c8ec0f2a6f6c9a0da15cd24f7b1298ab298368c",
-    "license_review": {"status": "verified", "label": "Apache-2.0", "source": "https://github.com/Tejashmakwana/motionmaxxing/blob/8c8ec0f2a6f6c9a0da15cd24f7b1298ab298368c/LICENSE", "note": "仓库根 LICENSE 为 Apache-2.0；实测缓动引用的参考影片与第三方素材不随仓库授权。"}
+    "license_review": {
+      "status": "verified",
+      "label": "Apache-2.0",
+      "source": "https://github.com/Tejashmakwana/motionmaxxing/blob/8c8ec0f2a6f6c9a0da15cd24f7b1298ab298368c/LICENSE",
+      "note": "仓库根 LICENSE 为 Apache-2.0；实测缓动引用的参考影片与第三方素材不随仓库授权。"
+    }
   },
   {
     "repo": "alchaincyf/huashu-art-motion",
@@ -3275,12 +3320,32 @@
     "reviewed_at": "2026-12-03",
     "readme_path": "README.md",
     "evidence": [
-      {"path": "README.md", "line": 9, "url": "https://github.com/alchaincyf/huashu-art-motion/blob/9febcecee7e146cc2785beead188a5ae0e21eb65/README.md#L9", "note": "官方 README 的「把艺术风格写成会动的画」定位；非实机测试"},
-      {"path": "README.md", "line": 11, "url": "https://github.com/alchaincyf/huashu-art-motion/blob/9febcecee7e146cc2785beead188a5ae0e21eb65/README.md#L11", "note": "官方 README 正文的 36 风格 / 9 解说语法 / 8 参数化片段；非实机测试"},
-      {"path": "README.md", "line": 76, "url": "https://github.com/alchaincyf/huashu-art-motion/blob/9febcecee7e146cc2785beead188a5ae0e21eb65/README.md#L76", "note": "官方 README 说明总览复用同一构图的机制；非实机测试"}
+      {
+        "path": "README.md",
+        "line": 9,
+        "url": "https://github.com/alchaincyf/huashu-art-motion/blob/9febcecee7e146cc2785beead188a5ae0e21eb65/README.md#L9",
+        "note": "官方 README 的「把艺术风格写成会动的画」定位；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 11,
+        "url": "https://github.com/alchaincyf/huashu-art-motion/blob/9febcecee7e146cc2785beead188a5ae0e21eb65/README.md#L11",
+        "note": "官方 README 正文的 36 风格 / 9 解说语法 / 8 参数化片段；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 76,
+        "url": "https://github.com/alchaincyf/huashu-art-motion/blob/9febcecee7e146cc2785beead188a5ae0e21eb65/README.md#L76",
+        "note": "官方 README 说明总览复用同一构图的机制；非实机测试"
+      }
     ],
     "evidence_commit": "9febcecee7e146cc2785beead188a5ae0e21eb65",
-    "license_review": {"status": "verified", "label": "MIT", "source": "https://github.com/alchaincyf/huashu-art-motion/blob/9febcecee7e146cc2785beead188a5ae0e21eb65/LICENSE", "note": "仓库根 LICENSE 为 MIT；风格配方引用的艺术家作品、字体与音效素材按各自条款与著作权期限核验。"}
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://github.com/alchaincyf/huashu-art-motion/blob/9febcecee7e146cc2785beead188a5ae0e21eb65/LICENSE",
+      "note": "仓库根 LICENSE 为 MIT；风格配方引用的艺术家作品、字体与音效素材按各自条款与著作权期限核验。"
+    }
   },
   {
     "repo": "alexgreensh/anidoodle",
@@ -3293,12 +3358,32 @@
     "reviewed_at": "2026-12-03",
     "readme_path": "README.md",
     "evidence": [
-      {"path": "README.md", "line": 11, "url": "https://github.com/alexgreensh/anidoodle/blob/4ae27d2c281fcfd01bce87ab13dc5ad4df81a795/README.md#L11", "note": "官方 README 的「手绘艺术，写成代码」定位；非实机测试"},
-      {"path": "README.md", "line": 14, "url": "https://github.com/alexgreensh/anidoodle/blob/4ae27d2c281fcfd01bce87ab13dc5ad4df81a795/README.md#L14", "note": "官方 README 的 32 风格与产物类型；非实机测试"},
-      {"path": "README.md", "line": 104, "url": "https://github.com/alexgreensh/anidoodle/blob/4ae27d2c281fcfd01bce87ab13dc5ad4df81a795/README.md#L104", "note": "官方 README 的 373 MB 声音包下载与哈希校验；非实机测试"}
+      {
+        "path": "README.md",
+        "line": 11,
+        "url": "https://github.com/alexgreensh/anidoodle/blob/4ae27d2c281fcfd01bce87ab13dc5ad4df81a795/README.md#L11",
+        "note": "官方 README 的「手绘艺术，写成代码」定位；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 14,
+        "url": "https://github.com/alexgreensh/anidoodle/blob/4ae27d2c281fcfd01bce87ab13dc5ad4df81a795/README.md#L14",
+        "note": "官方 README 的 32 风格与产物类型；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 104,
+        "url": "https://github.com/alexgreensh/anidoodle/blob/4ae27d2c281fcfd01bce87ab13dc5ad4df81a795/README.md#L104",
+        "note": "官方 README 的 373 MB 声音包下载与哈希校验；非实机测试"
+      }
     ],
     "evidence_commit": "4ae27d2c281fcfd01bce87ab13dc5ad4df81a795",
-    "license_review": {"status": "verified", "label": "Apache-2.0", "source": "https://github.com/alexgreensh/anidoodle/blob/4ae27d2c281fcfd01bce87ab13dc5ad4df81a795/LICENSE", "note": "仓库根 LICENSE 为 Apache-2.0；单独下载的声音素材包与用户自带图像按各自许可核验。"}
+    "license_review": {
+      "status": "verified",
+      "label": "Apache-2.0",
+      "source": "https://github.com/alexgreensh/anidoodle/blob/4ae27d2c281fcfd01bce87ab13dc5ad4df81a795/LICENSE",
+      "note": "仓库根 LICENSE 为 Apache-2.0；单独下载的声音素材包与用户自带图像按各自许可核验。"
+    }
   },
   {
     "repo": "EL4CTEO/blender-skills",
@@ -3311,12 +3396,32 @@
     "reviewed_at": "2026-12-03",
     "readme_path": "README.md",
     "evidence": [
-      {"path": "README.md", "line": 3, "url": "https://github.com/EL4CTEO/blender-skills/blob/e21818b3bc3a27aba73f516722ddc95d82f18854/README.md#L3", "note": "官方 README 的 28 个经测试技能与支持的 agent；非实机测试"},
-      {"path": "README.md", "line": 14, "url": "https://github.com/EL4CTEO/blender-skills/blob/e21818b3bc3a27aba73f516722ddc95d82f18854/README.md#L14", "note": "官方 README 的三维全流程覆盖范围；非实机测试"},
-      {"path": "README.md", "line": 16, "url": "https://github.com/EL4CTEO/blender-skills/blob/e21818b3bc3a27aba73f516722ddc95d82f18854/README.md#L16", "note": "官方 README 的 Blender 版本要求与可选 MCP；非实机测试"}
+      {
+        "path": "README.md",
+        "line": 3,
+        "url": "https://github.com/EL4CTEO/blender-skills/blob/e21818b3bc3a27aba73f516722ddc95d82f18854/README.md#L3",
+        "note": "官方 README 的 28 个经测试技能与支持的 agent；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 14,
+        "url": "https://github.com/EL4CTEO/blender-skills/blob/e21818b3bc3a27aba73f516722ddc95d82f18854/README.md#L14",
+        "note": "官方 README 的三维全流程覆盖范围；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 16,
+        "url": "https://github.com/EL4CTEO/blender-skills/blob/e21818b3bc3a27aba73f516722ddc95d82f18854/README.md#L16",
+        "note": "官方 README 的 Blender 版本要求与可选 MCP；非实机测试"
+      }
     ],
     "evidence_commit": "e21818b3bc3a27aba73f516722ddc95d82f18854",
-    "license_review": {"status": "verified", "label": "MIT", "source": "https://github.com/EL4CTEO/blender-skills/blob/e21818b3bc3a27aba73f516722ddc95d82f18854/LICENSE", "note": "仓库根 LICENSE 为 MIT；Blender 本体为 GPL，第三方插件、素材与模型资产按各自许可核验。"}
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://github.com/EL4CTEO/blender-skills/blob/e21818b3bc3a27aba73f516722ddc95d82f18854/LICENSE",
+      "note": "仓库根 LICENSE 为 MIT；Blender 本体为 GPL，第三方插件、素材与模型资产按各自许可核验。"
+    }
   },
   {
     "repo": "Leonxlnx/cinetic",
@@ -3329,13 +3434,38 @@
     "reviewed_at": "2026-12-03",
     "readme_path": "README.md",
     "evidence": [
-      {"path": "README.md", "line": 8, "url": "https://github.com/Leonxlnx/cinetic/blob/95252313ff821e8c450455e13bdf013acb557369/README.md#L8", "note": "官方 README 的「代码拍发布片、由 coding agent 导演」定位；非实机测试"},
-      {"path": "README.md", "line": 30, "url": "https://github.com/Leonxlnx/cinetic/blob/95252313ff821e8c450455e13bdf013acb557369/README.md#L30", "note": "官方 README 的 Remotion 套件与动力学文字；非实机测试"},
-      {"path": "README.md", "line": 95, "url": "https://github.com/Leonxlnx/cinetic/blob/95252313ff821e8c450455e13bdf013acb557369/README.md#L95", "note": "官方 README 的 Node 22+ 与 ffmpeg 6+ 依赖；非实机测试"},
-      {"path": "README.md", "line": 130, "url": "https://github.com/Leonxlnx/cinetic/blob/95252313ff821e8c450455e13bdf013acb557369/README.md#L130", "note": "官方 README 的音效与音乐来源及其许可；非实机测试"}
+      {
+        "path": "README.md",
+        "line": 8,
+        "url": "https://github.com/Leonxlnx/cinetic/blob/95252313ff821e8c450455e13bdf013acb557369/README.md#L8",
+        "note": "官方 README 的「代码拍发布片、由 coding agent 导演」定位；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 30,
+        "url": "https://github.com/Leonxlnx/cinetic/blob/95252313ff821e8c450455e13bdf013acb557369/README.md#L30",
+        "note": "官方 README 的 Remotion 套件与动力学文字；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 95,
+        "url": "https://github.com/Leonxlnx/cinetic/blob/95252313ff821e8c450455e13bdf013acb557369/README.md#L95",
+        "note": "官方 README 的 Node 22+ 与 ffmpeg 6+ 依赖；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 130,
+        "url": "https://github.com/Leonxlnx/cinetic/blob/95252313ff821e8c450455e13bdf013acb557369/README.md#L130",
+        "note": "官方 README 的音效与音乐来源及其许可；非实机测试"
+      }
     ],
     "evidence_commit": "95252313ff821e8c450455e13bdf013acb557369",
-    "license_review": {"status": "verified", "label": "MIT", "source": "https://github.com/Leonxlnx/cinetic/blob/95252313ff821e8c450455e13bdf013acb557369/LICENSE", "note": "仓库根 LICENSE 为 MIT；Remotion 渲染器另有其许可（较大营利团队需公司授权），Simple Icons 图标与 Mixkit 音效音乐按各自条款与署名要求核验。"}
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://github.com/Leonxlnx/cinetic/blob/95252313ff821e8c450455e13bdf013acb557369/LICENSE",
+      "note": "仓库根 LICENSE 为 MIT；Remotion 渲染器另有其许可（较大营利团队需公司授权），Simple Icons 图标与 Mixkit 音效音乐按各自条款与署名要求核验。"
+    }
   },
   {
     "repo": "storytold/effectcraft",
@@ -3348,12 +3478,32 @@
     "reviewed_at": "2026-12-03",
     "readme_path": "README.md",
     "evidence": [
-      {"path": "README.md", "line": 18, "url": "https://github.com/storytold/effectcraft/blob/9dcb887121559bee7039f2fb4d050d7e6c103e47/README.md#L18", "note": "官方 README 的纯 Rust 动效与特效工作室定位；非实机测试"},
-      {"path": "README.md", "line": 23, "url": "https://github.com/storytold/effectcraft/blob/9dcb887121559bee7039f2fb4d050d7e6c103e47/README.md#L23", "note": "官方 README 的关键帧、308 效果、表达式与渲染队列能力；非实机测试"},
-      {"path": "README.md", "line": 24, "url": "https://github.com/storytold/effectcraft/blob/9dcb887121559bee7039f2fb4d050d7e6c103e47/README.md#L24", "note": "官方 README 的平台支持与「年轻、迭代快」状态自述；非实机测试"}
+      {
+        "path": "README.md",
+        "line": 18,
+        "url": "https://github.com/storytold/effectcraft/blob/9dcb887121559bee7039f2fb4d050d7e6c103e47/README.md#L18",
+        "note": "官方 README 的纯 Rust 动效与特效工作室定位；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 23,
+        "url": "https://github.com/storytold/effectcraft/blob/9dcb887121559bee7039f2fb4d050d7e6c103e47/README.md#L23",
+        "note": "官方 README 的关键帧、308 效果、表达式与渲染队列能力；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 24,
+        "url": "https://github.com/storytold/effectcraft/blob/9dcb887121559bee7039f2fb4d050d7e6c103e47/README.md#L24",
+        "note": "官方 README 的平台支持与「年轻、迭代快」状态自述；非实机测试"
+      }
     ],
     "evidence_commit": "9dcb887121559bee7039f2fb4d050d7e6c103e47",
-    "license_review": {"status": "verified", "label": "MIT OR Apache-2.0", "source": "https://github.com/storytold/effectcraft/blob/9dcb887121559bee7039f2fb4d050d7e6c103e47/LICENSE-APACHE", "note": "仓库同时提供 LICENSE-MIT 与 LICENSE-APACHE，按双许可任选其一，另有 NOTICE 保留第三方归属；GitHub 的 SPDX 识别只显示 Apache-2.0。"}
+    "license_review": {
+      "status": "verified",
+      "label": "MIT OR Apache-2.0",
+      "source": "https://github.com/storytold/effectcraft/blob/9dcb887121559bee7039f2fb4d050d7e6c103e47/LICENSE-APACHE",
+      "note": "仓库同时提供 LICENSE-MIT 与 LICENSE-APACHE，按双许可任选其一，另有 NOTICE 保留第三方归属；GitHub 的 SPDX 识别只显示 Apache-2.0。"
+    }
   },
   {
     "repo": "Alchemist0823/three.quarks",
@@ -3366,11 +3516,26 @@
     "reviewed_at": "2026-12-03",
     "readme_path": "README.md",
     "evidence": [
-      {"path": "README.md", "line": 9, "url": "https://github.com/Alchemist0823/three.quarks/blob/9d0445c5949c7da570f412ad7007efecd0357886/README.md#L9", "note": "官方 README 的 three.js 粒子与 VFX 库定位；非实机测试"},
-      {"path": "README.md", "line": 11, "url": "https://github.com/Alchemist0823/three.quarks/blob/9d0445c5949c7da570f412ad7007efecd0357886/README.md#L11", "note": "官方 README 的实时 VFX 用途与可视化编辑器；非实机测试"}
+      {
+        "path": "README.md",
+        "line": 9,
+        "url": "https://github.com/Alchemist0823/three.quarks/blob/9d0445c5949c7da570f412ad7007efecd0357886/README.md#L9",
+        "note": "官方 README 的 three.js 粒子与 VFX 库定位；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 11,
+        "url": "https://github.com/Alchemist0823/three.quarks/blob/9d0445c5949c7da570f412ad7007efecd0357886/README.md#L11",
+        "note": "官方 README 的实时 VFX 用途与可视化编辑器；非实机测试"
+      }
     ],
     "evidence_commit": "9d0445c5949c7da570f412ad7007efecd0357886",
-    "license_review": {"status": "verified", "label": "MIT", "source": "https://github.com/Alchemist0823/three.quarks/blob/9d0445c5949c7da570f412ad7007efecd0357886/LICENSE", "note": "仓库根 LICENSE 为 MIT；three.js 与示例纹理、模型素材按各自许可核验。"}
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://github.com/Alchemist0823/three.quarks/blob/9d0445c5949c7da570f412ad7007efecd0357886/LICENSE",
+      "note": "仓库根 LICENSE 为 MIT；three.js 与示例纹理、模型素材按各自许可核验。"
+    }
   },
   {
     "repo": "pmndrs/react-postprocessing",
@@ -3383,11 +3548,26 @@
     "reviewed_at": "2026-12-03",
     "readme_path": "README.md",
     "evidence": [
-      {"path": "README.md", "line": 9, "url": "https://github.com/pmndrs/react-postprocessing/blob/e07ef9a890c8a202a3b20eac0249032cff4e7805/README.md#L9", "note": "官方 README 的 postprocessing / r3f 封装定位；非实机测试"},
-      {"path": "README.md", "line": 12, "url": "https://github.com/pmndrs/react-postprocessing/blob/e07ef9a890c8a202a3b20eac0249032cff4e7805/README.md#L12", "note": "官方 README 自述尚不适合复杂效果编排；非实机测试"}
+      {
+        "path": "README.md",
+        "line": 9,
+        "url": "https://github.com/pmndrs/react-postprocessing/blob/e07ef9a890c8a202a3b20eac0249032cff4e7805/README.md#L9",
+        "note": "官方 README 的 postprocessing / r3f 封装定位；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 12,
+        "url": "https://github.com/pmndrs/react-postprocessing/blob/e07ef9a890c8a202a3b20eac0249032cff4e7805/README.md#L12",
+        "note": "官方 README 自述尚不适合复杂效果编排；非实机测试"
+      }
     ],
     "evidence_commit": "e07ef9a890c8a202a3b20eac0249032cff4e7805",
-    "license_review": {"status": "verified", "label": "MIT", "source": "https://github.com/pmndrs/react-postprocessing/blob/e07ef9a890c8a202a3b20eac0249032cff4e7805/LICENSE", "note": "仓库根 LICENSE 为 MIT；postprocessing、three.js 与 react-three-fiber 各自许可另计。"}
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://github.com/pmndrs/react-postprocessing/blob/e07ef9a890c8a202a3b20eac0249032cff4e7805/LICENSE",
+      "note": "仓库根 LICENSE 为 MIT；postprocessing、three.js 与 react-three-fiber 各自许可另计。"
+    }
   },
   {
     "repo": "cocopon/tweakpane",
@@ -3400,11 +3580,26 @@
     "reviewed_at": "2026-12-03",
     "readme_path": "README.md",
     "evidence": [
-      {"path": "README.md", "line": 8, "url": "https://github.com/cocopon/tweakpane/blob/50a18c3dba67cb78431d7248dbe4d5a76336885a/README.md#L8", "note": "官方 README 的参数微调与数值监视定位；非实机测试"},
-      {"path": "README.md", "line": 12, "url": "https://github.com/cocopon/tweakpane/blob/50a18c3dba67cb78431d7248dbe4d5a76336885a/README.md#L12", "note": "官方 README 的零依赖与可扩展特性；非实机测试"}
+      {
+        "path": "README.md",
+        "line": 8,
+        "url": "https://github.com/cocopon/tweakpane/blob/50a18c3dba67cb78431d7248dbe4d5a76336885a/README.md#L8",
+        "note": "官方 README 的参数微调与数值监视定位；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 12,
+        "url": "https://github.com/cocopon/tweakpane/blob/50a18c3dba67cb78431d7248dbe4d5a76336885a/README.md#L12",
+        "note": "官方 README 的零依赖与可扩展特性；非实机测试"
+      }
     ],
     "evidence_commit": "50a18c3dba67cb78431d7248dbe4d5a76336885a",
-    "license_review": {"status": "verified", "label": "MIT", "source": "https://github.com/cocopon/tweakpane/blob/50a18c3dba67cb78431d7248dbe4d5a76336885a/LICENSE", "note": "仓库根 LICENSE 为 MIT；官方插件与第三方主题按各自仓库许可核验。"}
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://github.com/cocopon/tweakpane/blob/50a18c3dba67cb78431d7248dbe4d5a76336885a/LICENSE",
+      "note": "仓库根 LICENSE 为 MIT；官方插件与第三方主题按各自仓库许可核验。"
+    }
   },
   {
     "repo": "librosa/librosa",
@@ -3417,11 +3612,26 @@
     "reviewed_at": "2026-12-03",
     "readme_path": "README.md",
     "evidence": [
-      {"path": "README.md", "line": 5, "url": "https://github.com/librosa/librosa/blob/c64b5a2fb02a611850226828b4655882861f4f75/README.md#L5", "note": "官方 README 的音频与音乐信号处理库定位；非实机测试"},
-      {"path": "README.md", "line": 62, "url": "https://github.com/librosa/librosa/blob/c64b5a2fb02a611850226828b4655882861f4f75/README.md#L62", "note": "官方 README 的按版本 DOI 引用要求；非实机测试"}
+      {
+        "path": "README.md",
+        "line": 5,
+        "url": "https://github.com/librosa/librosa/blob/c64b5a2fb02a611850226828b4655882861f4f75/README.md#L5",
+        "note": "官方 README 的音频与音乐信号处理库定位；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 62,
+        "url": "https://github.com/librosa/librosa/blob/c64b5a2fb02a611850226828b4655882861f4f75/README.md#L62",
+        "note": "官方 README 的按版本 DOI 引用要求；非实机测试"
+      }
     ],
     "evidence_commit": "c64b5a2fb02a611850226828b4655882861f4f75",
-    "license_review": {"status": "verified", "label": "ISC", "source": "https://github.com/librosa/librosa/blob/c64b5a2fb02a611850226828b4655882861f4f75/LICENSE.md", "note": "仓库 LICENSE.md 为 ISC；示例音频、测试数据与依赖库按各自许可核验。"}
+    "license_review": {
+      "status": "verified",
+      "label": "ISC",
+      "source": "https://github.com/librosa/librosa/blob/c64b5a2fb02a611850226828b4655882861f4f75/LICENSE.md",
+      "note": "仓库 LICENSE.md 为 ISC；示例音频、测试数据与依赖库按各自许可核验。"
+    }
   },
   {
     "repo": "m-bain/whisperX",
@@ -3434,13 +3644,38 @@
     "reviewed_at": "2026-12-03",
     "readme_path": "README.md",
     "evidence": [
-      {"path": "README.md", "line": 36, "url": "https://github.com/m-bain/whisperX/blob/8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365/README.md#L36", "note": "官方 README 的 70× 实时、词级时间戳与说话人分离定位；非实机测试"},
-      {"path": "README.md", "line": 39, "url": "https://github.com/m-bain/whisperX/blob/8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365/README.md#L39", "note": "官方 README 的 faster-whisper 后端与显存要求；非实机测试"},
-      {"path": "README.md", "line": 125, "url": "https://github.com/m-bain/whisperX/blob/8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365/README.md#L125", "note": "官方 README 的说话人分离需 Hugging Face 令牌；非实机测试"},
-      {"path": "README.md", "line": 165, "url": "https://github.com/m-bain/whisperX/blob/8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365/README.md#L165", "note": "官方 README 的对齐模型语言覆盖范围；非实机测试"}
+      {
+        "path": "README.md",
+        "line": 36,
+        "url": "https://github.com/m-bain/whisperX/blob/8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365/README.md#L36",
+        "note": "官方 README 的 70× 实时、词级时间戳与说话人分离定位；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 39,
+        "url": "https://github.com/m-bain/whisperX/blob/8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365/README.md#L39",
+        "note": "官方 README 的 faster-whisper 后端与显存要求；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 125,
+        "url": "https://github.com/m-bain/whisperX/blob/8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365/README.md#L125",
+        "note": "官方 README 的说话人分离需 Hugging Face 令牌；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 165,
+        "url": "https://github.com/m-bain/whisperX/blob/8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365/README.md#L165",
+        "note": "官方 README 的对齐模型语言覆盖范围；非实机测试"
+      }
     ],
     "evidence_commit": "8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365",
-    "license_review": {"status": "verified", "label": "BSD-2-Clause", "source": "https://github.com/m-bain/whisperX/blob/8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365/LICENSE", "note": "仓库根 LICENSE 为 BSD-2-Clause；Whisper、faster-whisper、wav2vec2 与 pyannote 模型权重各有许可与使用条款，说话人分离需先在 Hugging Face 接受模型条件。"}
+    "license_review": {
+      "status": "verified",
+      "label": "BSD-2-Clause",
+      "source": "https://github.com/m-bain/whisperX/blob/8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365/LICENSE",
+      "note": "仓库根 LICENSE 为 BSD-2-Clause；Whisper、faster-whisper、wav2vec2 与 pyannote 模型权重各有许可与使用条款，说话人分离需先在 Hugging Face 接受模型条件。"
+    }
   },
   {
     "repo": "WordPress/openverse",
@@ -3453,12 +3688,87 @@
     "reviewed_at": "2026-12-03",
     "readme_path": "README.md",
     "evidence": [
-      {"path": "README.md", "line": 16, "url": "https://github.com/WordPress/openverse/blob/4088559a0a0f0b1e98c22133dcda785922f9e609/README.md#L16", "note": "官方 README 的开放许可素材搜索引擎定位；非实机测试"},
-      {"path": "README.md", "line": 24, "url": "https://github.com/WordPress/openverse/blob/4088559a0a0f0b1e98c22133dcda785922f9e609/README.md#L24", "note": "官方 README 的 Airflow 编目管线；非实机测试"},
-      {"path": "README.md", "line": 28, "url": "https://github.com/WordPress/openverse/blob/4088559a0a0f0b1e98c22133dcda785922f9e609/README.md#L28", "note": "官方 README 的 Django REST API 组件；非实机测试"},
-      {"path": "README.md", "line": 63, "url": "https://github.com/WordPress/openverse/blob/4088559a0a0f0b1e98c22133dcda785922f9e609/README.md#L63", "note": "官方 README 指向 API 使用文档；非实机测试"}
+      {
+        "path": "README.md",
+        "line": 16,
+        "url": "https://github.com/WordPress/openverse/blob/4088559a0a0f0b1e98c22133dcda785922f9e609/README.md#L16",
+        "note": "官方 README 的开放许可素材搜索引擎定位；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 24,
+        "url": "https://github.com/WordPress/openverse/blob/4088559a0a0f0b1e98c22133dcda785922f9e609/README.md#L24",
+        "note": "官方 README 的 Airflow 编目管线；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 28,
+        "url": "https://github.com/WordPress/openverse/blob/4088559a0a0f0b1e98c22133dcda785922f9e609/README.md#L28",
+        "note": "官方 README 的 Django REST API 组件；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 63,
+        "url": "https://github.com/WordPress/openverse/blob/4088559a0a0f0b1e98c22133dcda785922f9e609/README.md#L63",
+        "note": "官方 README 指向 API 使用文档；非实机测试"
+      }
     ],
     "evidence_commit": "4088559a0a0f0b1e98c22133dcda785922f9e609",
-    "license_review": {"status": "verified", "label": "MIT", "source": "https://github.com/WordPress/openverse/blob/4088559a0a0f0b1e98c22133dcda785922f9e609/LICENSE", "note": "仓库根 LICENSE 为 MIT，覆盖搜索引擎代码；检索到的图片、音频等素材各自适用 CC 或公共领域条款，需按条目标注核对许可与署名。"}
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://github.com/WordPress/openverse/blob/4088559a0a0f0b1e98c22133dcda785922f9e609/LICENSE",
+      "note": "仓库根 LICENSE 为 MIT，覆盖搜索引擎代码；检索到的图片、音频等素材各自适用 CC 或公共领域条款，需按条目标注核对许可与署名。"
+    }
+  },
+  {
+    "repo": "Zoybzo/drama-mesh",
+    "name": "DramaMesh",
+    "category": "workbenches",
+    "scope": "core",
+    "description": "开源 Web AI 短剧 / 漫剧生产工作台，支持局域网零配置多人实时协作、15 条确定性质量门、多 Agent 剧组编排、2D 走位与无限画布、对标拉片及 FFmpeg 1080p 成片导出。",
+    "boundary": "运行需 Node.js 23+（使用内置 node:sqlite）与 pnpm；内置离线 Local Studio 引擎可零 API Key 跑通，但外部图/视频/语音模型需用户自行配置第三方 API Key 并承担调用费用；MP4 与运镜视频导出依赖本机 FFmpeg，未安装时仅可输出静态帧与 SRT/CSV/投产包；局域网协作默认面向受信任内网（可开启房间 PIN）；剧本、素材与生成内容的版权须自行核验。",
+    "baseline": false,
+    "reviewed_at": "2026-12-17",
+    "readme_path": "README.md",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 9,
+        "url": "https://github.com/Zoybzo/drama-mesh/blob/7f5226b77a7474dcaf88ce5c57ce31b6b494a1b3/README.md#L9",
+        "note": "官方 README 的开源 Web AI 短剧/漫剧制作平台与局域网零配置多人实时协作定位"
+      },
+      {
+        "path": "README.md",
+        "line": 86,
+        "url": "https://github.com/Zoybzo/drama-mesh/blob/7f5226b77a7474dcaf88ce5c57ce31b6b494a1b3/README.md#L86",
+        "note": "官方 README 的局域网自动探测 IPv4、离线二维码开房与 5 角色分工实时协作说明"
+      },
+      {
+        "path": "README.md",
+        "line": 98,
+        "url": "https://github.com/Zoybzo/drama-mesh/blob/7f5226b77a7474dcaf88ce5c57ce31b6b494a1b3/README.md#L98",
+        "note": "官方 README 的多 Agent 剧组指挥台、15 道质量门、无限画布与 FFmpeg 成片管线说明"
+      },
+      {
+        "path": "README.md",
+        "line": 201,
+        "url": "https://github.com/Zoybzo/drama-mesh/blob/7f5226b77a7474dcaf88ce5c57ce31b6b494a1b3/README.md#L201",
+        "note": "官方 README 的 Node.js 23+（内置 node:sqlite）与 FFmpeg 运行环境要求"
+      },
+      {
+        "path": "README.md",
+        "line": 341,
+        "url": "https://github.com/Zoybzo/drama-mesh/blob/7f5226b77a7474dcaf88ce5c57ce31b6b494a1b3/README.md#L341",
+        "note": "官方 README 与仓库根 LICENSE 声明 MIT 协议"
+      }
+    ],
+    "evidence_commit": "7f5226b77a7474dcaf88ce5c57ce31b6b494a1b3",
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://github.com/Zoybzo/drama-mesh/blob/7f5226b77a7474dcaf88ce5c57ce31b6b494a1b3/LICENSE",
+      "note": "仓库根 LICENSE 为 MIT，Copyright (c) 2026 DramaMesh Contributors；第三方外部模型 API、本机 FFmpeg 及用户素材条款另计"
+    }
   }
 ]

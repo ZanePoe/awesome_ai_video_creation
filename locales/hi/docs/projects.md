@@ -213,6 +213,16 @@ AI इमेज और वीडियो क्रिएशन वर्कब�
 - लाइसेंस: [Elastic License 2.0](https://github.com/waooAI/waoowaoo/blob/dfec20e32298ed675050329e4a41477024148399/LICENSE); सोर्स उपलब्ध परंतु OSI ओपन-सोर्स नहीं। v0.5.0-beta.1 से ELv2 लागू है, जिसके तहत बिना अनुमति मुख्य फ़ंक्शन की होस्टेड सेवा किसी तीसरे पक्ष को देना मना है; यह OSI ओपन-सोर्स लाइसेंस नहीं है, पुराने संस्करणों का लाइसेंस अलग हो सकता है।
 - फ़ंक्शन सत्यापन: 2026-11-20; [स्रोत1](https://github.com/waooAI/waoowaoo/blob/dfec20e32298ed675050329e4a41477024148399/README_zh.md#L24)।
 
+## [DramaMesh](https://github.com/Zoybzo/drama-mesh)
+
+ओपन-सोर्स वेब AI शॉर्ट-ड्रामा और कॉमिक-ड्रामा प्रोडक्शन स्टूडियो: ज़ीरो-कॉन्फ़िग LAN रीयल-टाइम सहयोग, 15 निर्धारित गुणवत्ता जाँच, मल्टी-एजेंट क्रू ऑर्केस्ट्रेटर, 2D स्टेजिंग, अनंत स्टोरीबोर्ड कैनवास, बेंचमार्क वीडियो विश्लेषण और FFmpeg 1080p एक्सपोर्ट।
+
+- श्रेणी: वीडियो संपादक और प्रोडक्शन वर्कबेंच; मुख्य उम्मीदवार।
+- लागू सीमा: चलाने के लिए Node.js 23+ (बिल्ट-इन node:sqlite) और pnpm चाहिए। बिल्ट-इन ऑफ़लाइन Local Studio इंजन बिना API कुंजी चलता है, जबकि बाहरी इमेज, वीडियो और TTS प्रदाताओं के लिए अपनी API कुंजी व अलग शुल्क लगता है। MP4 और कैमरा-मोशन क्लिप एक्सपोर्ट स्थानीय FFmpeg पर निर्भर है (बिना FFmpeg के स्टैटिक फ़्रेम और SRT/CSV/प्रोडक्शन पैक एक्सपोर्ट उपलब्ध रहते हैं)। LAN सहयोग विश्वसनीय लोकल नेटवर्क के लिए है (वैकल्पिक रूम PIN के साथ)। स्क्रिप्ट, सामग्री और जनरेटेड मीडिया के अधिकार स्वयं जाँचें।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 33 कमिट, 90 दिन में 33 कमिट।
+- लाइसेंस: [MIT](https://github.com/Zoybzo/drama-mesh/blob/7f5226b77a7474dcaf88ce5c57ce31b6b494a1b3/LICENSE); खुला लाइसेंस सत्यापित। रूट LICENSE MIT है (Copyright (c) 2026 DramaMesh Contributors); थर्ड-पार्टी मॉडल API, स्थानीय FFmpeg और उपयोगकर्ता मीडिया की शर्तें अलग हैं
+- फ़ंक्शन सत्यापन: 2026-12-17; [स्रोत1](https://github.com/Zoybzo/drama-mesh/blob/7f5226b77a7474dcaf88ce5c57ce31b6b494a1b3/README.md#L9) · [स्रोत2](https://github.com/Zoybzo/drama-mesh/blob/7f5226b77a7474dcaf88ce5c57ce31b6b494a1b3/README.md#L86) · [स्रोत3](https://github.com/Zoybzo/drama-mesh/blob/7f5226b77a7474dcaf88ce5c57ce31b6b494a1b3/README.md#L98) · [स्रोत4](https://github.com/Zoybzo/drama-mesh/blob/7f5226b77a7474dcaf88ce5c57ce31b6b494a1b3/README.md#L201) · [स्रोत5](https://github.com/Zoybzo/drama-mesh/blob/7f5226b77a7474dcaf88ce5c57ce31b6b494a1b3/README.md#L341)।
+
 ## [Cutline](https://github.com/Aepzie/cutline)
 
 ब्राउज़र टाइमलाइन संपादक, जिसमें Agent के रियल-टाइम संचालन के लिए प्रथम-श्रेणी MCP इंटरफ़ेस है।

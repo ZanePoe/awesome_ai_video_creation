@@ -213,6 +213,16 @@ AI image and video creation workbench that manages reference media, generates co
 - License: [Elastic License 2.0](https://github.com/waooAI/waoowaoo/blob/dfec20e32298ed675050329e4a41477024148399/LICENSE); Source-available, not OSI open source. ELv2 since v0.5.0-beta.1, forbidding hosted provision of the main functionality to third parties without permission; not an OSI open-source license, and older versions may differ.
 - Feature verified: 2026-11-20; [Source 1](https://github.com/waooAI/waoowaoo/blob/dfec20e32298ed675050329e4a41477024148399/README_zh.md#L24).
 
+## [DramaMesh](https://github.com/Zoybzo/drama-mesh)
+
+Open-source web AI short-drama and comic-drama production studio with zero-config LAN realtime collaboration, 15 deterministic quality gates, a multi-agent crew orchestrator, 2D staging, an infinite storyboard canvas, benchmark video breakdown, and FFmpeg 1080p export.
+
+- Category: Video editors and production workbenches; Core candidate.
+- Scope boundary: Requires Node.js 23+ (uses built-in node:sqlite) and pnpm. Ships with an offline Local Studio engine that runs without API keys, while external image, video and TTS providers require user-supplied API keys and separate billing. MP4 and camera-motion clip export requires local FFmpeg (without FFmpeg, static frames and SRT/CSV/production-pack exports still work). LAN collaboration is intended for trusted local networks (optional room PIN). Rights for scripts, assets and generated media must be verified by the user.
+- Maintenance: Commits within the last 90 days; 33 commits in 30 days, 33 commits in 90 days.
+- License: [MIT](https://github.com/Zoybzo/drama-mesh/blob/7f5226b77a7474dcaf88ce5c57ce31b6b494a1b3/LICENSE); Open license verified. Repo-root LICENSE is MIT (Copyright (c) 2026 DramaMesh Contributors); third-party model APIs, local FFmpeg, and user-supplied media are governed by their own terms
+- Feature verified: 2026-12-17; [Source 1](https://github.com/Zoybzo/drama-mesh/blob/7f5226b77a7474dcaf88ce5c57ce31b6b494a1b3/README.md#L9) · [Source 2](https://github.com/Zoybzo/drama-mesh/blob/7f5226b77a7474dcaf88ce5c57ce31b6b494a1b3/README.md#L86) · [Source 3](https://github.com/Zoybzo/drama-mesh/blob/7f5226b77a7474dcaf88ce5c57ce31b6b494a1b3/README.md#L98) · [Source 4](https://github.com/Zoybzo/drama-mesh/blob/7f5226b77a7474dcaf88ce5c57ce31b6b494a1b3/README.md#L201) · [Source 5](https://github.com/Zoybzo/drama-mesh/blob/7f5226b77a7474dcaf88ce5c57ce31b6b494a1b3/README.md#L341).
+
 ## [Cutline](https://github.com/Aepzie/cutline)
 
 Browser timeline editor with a first-class MCP interface for live agent operation.

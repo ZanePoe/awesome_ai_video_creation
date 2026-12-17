@@ -28,7 +28,7 @@ La première version offre une carte vérifiable de l'écosystème ; elle ne pr�
 
 ## Sélection actuelle
 
-**127 projets, dont 22 référencés par l'utilisateur et 105 ajoutés lors de cette passe.** Vérification fonctionnelle : 2026-12-03 ; instantané des métriques : `2026-12-17T08:42:47+00:00` (UTC).
+**128 projets, dont 22 référencés par l'utilisateur et 106 ajoutés lors de cette passe.** Vérification fonctionnelle : 2026-12-17 ; instantané des métriques : `2026-12-17T08:42:47+00:00` (UTC).
 
 Dans chaque catégorie, les projets sont d'abord stratifiés par état de maintenance, puis classés par une combinaison d'étoiles (40 %), de commits sur la branche par défaut à 90 jours (35 %) et de récence du dernier commit (25 %). Le score de maintenance ne représente ni la qualité des montages, ni la capacité des modèles, ni la sécurité des droits, ni la maturité de production.
 
@@ -57,7 +57,7 @@ N'affiche que les candidats principaux, à licence ouverte vérifiée, avec un c
 
 | Catégorie | Nombre | Projets les mieux classés en maintenance |
 | --- | --- | --- |
-| Éditeurs vidéo et ateliers de production | 22 | Concat, EffectCraft, Jellyfish |
+| Éditeurs vidéo et ateliers de production | 23 | Concat, EffectCraft, Jellyfish |
 | Production vidéo agentique et automatisation | 9 | OpenMontage, OpenMotion, Rea Video |
 | Vidéos courtes de savoir, extraits et vulgarisation | 10 | NeonClipping, Clipmint, ChrisHKAI Video |
 | Agent Skills, MCP et outils de montage | 21 | FFmpeg Skill, Agent Video Toolkit, Video Shotcraft |
@@ -94,6 +94,7 @@ N'affiche que les candidats principaux, à licence ouverte vérifiée, avec un c
 | [SeeCut](https://github.com/YeJe-cpu/SeeCut) · ★référence utilisateur · Attention licence | Espace de skills faisant comprendre, monter, rendre et contrôler visuellement par un coding agent des vidéos courtes d'explication face caméra. | 610 | 11 | 2026-10-30 | 51.0 | PolyForm Noncommercial-1.0.0 |
 | [ScriptCut](https://github.com/FernandoAbishai/ScriptCut) | Montage local, découpage en formats courts et export réseaux sociaux pilotés depuis l'édition du texte de transcription. | 23 | 20 | 2026-11-27 | 48.2 | AGPL-3.0 |
 | [Waoowaoo](https://github.com/waooAI/waoowaoo) · Attention licence | Atelier de création d'images et de vidéos IA gérant médias de référence et contenus générés via canvas et Assistant, avec assemblage de segments vidéo. | 15,101 | 1 | 2026-09-21 | 46.9 | Elastic License 2.0 |
+| [DramaMesh](https://github.com/Zoybzo/drama-mesh) | Studio web open-source de production de dramas courts et BD animées par IA : collaboration temps réel sur réseau local sans configuration, 15 contrôles qualité déterministes, équipe multi-agents, mise en scène 2D, canvas infini de storyboard, analyse de vidéos de référence et export FFmpeg 1080p. | 0 | 33 | 2026-12-17 | 44.9 | MIT |
 | [Cutline](https://github.com/Aepzie/cutline) | Éditeur timeline dans le navigateur offrant une interface MCP de premier plan pour une manipulation en direct par des agents. | 1 | 109 | 2026-10-16 | 41.4 | MIT |
 
 ### Production vidéo agentique et automatisation
