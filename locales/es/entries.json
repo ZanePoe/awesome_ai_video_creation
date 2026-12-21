@@ -764,5 +764,11 @@
     "boundary": "El post enlazaba el endpoint de la API (api.openverse.org/v1/), no el repositorio; este proyecto es un motor de búsqueda y una API, no una CLI de descarga; comprueba la licencia y atribución de cada recurso, ya que los metadatos de licencia de las fuentes agregadas pueden ser erróneos; para alojarlo por cuenta propia hacen falta el catálogo, la API y el frontend, mientras que la API pública tiene límites de uso y requisitos de registro.",
     "license_label": "MIT",
     "license_note": "La LICENSE raíz del repositorio es MIT y cubre el código del motor de búsqueda; las imágenes, el audio y otros medios obtenidos tienen sus propias condiciones CC o de dominio público, que deben comprobarse por elemento en cuanto a licencia y atribución."
+  },
+  "AceDataCloud/MaestroMCP": {
+    "description": "Herramientas MCP que crean un borrador narrado y subtitulado a partir de un encargo y material de referencia autorizado, y consultan su estado y resultado mediante el identificador de tarea.",
+    "boundary": "Tanto stdio local como HTTP alojado requieren credenciales de Ace Data Cloud. La generación y las revisiones se cobran por uso, cada revisión crea una tarea nueva y cada tarea entrega un solo idioma.",
+    "license_note": "La licencia MIT cubre el código fuente del MCP. El servicio alojado, el material de entrada y el contenido generado están sujetos a condiciones distintas.",
+    "license_label": "MIT"
   }
 }

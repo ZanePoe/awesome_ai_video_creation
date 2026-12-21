@@ -3460,5 +3460,31 @@
     ],
     "evidence_commit": "4088559a0a0f0b1e98c22133dcda785922f9e609",
     "license_review": {"status": "verified", "label": "MIT", "source": "https://github.com/WordPress/openverse/blob/4088559a0a0f0b1e98c22133dcda785922f9e609/LICENSE", "note": "仓库根 LICENSE 为 MIT，覆盖搜索引擎代码；检索到的图片、音频等素材各自适用 CC 或公共领域条款，需按条目标注核对许可与署名。"}
+  },
+  {
+    "repo": "AceDataCloud/MaestroMCP",
+    "name": "Maestro MCP",
+    "category": "skills_mcp",
+    "scope": "core",
+    "description": "MCP 视频制作工具，可将简报与授权参考素材生成带旁白和字幕的草稿，并按任务查询状态和结果。",
+    "boundary": "支持本地 stdio 和托管 HTTP，均需 Ace Data Cloud 凭证。生成与修改按用量计费，修改会产生新任务；单次交付一种语言。",
+    "baseline": false,
+    "reviewed_at": "2026-12-21",
+    "readme_path": "README.md",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 155,
+        "url": "https://github.com/AceDataCloud/MaestroMCP/blob/dbdb99dec61ee5533bbaf4147731d709c77984d2/README.md#tools",
+        "note": "固定源码版本的工具列表；本次只核对接口与文档。"
+      }
+    ],
+    "evidence_commit": "dbdb99dec61ee5533bbaf4147731d709c77984d2",
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://github.com/AceDataCloud/MaestroMCP/blob/dbdb99dec61ee5533bbaf4147731d709c77984d2/LICENSE",
+      "note": "MIT 适用于 MCP 源代码。托管服务、输入素材和生成内容有各自的条款。"
+    }
   }
 ]
