@@ -764,5 +764,11 @@
   "boundary": "Le post renvoyait à l'endpoint de l'API (api.openverse.org/v1/), pas au dépôt ; ce projet est un moteur de recherche et une API, pas une CLI de téléchargement ; vérifier la licence et l'attribution de chaque ressource, car les métadonnées agrégées peuvent être erronées ; l'auto-hébergement nécessite le catalogue, l'API et l'interface, tandis que l'API publique impose des limites de débit et des conditions d'inscription.",
   "license_label": "MIT",
   "license_note": "La LICENSE racine du dépôt est MIT et couvre le code du moteur de recherche ; les images, l'audio et autres médias obtenus ont leurs propres conditions CC ou de domaine public, à vérifier élément par élément pour la licence et l'attribution."
- }
+ },
+  "AceDataCloud/MaestroMCP": {
+    "description": "Outils MCP pour produire un brouillon vidéo narré et sous-titré à partir d’un cahier des charges et de médias de référence autorisés, puis consulter son état et son résultat par identifiant de tâche.",
+    "boundary": "Le mode stdio local et le service HTTP hébergé nécessitent des identifiants Ace Data Cloud. La génération et les révisions sont facturées à l’usage, chaque révision crée une nouvelle tâche et chaque tâche livre une seule langue.",
+    "license_note": "La licence MIT couvre le code source MCP. Le service hébergé, les médias fournis et les contenus générés ont des conditions distinctes.",
+    "license_label": "MIT"
+  }
 }
