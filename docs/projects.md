@@ -553,6 +553,16 @@ Video analysis, cloning and production skill set for Claude Code/Codex.
 - License: [Apache-2.0](https://api.github.com/repos/eternityspring/reelbench-skills/license); Open license verified. Identified via GitHub licenseInfo; model weights, media assets, fonts, third-party dependencies and hosted-service licenses are separate
 - Feature verified: 2026-11-12; [Source 1](https://github.com/eternityspring/reelbench-skills/blob/8d8444894524c9beedbf8815dab517afb3ce3cbe/README.md#L5).
 
+## [MartLLM MCP](https://github.com/AL-Global-Org/martllm)
+
+Paid media API and hosted MCP for image, video, music and speech models; quote prices a call before it runs and max_cost refuses one over a stated ceiling.
+
+- Category: Agent Skills, MCP and editing tools; Core candidate.
+- Scope boundary: Prepaid, no free tier. Models come from third-party sellers, so fidelity is not independently verified; video and music are async jobs.
+- Maintenance: Commits within the last 90 days; 11 commits in 30 days, 22 commits in 90 days.
+- License: [MIT](https://api.github.com/repos/AL-Global-Org/martllm/license); Open license verified. Confirmed via GitHub license API.
+- Feature verified: 2026-12-23; [Source 1](https://github.com/AL-Global-Org/martllm/blob/c8b851bca5c7cd2e04dffa4e154a7cf498da2f3c/README.md#L61).
+
 ## [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing)
 
 An agent skill for polishing 'AI slop' animation to motion-designer quality, with 12 tested easing curves, G0–G5 gates and a lint script that judge composition, rhythm and transitions numerically rather than subjectively.

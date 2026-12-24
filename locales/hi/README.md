@@ -28,7 +28,7 @@ flowchart LR
 
 ## वर्तमान संग्रह
 
-**कुल 127 प्रोजेक्ट, जिनमें 22 उपयोगकर्ता संदर्भ प्रोजेक्ट हैं और 105 इस दौर में जोड़े गए।** फ़ंक्शन सत्यापन: 2026-12-03; मीट्रिक स्नैपशॉट: `2026-12-23T08:58:13+00:00` (UTC)।
+**कुल 128 प्रोजेक्ट, जिनमें 22 उपयोगकर्ता संदर्भ प्रोजेक्ट हैं और 106 इस दौर में जोड़े गए।** फ़ंक्शन सत्यापन: 2026-12-23; मीट्रिक स्नैपशॉट: `2026-12-23T08:58:13+00:00` (UTC)।
 
 हर श्रेणी में पहले मेंटेनेंस स्थिति के अनुसार लेयर बनाई जाती है, फिर star (40%), 90 दिन की डिफ़ॉल्ट-ब्रांच कमिट (35%) और नवीनतम कमिट (25%) मिलाकर क्रम तय होता है। मेंटेनेंस स्कोर फ़ाइनल वीडियो की गुणवत्ता, मॉडल की क्षमता, कॉपीराइट सुरक्षा या प्रोडक्शन परिपक्वता को नहीं दर्शाता।
 
@@ -60,7 +60,7 @@ flowchart LR
 | वीडियो संपादक और प्रोडक्शन वर्कबेंच | 22 | Concat, EffectCraft, Jellyfish |
 | Agent वीडियो प्रोडक्शन और ऑटोमेशन | 9 | OpenMontage, OpenMotion, Rea Video |
 | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | 10 | Clipmint, NeonClipping, ChrisHKAI Video |
-| Agent Skills, MCP और संपादन उपकरण | 21 | FFmpeg Skill, Agent Video Toolkit, Video Shotcraft |
+| Agent Skills, MCP और संपादन उपकरण | 22 | FFmpeg Skill, Agent Video Toolkit, Video Shotcraft |
 | Code-to-video और मोशन | 13 | HyperFrames, Remotion, cinetic |
 | एनिमेशन, 3D और एन्कोडिंग बुनियादी घटक | 20 | three.js, Godot, Blender |
 | ComfyUI और ओपन-सोर्स वीडियो जनरेशन | 9 | VRGameDevGirl AI Video Builder, LTX-Video, HunyuanVideo |
@@ -143,6 +143,7 @@ flowchart LR
 | [pixelfx](https://github.com/patch-gg/pixelfx) · लाइसेंस चेतावनी | कोड से बने 244 पिक्सल इफ़ेक्ट और एनिमेशन की लाइब्रेरी, साथ में Claude Code इफ़ेक्ट-जनरेशन Skill, spritesheet तथा GIF/MP4 एक्सपोर्ट टूल। | 13,789 | 10 | 2026-11-12 | 62.5 | MIT (कोड और इफ़ेक्ट) + Patch Pixel फ़ॉन्ट छोड़कर |
 | [AI Filmmaking Camera Control (Seedance 2.5)](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5) · लाइसेंस चेतावनी | 137 सिनेमाई कैमरा-मूव टेम्पलेट और previs पाइपलाइन: three.js प्लस Remotion धारीदार pill रैफरेंस क्लिप रेंडर करते हैं, तैयार prompts उन्हें Seedance 2.5 को देते हैं, और Tein MCP/API सेटअप तथा cinematic-previs skill काम चलाती है। | 839 | 5 | 2026-11-07 | 48.6 | MIT (कोड, prompts, नोट्स, pill क्लिप) + Remotion का अपना लाइसेंस, Quaternius CC0, थर्ड-पार्टी सामग्री बाहर |
 | [ReelBench Skills](https://github.com/eternityspring/reelbench-skills) · ★उपयोगकर्ता संदर्भ | Claude Code/Codex के लिए वीडियो विश्लेषण, रिप्लिकेशन और प्रोडक्शन Skill का संग्रह। | 1,297 | 3 | 2026-11-09 | 48.1 | Apache-2.0 |
+| [MartLLM MCP](https://github.com/AL-Global-Org/martllm) | छवि, वीडियो, संगीत और वाक् मॉडल के लिए सशुल्क मीडिया API और होस्टेड MCP; quote पहले मूल्य बताता है और max_cost सीमा से अधिक कॉल अस्वीकार करता है। | 1 | 22 | 2026-12-23 | 45.1 | MIT |
 | [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) | 'AI slop' animation को motion designer के स्तर तक निखारने वाली agent skill, जिसमें 12 परीक्षित easing curves, G0–G5 gates और lint script हैं जो composition, rhythm और transitions को व्यक्तिपरक वर्णन के बजाय संख्यात्मक रूप से परखते हैं। | 2,372 | 2 | 2026-10-06 | 43.7 | Apache-2.0 |
 | [HyperFrames Motion Library](https://github.com/nutllwhy/hyperframes-motion-library) · ★उपयोगकर्ता संदर्भ | HyperFrames को केंद्र रखकर बनाई गई लोकल मोशन टेम्पलेट और पैरामीट्रिक एसेट लाइब्रेरी। | 372 | 2 | 2026-10-28 | 40.2 | MIT |
 | [Video Editing Skill](https://github.com/social-media-skills/video-editing-skill) | Agent से talking-head, कोर्स, इंटरव्यू और vlog का पहला कट और सबटाइटल प्रोसेसिंग कराना। | 69 | 3 | 2026-11-11 | 38.3 | MIT |

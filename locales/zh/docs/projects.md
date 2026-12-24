@@ -553,6 +553,16 @@ AI 图片与视频创作工作台，通过画布和 Assistant 管理参考素材
 - 许可：[Apache-2.0](https://api.github.com/repos/eternityspring/reelbench-skills/license)；开放许可证已核验。GitHub licenseInfo 识别；模型权重、素材、字体、第三方依赖和托管服务许可另计
 - 功能核验：2026-11-12；[来源1](https://github.com/eternityspring/reelbench-skills/blob/8d8444894524c9beedbf8815dab517afb3ce3cbe/README.md#L5)。
 
+## [MartLLM MCP](https://github.com/AL-Global-Org/martllm)
+
+付费媒体 API 与托管 MCP，图像、视频、音乐与语音模型，调用前用 quote 报价并以 max_cost 拒绝超预算调用。
+
+- 分类：Agent Skills、MCP 与剪辑工具；核心候选。
+- 适用边界：需付费余额，无免费额度；模型由第三方卖家提供，保真度未独立验证；视频与音乐为异步任务。
+- 维护状态：近90天有提交；30 天提交 11 次，90 天提交 22 次。
+- 许可：[MIT](https://api.github.com/repos/AL-Global-Org/martllm/license)；开放许可证已核验。仓库 LICENSE 为 MIT
+- 功能核验：2026-12-23；[来源1](https://github.com/AL-Global-Org/martllm/blob/c8b851bca5c7cd2e04dffa4e154a7cf498da2f3c/README.md#L61)。
+
 ## [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing)
 
 把「AI 味」动画打磨成动效设计师水准的 agent 技能：12 条实测缓动、G0–G5 闸门与 lint 脚本，用数字判定构图、节奏与转场而不是主观描述。

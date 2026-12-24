@@ -3460,5 +3460,21 @@
     ],
     "evidence_commit": "4088559a0a0f0b1e98c22133dcda785922f9e609",
     "license_review": {"status": "verified", "label": "MIT", "source": "https://github.com/WordPress/openverse/blob/4088559a0a0f0b1e98c22133dcda785922f9e609/LICENSE", "note": "仓库根 LICENSE 为 MIT，覆盖搜索引擎代码；检索到的图片、音频等素材各自适用 CC 或公共领域条款，需按条目标注核对许可与署名。"}
+  },
+  {
+    "repo": "AL-Global-Org/martllm",
+    "name": "MartLLM MCP",
+    "category": "skills_mcp",
+    "scope": "core",
+    "description": "付费媒体 API 与托管 MCP，图像、视频、音乐与语音模型，调用前用 quote 报价并以 max_cost 拒绝超预算调用。",
+    "boundary": "需付费余额，无免费额度；模型由第三方卖家提供，保真度未独立验证；视频与音乐为异步任务。",
+    "baseline": false,
+    "reviewed_at": "2026-12-23",
+    "readme_path": "README.md",
+    "evidence": [
+      {"path": "README.md", "line": 61, "url": "https://github.com/AL-Global-Org/martllm/blob/c8b851bca5c7cd2e04dffa4e154a7cf498da2f3c/README.md#L61", "note": "官方默认分支 MCP 工具清单；非实机测试"}
+    ],
+    "evidence_commit": "c8b851bca5c7cd2e04dffa4e154a7cf498da2f3c",
+    "license_review": {"status": "verified", "label": "MIT", "source": "https://api.github.com/repos/AL-Global-Org/martllm/license", "note": "仓库 LICENSE 为 MIT"}
   }
 ]

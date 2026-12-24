@@ -86,6 +86,7 @@ genmoai/mochi,Mochi,generation_models,core,False,Apache-2.0,verified,3774,0,2,20
 FernandoAbishai/ScriptCut,ScriptCut,workbenches,core,False,AGPL-3.0,verified,23,4,20,2026-11-27T06:27:43Z,0,46.89,2026-12-23T08:58:13+00:00
 yeates/Aurora,Aurora / AgentEdit-Bench,research_resources,research,False,MIT,verified,474,0,4,2026-11-13T23:48:40Z,0,46.61,2026-12-23T08:58:13+00:00
 andyhuo520/vibe-knowledge,Vibe Knowledge,short_video,core,True,MIT,verified,1251,0,3,2026-10-28T15:30:52Z,0,46.05,2026-12-23T08:58:13+00:00
+AL-Global-Org/martllm,MartLLM MCP,skills_mcp,core,False,MIT,verified,1,11,22,2026-12-23T14:42:23Z,0,45.06,2026-12-23T08:58:13+00:00
 Tencent/WeVisCut,WeVisCut,agent_production,core,False,Apache-2.0,verified,128,0,10,2026-10-30T01:56:37Z,0,44.06,2026-12-23T08:58:13+00:00
 Tejashmakwana/motionmaxxing,motionmaxxing,skills_mcp,core,False,Apache-2.0,verified,2372,0,2,2026-10-06T18:20:42Z,0,43.74,2026-12-23T08:58:13+00:00
 alisa0808/vox-director,Vox Director,short_video,core,False,MIT,verified,3719,0,1,2026-10-05T16:15:08Z,0,42.89,2026-12-23T08:58:13+00:00

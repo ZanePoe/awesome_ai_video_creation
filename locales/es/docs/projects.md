@@ -553,6 +553,16 @@ Colección de Skills de análisis, réplica y producción de vídeo para Claude 
 - Licencia: [Apache-2.0](https://api.github.com/repos/eternityspring/reelbench-skills/license); Licencia abierta verificada. Identificada por GitHub licenseInfo; las licencias de pesos de modelos, material, fuentes, dependencias de terceros y servicios gestionados se cuentan aparte
 - Verificación funcional: 2026-11-12; [Fuente 1](https://github.com/eternityspring/reelbench-skills/blob/8d8444894524c9beedbf8815dab517afb3ce3cbe/README.md#L5).
 
+## [MartLLM MCP](https://github.com/AL-Global-Org/martllm)
+
+API de medios de pago y MCP alojado para modelos de imagen, vídeo, música y voz; quote da precio antes de la llamada y max_cost rechaza la que supera un límite.
+
+- Categoría: Agent Skills, MCP y herramientas de edición; Candidato principal.
+- Frontera de aplicación: Prepago, sin plan gratuito. Los modelos vienen de vendedores externos, sin verificación independiente de fidelidad; vídeo y música son tareas asíncronas.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 11 commits en 30 días, 22 en 90 días.
+- Licencia: [MIT](https://api.github.com/repos/AL-Global-Org/martllm/license); Licencia abierta verificada. Confirmado vía API de licencias de GitHub.
+- Verificación funcional: 2026-12-23; [Fuente 1](https://github.com/AL-Global-Org/martllm/blob/c8b851bca5c7cd2e04dffa4e154a7cf498da2f3c/README.md#L61).
+
 ## [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing)
 
 Una skill de agente para pulir animaciones con 'AI slop' hasta un nivel de diseñador de motion, con 12 curvas de easing probadas, puertas G0–G5 y un script de lint que evalúan numéricamente la composición, el ritmo y las transiciones en vez de describirlas subjetivamente.

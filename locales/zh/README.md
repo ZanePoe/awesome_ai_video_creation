@@ -28,7 +28,7 @@ flowchart LR
 
 ## 当前收录
 
-**127 个项目，其中 22 个为用户参考项目，105 个为本轮新增。** 功能核验：2026-12-03；指标快照：`2026-12-23T08:58:13+00:00`（UTC）。
+**128 个项目，其中 22 个为用户参考项目，106 个为本轮新增。** 功能核验：2026-12-23；指标快照：`2026-12-23T08:58:13+00:00`（UTC）。
 
 每个分类先按维护状态分层，再综合 star（40%）、90 天默认分支提交（35%）和最近提交（25%）排序。维护分不代表成片质量、模型能力、版权安全或生产成熟度。
 
@@ -60,7 +60,7 @@ flowchart LR
 | 视频编辑器与制作工作台 | 22 | Concat、EffectCraft、Jellyfish |
 | Agent 视频生产与自动化 | 9 | OpenMontage、OpenMotion、Rea Video |
 | 知识类短视频、切片与讲解 | 10 | Clipmint、NeonClipping、ChrisHKAI Video |
-| Agent Skills、MCP 与剪辑工具 | 21 | FFmpeg Skill、Agent Video Toolkit、Video Shotcraft |
+| Agent Skills、MCP 与剪辑工具 | 22 | FFmpeg Skill、Agent Video Toolkit、Video Shotcraft |
 | Code-to-video 与动效 | 13 | HyperFrames、Remotion、cinetic |
 | 动画、3D 与编码基础组件 | 20 | three.js、Godot、Blender |
 | ComfyUI 与开源视频生成 | 9 | VRGameDevGirl AI Video Builder、LTX-Video、HunyuanVideo |
@@ -143,6 +143,7 @@ flowchart LR
 | [pixelfx](https://github.com/patch-gg/pixelfx) · 许可注意 | 244 个以代码绘制的像素特效与动画库，附 Claude Code 特效生成 Skill 和精灵表、GIF/MP4 导出工具。 | 13,789 | 10 | 2026-11-12 | 62.5 | MIT（代码与特效）+ Patch Pixel 字体除外 |
 | [AI Filmmaking Camera Control (Seedance 2.5)](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5) · 许可注意 | 137 套电影级运镜模板与 previs 管线：用 three.js + Remotion 渲染「条纹胶囊」参考视频，配现成提示词交给 Seedance 2.5 生成，含 Tein MCP/API 接入与 cinematic-previs 技能。 | 839 | 5 | 2026-11-07 | 48.6 | MIT（代码/提示词/笔记/pill 片段）+ Remotion 自有许可、Quaternius CC0、第三方素材除外 |
 | [ReelBench Skills](https://github.com/eternityspring/reelbench-skills) · ★用户参考 | 面向 Claude Code/Codex 的视频分析、复刻和制作 Skill 集合。 | 1,297 | 3 | 2026-11-09 | 48.1 | Apache-2.0 |
+| [MartLLM MCP](https://github.com/AL-Global-Org/martllm) | 付费媒体 API 与托管 MCP，图像、视频、音乐与语音模型，调用前用 quote 报价并以 max_cost 拒绝超预算调用。 | 1 | 22 | 2026-12-23 | 45.1 | MIT |
 | [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) | 把「AI 味」动画打磨成动效设计师水准的 agent 技能：12 条实测缓动、G0–G5 闸门与 lint 脚本，用数字判定构图、节奏与转场而不是主观描述。 | 2,372 | 2 | 2026-10-06 | 43.7 | Apache-2.0 |
 | [HyperFrames Motion Library](https://github.com/nutllwhy/hyperframes-motion-library) · ★用户参考 | 以 HyperFrames 为内核的本地动效模板与参数化资产库。 | 372 | 2 | 2026-10-28 | 40.2 | MIT |
 | [Video Editing Skill](https://github.com/social-media-skills/video-editing-skill) | 让 Agent 对口播、课程、访谈和 vlog 执行第一遍剪辑与字幕处理。 | 69 | 3 | 2026-11-11 | 38.3 | MIT |

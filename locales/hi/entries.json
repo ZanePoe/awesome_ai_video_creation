@@ -764,5 +764,11 @@
     "boundary": "पोस्ट में repository नहीं, API endpoint (api.openverse.org/v1/) का लिंक था; यह project search engine और API है, download CLI नहीं; हर asset की license और attribution जाँचें, क्योंकि aggregated sources के license metadata गलत हो सकते हैं; self-hosting के लिए catalog, API और frontend तीनों चलाने होंगे, जबकि public API पर rate limits और registration आवश्यकताएँ हैं।",
     "license_label": "MIT",
     "license_note": "Repo root LICENSE MIT है और search-engine code को कवर करता है; प्राप्त images, audio तथा अन्य media पर उनकी अपनी CC या public-domain शर्तें लागू होती हैं, जिन्हें हर item के लिए license और attribution के लिहाज़ से जाँचना चाहिए।"
+  },
+  "AL-Global-Org/martllm": {
+    "description": "छवि, वीडियो, संगीत और वाक् मॉडल के लिए सशुल्क मीडिया API और होस्टेड MCP; quote पहले मूल्य बताता है और max_cost सीमा से अधिक कॉल अस्वीकार करता है।",
+    "boundary": "प्रीपेड, कोई निःशुल्क स्तर नहीं। मॉडल तीसरे पक्ष के विक्रेताओं से हैं, निष्ठा स्वतंत्र रूप से सत्यापित नहीं; वीडियो और संगीत अतुल्यकालिक कार्य हैं।",
+    "license_label": "MIT",
+    "license_note": "GitHub लाइसेंस API से पुष्टि।"
   }
 }

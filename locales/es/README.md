@@ -28,7 +28,7 @@ La primera versión ofrece un mapa verificable del ecosistema; no pretende agota
 
 ## Catálogo actual
 
-**127 proyectos, de los cuales 22 son proyectos de referencia del usuario y 105 se han añadido en esta ronda.** Verificación funcional: 2026-12-03; instantánea de métricas: `2026-12-23T08:58:13+00:00` (UTC).
+**128 proyectos, de los cuales 22 son proyectos de referencia del usuario y 106 se han añadido en esta ronda.** Verificación funcional: 2026-12-23; instantánea de métricas: `2026-12-23T08:58:13+00:00` (UTC).
 
 Dentro de cada categoría se estratifica primero por estado de mantenimiento y luego se ordena combinando estrellas (40%), commits en la rama por defecto a 90 días (35%) y último commit (25%). La puntuación de mantenimiento no representa la calidad del montaje final, la capacidad de los modelos, la seguridad de derechos ni la madurez de producción.
 
@@ -60,7 +60,7 @@ Solo se muestran los candidatos principales con licencia abierta verificada y co
 | Editores de vídeo y estudios de producción | 22 | Concat, EffectCraft, Jellyfish |
 | Producción de vídeo con agentes y automatización | 9 | OpenMontage, OpenMotion, Rea Video |
 | Vídeos cortos de conocimiento, clips y explicaciones | 10 | Clipmint, NeonClipping, ChrisHKAI Video |
-| Agent Skills, MCP y herramientas de edición | 21 | FFmpeg Skill, Agent Video Toolkit, Video Shotcraft |
+| Agent Skills, MCP y herramientas de edición | 22 | FFmpeg Skill, Agent Video Toolkit, Video Shotcraft |
 | Code-to-video y motion graphics | 13 | HyperFrames, Remotion, cinetic |
 | Animación, 3D y componentes base de codificación | 20 | three.js, Godot, Blender |
 | ComfyUI y modelos de vídeo abiertos | 9 | VRGameDevGirl AI Video Builder, LTX-Video, HunyuanVideo |
@@ -143,6 +143,7 @@ Solo se muestran los candidatos principales con licencia abierta verificada y co
 | [pixelfx](https://github.com/patch-gg/pixelfx) · Aviso de licencia | Biblioteca de 244 efectos y animaciones pixel-art dibujados por código, con una Skill de generación de efectos para Claude Code, hojas de sprites y utilidades de exportación GIF/MP4. | 13,789 | 10 | 2026-11-12 | 62.5 | MIT (código y efectos) + fuente Patch Pixel excluida |
 | [AI Filmmaking Camera Control (Seedance 2.5)](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5) · Aviso de licencia | 137 plantillas de movimientos de cámara cinematográficos con su pipeline de previs: three.js y Remotion renderizan clips de referencia de cápsulas rayadas, los prompts listos los entregan a Seedance 2.5, y la configuración de MCP o API de Tein más una skill cinematic-previs dirigen el trabajo. | 839 | 5 | 2026-11-07 | 48.6 | MIT (código, prompts, notas, clips pill) + licencia propia de Remotion, Quaternius CC0, materiales de terceros excluidos |
 | [ReelBench Skills](https://github.com/eternityspring/reelbench-skills) · ★Referencia del usuario | Colección de Skills de análisis, réplica y producción de vídeo para Claude Code/Codex. | 1,297 | 3 | 2026-11-09 | 48.1 | Apache-2.0 |
+| [MartLLM MCP](https://github.com/AL-Global-Org/martllm) | API de medios de pago y MCP alojado para modelos de imagen, vídeo, música y voz; quote da precio antes de la llamada y max_cost rechaza la que supera un límite. | 1 | 22 | 2026-12-23 | 45.1 | MIT |
 | [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) | Una skill de agente para pulir animaciones con 'AI slop' hasta un nivel de diseñador de motion, con 12 curvas de easing probadas, puertas G0–G5 y un script de lint que evalúan numéricamente la composición, el ritmo y las transiciones en vez de describirlas subjetivamente. | 2,372 | 2 | 2026-10-06 | 43.7 | Apache-2.0 |
 | [HyperFrames Motion Library](https://github.com/nutllwhy/hyperframes-motion-library) · ★Referencia del usuario | Biblioteca local de plantillas de motion graphics y activos paramétricos con HyperFrames como núcleo. | 372 | 2 | 2026-10-28 | 40.2 | MIT |
 | [Video Editing Skill](https://github.com/social-media-skills/video-editing-skill) | Hace que un agente ejecute el primer pase de edición y de subtítulos sobre vídeos hablados a cámara, cursos, entrevistas y vlogs. | 69 | 3 | 2026-11-11 | 38.3 | MIT |

@@ -764,5 +764,11 @@
     "boundary": "El post enlazaba el endpoint de la API (api.openverse.org/v1/), no el repositorio; este proyecto es un motor de búsqueda y una API, no una CLI de descarga; comprueba la licencia y atribución de cada recurso, ya que los metadatos de licencia de las fuentes agregadas pueden ser erróneos; para alojarlo por cuenta propia hacen falta el catálogo, la API y el frontend, mientras que la API pública tiene límites de uso y requisitos de registro.",
     "license_label": "MIT",
     "license_note": "La LICENSE raíz del repositorio es MIT y cubre el código del motor de búsqueda; las imágenes, el audio y otros medios obtenidos tienen sus propias condiciones CC o de dominio público, que deben comprobarse por elemento en cuanto a licencia y atribución."
+  },
+  "AL-Global-Org/martllm": {
+    "description": "API de medios de pago y MCP alojado para modelos de imagen, vídeo, música y voz; quote da precio antes de la llamada y max_cost rechaza la que supera un límite.",
+    "boundary": "Prepago, sin plan gratuito. Los modelos vienen de vendedores externos, sin verificación independiente de fidelidad; vídeo y música son tareas asíncronas.",
+    "license_label": "MIT",
+    "license_note": "Confirmado vía API de licencias de GitHub."
   }
 }

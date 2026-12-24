@@ -26,7 +26,7 @@ The first release provides a verifiable ecosystem map; it does not claim to cove
 
 ## Current coverage
 
-**127 projects, of which 22 are user-reference projects and 105 were added in this round.** Feature verification: 2026-12-03; metrics snapshot: `2026-12-23T08:58:13+00:00` (UTC).
+**128 projects, of which 22 are user-reference projects and 106 were added in this round.** Feature verification: 2026-12-23; metrics snapshot: `2026-12-23T08:58:13+00:00` (UTC).
 
 Within each category, projects are first tiered by maintenance status, then ranked by a blend of stars (40%), 90-day default-branch commits (35%) and recency of the last commit (25%). The maintenance score does not represent final-video quality, model capability, copyright safety or production readiness.
 
@@ -58,7 +58,7 @@ Shows only core candidates with a verified open license and commits in the last 
 | Video editors and production workbenches | 22 | Concat, EffectCraft, Jellyfish |
 | Agent video production and automation | 9 | OpenMontage, OpenMotion, Rea Video |
 | Knowledge shorts, clipping and explainers | 10 | Clipmint, NeonClipping, ChrisHKAI Video |
-| Agent Skills, MCP and editing tools | 21 | FFmpeg Skill, Agent Video Toolkit, Video Shotcraft |
+| Agent Skills, MCP and editing tools | 22 | FFmpeg Skill, Agent Video Toolkit, Video Shotcraft |
 | Code-to-video and motion graphics | 13 | HyperFrames, Remotion, cinetic |
 | Animation, 3D and coding building blocks | 20 | three.js, Godot, Blender |
 | ComfyUI and open-source video generation | 9 | VRGameDevGirl AI Video Builder, LTX-Video, HunyuanVideo |
@@ -141,6 +141,7 @@ Shows only core candidates with a verified open license and commits in the last 
 | [pixelfx](https://github.com/patch-gg/pixelfx) · License caution | Library of 244 code-drawn pixel effects and animations with a Claude Code effect-generation skill plus sprite-sheet and GIF/MP4 export tools. | 13,789 | 10 | 2026-11-12 | 62.5 | MIT (code and effects) + Patch Pixel font excluded |
 | [AI Filmmaking Camera Control (Seedance 2.5)](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5) · License caution | 137 cinematic camera-move templates with a previs pipeline: three.js plus Remotion render striped-pill reference clips, ready-made prompts hand them to Seedance 2.5, and Tein MCP or API setup plus a cinematic-previs skill drive the work. | 839 | 5 | 2026-11-07 | 48.6 | MIT (code, prompts, notes, pill clips) + Remotion's own licence, Quaternius CC0, third-party material excluded |
 | [ReelBench Skills](https://github.com/eternityspring/reelbench-skills) · ★User reference | Video analysis, cloning and production skill set for Claude Code/Codex. | 1,297 | 3 | 2026-11-09 | 48.1 | Apache-2.0 |
+| [MartLLM MCP](https://github.com/AL-Global-Org/martllm) | Paid media API and hosted MCP for image, video, music and speech models; quote prices a call before it runs and max_cost refuses one over a stated ceiling. | 1 | 22 | 2026-12-23 | 45.1 | MIT |
 | [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) | An agent skill for polishing 'AI slop' animation to motion-designer quality, with 12 tested easing curves, G0–G5 gates and a lint script that judge composition, rhythm and transitions numerically rather than subjectively. | 2,372 | 2 | 2026-10-06 | 43.7 | Apache-2.0 |
 | [HyperFrames Motion Library](https://github.com/nutllwhy/hyperframes-motion-library) · ★User reference | Local motion template and parameterized asset library built on HyperFrames. | 372 | 2 | 2026-10-28 | 40.2 | MIT |
 | [Video Editing Skill](https://github.com/social-media-skills/video-editing-skill) | Runs the first editing pass and caption handling for talking heads, courses, interviews and vlogs. | 69 | 3 | 2026-11-11 | 38.3 | MIT |

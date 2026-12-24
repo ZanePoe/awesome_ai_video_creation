@@ -93,6 +93,7 @@
 | [ScriptCut](https://github.com/FernandoAbishai/ScriptCut) | 视频编辑器与制作工作台 | 近90天有提交 | 23 | 20 | 2026-11-27 | 46.89 |
 | [Aurora / AgentEdit-Bench](https://github.com/yeates/Aurora) | 评测、研究与外部索引 | 近90天有提交 | 474 | 4 | 2026-11-13 | 46.61 |
 | [Vibe Knowledge](https://github.com/andyhuo520/vibe-knowledge) | 知识类短视频、切片与讲解 | 近90天有提交 | 1251 | 3 | 2026-10-28 | 46.05 |
+| [MartLLM MCP](https://github.com/AL-Global-Org/martllm) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 1 | 22 | 2026-12-23 | 45.06 |
 | [WeVisCut](https://github.com/Tencent/WeVisCut) | Agent 视频生产与自动化 | 近90天有提交 | 128 | 10 | 2026-10-30 | 44.06 |
 | [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 2372 | 2 | 2026-10-06 | 43.74 |
 | [Vox Director](https://github.com/alisa0808/vox-director) | 知识类短视频、切片与讲解 | 近90天有提交 | 3719 | 1 | 2026-10-05 | 42.89 |
@@ -234,6 +235,7 @@
 | [Video to Shorts Skill](https://github.com/social-media-skills/video-to-shorts-skill) | 知识类短视频、切片与讲解 | 近90天有提交 | 7 | 3 | 2026-11-11 | 30.77 |
 | [Awesome AI Video](https://github.com/thoxakihiko/awesome-ai-video) | 评测、研究与外部索引 | 近90天有提交 | 3 | 3 | 2026-09-27 | 22.17 |
 | [Cutline](https://github.com/Aepzie/cutline) | 视频编辑器与制作工作台 | 近90天有提交 | 2 | 109 | 2026-10-16 | 42.04 |
+| [MartLLM MCP](https://github.com/AL-Global-Org/martllm) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 1 | 22 | 2026-12-23 | 45.06 |
 | [Manim](https://github.com/3b1b/manim) | Code-to-video 与动效 | 91–365天未提交 | 98062 | 0 | 2026-09-09 | 47.74 |
 | [cobalt](https://github.com/imputnet/cobalt) | 下载、采集、转码与素材 CLI | 91–365天未提交 | 48169 | 0 | 2026-04-06 | 38.84 |
 | [Lux](https://github.com/iawia002/lux) | 下载、采集、转码与素材 CLI | 91–365天未提交 | 31909 | 0 | 2025-12-29 | 36.49 |
@@ -333,6 +335,7 @@
 | [huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion) | Code-to-video 与动效 | 近90天有提交 | 9006 | 36 | 2026-12-22 | 76.7 |
 | [Video Autopilot Kit](https://github.com/Hao0321/video-autopilot-kit) | Agent 视频生产与自动化 | 近90天有提交 | 2442 | 36 | 2026-12-02 | 67.21 |
 | [Remotion Agent Skills](https://github.com/remotion-dev/skills) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 10077 | 25 | 2026-12-21 | 74.89 |
+| [MartLLM MCP](https://github.com/AL-Global-Org/martllm) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 1 | 22 | 2026-12-23 | 45.06 |
 | [Wallstreet Explainer](https://github.com/HeyChengC/wallstreet-explainer) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 1603 | 21 | 2026-12-12 | 65.22 |
 | [Video Director](https://github.com/win4r/video-director) | Agent 视频生产与自动化 | 近90天有提交 | 624 | 21 | 2026-12-01 | 59.35 |
 | [Awesome AI Video for Creators](https://github.com/sasateguh/awesome-ai-video-for-creators) | 评测、研究与外部索引 | 近90天有提交 | 29 | 21 | 2026-12-21 | 53.68 |
@@ -402,6 +405,7 @@
 
 | 项目 | 分类 | 维护层 | Stars | 90天提交 | 最近提交 UTC | 维护分 |
 | --- | --- | --- | --- | --- | --- | --- |
+| [MartLLM MCP](https://github.com/AL-Global-Org/martllm) | Agent Skills、MCP 与剪辑工具 | 近90天有提交 | 1 | 22 | 2026-12-23 | 45.06 |
 | [OpenFilm](https://github.com/openfilm/openfilm) | Agent 视频生产与自动化 | 近90天有提交 | 11127 | 423 | 2026-12-23 | 91.43 |
 | [EffectCraft](https://github.com/storytold/effectcraft) | 视频编辑器与制作工作台 | 近90天有提交 | 10111 | 8005 | 2026-12-23 | 92.03 |
 | [Clypra](https://github.com/AIEraDev/Clypra) | 视频编辑器与制作工作台 | 近90天有提交 | 3418 | 1041 | 2026-12-23 | 88.26 |

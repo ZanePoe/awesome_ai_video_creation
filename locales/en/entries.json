@@ -764,5 +764,11 @@
     "boundary": "The post linked the API endpoint (api.openverse.org/v1/), not the repository; this project is a search engine and API, not a download CLI; check each asset's license and attribution, since license metadata from aggregated sources may be wrong; self-hosting requires the catalog, API and frontend together, while the public API has rate and registration requirements.",
     "license_label": "MIT",
     "license_note": "Repo root LICENSE is MIT and covers the search-engine code; retrieved images, audio and other media have their own CC or public-domain terms, which must be checked per item for license and attribution."
+  },
+  "AL-Global-Org/martllm": {
+    "description": "Paid media API and hosted MCP for image, video, music and speech models; quote prices a call before it runs and max_cost refuses one over a stated ceiling.",
+    "boundary": "Prepaid, no free tier. Models come from third-party sellers, so fidelity is not independently verified; video and music are async jobs.",
+    "license_label": "MIT",
+    "license_note": "Confirmed via GitHub license API."
   }
 }

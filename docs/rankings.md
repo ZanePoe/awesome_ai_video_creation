@@ -93,6 +93,7 @@ Snapshot: `2026-12-23T08:58:13+00:00`. This is a ranking of GitHub maintenance m
 | [ScriptCut](https://github.com/FernandoAbishai/ScriptCut) | Video editors and production workbenches | Commits within the last 90 days | 23 | 20 | 2026-11-27 | 46.89 |
 | [Aurora / AgentEdit-Bench](https://github.com/yeates/Aurora) | Benchmarks, research and external indexes | Commits within the last 90 days | 474 | 4 | 2026-11-13 | 46.61 |
 | [Vibe Knowledge](https://github.com/andyhuo520/vibe-knowledge) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 1251 | 3 | 2026-10-28 | 46.05 |
+| [MartLLM MCP](https://github.com/AL-Global-Org/martllm) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 1 | 22 | 2026-12-23 | 45.06 |
 | [WeVisCut](https://github.com/Tencent/WeVisCut) | Agent video production and automation | Commits within the last 90 days | 128 | 10 | 2026-10-30 | 44.06 |
 | [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 2372 | 2 | 2026-10-06 | 43.74 |
 | [Vox Director](https://github.com/alisa0808/vox-director) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 3719 | 1 | 2026-10-05 | 42.89 |
@@ -234,6 +235,7 @@ Snapshot: `2026-12-23T08:58:13+00:00`. This is a ranking of GitHub maintenance m
 | [Video to Shorts Skill](https://github.com/social-media-skills/video-to-shorts-skill) | Knowledge shorts, clipping and explainers | Commits within the last 90 days | 7 | 3 | 2026-11-11 | 30.77 |
 | [Awesome AI Video](https://github.com/thoxakihiko/awesome-ai-video) | Benchmarks, research and external indexes | Commits within the last 90 days | 3 | 3 | 2026-09-27 | 22.17 |
 | [Cutline](https://github.com/Aepzie/cutline) | Video editors and production workbenches | Commits within the last 90 days | 2 | 109 | 2026-10-16 | 42.04 |
+| [MartLLM MCP](https://github.com/AL-Global-Org/martllm) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 1 | 22 | 2026-12-23 | 45.06 |
 | [Manim](https://github.com/3b1b/manim) | Code-to-video and motion graphics | No commits for 91–365 days | 98062 | 0 | 2026-09-09 | 47.74 |
 | [cobalt](https://github.com/imputnet/cobalt) | Download, capture, transcoding and media CLIs | No commits for 91–365 days | 48169 | 0 | 2026-04-06 | 38.84 |
 | [Lux](https://github.com/iawia002/lux) | Download, capture, transcoding and media CLIs | No commits for 91–365 days | 31909 | 0 | 2025-12-29 | 36.49 |
@@ -333,6 +335,7 @@ Snapshot: `2026-12-23T08:58:13+00:00`. This is a ranking of GitHub maintenance m
 | [huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion) | Code-to-video and motion graphics | Commits within the last 90 days | 9006 | 36 | 2026-12-22 | 76.7 |
 | [Video Autopilot Kit](https://github.com/Hao0321/video-autopilot-kit) | Agent video production and automation | Commits within the last 90 days | 2442 | 36 | 2026-12-02 | 67.21 |
 | [Remotion Agent Skills](https://github.com/remotion-dev/skills) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 10077 | 25 | 2026-12-21 | 74.89 |
+| [MartLLM MCP](https://github.com/AL-Global-Org/martllm) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 1 | 22 | 2026-12-23 | 45.06 |
 | [Wallstreet Explainer](https://github.com/HeyChengC/wallstreet-explainer) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 1603 | 21 | 2026-12-12 | 65.22 |
 | [Video Director](https://github.com/win4r/video-director) | Agent video production and automation | Commits within the last 90 days | 624 | 21 | 2026-12-01 | 59.35 |
 | [Awesome AI Video for Creators](https://github.com/sasateguh/awesome-ai-video-for-creators) | Benchmarks, research and external indexes | Commits within the last 90 days | 29 | 21 | 2026-12-21 | 53.68 |
@@ -402,6 +405,7 @@ Snapshot: `2026-12-23T08:58:13+00:00`. This is a ranking of GitHub maintenance m
 
 | Project | Category | Maintenance tier | Stars | 90-day commits | Last commit (UTC) | Maintenance score |
 | --- | --- | --- | --- | --- | --- | --- |
+| [MartLLM MCP](https://github.com/AL-Global-Org/martllm) | Agent Skills, MCP and editing tools | Commits within the last 90 days | 1 | 22 | 2026-12-23 | 45.06 |
 | [OpenFilm](https://github.com/openfilm/openfilm) | Agent video production and automation | Commits within the last 90 days | 11127 | 423 | 2026-12-23 | 91.43 |
 | [EffectCraft](https://github.com/storytold/effectcraft) | Video editors and production workbenches | Commits within the last 90 days | 10111 | 8005 | 2026-12-23 | 92.03 |
 | [Clypra](https://github.com/AIEraDev/Clypra) | Video editors and production workbenches | Commits within the last 90 days | 3418 | 1041 | 2026-12-23 | 88.26 |

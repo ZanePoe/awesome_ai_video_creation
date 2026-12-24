@@ -93,6 +93,7 @@
 | [ScriptCut](https://github.com/FernandoAbishai/ScriptCut) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 23 | 20 | 2026-11-27 | 46.89 |
 | [Aurora / AgentEdit-Bench](https://github.com/yeates/Aurora) | बेंचमार्क, शोध और बाहरी इंडेक्स | पिछले 90 दिनों में कमिट | 474 | 4 | 2026-11-13 | 46.61 |
 | [Vibe Knowledge](https://github.com/andyhuo520/vibe-knowledge) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 1251 | 3 | 2026-10-28 | 46.05 |
+| [MartLLM MCP](https://github.com/AL-Global-Org/martllm) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 1 | 22 | 2026-12-23 | 45.06 |
 | [WeVisCut](https://github.com/Tencent/WeVisCut) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 128 | 10 | 2026-10-30 | 44.06 |
 | [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 2372 | 2 | 2026-10-06 | 43.74 |
 | [Vox Director](https://github.com/alisa0808/vox-director) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 3719 | 1 | 2026-10-05 | 42.89 |
@@ -234,6 +235,7 @@
 | [Video to Shorts Skill](https://github.com/social-media-skills/video-to-shorts-skill) | ज्ञान-आधारित शॉर्ट वीडियो, क्लिप और एक्सप्लेनर | पिछले 90 दिनों में कमिट | 7 | 3 | 2026-11-11 | 30.77 |
 | [Awesome AI Video](https://github.com/thoxakihiko/awesome-ai-video) | बेंचमार्क, शोध और बाहरी इंडेक्स | पिछले 90 दिनों में कमिट | 3 | 3 | 2026-09-27 | 22.17 |
 | [Cutline](https://github.com/Aepzie/cutline) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 2 | 109 | 2026-10-16 | 42.04 |
+| [MartLLM MCP](https://github.com/AL-Global-Org/martllm) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 1 | 22 | 2026-12-23 | 45.06 |
 | [Manim](https://github.com/3b1b/manim) | Code-to-video और मोशन | 91–365 दिन बिना कमिट | 98062 | 0 | 2026-09-09 | 47.74 |
 | [cobalt](https://github.com/imputnet/cobalt) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | 91–365 दिन बिना कमिट | 48169 | 0 | 2026-04-06 | 38.84 |
 | [Lux](https://github.com/iawia002/lux) | डाउनलोड, संग्रह, ट्रांसकोडिंग और सामग्री CLI | 91–365 दिन बिना कमिट | 31909 | 0 | 2025-12-29 | 36.49 |
@@ -333,6 +335,7 @@
 | [huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion) | Code-to-video और मोशन | पिछले 90 दिनों में कमिट | 9006 | 36 | 2026-12-22 | 76.7 |
 | [Video Autopilot Kit](https://github.com/Hao0321/video-autopilot-kit) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 2442 | 36 | 2026-12-02 | 67.21 |
 | [Remotion Agent Skills](https://github.com/remotion-dev/skills) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 10077 | 25 | 2026-12-21 | 74.89 |
+| [MartLLM MCP](https://github.com/AL-Global-Org/martllm) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 1 | 22 | 2026-12-23 | 45.06 |
 | [Wallstreet Explainer](https://github.com/HeyChengC/wallstreet-explainer) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 1603 | 21 | 2026-12-12 | 65.22 |
 | [Video Director](https://github.com/win4r/video-director) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 624 | 21 | 2026-12-01 | 59.35 |
 | [Awesome AI Video for Creators](https://github.com/sasateguh/awesome-ai-video-for-creators) | बेंचमार्क, शोध और बाहरी इंडेक्स | पिछले 90 दिनों में कमिट | 29 | 21 | 2026-12-21 | 53.68 |
@@ -402,6 +405,7 @@
 
 | प्रोजेक्ट | श्रेणी | मेंटेनेंस लेयर | Stars | 90-दिन कमिट | नवीनतम कमिट UTC | मेंटेनेंस स्कोर |
 | --- | --- | --- | --- | --- | --- | --- |
+| [MartLLM MCP](https://github.com/AL-Global-Org/martllm) | Agent Skills, MCP और संपादन उपकरण | पिछले 90 दिनों में कमिट | 1 | 22 | 2026-12-23 | 45.06 |
 | [OpenFilm](https://github.com/openfilm/openfilm) | Agent वीडियो प्रोडक्शन और ऑटोमेशन | पिछले 90 दिनों में कमिट | 11127 | 423 | 2026-12-23 | 91.43 |
 | [EffectCraft](https://github.com/storytold/effectcraft) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 10111 | 8005 | 2026-12-23 | 92.03 |
 | [Clypra](https://github.com/AIEraDev/Clypra) | वीडियो संपादक और प्रोडक्शन वर्कबेंच | पिछले 90 दिनों में कमिट | 3418 | 1041 | 2026-12-23 | 88.26 |

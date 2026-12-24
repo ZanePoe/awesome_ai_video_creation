@@ -553,6 +553,16 @@ Claude Code/Codex के लिए वीडियो विश्लेषण, 
 - लाइसेंस: [Apache-2.0](https://api.github.com/repos/eternityspring/reelbench-skills/license); खुला लाइसेंस सत्यापित। GitHub licenseInfo ने पहचाना; मॉडल वेट, सामग्री, फ़ॉन्ट, थर्ड-पार्टी निर्भरताएँ और होस्टेड सेवाओं के लाइसेंस अलग से जाँचें
 - फ़ंक्शन सत्यापन: 2026-11-12; [स्रोत1](https://github.com/eternityspring/reelbench-skills/blob/8d8444894524c9beedbf8815dab517afb3ce3cbe/README.md#L5)।
 
+## [MartLLM MCP](https://github.com/AL-Global-Org/martllm)
+
+छवि, वीडियो, संगीत और वाक् मॉडल के लिए सशुल्क मीडिया API और होस्टेड MCP; quote पहले मूल्य बताता है और max_cost सीमा से अधिक कॉल अस्वीकार करता है।
+
+- श्रेणी: Agent Skills, MCP और संपादन उपकरण; मुख्य उम्मीदवार।
+- लागू सीमा: प्रीपेड, कोई निःशुल्क स्तर नहीं। मॉडल तीसरे पक्ष के विक्रेताओं से हैं, निष्ठा स्वतंत्र रूप से सत्यापित नहीं; वीडियो और संगीत अतुल्यकालिक कार्य हैं।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिन में 11 कमिट, 90 दिन में 22 कमिट।
+- लाइसेंस: [MIT](https://api.github.com/repos/AL-Global-Org/martllm/license); खुला लाइसेंस सत्यापित। GitHub लाइसेंस API से पुष्टि।
+- फ़ंक्शन सत्यापन: 2026-12-23; [स्रोत1](https://github.com/AL-Global-Org/martllm/blob/c8b851bca5c7cd2e04dffa4e154a7cf498da2f3c/README.md#L61)।
+
 ## [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing)
 
 'AI slop' animation को motion designer के स्तर तक निखारने वाली agent skill, जिसमें 12 परीक्षित easing curves, G0–G5 gates और lint script हैं जो composition, rhythm और transitions को व्यक्तिपरक वर्णन के बजाय संख्यात्मक रूप से परखते हैं।
