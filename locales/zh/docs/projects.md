@@ -19,7 +19,7 @@
 
 - 分类：视频编辑器与制作工作台；核心候选。
 - 适用边界：作者自述项目「年轻、迭代快、已可用」，功能与稳定性需按版本自行验证；对外以 ArtCraft 品牌与 getartcraft.com 发布，GitHub 仓库名仍是 effectcraft；许可为 MIT 或 Apache-2.0 双许可并附 NOTICE，第三方组件各自授权。
-- 维护状态：近90天有提交；30 天提交 2575 次，90 天提交 8395 次。
+- 维护状态：近90天有提交；30 天提交 2572 次，90 天提交 8395 次。
 - 许可：[MIT OR Apache-2.0](https://github.com/storytold/effectcraft/blob/9dcb887121559bee7039f2fb4d050d7e6c103e47/LICENSE-APACHE)；开放许可证已核验。仓库同时提供 LICENSE-MIT 与 LICENSE-APACHE，按双许可任选其一，另有 NOTICE 保留第三方归属；GitHub 的 SPDX 识别只显示 Apache-2.0。
 - 功能核验：2026-12-03；[来源1](https://github.com/storytold/effectcraft/blob/9dcb887121559bee7039f2fb4d050d7e6c103e47/README.md#L18) · [来源2](https://github.com/storytold/effectcraft/blob/9dcb887121559bee7039f2fb4d050d7e6c103e47/README.md#L23) · [来源3](https://github.com/storytold/effectcraft/blob/9dcb887121559bee7039f2fb4d050d7e6c103e47/README.md#L24)。
 
@@ -49,7 +49,7 @@ macOS 原生 Swift 视频编辑器：4K 实时剪辑不建代理，内置调色�
 
 - 分类：视频编辑器与制作工作台；核心候选。
 - 适用边界：不是无成本、保证爆款或收益的工具：多数模型调用需 BYOK API key 或 OpenDesign Go 登录付费；README 的 1/10 成本、$1.50–3.50/集与播放/收入均是示例或营销口径，未独立复现。README 存在口径冲突：顶部称 210+ 模板，Shipped Today 写 4 个内置模板 + Save Any Canvas，Roadmap 仍列 TOP 100 模板；本地 MiniMax H3/ComfyUI 一键桌面仍列在 roadmap，仓库虽有 `scripts/local-h3` 安装/诊断与 MCP 状态工具，未验证真实本地出片，且要求 NVIDIA ≥8GB 显存或 Apple Silicon ≥24GB 统一内存与约 135GB 权重；3D 为外调 Rust Sculta（skill 声明 GPL-3.0 边界且不得并入 package.json），不是内建 Blender。需 Node.js ≥22.19、FFmpeg/FFprobe；Web 源模式需 `ATLASCLOUD_API_KEY` 或 Go 登录。本地服务/MCP 默认 `127.0.0.1:41730`，HTTP MCP 暴露需自管访问边界；未知 Agent 执行结果应先查 job/provider 而非盲目重生成。生成内容、角色/声音/肖像、模板、社区作品、模型服务与 ReelShort/DramaBox/红果/TikTok 等发行平台各自条款；遵守 AI 标识、版权与平台政策，不保证上架、播放或收益。许可：仓库 LICENSE 为 Apache-2.0，但桌面打包含 UNLICENSED 的 `@powerformer/vela-cli`（Apache 不授权该二进制）、FFmpeg/ffprobe LGPL/OpenH264 与 Windows GCC runtime 等，模板/字体/素材与模型另计。仓库 2026-12-14 创建，2026-12-24 刷新时约 2,409 stars/478 forks；未安装、未实跑。
-- 维护状态：近90天有提交；30 天提交 967 次，90 天提交 967 次。
+- 维护状态：近90天有提交；30 天提交 968 次，90 天提交 968 次。
 - 许可：[Apache-2.0（仓库代码）+ 专有 vela-cli 与第三方组件](https://github.com/nexu-io/opentv/blob/eb2ae8f0eb63f2d586cc5bc6f14281b4243f7b1d/LICENSE)；复合/条件许可。仓库 LICENSE 为 Apache-2.0；NOTICE 说明桌面包内 @powerformer/vela-cli 0.1.15 为 UNLICENSED（Apache 不授权该可执行文件），并含 FFmpeg/ffprobe LGPL/OpenH264 与 Windows GCC runtime；模板/社区素材/字体、模型服务与发行平台另计。
 - 功能核验：2026-12-24；[来源1](https://github.com/nexu-io/opentv/blob/eb2ae8f0eb63f2d586cc5bc6f14281b4243f7b1d/README.md#L33) · [来源2](https://github.com/nexu-io/opentv/blob/eb2ae8f0eb63f2d586cc5bc6f14281b4243f7b1d/README.md#L35) · [来源3](https://github.com/nexu-io/opentv/blob/eb2ae8f0eb63f2d586cc5bc6f14281b4243f7b1d/README.md#L36) · [来源4](https://github.com/nexu-io/opentv/blob/eb2ae8f0eb63f2d586cc5bc6f14281b4243f7b1d/README.md#L37) · [来源5](https://github.com/nexu-io/opentv/blob/eb2ae8f0eb63f2d586cc5bc6f14281b4243f7b1d/README.md#L38) · [来源6](https://github.com/nexu-io/opentv/blob/eb2ae8f0eb63f2d586cc5bc6f14281b4243f7b1d/README.md#L39) · [来源7](https://github.com/nexu-io/opentv/blob/eb2ae8f0eb63f2d586cc5bc6f14281b4243f7b1d/README.md#L105) · [来源8](https://github.com/nexu-io/opentv/blob/eb2ae8f0eb63f2d586cc5bc6f14281b4243f7b1d/README.md#L171) · [来源9](https://github.com/nexu-io/opentv/blob/eb2ae8f0eb63f2d586cc5bc6f14281b4243f7b1d/README.md#L381) · [来源10](https://github.com/nexu-io/opentv/blob/eb2ae8f0eb63f2d586cc5bc6f14281b4243f7b1d/README.md#L384) · [来源11](https://github.com/nexu-io/opentv/blob/eb2ae8f0eb63f2d586cc5bc6f14281b4243f7b1d/README.md#L451) · [来源12](https://github.com/nexu-io/opentv/blob/eb2ae8f0eb63f2d586cc5bc6f14281b4243f7b1d/README.md#L458) · [来源13](https://github.com/nexu-io/opentv/blob/eb2ae8f0eb63f2d586cc5bc6f14281b4243f7b1d/README.md#L463) · [来源14](https://github.com/nexu-io/opentv/blob/eb2ae8f0eb63f2d586cc5bc6f14281b4243f7b1d/README.md#L491) · [来源15](https://github.com/nexu-io/opentv/blob/eb2ae8f0eb63f2d586cc5bc6f14281b4243f7b1d/README.md#L514) · [来源16](https://github.com/nexu-io/opentv/blob/eb2ae8f0eb63f2d586cc5bc6f14281b4243f7b1d/NOTICE#L54) · [来源17](https://github.com/nexu-io/opentv/blob/eb2ae8f0eb63f2d586cc5bc6f14281b4243f7b1d/NOTICE#L67)。
 
@@ -59,7 +59,7 @@ AI 短剧生产工作台，覆盖剧本拆解、分镜、角色与场景资产�
 
 - 分类：视频编辑器与制作工作台；核心候选。
 - 适用边界：资产复用可帮助保持一致性，但不保证生成质量；模型服务、成本和部署要求需按配置核验。
-- 维护状态：近90天有提交；30 天提交 415 次，90 天提交 2355 次。
+- 维护状态：近90天有提交；30 天提交 415 次，90 天提交 2353 次。
 - 许可：[Apache-2.0](https://github.com/Forget-C/Jellyfish/blob/a9678194ddf2d9be3ccbe78d4287d87d5089e123/LICENSE)；开放许可证已核验。根目录 LICENSE 为 Apache-2.0；模型、素材和第三方服务条款另计。
 - 功能核验：2026-11-20；[来源1](https://github.com/Forget-C/Jellyfish/blob/a9678194ddf2d9be3ccbe78d4287d87d5089e123/README.md#L30)。
 
@@ -109,7 +109,7 @@ AI 短剧生产工作台，覆盖剧本拆解、分镜、角色与场景资产�
 
 - 分类：视频编辑器与制作工作台；核心候选。
 - 适用边界：仍在 v1.0 前开发，功能与 UI 可能变化。发布版支持 Windows 10/11 x64、macOS 13+ Apple Silicon、x86_64 Linux glibc 2.28+，其他系统需源码构建（Node 24+、Rust、Go、C/C++ 工具链与 libclang）。不内置 AI 模型，需接外部 MCP agent；语音识别（whisper.cpp/FunASR）与视觉/云服务按需下载或按 provider 计费。安装包捆绑 FFmpeg：共享库 LGPL 用于进程内解码，CLI 为 GPL 独立进程，需遵守 THIRD-PARTY-NOTICES 与 docs/licensing；MCP 在 localhost 走 bearer token。作者称代码可写成可编辑动效，实际质量与格式兼容性未独立复现。
-- 维护状态：近90天有提交；30 天提交 168 次，90 天提交 891 次。
+- 维护状态：近90天有提交；30 天提交 167 次，90 天提交 891 次。
 - 许可：[MIT（应用）+ FFmpeg 双轨另行遵守](https://github.com/WeftCut/WeftCut/blob/8043ff6683c36ab6dba033324694a64427b496c6/LICENSE)；开放许可证已核验。仓库 LICENSE 为 MIT（Copyright 2026 UncleChair）；安装包捆绑的 FFmpeg 共享库为 LGPL（进程内解码）、CLI 为 GPL（独立进程），另有 THIRD-PARTY-NOTICES.md 与 docs/licensing.md；字体、模型下载、云语音/视觉 provider 与示例媒体各自条款。
 - 功能核验：2026-12-08；[来源1](https://github.com/WeftCut/WeftCut/blob/8043ff6683c36ab6dba033324694a64427b496c6/README.md#L8) · [来源2](https://github.com/WeftCut/WeftCut/blob/8043ff6683c36ab6dba033324694a64427b496c6/README.md#L32) · [来源3](https://github.com/WeftCut/WeftCut/blob/8043ff6683c36ab6dba033324694a64427b496c6/README.md#L40) · [来源4](https://github.com/WeftCut/WeftCut/blob/8043ff6683c36ab6dba033324694a64427b496c6/README.md#L51) · [来源5](https://github.com/WeftCut/WeftCut/blob/8043ff6683c36ab6dba033324694a64427b496c6/README.md#L71) · [来源6](https://github.com/WeftCut/WeftCut/blob/8043ff6683c36ab6dba033324694a64427b496c6/README.md#L107) · [来源7](https://github.com/WeftCut/WeftCut/blob/8043ff6683c36ab6dba033324694a64427b496c6/README.md#L122) · [来源8](https://github.com/WeftCut/WeftCut/blob/8043ff6683c36ab6dba033324694a64427b496c6/README.md#L131) · [来源9](https://github.com/WeftCut/WeftCut/blob/8043ff6683c36ab6dba033324694a64427b496c6/README.md#L187)。
 
@@ -119,7 +119,7 @@ AI 短剧生产工作台，覆盖剧本拆解、分镜、角色与场景资产�
 
 - 分类：视频编辑器与制作工作台；受限许可。
 - 适用边界：画布工作台，不是生成模型或一键出片服务：实际图像/视频/文本质量与费用取决于所接 ComfyUI 工作流、云模型与 API 账户，本地工作流需自备 ComfyUI 服务、模型、自定义节点与显存，云工作流/RunningHub/火山方舟等按量计费（README 赞助商的免费额度、折扣与每秒价格为赞助口径，未独立核验）；批量“用量统计”只是本地估算、不等于官方账单。在线版仅适合首屏体验与演示画布，用户插件、文件系统、凭据存储、独立窗口、3D 导演台与本地模型等依赖 Tauri 桌面环境，完整功能以桌面安装包为准。ComfyUI 工作流必须是 API 格式 JSON（界面格式导入识别不到 class_type），内置 15 个工作流不安装其模型与节点依赖，服务地址未配置时执行直接报错，绑定服务器失效时禁止改发默认服务器。安全边界：外部 MCP 默认关闭，同机优先 stdio、远程明文 HTTP 仅限可信网络，但持令牌客户端可修改项目并调用付费模型；JavaScript 插件受限运行，而可信 Python 插件以当前用户权限执行；项目内容（原文、手稿、素材）默认本地，但云模型调用与可选 S3 云同步会外发内容，须核对所选服务。重要许可纠正：帖子“免费开放/不要钱”与仓库不一致——根 LICENSE 是自定义 AI Canvas Tauri Source-Available License，明确并非 OSI 开源；仅允许学习、研究、非商业/内部使用与保留声明的非商业分享，禁止未经书面授权的套壳销售、白标、源码转售、商业再分发及作为同类产品商业化，商业授权须另签书面协议。README 称 Stars 达 10,000 时项目自有代码转 MIT，本次核验约 513 stars、尚未触发。第三方（Excalidraw 设计参考 MIT 文件、React Flow、ComfyUI 节点/模型、云服务）与生成内容、角色肖像/声音权利另计。未安装、未实跑。
-- 维护状态：近90天有提交；30 天提交 455 次，90 天提交 1457 次。
+- 维护状态：近90天有提交；30 天提交 455 次，90 天提交 1456 次。
 - 许可：[AI Canvas Tauri Source-Available License（自定义源码可用，非 OSI 开源）](https://github.com/Tenney95/AI-Canvas-tauri/blob/b4a60326d01876db466b9afbf3f5f76d1b67d0fe/LICENSE#L1)；源码可见但非 OSI 开源。根 LICENSE 为自定义源码可用协议（明确非 OSI 开源）：允许学习、研究、非商业/内部使用与保留声明的非商业分享；禁止未经书面授权的套壳销售、白标、源码转售、商业再分发与作为同类产品商业化，商业授权须另签书面协议。README 称 Stars 达 10,000 时自有代码转 MIT，核验时约 513 stars、尚未触发。第三方组件（Excalidraw 设计参考 MIT、React Flow、ComfyUI 节点/模型、云服务）与生成内容、角色肖像/声音权利各自许可另计，见 LICENSE 第七条。
 - 功能核验：2026-12-26；[来源1](https://github.com/Tenney95/AI-Canvas-tauri/blob/b4a60326d01876db466b9afbf3f5f76d1b67d0fe/README.md#L11) · [来源2](https://github.com/Tenney95/AI-Canvas-tauri/blob/b4a60326d01876db466b9afbf3f5f76d1b67d0fe/README.md#L15) · [来源3](https://github.com/Tenney95/AI-Canvas-tauri/blob/b4a60326d01876db466b9afbf3f5f76d1b67d0fe/README.md#L17) · [来源4](https://github.com/Tenney95/AI-Canvas-tauri/blob/b4a60326d01876db466b9afbf3f5f76d1b67d0fe/README.md#L26) · [来源5](https://github.com/Tenney95/AI-Canvas-tauri/blob/b4a60326d01876db466b9afbf3f5f76d1b67d0fe/README.md#L32) · [来源6](https://github.com/Tenney95/AI-Canvas-tauri/blob/b4a60326d01876db466b9afbf3f5f76d1b67d0fe/README.md#L110) · [来源7](https://github.com/Tenney95/AI-Canvas-tauri/blob/b4a60326d01876db466b9afbf3f5f76d1b67d0fe/README.md#L113) · [来源8](https://github.com/Tenney95/AI-Canvas-tauri/blob/b4a60326d01876db466b9afbf3f5f76d1b67d0fe/README.md#L119) · [来源9](https://github.com/Tenney95/AI-Canvas-tauri/blob/b4a60326d01876db466b9afbf3f5f76d1b67d0fe/README.md#L128) · [来源10](https://github.com/Tenney95/AI-Canvas-tauri/blob/b4a60326d01876db466b9afbf3f5f76d1b67d0fe/README.md#L129) · [来源11](https://github.com/Tenney95/AI-Canvas-tauri/blob/b4a60326d01876db466b9afbf3f5f76d1b67d0fe/README.md#L130) · [来源12](https://github.com/Tenney95/AI-Canvas-tauri/blob/b4a60326d01876db466b9afbf3f5f76d1b67d0fe/README.md#L132) · [来源13](https://github.com/Tenney95/AI-Canvas-tauri/blob/b4a60326d01876db466b9afbf3f5f76d1b67d0fe/README.md#L133) · [来源14](https://github.com/Tenney95/AI-Canvas-tauri/blob/b4a60326d01876db466b9afbf3f5f76d1b67d0fe/README.md#L139) · [来源15](https://github.com/Tenney95/AI-Canvas-tauri/blob/b4a60326d01876db466b9afbf3f5f76d1b67d0fe/README.md#L142) · [来源16](https://github.com/Tenney95/AI-Canvas-tauri/blob/b4a60326d01876db466b9afbf3f5f76d1b67d0fe/README.md#L148) · [来源17](https://github.com/Tenney95/AI-Canvas-tauri/blob/b4a60326d01876db466b9afbf3f5f76d1b67d0fe/README.md#L194) · [来源18](https://github.com/Tenney95/AI-Canvas-tauri/blob/b4a60326d01876db466b9afbf3f5f76d1b67d0fe/README.md#L235) · [来源19](https://github.com/Tenney95/AI-Canvas-tauri/blob/b4a60326d01876db466b9afbf3f5f76d1b67d0fe/README.md#L237) · [来源20](https://github.com/Tenney95/AI-Canvas-tauri/blob/b4a60326d01876db466b9afbf3f5f76d1b67d0fe/README.md#L239) · [来源21](https://github.com/Tenney95/AI-Canvas-tauri/blob/b4a60326d01876db466b9afbf3f5f76d1b67d0fe/LICENSE#L1) · [来源22](https://github.com/Tenney95/AI-Canvas-tauri/blob/b4a60326d01876db466b9afbf3f5f76d1b67d0fe/LICENSE#L7) · [来源23](https://github.com/Tenney95/AI-Canvas-tauri/blob/b4a60326d01876db466b9afbf3f5f76d1b67d0fe/LICENSE#L44) · [来源24](https://github.com/Tenney95/AI-Canvas-tauri/blob/b4a60326d01876db466b9afbf3f5f76d1b67d0fe/LICENSE#L58) · [来源25](https://github.com/Tenney95/AI-Canvas-tauri/blob/b4a60326d01876db466b9afbf3f5f76d1b67d0fe/LICENSE#L104) · [来源26](https://github.com/Tenney95/AI-Canvas-tauri/blob/b4a60326d01876db466b9afbf3f5f76d1b67d0fe/doc/ComfyUI%E5%B7%A5%E4%BD%9C%E6%B5%81%E9%9B%86%E6%88%90%E8%AF%B4%E6%98%8E.md#L34) · [来源27](https://github.com/Tenney95/AI-Canvas-tauri/blob/b4a60326d01876db466b9afbf3f5f76d1b67d0fe/doc/ComfyUI%E5%B7%A5%E4%BD%9C%E6%B5%81%E9%9B%86%E6%88%90%E8%AF%B4%E6%98%8E.md#L132) · [来源28](https://github.com/Tenney95/AI-Canvas-tauri/blob/b4a60326d01876db466b9afbf3f5f76d1b67d0fe/doc/ComfyUI%E5%B7%A5%E4%BD%9C%E6%B5%81%E9%9B%86%E6%88%90%E8%AF%B4%E6%98%8E.md#L138)。
 
@@ -1019,7 +1019,7 @@ Jake Schincariol 的 YouTube 频道运营 Skill 包（11 个 Claude Skills + 6 �
 
 - 分类：Code-to-video 与动效；核心候选。
 - 适用边界：项目与 HeyGen 托管生成服务是不同层级；具体模板和外部素材许可另计。
-- 维护状态：近90天有提交；30 天提交 1682 次，90 天提交 5005 次。
+- 维护状态：近90天有提交；30 天提交 1679 次，90 天提交 5004 次。
 - 许可：[Apache-2.0](https://api.github.com/repos/heygen-com/hyperframes/license)；开放许可证已核验。GitHub licenseInfo 识别；模型权重、素材、字体、第三方依赖和托管服务许可另计
 - 功能核验：2026-11-12；[来源1](https://github.com/heygen-com/hyperframes/blob/234fb1aeef13f8d86b4f7f4cb1af624db3a81ec2/README.md#L5)。
 
@@ -1029,7 +1029,7 @@ Jake Schincariol 的 YouTube 频道运营 Skill 包（11 个 Claude Skills + 6 �
 
 - 分类：Code-to-video 与动效；受限许可。
 - 适用边界：是通用代码视频基础设施，不自带 Agent 规划或生成模型。
-- 维护状态：近90天有提交；30 天提交 3646 次，90 天提交 8504 次。
+- 维护状态：近90天有提交；30 天提交 3646 次，90 天提交 8499 次。
 - 许可：[Remotion License](https://github.com/remotion-dev/remotion/blob/51fd2b4a06a2b2ff0d4eb058dfe4db2b7275bac3/LICENSE.md)；源码可见但非 OSI 开源。个人、非营利及小型组织可免费使用；达到条件的营利组织需要公司许可，不是常规 OSI 开源
 - 功能核验：2026-11-12；[来源1](https://github.com/remotion-dev/remotion/blob/51fd2b4a06a2b2ff0d4eb058dfe4db2b7275bac3/README.md#L2)。
 
@@ -1059,7 +1059,7 @@ Anomaly（OpenCode 母公司）开源的代码优先电影引擎：用 Blood 语
 
 - 分类：Code-to-video 与动效；核心候选。
 - 适用边界：代码成片引擎与 Agent Skill，不是生成式视频模型、云端 SaaS 或一键出片服务：影片必须由人或宿主 coding agent 用 Blood 编写并逐帧验收，效果依赖场景代码、材质与渲染设置，仓库示例与性能口径为作者自测、未独立复现。仍属极早期：README 明示 0.1.0 在 1.0 前无向后兼容、目标 Blood 0.0.23，setup 会按 scripts/BLOOD_SHA 在本地安装固定工具链。平台分叉明显：正式发行只有 macOS arm64（签名公证）与 Linux x86_64（ed25519 签名）独立 CLI（含 Homebrew/AUR），源码构建需 macOS 15+ Apple Silicon + Xcode 命令行工具或 Linux 系统包；Windows x64 仅实验性源码构建、无已发布下载与 bloodshot update、frames 命令不可用（改用 review）。路径追踪在 Apple Silicon 用硬件加速 MetalRT、Linux 无头走 CPU/WGSL，最终帧需回主存，部分效果/调色仍为 CPU 路径。帖子所称“5 MB 原生文件、跨设备跨应用协作”：README 的约 5 MB 是每部影片编译后的单文件原生二进制，且仅在 macOS 为系统框架（可选 OIDN），Linux/Windows 还需 wgpu-native、FFmpeg 与系统媒体/字体库；可跨机器的是确定性逐帧预览/校验/分段渲染（任意机器任意顺序得到相同像素与音频），换机器继续改片需带 Blood 源码工程与对应工具链，二进制不是可编辑工程。帖子所称“声音克隆”未见文档与代码：README 与仓库树只记录拟音/音乐合成、采样触发、对白闪避、BS.1770-4 响度母带与角色口型 viseme，没有语音克隆功能。第三方另计：捆绑字体为 SIL OFL 1.1、NASA Moon Kit 数据需署名、LTC sheen 表为 Apache-2.0、optional OpenImageDenoise 与 FFmpeg 编码器构建（HEVC 的 libx265 路线为 GPL 构建）各自许可；bloodshot update 只更新直装渠道，拒绝 Homebrew/AUR/Nix 安装。未安装、未实跑。
-- 维护状态：近90天有提交；30 天提交 442 次，90 天提交 442 次。
+- 维护状态：近90天有提交；30 天提交 446 次，90 天提交 446 次。
 - 许可：[MIT](https://github.com/anomalyco/bloodshot/blob/cb8310be0143c42e8ef09e8e6b03e89f4c35a28d/LICENSE#L1)；开放许可证已核验。根仓库 LICENSE 为 MIT（Copyright (c) 2026 Anomaly）；捆绑字体为 SIL OFL 1.1、NASA Moon Kit 数据需署名、LTC sheen 查表为 Apache-2.0、Mie 散射函数为 MIT，详见 THIRD-PARTY-NOTICES.md；Blood 语言与固定工具链、OpenImageDenoise、FFmpeg 编码器构建（libx265 路线为 GPL）及示例素材各自许可另计。
 - 功能核验：2026-12-28；[来源1](https://github.com/anomalyco/bloodshot/blob/cb8310be0143c42e8ef09e8e6b03e89f4c35a28d/README.md#L7) · [来源2](https://github.com/anomalyco/bloodshot/blob/cb8310be0143c42e8ef09e8e6b03e89f4c35a28d/README.md#L14) · [来源3](https://github.com/anomalyco/bloodshot/blob/cb8310be0143c42e8ef09e8e6b03e89f4c35a28d/README.md#L17) · [来源4](https://github.com/anomalyco/bloodshot/blob/cb8310be0143c42e8ef09e8e6b03e89f4c35a28d/README.md#L20) · [来源5](https://github.com/anomalyco/bloodshot/blob/cb8310be0143c42e8ef09e8e6b03e89f4c35a28d/README.md#L25) · [来源6](https://github.com/anomalyco/bloodshot/blob/cb8310be0143c42e8ef09e8e6b03e89f4c35a28d/README.md#L28) · [来源7](https://github.com/anomalyco/bloodshot/blob/cb8310be0143c42e8ef09e8e6b03e89f4c35a28d/README.md#L32) · [来源8](https://github.com/anomalyco/bloodshot/blob/cb8310be0143c42e8ef09e8e6b03e89f4c35a28d/README.md#L35) · [来源9](https://github.com/anomalyco/bloodshot/blob/cb8310be0143c42e8ef09e8e6b03e89f4c35a28d/README.md#L37) · [来源10](https://github.com/anomalyco/bloodshot/blob/cb8310be0143c42e8ef09e8e6b03e89f4c35a28d/README.md#L39) · [来源11](https://github.com/anomalyco/bloodshot/blob/cb8310be0143c42e8ef09e8e6b03e89f4c35a28d/README.md#L41) · [来源12](https://github.com/anomalyco/bloodshot/blob/cb8310be0143c42e8ef09e8e6b03e89f4c35a28d/README.md#L48) · [来源13](https://github.com/anomalyco/bloodshot/blob/cb8310be0143c42e8ef09e8e6b03e89f4c35a28d/README.md#L60) · [来源14](https://github.com/anomalyco/bloodshot/blob/cb8310be0143c42e8ef09e8e6b03e89f4c35a28d/README.md#L86) · [来源15](https://github.com/anomalyco/bloodshot/blob/cb8310be0143c42e8ef09e8e6b03e89f4c35a28d/README.md#L100) · [来源16](https://github.com/anomalyco/bloodshot/blob/cb8310be0143c42e8ef09e8e6b03e89f4c35a28d/docs/setup.md#L129) · [来源17](https://github.com/anomalyco/bloodshot/blob/cb8310be0143c42e8ef09e8e6b03e89f4c35a28d/docs/setup.md#L212) · [来源18](https://github.com/anomalyco/bloodshot/blob/cb8310be0143c42e8ef09e8e6b03e89f4c35a28d/docs/setup.md#L218) · [来源19](https://github.com/anomalyco/bloodshot/blob/cb8310be0143c42e8ef09e8e6b03e89f4c35a28d/skills/bloodshot/SKILL.md#L3) · [来源20](https://github.com/anomalyco/bloodshot/blob/cb8310be0143c42e8ef09e8e6b03e89f4c35a28d/skills/bloodshot/SKILL.md#L10) · [来源21](https://github.com/anomalyco/bloodshot/blob/cb8310be0143c42e8ef09e8e6b03e89f4c35a28d/skills/bloodshot/SKILL.md#L17) · [来源22](https://github.com/anomalyco/bloodshot/blob/cb8310be0143c42e8ef09e8e6b03e89f4c35a28d/docs/films.md#L10) · [来源23](https://github.com/anomalyco/bloodshot/blob/cb8310be0143c42e8ef09e8e6b03e89f4c35a28d/docs/films.md#L26) · [来源24](https://github.com/anomalyco/bloodshot/blob/cb8310be0143c42e8ef09e8e6b03e89f4c35a28d/LICENSE#L1) · [来源25](https://github.com/anomalyco/bloodshot/blob/cb8310be0143c42e8ef09e8e6b03e89f4c35a28d/THIRD-PARTY-NOTICES.md#L7) · [来源26](https://github.com/anomalyco/bloodshot/blob/cb8310be0143c42e8ef09e8e6b03e89f4c35a28d/THIRD-PARTY-NOTICES.md#L22) · [来源27](https://github.com/anomalyco/bloodshot/blob/cb8310be0143c42e8ef09e8e6b03e89f4c35a28d/THIRD-PARTY-NOTICES.md#L28)。
 
@@ -1169,7 +1169,7 @@ JavaScript 三维场景和渲染库，可为代码动效提供 3D 内容。
 
 - 分类：动画、3D 与编码基础组件；相邻基础设施。
 - 适用边界：通用渲染库，不自动输出视频；素材和 WebGL/WebGPU 环境需自行处理。
-- 维护状态：近90天有提交；30 天提交 293 次，90 天提交 969 次。
+- 维护状态：近90天有提交；30 天提交 294 次，90 天提交 970 次。
 - 许可：[MIT](https://github.com/mrdoob/three.js/blob/8b92052852735b67cfa8393f78e707b3f07a0eec/LICENSE)；开放许可证已核验。已核验项目许可文件；第三方组件、素材与托管服务另计。
 - 功能核验：2026-11-20；[来源1](https://github.com/mrdoob/three.js/blob/8b92052852735b67cfa8393f78e707b3f07a0eec/README.md#L11)。
 
@@ -1179,7 +1179,7 @@ JavaScript 三维场景和渲染库，可为代码动效提供 3D 内容。
 
 - 分类：动画、3D 与编码基础组件；相邻基础设施。
 - 适用边界：游戏引擎与视频自动生成系统不同，成片录制或导出需设计额外流程。
-- 维护状态：近90天有提交；30 天提交 646 次，90 天提交 1885 次。
+- 维护状态：近90天有提交；30 天提交 646 次，90 天提交 1884 次。
 - 许可：[MIT](https://github.com/godotengine/godot/blob/73ca6be2cebd5192d8b279979d04f29ea45c266e/LICENSE.txt)；开放许可证已核验。已核验项目许可文件；第三方组件、素材与托管服务另计。
 - 功能核验：2026-11-20；[来源1](https://github.com/godotengine/godot/blob/73ca6be2cebd5192d8b279979d04f29ea45c266e/README.md#L11)。
 
@@ -1189,7 +1189,7 @@ JavaScript 三维场景和渲染库，可为代码动效提供 3D 内容。
 
 - 分类：动画、3D 与编码基础组件；相邻基础设施。
 - 适用边界：通用动效组件；与视频渲染器配合使用，不直接提供视频 Agent。
-- 维护状态：近90天有提交；30 天提交 158 次，90 天提交 1315 次。
+- 维护状态：近90天有提交；30 天提交 158 次，90 天提交 1314 次。
 - 许可：[MIT](https://github.com/motiondivision/motion/blob/cd009de7a4314e065d4d9df683057124792d5b34/LICENSE.md)；开放许可证已核验。已核验项目许可文件；第三方组件、素材与托管服务另计。
 - 功能核验：2026-11-20；[来源1](https://github.com/motiondivision/motion/blob/cd009de7a4314e065d4d9df683057124792d5b34/README.md#L3)。
 
@@ -1199,7 +1199,7 @@ JavaScript 3D 场景、游戏与渲染引擎，可作为代码动效基础。
 
 - 分类：动画、3D 与编码基础组件；相邻基础设施。
 - 适用边界：默认是实时 3D 渲染引擎；视频编码需另接工具，官方提示演示 CDN 不用于生产。
-- 维护状态：近90天有提交；30 天提交 324 次，90 天提交 576 次。
+- 维护状态：近90天有提交；30 天提交 326 次，90 天提交 578 次。
 - 许可：[Apache-2.0](https://github.com/BabylonJS/Babylon.js/blob/6226e393cef4295d8509b8a83e82572b2af4c9c9/license.md)；开放许可证已核验。已核验项目许可文件；第三方组件、素材与托管服务另计。
 - 功能核验：2026-11-20；[来源1](https://github.com/BabylonJS/Babylon.js/blob/6226e393cef4295d8509b8a83e82572b2af4c9c9/readme.md#L1)。
 
@@ -1209,7 +1209,7 @@ JavaScript 3D 场景、游戏与渲染引擎，可作为代码动效基础。
 
 - 分类：动画、3D 与编码基础组件；相邻基础设施。
 - 适用边界：GitHub 仓库是官方镜像；第三方插件、模型和素材遵循各自许可。
-- 维护状态：近90天有提交；30 天提交 927 次，90 天提交 3492 次。
+- 维护状态：近90天有提交；30 天提交 929 次，90 天提交 3494 次。
 - 许可：[GPL-2.0-or-later](https://github.com/blender/blender/blob/611d97903ad34434934f4cb1e586155c03eddd66/COPYING)；开放许可证已核验。COPYING 指向 GPL 许可正文；第三方资产和组件另计。
 - 功能核验：2026-11-20；[来源1](https://github.com/blender/blender/blob/611d97903ad34434934f4cb1e586155c03eddd66/.github/README.md#L14)。
 
@@ -1239,7 +1239,7 @@ JavaScript 3D 场景、游戏与渲染引擎，可作为代码动效基础。
 
 - 分类：动画、3D 与编码基础组件；相邻基础设施。
 - 适用边界：是渲染库，不是剪辑器或编码器，不直接输出 MP4；成片需自行接 Canvas 录制或逐帧导出管线。WebGPU/WebGL 可用性取决于浏览器、GPU 与驱动，旧设备和移动端要准备回退；MIT 只覆盖代码，示例素材、字体、第三方插件与品牌资源另计；未验证帧级确定性或离线批量渲染。
-- 维护状态：近90天有提交；30 天提交 31 次，90 天提交 100 次。
+- 维护状态：近90天有提交；30 天提交 31 次，90 天提交 99 次。
 - 许可：[MIT](https://github.com/pixijs/pixijs/blob/5e6694b9b23ba16d0449d3a7a2ff053d8ed9aaa5/LICENSE)；开放许可证已核验。仓库 LICENSE 为 MIT；示例素材、字体、第三方插件、品牌 logo 与 WebGPU/WebGL 运行环境另计。
 - 功能核验：2026-12-10；[来源1](https://github.com/pixijs/pixijs/blob/5e6694b9b23ba16d0449d3a7a2ff053d8ed9aaa5/README.md#L17) · [来源2](https://github.com/pixijs/pixijs/blob/5e6694b9b23ba16d0449d3a7a2ff053d8ed9aaa5/README.md#L19) · [来源3](https://github.com/pixijs/pixijs/blob/5e6694b9b23ba16d0449d3a7a2ff053d8ed9aaa5/README.md#L22) · [来源4](https://github.com/pixijs/pixijs/blob/5e6694b9b23ba16d0449d3a7a2ff053d8ed9aaa5/README.md#L29) · [来源5](https://github.com/pixijs/pixijs/blob/5e6694b9b23ba16d0449d3a7a2ff053d8ed9aaa5/README.md#L31)。
 
@@ -1619,7 +1619,7 @@ Genmo 的开源视频生成模型与推理代码。
 
 - 分类：下载、采集、转码与素材 CLI；相邻基础设施。
 - 适用边界：许可证随构建选项可能为 LGPL/GPL；大量上层项目只是对其封装。
-- 维护状态：近90天有提交；30 天提交 1737 次，90 天提交 4072 次。
+- 维护状态：近90天有提交；30 天提交 1737 次，90 天提交 4071 次。
 - 许可：[LGPL-2.1+；启用 GPL 组件后为 GPL-2.0+](https://github.com/FFmpeg/FFmpeg/blob/23c454005319dee4a5bcae5c370f75fdeb325230/LICENSE.md)；复合/条件许可。最终许可取决于编译选项和链接组件
 - 功能核验：2026-11-12；[来源1](https://github.com/FFmpeg/FFmpeg/blob/23c454005319dee4a5bcae5c370f75fdeb325230/README.md#L1)。
 
